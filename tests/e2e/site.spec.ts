@@ -5,7 +5,7 @@ const PAGES = [
   ["home", "/"],
   ["map", "/map/"],
   ["published site", "/site/kedarnath-temple/"],
-  ["draft site", "/site/adi-badri/"],
+  ["draft site", "/site/bairat-ambika/"],
   ["circuit", "/circuit/chota-char-dham/"],
   ["circuits index", "/circuits/"],
   ["tradition", "/tradition/shaiva/"],
@@ -68,7 +68,7 @@ test("published site page shows sources and breadcrumbs", async ({ page }) => {
 });
 
 test("draft site page carries the draft notice", async ({ page }) => {
-  await page.goto("/site/adi-badri/");
+  await page.goto("/site/bairat-ambika/");
   await expect(page.getByText("Draft page.")).toBeVisible();
 });
 

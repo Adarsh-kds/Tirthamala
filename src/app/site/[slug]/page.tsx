@@ -320,7 +320,7 @@ export default async function SitePage({ params }: PageProps<"/site/[slug]">) {
       </Section>
 
       <p className="mt-10 text-sm">
-        <a className="underline" href={mailto}>
+        <a className="inline-flex min-h-6 items-center underline" href={mailto}>
           {t("site.reportError")}
         </a>
       </p>
