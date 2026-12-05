@@ -1,0 +1,121 @@
+{
+  "id": "ajanta-caves",
+  "slug": "ajanta-caves",
+  "name": "Ajanta Caves",
+  "altNames": [
+    "Ajanta Leni",
+    "Ajanta Cave Temples"
+  ],
+  "kind": "cave",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha",
+    "Bodhisattvas (Padmapani, Vajrapani)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre listing (N20 33 11 E75 42 01)",
+      "Wikipedia infobox (20 33 12 N, 75 42 01 E; agrees within about 50 m)"
+    ],
+    "state": "Maharashtra",
+    "city": "Ajanta",
+    "district": "Chhatrapati Sambhajinagar (formerly Aurangabad)",
+    "lat": 20.5531,
+    "lng": 75.7003,
+    "note": "The point marks the cave escarpment; the caves are strung along a curve of cliff roughly half a kilometre long."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "A horseshoe-shaped gorge above the Waghora river in Maharashtra holds about thirty rock-cut Buddhist sanctuaries and monasteries, excavated in two campaigns roughly six centuries apart and celebrated for their wall paintings of the Buddha's life and the Jataka stories.",
+  "legend": [
+    {
+      "text": "The painted walls narrate the Jataka tales, the traditional Buddhist accounts of the Buddha's earlier births as the Bodhisattva, among them the stories of Sama, of the six-tusked elephant (Chhaddanta) and of Prince Vessantara. These are stories told within the Buddhist canon and its commentaries, and the caves illustrate them rather than record events at the site.",
+      "attributedTo": "Jataka tradition of the Buddhist canon, as identified in Archaeological Survey of India descriptions of the paintings"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "2nd to 1st century BCE (first phase)",
+        "text": "The earliest caves, including the apsidal chaitya hall now numbered Cave 10, belong to an early phase that UNESCO links to the Satavahana period. Their sanctuaries centre on the stupa rather than on an image of the Buddha, in keeping with the older tradition that UNESCO and the Archaeological Survey of India (ASI) both describe as Hinayana.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "5th to 6th century CE (second phase)",
+        "text": "Most of the surviving excavations, and nearly all of the painting, belong to a later campaign under the Vakataka dynasty and its feudatories. The ASI records named donors: the minister Varahadeva, serving King Harishena, sponsored Cave 16; a merchant, Ghanamadada, is named for Cave 11; and the monk Buddhabhadra for Cave 20. Published accounts place Harishena's reign at about 460 to 477 CE. In this phase the Buddha appears in sculpted and painted form, and caves are lavishly decorated.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "Abandonment and rediscovery, 1819",
+        "text": "After the Vakataka period the site fell out of use and was overgrown by forest, though local people knew of it. ASI and other accounts agree that in April 1819 a British army officer, John Smith, saw the arch of Cave 10 while hunting and drew wider attention to the site.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          3
+        ]
+      }
+    ],
+    "notes": "Counting and dating differ between authorities; see variants."
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "The post-monsoon and winter months, roughly October to March, are generally the most comfortable; the monsoon brings green scenery but wet paths.",
+    "closedSeason": "Not seasonally closed; specific weekly closures are set by the ASI and should be checked before travel.",
+    "howToReach": "The caves lie about 100 km north-east of Chhatrapati Sambhajinagar (Aurangabad) and about 60 km from Jalgaon, on the edge of the Deccan plateau; visitors usually reach them by road, with shuttle transport from the visitor complex to the cliff run by the site authorities."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ajanta Caves - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/242",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "About Ajanta Caves 01 to 29",
+      "url": "https://asi.nic.in/about-ajanta-caves-01-to-29/",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Ajanta Caves",
+      "url": "https://www.britannica.com/place/Ajanta-Caves",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Ajanta Caves",
+      "url": "https://en.wikipedia.org/wiki/Ajanta_Caves",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked against UNESCO (official), ASI (primary), Britannica and Wikipedia (lead). Coordinates: UNESCO N20 33 11.2 E75 42 0.9 and Wikipedia 20 33 12 N 75 42 01 E agree. Audit 2026-09-30: corrected Ghanamadada's cave from 12 to 11 per the ASI page. Could not re-check: Britannica statement on carved capitals and the ASI-attributed 475 to 500 CE peak in variants (not visible in fetched summaries); 1920s Italian-restorer conservation rests on Wikipedia only and is worded cautiously. Best-season note is general guidance. Seed listed the site in the Buddhist Heritage circuit; no change proposed.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The site consists of chaityagrihas (sanctuary halls with a stupa at the apse) and viharas (monasteries with cells opening off a pillared hall), cut into the basalt cliff. According to the ASI, Cave 4 is the largest monastery, measuring about 35 by 28 metres, and Cave 15 the smallest excavation; several caves were left unfinished. UNESCO describes the second-phase caves as richly decorated, with the Buddha shown in figure form. The paintings, executed in tempera on prepared plaster and found chiefly in Caves 1, 2, 16 and 17 according to published accounts, show Jataka narratives, the bodhisattvas Padmapani and Vajrapani, and the Wheel of Life; the ASI also notes a Mahaparinirvana image of the Buddha on the right aisle wall of Cave 20. Britannica adds that the carved capitals of the chaitya pillars are notable for their sculpture.",
+  "rebuilding": "There is no rebuilding in the usual sense: the caves are excavations and have been conserved rather than reconstructed. Accounts of the twentieth century record that the Hyderabad state, in whose territory the caves lay, commissioned conservation of the paintings in the 1920s with the help of Italian restorers, and that the caves are today a protected monument under the ASI. UNESCO inscribed Ajanta as a World Heritage Site in 1983.",
+  "significance": "UNESCO describes Ajanta as one of the greatest achievements of ancient Buddhist rock-cut architecture, and inscribed it under four criteria including its influence on later art and its association with Buddhist teaching. For Buddhists it is above all a monastic and devotional place: a sequence of halls where monks lived, studied and worshipped for centuries. For historians of Indian art it preserves the most extensive body of early wall painting in the subcontinent, and its inscriptions name the patrons who paid for it.",
+  "ritualsNote": "Ajanta is no longer a working monastery. The Buddha images and stupas in the caves were made for monastic worship, and Buddhist pilgrims from many countries still come to pay respects, but the site is managed by the ASI as a monument.",
+  "variants": "Authorities count and date the caves differently. UNESCO lists 30 caves in two phases (2nd to 1st century BCE and 5th to 6th century CE); the ASI describes 29 excavations, an earliest phase in the 2nd century BCE and a main Mahayana phase in the 4th to 6th centuries, with peak Vakataka patronage around 475 to 500 CE; Britannica gives some 30 caves excavated from the 1st century BCE to the 7th century CE; a widely cited encyclopaedic account dates the second phase to about 460 to 480 CE. These are differences of counting and emphasis, not disagreements about the site's identity."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "64-yogini-temples",
+  "slug": "64-yogini-temples",
+  "name": "Chausath Yogini Temples",
+  "altNames": [
+    "64 Yogini Temples",
+    "Chausathi Yogini Temples",
+    "Hypaethral Yogini Shrines"
+  ],
+  "traditions": [
+    "shakta",
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Open-to-the-sky (hypaethral) stone sanctuaries of the Yogini goddesses built across central and eastern India mainly between the ninth and twelfth centuries; this page lists the five principal surviving examples in the atlas.",
+  "members": [
+    {
+      "siteSlug": "hirapur-yogini",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ranipur-jharial-yogini",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bhedaghat-yogini",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mitawali-yogini",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "khajuraho-yogini",
+      "role": "standard"
+    }
+  ],
+  "variantsNote": "The number 64 refers to the traditional canon of sixty-four Yoginis within a mandala, not to sixty-four separate temples, and not every temple follows a 64-cell plan (Bhedaghat has 81 peripheral shrines). Archaeological surveys and scholarly catalogues (such as Vidya Dehejia's) identify roughly a dozen to fifteen surviving or fragmentary Yogini sites across Odisha, Madhya Pradesh, Uttar Pradesh and beyond — including Dudhai, Badoh-Pathari, Lokhari and Rikhiyan — of which the five best-preserved monuments are currently represented as records in this atlas.",
+  "sources": [
+    {
+      "title": "Chausathi Yogini Temple, Hirapur",
+      "url": "https://odishatourism.gov.in/en/places/chausathi-yogini-temple-hirapur",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Odisha Tourism, Government of Odisha"
+    },
+    {
+      "title": "Chausath Yogini Temple, Morena (Mitaoli / Mitawali)",
+      "url": "https://morena.nic.in/en/tourist-place/mitawali/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Morena District, Government of Madhya Pradesh"
+    },
+    {
+      "title": "Chausath Yogini Temple, Khajuraho, Madhya Pradesh",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/khajuraho/chausath-yogini-temple-khajuraho-madhya-pradesh",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Chausath Yogini Temple, Jabalpur (Bhedaghat)",
+      "url": "https://www.mptourism.com/chausath-yogini-temple-jabalpur.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Madhya Pradesh Tourism"
+    },
+    {
+      "title": "Yoginis and Bhairavas (Aparna Nambiar)",
+      "url": "https://www.sahapedia.org/yoginis-and-bhairavas",
+      "type": "secondary",
+      "accessed": "2026-12-05",
+      "publisher": "Sahapedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened Odisha Tourism (Hirapur), Morena District (Mitaoli / 1323 CE inscription), Incredible India (Khajuraho 9th-century rectangular granite enclosure), Madhya Pradesh Tourism (Bhedaghat) and Sahapedia accounts, together with the five already-verified monument records (Hirapur, Ranipur-Jharial, Bhedaghat, Mitawali, Khajuraho). UNESCO Tentative List 6804 returned an anti-bot challenge on direct re-check and was excluded from circuit sources. Documented clearly that 64 denotes the Yogini canon (with 81 cells at Bhedaghat) and that additional ruined sites exist outside the five atlas records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Between roughly the ninth and twelfth centuries CE, royal and Tantric Shaiva-Shakta patronage under dynasties including the Bhaumakaras, Somavamsis, Chandellas, Kalachuris and Kachchhapaghatas produced distinctive unroofed enclosures lined with peripheral cells for Yogini sculptures around a central Shiva or Bhairava pavilion. Surviving architecture includes compact circular sandstone enclosures in Odisha at Hirapur (near Bhubaneswar) and Ranipur-Jharial (Balangir district), the early rectangular granite sanctuary on a ridge at Khajuraho, the vast 81-niche circular cloister above the Narmada at Bhedaghat near Jabalpur, and the hilltop circular colonnade at Mitaoli (Mitawali) in Morena district, where a 1323 CE inscription records later upkeep.",
+  "significance": "Although popularly grouped under the name Chausath ('sixty-four') Yogini, these sanctuaries preserve rare sculptural and epigraphic testimony to medieval Kaula and Tantric goddess traditions in which sixty-four — or, as at Bhedaghat, eighty-one — individuated Yoginis surround Bhairava or Shiva under the open sky."
+}

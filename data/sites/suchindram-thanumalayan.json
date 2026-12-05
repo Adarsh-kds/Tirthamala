@@ -1,0 +1,173 @@
+{
+  "id": "suchindram-thanumalayan",
+  "slug": "suchindram-thanumalayan",
+  "name": "Thanumalayan Temple, Suchindram",
+  "altNames": [
+    "Sthanumalayan Temple",
+    "Thanumalayan Swamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta",
+    "shaiva",
+    "vaishnava"
+  ],
+  "deities": [
+    "Narayani",
+    "Samhara (Bhairava)",
+    "Thanumalayan"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 56394994 'Suchindram Shri Thanumalayan Swamy Temple' (centroid 8.1547819, 77.4652933; a ~130 x 110 m mapped complex, check-dated 2024)",
+      "Wikipedia infobox (8.15472, 77.46528), about 7 m apart"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Suchindram",
+    "district": "Kanyakumari",
+    "lat": 8.1548,
+    "lng": 77.4653,
+    "note": "The GeoNames town record in the seed (~180 m off) is town-level corroboration only."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Thanumalayan (Sthanumalayan) temple at Suchindram, near Nagercoil in Kanyakumari district, Tamil Nadu, venerates a single linga held to embody the Trimurti — Shiva (Sthanu), Vishnu (Mal) and Brahma (Ayan) — making it a shrine honoured alike by Shaiva and Vaishnava traditions, in about two acres crowned by a tall sculpted eastern gopuram. It is famed for musical pillars cut from single stone, a 1,035-pillared dance hall, and a colossal Hanuman reinstalled in 1930; the foremost festival is the ten-day Margazhi chariot festival. Later Shakta devotional lists identify the site with the Anala (Shuchi) peetha, where Sati's upper teeth are said to have fallen — an identification the classical corpus does not make.",
+  "legend": [
+    {
+      "text": "The sage Atri and his wife Anasuya dwelt in the Gnanaranya forest near Pothigai hill. To test Anasuya's chastity the trinity came as mendicants who would accept food only if she served them unclothed; by the power of her chastity she turned the three into infants and nursed them, restoring them at the goddesses' pleading. The three gods then manifested as a single three-part linga worshipped at this spot.",
+      "attributedTo": "Sthala purana of Suchindram, as retold on the HR&CE temple-history page (traditional)"
+    },
+    {
+      "text": "Indra, cursed through the Ahalya episode, was freed by penance at this linga; from this purification (suchi) the place took the name Suchindram.",
+      "attributedTo": "Sthala purana, per the HR&CE temple-history page (traditional)"
+    },
+    {
+      "text": "A maiden of Theroor, Palliyarai Nachiyar, vanished while circumambulating and was taken by the god; the purana dates the event to 1444 CE and it is commemorated each Masi by the sacred-marriage festival of Thanumalayan and Aram Valartha Nayagi. In a linked tradition, Shiva set out from Suchindram to wed the maiden goddess of Kanyakumari but missed the auspicious hour through Narada's cock-crow trick.",
+      "attributedTo": "Temple tradition recorded by HR&CE, linking Suchindram with Kanyakumari (the 1444 date is traditional, not documentary)"
+    },
+    {
+      "text": "Later Shakti Peetha lists identify Suchindram as the Anala or Shuchi peetha, where Sati's upper row of teeth fell, with goddess Narayani and bhairava Samhara. The underlying classical row — Suci (variant Anala), upper teeth, Narayani, Samkrura/Samhara — appears in the Pithanirnaya and its Sivacarita modification as edited by Sircar, who records the bhairava variants as probable corruption and offers no location; the Suchindram identification itself comes from modern devotional lists.",
+      "attributedTo": "Pithanirnaya (Mahapithanirupana) and Sivacarita lists in D. C. Sircar, The Sakta Pithas; the Suchindram equation from modern devotional lists (uncertain attribution)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th century (reported)",
+        "text": "The present masonry is said to have been begun under the Cholas in the ninth century — stated in the same words by Wikipedia's lead and Tamil Nadu Tourism (one text family; no independent scholarly source could be opened to confirm, and the Parantaka I inscription reports in Wikipedia's body could not be verified — the cited PDF would not fetch).",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          6
+        ]
+      },
+      {
+        "era": "17th to 18th century (Nayak and Travancore)",
+        "text": "Expansion attributed to Thirumalai Nayak and endowments by the Travancore kings; HR&CE's inscription list includes a renovation (tiruppani) record of Veera Marthanda Varma Sri Kulasekhara Perumal, and the musical-pillar clusters are placed after the Nayak period, 1760-1790. During the Arcot Nawab's invasion the Hanuman image was buried to protect it.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          2,
+          6
+        ]
+      },
+      {
+        "era": "2 May 1930",
+        "text": "The buried Hanuman statue was reinstalled under the Devaswom Board in the reign of Sree Chithira Thirunal.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1956 onward",
+        "text": "With Kanyakumari district's merger into Tamil Nadu the temple passed to the HR&CE Department (temple TM038367); kumbabishekam performed 27 February 2013.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The ten-day Margazhi festival (December-January), opening with flag-hoisting and closing with the car festival — Sthanumalayan, Aram Valartha Nayaki and Vinayagar drawn around the four mada streets (The Hindu, January 2017)",
+    "Masi tirukalyanam of Thanumalayan and Aram Valartha Nayagi, commemorating the 1444 tradition (HR&CE)"
+  ],
+  "visiting": {
+    "howToReach": "Suchindram (Gnanaranyam of the puranas) stands on the Nagercoil-Kanyakumari road on the banks of the Pazhayar river, 13 km from Kanyakumari and 5-6 km from Nagercoil; Nagercoil Junction railway station is about 4-5 km away and Thiruvananthapuram airport about 75 km. Town buses from Nagercoil's Vadassery and Anna terminals pass the temple.",
+    "bestSeason": "October to March (Tamil Nadu Tourism); Margazhi for the foremost festival."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar, full text)",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "publisher": "Journal of the Asiatic Society of Bengal (archive.org scan)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thanumalayan Temple",
+      "url": "https://en.wikipedia.org/wiki/Thanumalayan_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Arulmigu Thanumalayan Temple [TM038367] — About / History / Inscription / Consecration / Speciality / Location",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38367",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thanumalayan Temple (HR&CE temple-history page, Tamil)",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=38367",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thousands participate in Suchindram car festival (10 January 2017)",
+      "url": "https://www.thehindu.com/news/cities/Madurai/Thousands-participate-in-Suchindram-car-festival/article17018745.ece",
+      "type": "secondary",
+      "publisher": "The Hindu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Suchindram Shree Thanumalayan Swamy Temple (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/suchindram-shree-thanumalayan-swamy-temple",
+      "type": "official",
+      "publisher": "Tamil Nadu Tourism",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Thanumalayan Swamy Temple (district page)",
+      "url": "https://kanniyakumari.nic.in/tspot_stst",
+      "type": "official",
+      "publisher": "Kanniyakumari District Administration (NIC)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 56394994 (Suchindram Shri Thanumalayan Swamy Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/56394994",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). THE SIRCAR-NEGATIVE FINDING, decisive for this record: The Sakta Pithas opened at full text and swept with OCR-tolerant searches — the string 'Suchindram' appears NOWHERE in the book under any plausible spelling; the classical Anala/Suci row exists (upper teeth, Narayani, Samkrura/Samhara) but without site identification, with Sircar's own doubt-notes ('to show the uncertainty of the traditions'; bhairava variant 'apparently due to a textual corruption'; Pithanirnaya dated 17th-18th century; his only geographic aside compares the name to the Nala lake near Ahmedabad). The seed's confident peetha framing traced to the robot-blocked greenmesg edition (retained from the seed as never re-openable, never cited) — and Wikipedia's own temple article carries NO peetha claim. The record therefore keeps shakta among traditions but moves the peetha entirely into the legend layer with the two-tier attribution above, and the summary now leads with the Trimurti identity. OFFICIAL LAYER: six HR&CE pages for TM038367 (about, history, inscription, consecration, speciality, location — note the correct URL is inscription.php singular; kumbabishekam lives at consecrated.php), Tamil Nadu Tourism (https retry after an initial 403), the Kanniyakumari district page, plus dated press (The Hindu 2017) and the mapped OSM way. EXCLUSIONS RECORDED: Teppam float festival, a Chithirai festival and the 30-day Kalabham anointing are widely mentioned informally but attested in NO opened source — not asserted. Conflicts carried: gopuram tiers/height; Hanuman 18 vs 22 ft; darshan timings. The 9th-century Chola foundation is single-text-family 'reported'; the Nayak/Travancore layers rest on HR&CE's own inscription list. Coordinates: exact — mapped way and infobox agree within about 7 m.",
+    "lastChecked": "2026-11-17"
+  },
+  "variants": "Gopuram height conflict carried: 11 storeys / 44 m (Wikipedia lead, Tamil Nadu Tourism) vs '7 storeys / 40 m' (HR&CE blurb — internally inconsistent with the others). Hanuman height 18 ft (HR&CE) vs 22 ft (Wikipedia body, uncited at lead-only rule). Darshan timings differ slightly between HR&CE and the district page. Peetha naming: Anala / Shuchi / Suci; goddess Narayani; bhairava Samkrura (classical variants) vs Samhara (devotional lists).",
+  "significance": "The tripartite linga — base Brahma, middle Vishnu, crown Shiva per the temple's own account — is the shrine's defining singularity, and the temple counts among the 108 Shiva temples revered in Kerala tradition, having lain within Travancore until Kanyakumari's merger with Tamil Nadu. On the peetha question, the decisive scholarly finding is negative: D. C. Sircar's The Sakta Pithas carries the classical row — Suci (variant Anala), upper teeth, goddess Narayani, bhairava Samkrura with variant Samhara, in the Pithanirnaya and its Sivacarita modification — but contains no identification with Suchindram under any spelling; Sircar records the bhairava variants as textual uncertainty, dates the Pithanirnaya to the seventeenth-eighteenth century, and compares the name only with the Nala lake near Ahmedabad. The Suchindram equation rests on modern devotional lists and is presented here as tradition; the temple's own living goddess is Aram Valartha Nayagi.",
+  "architecture": "A roughly two-acre Dravidian complex blending Kerala and Tamil styles with two gopurams; the eastern tower is given as 11 storeys and 44 m by Wikipedia and Tamil Nadu Tourism, though the HR&CE blurb reads '7 storeys, 40 metres' — a discrepancy carried honestly. About 30 shrines stand within; the Alankara Mandapam (formerly Gunasekara Mandapam) holds four musical pillar-groups cut from single stone (clusters of 24 and 33 sub-pillars struck to sound the seven notes), beside the dancing hall of 1,035 carved pillars. The colossal Hanuman, 18 ft per HR&CE (22 ft appears in Wikipedia's body, which is not citable at lead-only rule), receives butter offerings; the sthala tree is the kondrai (Indian laburnum).",
+  "rebuilding": "Renovated under the Madurai Nayaks and repeatedly endowed by Travancore's kings (renovation inscription of Veera Marthanda Varma among the six listed); the Hanuman restored 2 May 1930; the most recent kumbabishekam 27 February 2013.",
+  "ritualsNote": "Six daily rituals run from morning to night; official darshan hours are 04:00-12:30 and 16:30-20:30 (HR&CE; the district page gives slightly different hours — variance carried). Devotees offer butter (vennai) to Anjaneya on Tuesdays, Saturdays, Moolam nakshatra and new-moon days, believed to relieve illness and planetary afflictions."
+}

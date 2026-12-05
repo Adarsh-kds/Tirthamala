@@ -1,0 +1,167 @@
+{
+  "id": "sarvashaila-rajahmundry",
+  "slug": "sarvashaila-rajahmundry",
+  "name": "Godavari Tira (Sarvashaila) Shakti Peetha, Rajahmundry",
+  "altNames": [
+    "Sarvashaila Shakti Peetha, Rajahmundry",
+    "Godavari Tir Shakti Peetha",
+    "Godavaritira",
+    "Kotitirtha (Koti Teertha)"
+  ],
+  "kind": "shrine",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Vishweshwari (Vishweshi, Rakini)",
+    "Dandapani (Vatsanabha), the Bhairava"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 13335596115 'Sri Uma Kotilingeswara Swamy Temple' (amenity=place_of_worship, the mapped named shrine at Kotilingala Ghat): 17.02262, 81.76886 - the adopted pin, the living shrine the devotional tradition names",
+      "Photon resolving the same node with its locality (Seethampeta/Lalitha Nagar, Rajamahendravaram) - OSM-derived, not independent, disclosed",
+      "The identification basis itself: the devotional listings placing the peetha 'at Kotilingeswar temple on the banks of Godavari' - the reason this shrine, and not the city or another ghat, is the anchor"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Rajahmundry",
+    "lat": 17.02262,
+    "lng": 81.76886,
+    "district": "East Godavari",
+    "note": "Approximate, with the structure of the claim disclosed: the pin is the mapped named shrine that the DEVOTIONAL tradition consistently names for this peetha - but the peetha=shrine equation is itself traditional only, no official or scholarly source confirms it (the district's own tourism page never mentions Kotilingeswara; the modern encyclopaedic table omits the peetha entirely), and no independent coordinate witness exists (the devotional pages and officials expose none). A stricter janakpur-style area pin at the Kotilingala Ghat locality was the alternative; the shrine pin is preferred because the tradition names one shrine consistently. The pin moves about 2.18 km north-north-west from the seed's city-centre value onto the shrine. Separations a validation script asserts: about 40.5 km from manikyamba-draksharamam (16.7928, 82.0635) - the two Godavari-delta peethas cleanly separate - and >100 m from every other record; the Pushkar Ghat node 1.6 km away is context, not a record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The pitha lists of the Shakta corpus preserve a seat on the Godavari: Pithanirnaya row 41, Godavari-tira, where Sati's left cheek is said to have fallen, the goddess honoured as Vishveshi (Rakini) with Dandapani (Vatsanabha) as Bhairava. Modern devotional listings equate this row with 'Sarvashaila' and place it at Rajahmundry, specifically at the Kotilingeswara temple on the Godavari bank - an identification the shrine's own tradition, which honours it as a Shiva temple of a crore lingas, does not assert, and which scholarship does not confirm: D. C. Sircar's critical survey keeps Sarvasaila a separate upapitha glossed only as 'all hills', fanciful in his judgment. The record holds both honestly: a verified textual pitha on the Godavari, and a living shrine the devotional tradition names for it - hence the name this record now carries, the corpus row first.",
+  "legend": [
+    {
+      "text": "Sati's left cheek fell at Godavari-tira; the goddess is Vishveshi (Rakini), the Bhairava Dandapani (Vatsanabha). Modern devotional listings call this peetha Sarvashaila and place it at the Kotilingeswara temple.",
+      "attributedTo": "The Pithanirnaya 51-list (row 41), critically edited by Sircar; the shrine placement per the devotional listings, which scholarship does not confirm"
+    },
+    {
+      "text": "Shiva is said to have appeared at this spot to absolve the sage Gautama after the accidental death of a cow - the same myth that brings the Godavari down from Tryambakeshwar.",
+      "attributedTo": "The Gautama-Godavari tradition, as told on the pushkaram coverage site - the Kotilingeswara shrine's own mythology, which makes NO peetha claim"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Closing 17th to early 18th century (textual)",
+        "text": "The Pithanirnaya's 51-pitha form, which carries the Godavari-tira row, is assigned by Sircar's study to the closing years of the seventeenth century or the beginning of the eighteenth.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "The shrine (uncertain)",
+        "text": "No source gives a builder or date for the Kotilingeswara temple; the devotional article states plainly that there is no exact information about who built it or when. Nothing is invented here.",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, the Kotilingeswara temple's chief festival",
+    "Navaratri, both Vasanta and Sharadiya",
+    "The Godavari Pushkaram, the twelve-yearly river festival (next listed 26 June to 7 July 2027)"
+  ],
+  "visiting": {
+    "howToReach": "Rajahmundry railway station is a major stop; the city's airport at Madhurapudi is about 18 km away per the devotional listing; the shrine is at Kotilingala Ghat on the Godavari, across from the Pushkar Ghat area.",
+    "bestSeason": "October to March; Shivaratri and the Pushkaram year are the busiest."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar), full text",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Motilal Banarsidass reprint of the JRASB edition, via the Internet Archive (the critical edition opened in full: Pithanirnaya row 41 'Godavari-tira - [Vama]-ganda' with the Vishvesi/Rakini and Dandapani/Vatsanabha cluster - THE SEED'S DEITY NAMES VERIFIED, now on the scholarly edition; and the separate Sarvasaila upapitha of the Sivacarita, refused a location - 'a vague reference to all hills', 'no doubt fanciful'; the sole Rajahmundry mention in the whole book concerns Vidyanagara's name)"
+    },
+    {
+      "title": "Shakta pithas",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (opened: the current 51-table omits this peetha entirely - the modern-table evidence for the equation's fragility)"
+    },
+    {
+      "title": "36 - Sarvashail Shakti Peeth listing",
+      "url": "https://pujapathvedic.com/temple-details/36-sarvashail-shakti-peeth-godavari-tir-shakti-peeth",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "PujaPathVedic devotional listing (the modern conflation in its verbatim form: 'also known as Sarvashail... left cheek fell' at the Godavari - the popular layer this record carries AS tradition)"
+    },
+    {
+      "title": "Shakti Peeth Godavari Tir",
+      "url": "https://anandamoyee.home.blog/2019/11/03/shakti-peeth-godavari-tir/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "A devotional blog reproducing the TemplePurohit text (the shrine placement 'at Kotilingeswar temple on the banks of Godavari', and the honest 'no exact information' on the shrine's building - disclosed as a reproduction, not an independent witness)"
+    },
+    {
+      "title": "Kotilingeswara Temple Rajahmundry",
+      "url": "https://godavaripushkaralu.co.in/temples/kotilingeswara-temple-rajahmundry/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "A Godavari Pushkaram coverage site (the shrine's OWN tradition: the crore-lingas and Gautama legend, with no peetha claim anywhere - the counterpoint to the devotional listings)"
+    },
+    {
+      "title": "Cultural Tourism (East Godavari district)",
+      "url": "https://eastgodavari.ap.gov.in/cultural-tourism/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "East Godavari District Administration, Government of Andhra Pradesh (opened live: the Rajahmundry tourism list names the Pushkar, Gouthami and Markandeya ghats and ISKCON - and never mentions Kotilingeswara: the official silence, recorded as the finding it is)"
+    },
+    {
+      "title": "OpenStreetMap node 13335596115: Sri Uma Kotilingeswara Swamy Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/13335596115",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped named shrine - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Rajahmundry Kotilingeswara temple",
+      "url": "https://photon.komoot.io/api/?q=Rajahmundry%20Kotilingeswara%20temple&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (resolving the same shrine node - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Photon geocoder: Rajahmundry Pushkar Ghat",
+      "url": "https://photon.komoot.io/api/?q=Rajahmundry%20Pushkar%20Ghat&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the ghat-area geometry - the Pushkar Ghat node 1.6 km from the shrine, context for the ghat complex)"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: godavari_tir Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/godavari_tir_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (retained from the seed - the site is robot-blocked and cannot be re-opened, disclosed; the row as the seed's edition read it, now superseded and confirmed by the opened Sircar edition)"
+    },
+    {
+      "title": "GeoNames record: Rajahmundry",
+      "url": "https://www.geonames.org/search.html?q=rajahmundry&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the town-centre value of the old pin, superseded by the shrine node)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's needs resolve on the opened corpus: the row verified in Sircar's edition with the seed's deity names confirmed (now on the scholarly text rather than the robot-blocked edition), the Sarvasaila equation diagnosed as modern conflation and carried as tradition with the counterpoint explicit, and the living shrine identified (the devotional tradition's consistent naming), pinned on the mapped node with the equation-only basis disclosed. The official layer was tested and is silent - itself a recorded finding. The record's name now foregrounds the corpus row with the former name preserved among altNames; the draksharamam separation asserted at 40.5 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "variants": "THE CORPUS ROW SPLITS IN TWO - this pass's headline finding: the seed's deity names (Vishvesi/Rakini, Dandapani/Vatsanabha) are verified, but they belong to the GODAVARI-TIRA row (Pithanirnaya #41, the left cheek), while SARVASAILA is a different row altogether - a Sivacarita upapitha (Kakshimsha - Vishvamata - Dandapani) that Sircar refuses to locate ('a vague reference to all hills', 'no doubt fanciful'). The Sarvashaila=Godavari-tira=Rajahmundry equation is a MODERN DEVOTIONAL CONFLATION, not scholarship - the record now says exactly that, with the corpus row first in its very name. The cheek variants: left (Sircar; the devotional listings), unsided (the seed's edition), 'both cheeks' (a prior-pass table, not re-opened) - never adjudicated beyond Sircar's left. The living shrine the devotional layer names - Kotilingeswara at Kotilingala Ghat - is carried with its own tradition's counterpoint (a Shiva temple of the crore lingas and the Gautama legend, making no peetha claim), the official silence recorded (the district page never mentions it), and the modern table's omission recorded. The prior pass's 'Koti Teertha ~6 km from Rajahmundry' and this pass's Kotilingeswara-at-the-ghat may or may not be the same place the blocked edition meant - unresolved, disclosed; Kotipalli remains unrecorded and distinct. aptourism.gov.in not opened (no temple page surfaced); no failed fetches this pass.",
+  "architecture": "The devotional listings describe a massive temple with a tall gopuram bearing sculpted images of gods and goddesses; the shrine stands at Kotilingala Ghat (Revu) with flights of steps down to the Godavari bathing ghats and a ferry point. No survey or inscription was opened; the details rest on devotional description.",
+  "significance": "Rajahmundry, counted among India's older cities, is the gateway to the Godavari's sacred landscape - this peetha, the Pushkar and other ghats, and downstream Draksharamam. A holy dip in the Godavari is held to cleanse sins. The row's corpus standing is strong (Pithanirnaya #41); the Sarvashaila equation stays the modern tradition's, carried against Sircar's silence - and the record's own former name, Sarvashaila Shakti Peetha, is preserved among its altNames.",
+  "ritualsNote": "Daily worship roughly 6 am to 7 pm per the devotional listing; the shrine serves the ghat pilgrims who bathe before darshan. Schedules are the temple administration's."
+}

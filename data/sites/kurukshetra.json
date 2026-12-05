@@ -1,0 +1,103 @@
+{
+  "id": "kurukshetra",
+  "slug": "kurukshetra",
+  "name": "Kurukshetra",
+  "altNames": [
+    "Dharmakshetra"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "deities": [
+    "Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (town, 29°57′57″N 76°50′13″E)",
+      "Kurukshetra Development Board Brahma Sarovar page (about 29.962, 76.828)"
+    ],
+    "state": "Haryana",
+    "city": "Kurukshetra",
+    "district": "Kurukshetra",
+    "lat": 29.9658,
+    "lng": 76.8369
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Kurukshetra in Haryana is the town and region traditionally identified with the Mahabharata war and with Krishna's Gita teaching to Arjuna, and is today a pilgrimage and administrative centre.",
+  "legend": [
+    {
+      "text": "Tradition holds that the Mahabharata war was fought on this plain and that Krishna delivered the Bhagavad Gita to Arjuna at Jyotisar, beside an old banyan tree.",
+      "attributedTo": "Mahabharata tradition as presented by Haryana tourism bodies"
+    },
+    {
+      "text": "Brahma Sarovar is said to be where Brahma performed the first yajna.",
+      "attributedTo": "Local tradition reported by the Kurukshetra Development Board"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1968 onward",
+        "text": "The Kurukshetra Development Board was constituted on 1 August 1968 to maintain the tirthas, renovate tanks and provide amenities, and it documents 134 tirthas across the 48 kos region.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Gita Jayanti and International Gita Mahotsav",
+    "Eclipse bathing at Brahma Sarovar",
+    "Somavati Amavasya, observed at Sannihit Sarovar"
+  ],
+  "visiting": {
+    "bestSeason": "October to March",
+    "howToReach": "Kurukshetra Junction is the railway station, the town lies on NH 44, and the nearest major airport is Chandigarh.",
+    "officialUrl": "https://48koskurukshetra.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kurukshetra",
+      "url": "https://www.incredibleindia.gov.in/en/haryana/kurukshetra",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Introduction to KDB",
+      "url": "https://48koskurukshetra.com/introduction-to-kdb/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kurukshetra Development Board"
+    },
+    {
+      "title": "About Brahma Sarovar",
+      "url": "https://48koskurukshetra.com/about-brahma-sarovar/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kurukshetra Development Board"
+    },
+    {
+      "title": "Kurukshetra",
+      "url": "https://en.wikipedia.org/wiki/Kurukshetra",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Town-level record. Two official sources (Incredible India, Kurukshetra Development Board) support identity, sites and the 1968 board date; coordinates from Wikipedia (town) and KDB (Brahma Sarovar) agree within about 1 km, hence approximate. The war and Gita are given only as tradition. Seed lists traditions vaishnava and other; left unchanged. Audit 2026-09-30: re-opened Incredible India and both KDB pages; 1 Aug 1968 board date, 134 tirthas, Jyotisar banyan, Brahma first yajna, Somavati Amavasya (at Sannihit Sarovar, per Incredible India), Chandigarh airport and October-March season confirmed. KDB Brahma Sarovar coordinates are about 29.962, 76.828 (record previously quoted 29.9613, 76.8285). Removed the 'Margashirsha' month label and the 'Delhi-Ambala line' wording as not found in opened sources. | Owner-feedback exact-data pass 2026-10-04: Identity pass: name, state, district unchanged and consistent. Circuit note: krishna-temples-elsewhere lists the town as a whole rather than a single Krishna temple (weak fit).",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The sacred geography centres on tanks and ghats: Brahma Sarovar, Sannihit Sarovar and Jyotisar, with museums and a panorama added in modern times.",
+  "significance": "Kurukshetra is a major tirtha for Vaishnava and wider Hindu devotion and is often called the land of the Gita."
+}

@@ -1,0 +1,183 @@
+{
+  "id": "vrindavan",
+  "slug": "vrindavan",
+  "name": "Vrindavan",
+  "altNames": [
+    "Vrindavana",
+    "Brindavan",
+    "Vrindaban"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 617987467 (place=town, Vrindavan)",
+      "GeoNames populated place (27.5811, 77.6967; about 0.7 km from the node)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Vrindavan",
+    "district": "Mathura",
+    "lat": 27.5754,
+    "lng": 77.6938,
+    "altitudeM": 170,
+    "note": "Town-centre point from the OSM town node and the GeoNames populated place, which agree within about 0.7 km; both are database-family gazetteers, since no official or tourism page publishes coordinates, and that is disclosed. The seed's wiki-only 27.58, 77.7 is superseded; the Katyayani Peeth record inside the town stands about 1.1 km away."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Vrindavan on the west bank of the Yamuna just north of Mathura is the temple town of Krishna's childhood forests, the centre of the Gaudiya Vaishnava movement that Chaitanya Mahaprabhu's Six Goswamis settled here in the sixteenth century. Its sacred groves, the roofless Govind Dev temple and the Banke Bihari shrine carry the town's worship of Krishna and Radha, and the 84-kos Braj parikrama counts it among the circuit's principal stations.",
+  "legend": [
+    {
+      "text": "Devotees hold that Vrindavan and its forests are where Krishna spent his childhood and youth, where his play with Radha and the cowherd community unfolded, and that the town's groves remain charged with that presence; the Nidhivan grove is closed after dark in the local tradition that Radha and Krishna hold their nightly ras there, the Rang Mahal within being where Krishna is said to dress Radha's hair.",
+      "attributedTo": "Vaishnava tradition as stated by UP Tourism, with the Nidhivan telling attributed to local tradition in a Times of India travel account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "16th century",
+        "text": "Chaitanya Mahaprabhu came to Vrindavan by 1515 in the standard scholarly chronology and directed his followers to settle it: Rupa, Sanatana and later Jiva, Raghunath Bhatt and Gopal Bhatt, the Six Goswamis who systematised Gaudiya doctrine and recovered the Braj sites. The town's oldest standing temple, Madan Mohan, stands on a mound of much older settlement and is associated with Chaitanya's visit by UP Tourism.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          8
+        ]
+      },
+      {
+        "era": "1590 and the seventeenth century",
+        "text": "The Govind Dev temple, commonly dated to 1590 under Raja Man Singh of Amber (lead-family accounts; the official pages confirm its protection without dating), is the great surviving monument: a red sandstone hall of Mughal-influenced vaults, its central shrine destroyed in the Aurangzeb era, which is why it stands roofless. Jugal Kishore and Radha Ballabh rose in the same decades, and the Archaeological Survey of India's Agra Circle list carries Govind Deo, Jugal Kishore, Madan Mohan and Radha Ballabh among its protected monuments at Brindaban.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          11
+        ]
+      },
+      {
+        "era": "19th and 20th centuries",
+        "text": "The Rangaji temple, the largest Vishnu temple in the town, was built in 1851 in a blend of Rajput and south Indian gopuram style with a fifty-foot gold flag mast; the present Banke Bihari structure went up in 1864 by the account of the hereditary Goswami sevayats (1862 in other accounts, see variants); and the ISKCON Krishna-Balaram mandir opened in 1975 under A. C. Bhaktivedanta Swami Prabhupada.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Holi, the town's signature festival in its Braj form",
+    "Phool Bangla, the season of flower pavilions from April to August",
+    "Rath-ka-Mela in March",
+    "Radha Ashtami with Swami Haridas Jayanti",
+    "Kartika month and the town's own parikrama season"
+  ],
+  "visiting": {
+    "howToReach": "About 12-15 km from Mathura Junction, the nearest main station (Delhi 145 km, Agra 56 km), with the nearest airport at Kheria, Agra (about 62 km), and road links from Delhi and Agra.",
+    "bestSeason": "October to March per Incredible India; UP Tourism's window runs August to March.",
+    "officialUrl": "https://uptourism.gov.in/en/post/Vrindavan"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Other Monuments list (Govind Deo, Jugal Kishore, Madan Mohan and Radha Ballabh temples, Brindaban)",
+      "url": "https://asiagracircle.in/some-other.html",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "Archaeological Survey of India, Agra Circle"
+    },
+    {
+      "title": "Mathura-Vrindavan",
+      "url": "https://uptourism.gov.in/en/article/mathura-vrindavan",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Uttar Pradesh Tourism"
+    },
+    {
+      "title": "Vrindavan",
+      "url": "https://uptourism.gov.in/en/post/Vrindavan",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Uttar Pradesh Tourism"
+    },
+    {
+      "title": "Brij Parikrama (84-kos and Vrindavan parikramas)",
+      "url": "https://mathura.nic.in/brij-parikrama/",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "District Mathura"
+    },
+    {
+      "title": "Rangaji Temple",
+      "url": "https://uptourism.gov.in/en/article/rangaji-temple",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Uttar Pradesh Tourism"
+    },
+    {
+      "title": "Krishna-Balarama Mandir to celebrate 40th anniversary",
+      "url": "https://iskconnews.org/krishna-balarama-mandir-to-celebrate-40th-anniversary/",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "ISKCON News"
+    },
+    {
+      "title": "Banke Bihari temple account (hereditary sevayats, 1864 structure)",
+      "url": "https://timesofindia.indiatimes.com/city/agra/articleshow/125027537.cms",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Times of India"
+    },
+    {
+      "title": "Nidhivan, Vrindavan",
+      "url": "https://timesofindia.indiatimes.com/travel/destinations/nidhivan-in-vrindavan/articleshow/103363945.cms",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Times of India (Travel)"
+    },
+    {
+      "title": "Vrindavan at a glance",
+      "url": "https://vribharat.org/vrindavan-at-a-glance",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Vrindavan Research Institute"
+    },
+    {
+      "title": "OpenStreetMap node 617987467 (Vrindavan, place=town)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/617987467",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Mathura",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/mathura",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Vrindavan",
+      "url": "https://en.wikipedia.org/wiki/Vrindavan",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Sources rebuilt from Britannica+wiki-only to an opened set: the ASI Agra Circle 'Other Monuments' list (primary, opened, verbatim-checked: Govind Deo, Jugal Kishore, Madan Mohan and Radha Ballabh temples at Brindaban, District Mathura), four UP Tourism pages and the mathura.nic.in Brij Parikrama page (officials, all opened and signature-checked; the 252-km 84-kos membership of Vrindavan confirmed, clearing the seed's unchecked-membership note), ISKCON News (1975 opening), two Times of India accounts (Banke Bihari 1864; Nidhivan) and the Vrindavan Research Institute page (Chaitanya 1515, the Six Goswamis). Britannica dropped (403). The ASI URL's odd filename is the circle site's own 'Other Monuments' page, title verified. COORDINATES: town pin replaced from the wiki-only 27.58/77.7 to the OSM town node + GeoNames (about 0.7 km apart), database-family basis disclosed; the Katyayani Peeth temple record inside the town stays about 1.1 km away. DROPPED: the widows'-shelter line the research agent proposed from pulitzercenter.org, because the page 403'd on main-session verification (sensitive-matter rule: only confirmed opened sources); Govind Dev's 1590/Man Singh and Aurangzeb-era destruction carried as lead-attributed with the ASI protection as the official fact. Banke Bihari 1862-vs-1864 recorded in variants.",
+    "lastChecked": "2026-11-23"
+  },
+  "significance": "The heart of Braj Bhoomi alongside Mathura, where Krishna's childhood is located and where Surdas, Raskhan and Meerabai sang, with Vallabhacharya and Swami Haridas counted among its residents by UP Tourism. The 84-kos Braj parikrama, which the district administration describes as a 252-km circuit of twelve forests, twenty-four gardens and twenty kunds through Barsana, Nandgaon, Vrindavan and Mathura, counts Vrindavan among its stations, and a separate 15-km Vrindavan parikrama is walked around the town itself. Temple counts run from about 4,000 in the district account to over 5,000 in the tourism board's.",
+  "architecture": "A dense temple town of north Indian nagara shrines, sanctum and carved-pillar porch under shikharas, in UP Tourism's description, punctuated by the exceptional: Govind Dev's statuary-free Mughal-vaulted hall of red sandstone, and Rangaji's Rajput-south Indian hybrid with its gold flag mast, against the riverside ghats and groves.",
+  "rebuilding": "Aurangzeb-era destruction took Govind Dev's central shrine and the original Radha Ballabh shrine; the nineteenth century rebuilt in wave (Rangaji 1851, Banke Bihari 1864), and the twentieth added ISKCON's Krishna-Balaram in 1975 and the Vrindavan Research Institute in 1968.",
+  "variants": "Banke Bihari's present structure is 1864 by the Goswami sevayats' account quoted in the Times of India and 1862 in other accounts; both are recorded. Temple counts differ by source (about 4,000 to over 5,000). Govind Dev's 1590/Man Singh dating rests on lead-family accounts, the official ASI list confirming protection without a date; its destruction period is likewise carried by common accounts."
+}

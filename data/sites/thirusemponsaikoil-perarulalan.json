@@ -1,0 +1,159 @@
+{
+  "id": "thirusemponsaikoil-perarulalan",
+  "slug": "thirusemponsaikoil-perarulalan",
+  "name": "Perarulalan Temple, Thirusemponsaikoil",
+  "altNames": [
+    "Thirusemponsei Koil",
+    "Tiruchemponsei Koil",
+    "Sempon Arangar Temple",
+    "Hemaranganatha Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Perarulalan (the moolavar, standing, east-facing, with Sridevi and Bhudevi)",
+    "Sempon Arangar / Hemarangar (the utsavar)",
+    "Alli Maamalar Nachiyar (Sweda Pushpavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3759860952 'Thiru Senpon Sei' (the mapped temple, hindu place_of_worship): 11.1784287, 79.7795287 - the adopted pin",
+      "TN Temples Project field pin 11.178463, 79.779675 - about 16 m north-east",
+      "The Veludharan field account's embedded Google-Maps POI 11.1783291, 79.7794382 - about 15 m south-west, and the lead article's value 11.17833, 79.77944 - also about 15 m; the four witnesses span roughly 30 m, one temple compound"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thirusemponsaikoil)",
+    "district": "Mayiladuthurai",
+    "note": "Exact: the mapped temple node with three agreeing witnesses within about 16 m. The record's previous pin (11.17846, 79.77967, the TNTP value) moves about 16 m south-west onto the mapped feature - a confirmation, and the class rises from approximate to exact. The verified thirumanimadakoil-narayana sibling stands about 575 m away - the Thirunangur cluster's shrines are near neighbours and distinct pins, a band the validation script asserts at 100 m to 5 km; the nearest other mapped cluster shrine (Van Purushottaman) lies about 290 m west. District: Mayiladuthurai (Sirkazhi taluk; the Nagapattinam of the older accounts is the pre-2020 district arrangement).",
+    "lat": 11.17843,
+    "lng": 79.77953
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Perarulalan temple at Thirusemponsaikoil - 'the temple made of gold' - is one of the 108 Divya Desams and one of the eleven Thirunangur shrines near Sirkazhi in Mayiladuthurai district, Tamil Nadu. Thirumangai Alvar hails it in ten verses (Periya Thirumozhi 4.3), each ending 'inside the gold-made temple' at Nangai's Nannadu - the hymn itself naming Perarulalan and his consort Alli Maamalar. The moolavar stands east-facing with Sridevi and Bhudevi, and the gold theme runs through the shrine's every name: the utsavar Sempon Arangar, the Kanaka Vimanam, the Hema Pushkarini tank.",
+  "legend": [
+    {
+      "text": "After killing Ravana, Rama stayed at the hermitage of the sage Dhrudanetra; to expiate the brahmahati dosha of the killing he had a golden cow made, sat within it for four days as it was ritually purified, and then donated it to a brahmin - who sold the gold and built this temple, hence Sempon-sei koil, 'the pure-gold temple'. The tradition adds that this is the one Divya Desam for which the Lord himself raised the funds.",
+      "attributedTo": "The sthala purana, per the TN Temples Project, Dinamalar and the Veludharan field account"
+    },
+    {
+      "text": "Mukunda, a poor son of Kashyapa of Kanchipuram, chanted the Ashtakshara mantra thirty-two thousand times over three days at this shrine and was blessed with wealth by Perarulalan.",
+      "attributedTo": "Temple tradition, per the temple's devotee account and Dinamalar"
+    },
+    {
+      "text": "Eleven Rudras were born of Shiva's furious dance; at Shiva's request Vishnu appeared in eleven forms at Thirunangur, and the Rudras are held to have worshipped him here - the origin of the eleven shrines of the cluster.",
+      "attributedTo": "The Thirunangur cluster tradition (the TN Temples Project, the Veludharan account, and the lead article after Ayyar 1982)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (about the 7th-9th century)",
+        "text": "Thirumangai Alvar's decad Periya Thirumozhi 4.3 (running nos. 1268-1277), every verse closing 'inside the gold-made temple' - verse 4.3.1 naming Perarulalan and verse 4.3.6 naming the consort Alli Maamalar. He alone sang it: the Periyalvar and Thirumalisai credits sometimes carried are listing boilerplate and are declined.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "Original structure and later rebuildings",
+        "text": "The field account dates the original structure to about the 7th-8th century with Chola and Vijayanagara-era reconstruction and Maratha-period vavvalnethi mandapams - a single field estimate, carried as probable.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "23 November 2017",
+        "text": "A Maha Samprokshanam reconsecration was performed after renovation.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Aippasi Brahmmotsavam on Swati, Perumal's birth star (October-November)",
+    "Thirumangai Alvar Mangalasasana utsavam - the Garuda Sevai, the day after Thai Amavasya: the eleven utsavas on Garuda vahanam assemble at Manimada Koil and the eleven decads are recited"
+  ],
+  "visiting": {
+    "howToReach": "At Thirunangur, about 10 km from Sirkazhi (the nearest railhead) and 26 km from Mayiladuthurai, on the Sirkazhi-Nagapattinam route - alight at the Annan Koil stop, with the temple about 3 km south; autos are practical, buses infrequent.",
+    "bestSeason": "Thai (January-February) for the Garuda Sevai; October-March generally."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; the decad 4.3 read in the Tamil - the 'gold-made temple' refrain in all ten verses, verse 4.3.1 naming Perarulalan and 4.3.6 naming Alli Maamalar; correcting the record's earlier assumption - the Nangur decads sit in books 3-4, not book 2)"
+    },
+    {
+      "title": "Perarulalan, Tirunangur",
+      "url": "https://tntemplesproject.in/2019/12/19/perarulalan-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (promoted from the seed's lead type: a substantive field account - the golden-cow legend, the Ekadasa framing, the Uraiyur identification, the field pin)"
+    },
+    {
+      "title": "Sri Sempon Arangar Temple (field visit)",
+      "url": "https://veludharan.blogspot.com/2023/07/sri-sempon-arangar-temple-sri-per.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Veludharan Temples Visit (the architecture, the structural datings, the 2017 Samprokshanam, the Garuda Sevai assembly, the embedded Google-Maps POI)"
+    },
+    {
+      "title": "Thiru Semponsei Koil (the temple's devotee account)",
+      "url": "http://thirusemponseikoil.blogspot.com/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The temple-devotee blog (the pasuram texts in transliteration matching the opened e-text, the deity and theertham lists, the sixth-in-mangalasana claim)"
+    },
+    {
+      "title": "Sri Perarulalan temple (Dinamalar page 267)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=267",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the utsavar names, the golden-cow and Mukunda tellings, the Aippasi Swati Brahmmotsavam, the timings - the id recovered via the lead article's citation)"
+    },
+    {
+      "title": "Thiruchsemponsey",
+      "url": "https://en.wikipedia.org/wiki/Thiruchsemponsey",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the article exists under this spelling - the seed-era note 'no article found' is corrected; the coordinate and district, the Ekadasa Rudra tradition after Ayyar 1982)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Thirunangur cluster",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.7700,11.1700,79.7900,11.1850",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped cluster nodes - this temple and its neighbours)"
+    },
+    {
+      "title": "OpenStreetMap node 3759860952: Thiru Senpon Sei",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3759860952",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple feature - the adopted pin)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The three-lead stub is grounded in the opened corpus - the decad 4.3 read in the Tamil with the refrain, the deity (4.3.1) and the consort (4.3.6) named by the hymn itself - with the TNTP account promoted from lead to secondary on its substance, two field-level secondaries (the Veludharan visit and the temple's own devotee account) and Dinamalar for the festival layer; the lead article survives only for the coordinate and the Ayyar-sourced tradition, its extra Alvar credits declined. The book-number correction (4.3, not book 2) is itself corpus-verified. Coordinates: the class rises to exact - the mapped OSM temple node with three witnesses within about 16 m; the thirumanimadakoil sibling stands 575 m away inside the asserted 100 m-5 km neighbour band; the old TNTP pin moves 16 m onto the feature. District corrected to Mayiladuthurai with the pre-2020 Nagapattinam explained.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A small east-facing complex: the rajagopuram base, balipeedam and dwajasthambam with the Garuda shrine on the axis; the sanctum raised on an upanam 'like a mada temple', beneath the eka-tala vesara Kanaka Vimanam with avatar panels on the greeva koshtam; antarala, ardha and maha mandapams; and Alli Maamalar Thayar in her own east-facing shrine. The tanks are the Hema (Nitya) Pushkarini and the Kanaka Theertham.",
+  "significance": "One of the 108 Divya Desams, one of the eleven Thirunangur shrines - and the one whose every hymn-mention is golden. The local tradition that worship here equals Srirangam, Tirupati and Kanchipuram together rests on the Alvar's own addresses (verse 4.3.8 hails the Lord 'dwelling on Venkata's hill' as the light of the Vedas); another tradition identifies this Perumal with the Azhagiya Manavalar worshipped at Uraiyur. The utsavar joins all eleven of the cluster at the Thirunangur Garuda Sevai.",
+  "ritualsNote": "Worship follows the Pancharatra; darshan hours differ across the accounts (roughly 07:00-10:00 and 17:00-20:00 - Dinamalar prints 18:00-20:00 for the evening; the lead 08:00 and 17:00) and are given as ranges.",
+  "variants": "The Alvar attribution is settled from the opened corpus: Thirumangai ALONE - the decad 4.3 (running nos. 1268-1277) with its refrain - while the lead article's Periyalvar and Thirumalisai credits are listing boilerplate and declined, exactly as the verified thirumanimadakoil sibling found. A book-number correction is recorded: the Semponsei decad is PT 4.3, not book 2 - the Thirunangur decads scatter across books 3-4 (the sibling's 3.8 and the neighbours' 4.2 and 4.4 all seen in the same file). The seed-era note 'Wikipedia has no article' is corrected: the article exists as 'Thiruchsemponsey'. The utsavar's name varies (Sempon Arangar, Hemarangar, 'Semponnarangan, Herambar'); the tank is Hema or Nitya Pushkarini (with the Kanaka Theertham named in both tellings); the 'Nagapuri/Hemarangam' place-aliases appear only in unopened search snippets and are not asserted. The structural datings rest on a single field estimate (probable); the timings conflict across the accounts and are given as ranges; the temple is administered under the Thirunangur Ezhu Koil Adheenam per the field account; no HR&CE portal was attempted. The Thayar gloss Sweda Pushpavalli is the TNTP rendering of Alli Maamalar. Failed fetches: both photon query forms returned empty (the mapped feature was found instead via the OSM map extract)."
+}

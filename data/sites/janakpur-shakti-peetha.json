@@ -1,0 +1,142 @@
+{
+  "id": "janakpur-shakti-peetha",
+  "slug": "janakpur-shakti-peetha",
+  "name": "Mithila Shakti Peetha (location unsettled)",
+  "altNames": [
+    "Mithila Shakti Peeth",
+    "Mithila Shakti Peetha",
+    "Mithila Shaktipeeth",
+    "Mahodara-Uma Peetha",
+    "Shakti Peetha at Janakpur"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Uma",
+    "Mahodara (Bhairava)"
+  ],
+  "location": {
+    "country": "Nepal",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "OpenStreetMap node 806482934 (place=city, 'Janakpur', Dhanusha, Madhesh Province) via the photon geocoder: 26.7284541, 85.9249005 - a town-level point only"
+    ],
+    "state": "Madhesh Province",
+    "city": "Janakpur",
+    "lat": 26.72845,
+    "lng": 85.9249,
+    "note": "Area-level pin only, on the Kalmadhav pattern: no shrine identifies with this pitha on firm evidence, so the pin marks Janakpur town - the seat of the popular association recorded by Sircar's place-level gloss and by the modern devotional listings - and not any temple. Sircar's identification of Mithila is regional (the Janakpur region, Nepalese Tarai), modern Janakpur is itself a retrospective designation of the Videha capital, and the claimant shrines lie on both sides of the India-Nepal border into which classical Mithila was split; the Janaki Mandir, the strongest living association, is a separate record and makes no pitha claim."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The pitha lists preserve a Mithila seat of the Goddess: the place where Sati's left shoulder is said to have fallen, the goddess worshipped as Uma, her Bhairava as Mahodara. D. C. Sircar's critical edition of the Pithanirnaya confirms the row and glosses Mithila - the old Videha country of king Janaka and Sita - as the Janakpur region of Nepal's Tarai. Yet no temple holds this pitha by established tradition. Devotional sources today name four contenders: the Janaki Mandir at Janakpurdham in Nepal, and three Mithila-region shrines of Bihar - Uchhaith Bhagwati (Madhubani), Ugratara (Saharsa) and Jai Mangala Garh (Begusarai) - while the Janaki Mandir's own custodians and Nepal's UNESCO dossier for it make no pitha claim at all. The record therefore stays deliberately unpinned: a verified textual pitha whose seat on the ground is still contested across the India-Nepal Mithila.",
+  "legend": [
+    {
+      "text": "The Pithanirnaya and related pitha lists name Mithila among the fifty-one seats of the Goddess: Sati's left shoulder fell there, and she is worshipped as Uma with Mahodara as her Bhairava.",
+      "attributedTo": "Shakta pitha tradition (Pithanirnaya / Mahapithanirupana, as critically edited by D. C. Sircar)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late medieval (textual tradition)",
+        "text": "The Pithanirnaya or Mahapithanirupana, a late-medieval treatise ascribed to the Tantracudamani and dated by Sircar's study to roughly the seventeenth or eighteenth century in its 51-pitha form, lists Mithila with the left shoulder, the goddess Uma and the Bhairava Mahodara; the Sivacarita recension names the goddess Mahadevi instead, and the Rudrayamala lists Mithila without limb details.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1948",
+        "text": "D. C. Sircar's critical study of the pitha lists identifies Mithila with modern Janakpur in the Nepalese Tarai - a place-level gloss; he names no shrine.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Modern claimants",
+        "text": "Devotional listings and tour circuits today attach the pitha to Janakpur's Janaki Mandir (consecrated 1910) and, in Bihar, to Uchhaith Bhagwati in Madhubani, Ugratara in Saharsa and Jai Mangala Garh in Begusarai; none is an established identification, and the Janaki Mandir's own tradition and Nepal's UNESCO tentative dossier for it make no pitha claim. Modern Janakpur itself was founded in the eighteenth century and retrospectively designated as Videha's capital, with pilgrimage described there from 1805.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          7,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {},
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Pithanirnaya Mithila row - left shoulder, Uma, Mahodara - the Sivacarita variant, and the Appendix V gloss 'modern Janakpur in the Nepalese Tarai')"
+    },
+    {
+      "title": "Shakta pithas",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (modern 51-table row: Mithila near Janakpur, left shoulder, Uma, 'Mahodareshwar')"
+    },
+    {
+      "title": "Mithila Shaktipeeth / Uma Shaktipeeth",
+      "url": "https://www.shaktipeethdarshan.com/mithila-shaktipeeth-uma-shaktipeeth",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Shakti Peeth Darshan (devotional-commercial; documents the four contending shrines in Nepal and Bihar)"
+    },
+    {
+      "title": "Janaki Mandir",
+      "url": "https://en.wikipedia.org/wiki/Janaki_Mandir",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the 1910 Sita-Rama temple; the article makes no Shakti-pitha claim)"
+    },
+    {
+      "title": "Janakpur",
+      "url": "https://en.wikipedia.org/wiki/Janakpur",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (citing Burghart 1978: the city retrospectively designated as Videha's capital; pilgrimage first described 1805)"
+    },
+    {
+      "title": "Ram Janaki Temple, Tentative List 5261",
+      "url": "https://whc.unesco.org/en/tentativelists/5261/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "UNESCO World Heritage Centre / Nepal Department of Archaeology (Sita's-birthplace framing; no pitha claim)"
+    },
+    {
+      "title": "Rajdevi Temple",
+      "url": "https://en.wikipedia.org/wiki/Rajdevi_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (Rajbiraj, Saptari - investigated as a candidate and found to make no Mithila-pitha claim)"
+    },
+    {
+      "title": "Maa Uma Devi Shakthi Peethas",
+      "url": "https://templefolks.com/temple-pedia/maa-uma-devi-shakthi-peethas",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Templefolks (devotional; places the pitha 'near Janakpur station, Darbhanga' with infobox city Uchchhaitha while describing the Janaki Mandir - evidencing the unsettled identification)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified as a textual pitha with no locatable claiming shrine, on the Kalmadhav precedent: the research question the record carries - which shrine, if any, holds the Mithila pitha - is answered with evidence (none, by established tradition) rather than forced. Opened Sircar's critical edition in full text (primary: the Pithanirnaya row Vamaskandha-Uma-Mahodara, the Sivacarita's Mahadevi variant, the Rudrayamala listing, and the place-level gloss 'modern Janakpur in the Nepalese Tarai'), the UNESCO tentative dossier for the Janaki Mandir (official, no pitha claim), a devotional tour source documenting the four contending shrines, a second devotional source whose self-contradiction evidences the unsettled state, and the Janaki Mandir/Janakpur/Rajdevi/Shakta-pithas articles as leads with the Burghart-cited retrospective-designation finding. The seed's Green Message edition remains robot-blocked (disclosed); the row was independently confirmed from Sircar. An area-level town pin is applied on the Kalmadhav pattern, marking the popular Janakpur association without identifying any shrine; the distinctness of the Janaki Mandir record is confirmed (it makes no pitha claim and stays separate). Failed fetches recorded: greenmesg (robot wall), welcomenepal.com (both URL forms served hijacked spam), blessingsingsonthenet (empty), one archive.org fulltext endpoint (transport error; djvu.txt used).",
+    "lastChecked": "2026-11-14"
+  },
+  "variants": "The textual row is stable - left shoulder, Uma, Mahodara - but the Sivacarita recension names the goddess Mahadevi, the Rudrayamala lists Mithila without limb details, and the modern Wikipedia table calls the Bhairava 'Mahodareshwar'; Mahodara is the reading of every opened textual witness. No shrine holds the pitha by established tradition: the Janaki Mandir association rests on devotional saying ('many consider...') against the temple's own Sita-Rama identity and Nepal's UNESCO dossier, and the Bihar claimants - Uchhaith Bhagwati (Madhubani), Ugratara (Saharsa) and Jai Mangala Garh - are recorded by tour sources that disagree even among themselves (one operator calls Jai Mangala Garh's district Samastipur against the atlas's Begusarai; another conflates the Janaki Mandir with a 'near Janakpur station, Darbhanga' location). Rajbiraj's Rajdevi temple and Sitamarhi were investigated as candidates and neither carries the claim in anything opened. The seed's Green Message edition is robot-blocked (disclosed) and its row was re-confirmed independently from Sircar's own edition. The record carries only an area-level town pin at the Janakpur popular association (no shrine identification); the Nepal country field records that association, not an established shrine.",
+  "architecture": "There is no shrine architecture to record: this is a textual pitha, and no temple in Mithila or Janakpur holds it by established tradition. The strongest living claimant, the Janaki Mandir at Janakpurdham, is a Sita-Rama temple of 1910 and exists in this atlas as its own separate record; the Bihar claimants - Uchhaith, Ugratara and Jai Mangala Garh - have no records here and no established claim.",
+  "significance": "Mithila is sacred geography of the first order - the Videha kingdom of Janaka, the land of Sita's birth and her svayamvara, a Vaishnava-Ramayana pilgrimage centre into which Shakta list-makers wrote a Goddess seat. The Mithila pitha is unusual among the fifty-one precisely because its bodily relic never crystallised into one uncontested temple: classical Mithila was split by the 1816 Sugauli treaty between Nepal and British India, and the claimant shrines lie on both sides of that border. The pitha thus documents how the pitha lists map a region's sanctity rather than a specific shrine."
+}

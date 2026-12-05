@@ -1,0 +1,114 @@
+{
+  "id": "uraiyur-azhagiya-manavala-perumal",
+  "slug": "uraiyur-azhagiya-manavala-perumal",
+  "name": "Azhagiya Manavala Perumal Temple, Uraiyur",
+  "altNames": [
+    "Thirukkozhi",
+    "Thirukozhi",
+    "Kozhiyur",
+    "Nichulapuri",
+    "Azhagiya Manavalan Perumal Temple",
+    "Kamalavalli Nachiyar Temple, Uraiyur",
+    "Nachiyar Koil, Uraiyur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Azhagiya Manavala Perumal / Azhagiya Manavalan (Vishnu)",
+    "Kamalavalli Nachiyar (Lakshmi), also called Uraiyurvalli"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia Azhagiya Manavala Perumal Temple infobox, https://en.wikipedia.org/wiki/Azhagiya_Manavala_Perumal_Temple : decimal point 10.8269,78.6734 (DMS displayed as 10d49m37s N,78d40m24s E)."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Uraiyur",
+    "district": "Tiruchirappalli",
+    "lat": 10.8269,
+    "lng": 78.6734,
+    "note": "Approximate shrine reference from one coordinate source, within Uraiyur in Tiruchirappalli. A second independent temple coordinate or surveyed entrance is not established. The historian's broader Uraiyur coordinates are not a second shrine-level witness."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Azhagiya Manavala Perumal Temple at Uraiyur in Tiruchirappalli is a Divya Desam associated with Vishnu as the handsome bridegroom and Kamalavalli Nachiyar. Its Serthi festival brings Srirangam's processional deity to the goddess's shrine.",
+  "legend": [
+    {
+      "text": "The local sacred account tells of the childless Nanda Chola finding a girl in a lotus and naming her Kamalavalli. She is identified with Lakshmi and desires marriage to Ranganatha of Srirangam. The marriage explains Vishnu's bridegroom name and the close connection between the two shrines. Retellings differ on the sequence and setting of the union; they are religious accounts rather than a dated royal biography.",
+      "attributedTo": "Sthala Purana retold by historian Chithra Madhavan, Dinamalar and attributed devotional guides"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sixteenth-century evidence for the Srirangam connection, as reported",
+        "text": "Historian Chithra Madhavan reports an inscription concerning Chennaya Balayadeva, an officer of Krishnadeva Raya, installing a processional image of Uraiyurvalli Nachiyar at Srirangam and endowing its worship. This concerns the linked Srirangam shrine; it is not a construction date for the standing Uraiyur temple.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "Uraiyur's early Chola political history does not by itself date the present temple. No precise foundation year or complete Chola–Pandya–Vijayanagara–Nayak building sequence is established by the evidence used here."
+  },
+  "festivals": [
+    "Serthi Sevai during the Panguni festival, with Namperumal from Srirangam",
+    "Navaratri",
+    "Tiruppan Alvar festival in Karthikai"
+  ],
+  "visiting": {
+    "howToReach": "Uraiyur is within Tiruchirappalli and is reached by city road transport. Ask specifically for Kamalavalli Nachiyar or Azhagiya Manavalan temple at Uraiyur. The qualified name Nachiyar Koil, Uraiyur distinguishes it from the separate Divya Desam at Thirunaraiyur.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=26150"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vishnu temple in an ancient Chola capital, 13 October 2021",
+      "url": "https://www.newindianexpress.com/opinion/2021/Oct/13/vishnu-temple-in-an-ancient-chola-capital-2370936.html",
+      "type": "secondary",
+      "publisher": "The New Indian Express, historian Chithra Madhavan",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Sri Azhagia Manavalar temple, Worayur",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=168",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Tirupathi Anthathi, verse 2: Uraiyur, with later attributed commentaries",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876001.html",
+      "type": "primary",
+      "publisher": "Pillai Perumal Iyengar's verse; rendering by Sri Varadachari Sadagopan and guide by T. Sampath Kumaran, reproduced by Wisdom Library",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Azhagiya Manavala Perumal Temple: coordinate lead",
+      "url": "https://en.wikipedia.org/wiki/Azhagiya_Manavala_Perumal_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "HR&CE registration TM026150: Kamalavalli Nachiyar Temple (indexed lead; full retrieval timed out)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=26150",
+      "type": "lead",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened historian Chithra Madhavan's shrine-specific account, full Dinamalar guide, and Tirupathi Anthathi verse 2 with attributed commentary. Primary verse supports devotional association, not archaeology; named later commentary is distinguished from the original and the explicitly unverified automated translation is not relied on. Restored qualified Kamalavalli/Nachiyar Koil aliases; removed unsupported dynasty sequence and hymn totals. Reported sixteenth-century inscription concerns Srirangam, not Uraiyur construction. Preserved vimana/name variants. HRCE TM026150 is indexed but full pages repeatedly timed out: retained as a transparently labelled lead, no official hours/administrative details asserted from full retrieval. Approximate single-source map under D15; town coordinates and copied registries not independent corroboration. Evidence: research/five-sites-aryankavu-to-uraiyur-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "architecture": "Dinamalar describes a five-tier entrance tower and subsidiary shrines for Ramanuja and Nammalvar. The main Vishnu image stands facing north, with Kamalavalli seated beside him, as described by Chithra Madhavan and devotional commentary. Dinamalar calls the vimana Kamala, while the Tirupathi Anthathi commentary calls it Kalyana; these names are retained as a guide-level variation.",
+  "significance": "The shrine is celebrated in the Divya Desam tradition and has a strong association with Kamalavalli and the memory of Tiruppan Alvar, traditionally born at Uraiyur. Tirupathi Anthathi verse 2 addresses the lord of Uraiyur; its later commentary identifies the standing Azhagiya Manavalan and the local goddess. Published accounts also associate the place with Tirumangai and Kulasekhara Alvar.",
+  "ritualsNote": "Dinamalar describes Kamalavalli's prominence in worship and ceremonial bathing offered to her. The absence of a separate Vishnu processional image here is explained through the shared connection with Srirangam's Namperumal; it does not mean that the goddess lacks a processional image. Confirm the current annual programme rather than relying on old festival hours.",
+  "variants": "Kamalavalli is the name used by the historian and Dinamalar; an attributed devotional guide also writes Komalavalli. Kamala and Kalyana occur as vimana names in different guides. The Uraiyur Serthi precedes the Panguni Uthiram union with Ranganayaki at Srirangam; the two observances and goddesses should not be conflated. Nachiyar Koil is locally attested here as well as at Thirunaraiyur, so its Uraiyur qualifier is essential."
+}

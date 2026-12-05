@@ -1,0 +1,89 @@
+{
+  "id": "swayam-vyakta-kshetras",
+  "slug": "swayam-vyakta-kshetras",
+  "name": "Eight Swayam Vyakta Kshetras",
+  "altNames": [
+    "Ashta Swayamvyakta Kshetras",
+    "Eight Self-Manifested Shrines of Vishnu"
+  ],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Eight shrines celebrated in Sri Vaishnava tradition as svayamvyakta kshetras — places where Vishnu manifested of his own accord rather than through human, angelic or sage installation.",
+  "members": [
+    {
+      "siteSlug": "srirangam-ranganathaswamy",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "srimushnam-bhuvarahaswamy",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "venkateswara-tirumala",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "naimisharanya",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thothadri-vanamamalai",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "pushkar-brahma-temple",
+      "role": "standard",
+      "note": "The traditional verse names Pushkara Kshetra, where Vaishnava pilgrimage centres on Pushkar's Varaha Temple; this atlas currently holds only the Pushkar Brahma Temple record as the town's entry."
+    },
+    {
+      "siteSlug": "muktinath-salagrama",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "badrinath-temple",
+      "role": "standard"
+    }
+  ],
+  "countInTradition": 8,
+  "sources": [
+    {
+      "title": "Bhu Varaha Swamy Temple, Srimushnam",
+      "url": "https://cuddalore.nic.in/tourist-place/bhu-varaha-swamy-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Cuddalore District, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple Legend — Sri Venkateswara Swamy Temple, Tirumala",
+      "url": "https://www.tirumala.org/TempleLegend.aspx",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tirumala Tirupati Devasthanams"
+    },
+    {
+      "title": "Vanamamalai (Thothadri) — Svayam Vyaktha Kshetram",
+      "url": "https://koyil.org/index.php/vanamamalai/",
+      "type": "secondary",
+      "accessed": "2026-12-05",
+      "publisher": "Koyil.org (Sri Vaishnava portal)"
+    },
+    {
+      "title": "Swayam Vyakta Sthalams (Sanskrit verse and list)",
+      "url": "https://shlokam.org/shloka/swayam-vyakta-sthalam.htm",
+      "type": "lead",
+      "accessed": "2026-12-05",
+      "publisher": "Shlokam.org"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against Cuddalore District's official Bhu Varaha Swamy Temple page ('revered as one of the eight Swayam-Vyakta Kshetras, believed to be places where Vishnu self-manifested'), TTD's official Tirumala legend page, Koyil.org's Sri Vaishnava account of Vanamamalai enumerating all eight kshetras (Srirangam, Tirumala, Srimushnam, Thothadri, Pushkaram, Salagramam, Badrikashramam, Naimisharanyam), and the opened Sanskrit shloka ('Adyam rangam iti proktam...'). Documented both the Pushkar Varaha Temple vs Pushkar Brahma Temple atlas-record distinction (on the member note and in variantsNote) and the Toyadri/Totadri (Vanamamalai vs literal Thiruneermalai gloss) variance. All eight member records are verified.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Sri Vaishnava Agamic and sthala-purana classification distinguishes consecrated temple images (established by deities, sages or human devotees) from eight earthly sanctuaries where Vishnu's presence is held to be self-manifested (svayamvyakta). A widely cited Sanskrit shloka beginning 'Adyam rangam iti proktam' enumerates the eight: Srirangam, Srimushnam, Venkatadri (Tirumala), Salagramam (Muktinath on the Kali Gandaki in Nepal), Naimisharanya, Toyadri/Totadri (Vanamamalai at Nanguneri), Pushkara, and Naranarayanashrama (Badrinath). Six of the eight — Srirangam, Tirumala, Naimisharanya, Vanamamalai, Salagramam and Badrinath — are simultaneously among the 108 Divya Desams sung by the Tamil Alvars, while Srimushnam (celebrated for its Bhuvaraha sanctuary) and Pushkara complete the octet.",
+  "significance": "Spanning Tamil Nadu, Andhra Pradesh, Uttar Pradesh, Rajasthan, Uttarakhand and Mustang in Nepal, the eight kshetras link southern Alvar-sung temple culture with northern Puranic tirthas and Himalayan salagrama worship, and are traditionally correlated in Sri Vaishnava commentary with the eight syllables of the Ashtakshara mantra (Om Namo Narayanaya).",
+  "variantsNote": "Two interpretive nuances appear across published accounts of the Sanskrit verse: (1) the verse names Pushkara as a kshetra, and Vaishnava accounts identify its svayamvyakta shrine specifically with Pushkar's Varaha Temple rather than the Brahma Temple that currently serves as Pushkar's sole site record in this atlas; and (2) while Sri Vaishnava tradition and the Vanamamalai Mutt identify Toyadri/Totadri ('water-mountain') with Vanamamalai at Nanguneri, some literal Sanskrit glosses translate Toyadri as Thiruneermalai near Chennai."
+}

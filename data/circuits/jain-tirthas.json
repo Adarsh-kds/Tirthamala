@@ -1,0 +1,105 @@
+{
+  "id": "jain-tirthas",
+  "slug": "jain-tirthas",
+  "name": "Major Jain Tirthas",
+  "altNames": [],
+  "traditions": [
+    "jain"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of prominent Jain siddha-kshetras, nirvana-bhumis and temple complexes across India and the Himalaya, gathered as a convenience of this atlas.",
+  "members": [
+    {
+      "siteSlug": "shatrunjaya-palitana",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "girnar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dilwara-temples",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ranakpur-jain-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sammed-shikharji",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "shravanabelagola",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "pavapuri-jal-mandir",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "rajgir",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ashtapad-himalaya",
+      "role": "standard",
+      "note": "Canonical liberation mountain of Rishabhanatha in the Kalpa Sutra; often associated devotionally with Mount Kailash, though its physical location remains unresolved in scholarship."
+    },
+    {
+      "siteSlug": "mahavirji-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dharmasthala-manjunatha",
+      "role": "standard",
+      "note": "Unique composite tirtha in Dakshina Kannada administered by a hereditary Jain Heggade family alongside its Chandranatha Swamy Basadi and Shaiva Manjunatha shrine."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Parasnath (Sammed Shikharji)",
+      "url": "https://giridih.nic.in/tourist-place/parasnath",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Giridih District, Government of Jharkhand"
+    },
+    {
+      "title": "Dilwara Jain Temples, Mount Abu",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/mount-abu/dilwara-jain-temples",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Shravanabelagola",
+      "url": "https://karnatakatourism.org/en/attractions/shravanabelagola/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Karnataka"
+    },
+    {
+      "title": "Pawapuri Jal Mandir",
+      "url": "https://nalanda.nic.in/en/tourist-place/pawapuri-jal-mandir/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Nalanda District, Government of Bihar"
+    },
+    {
+      "title": "Kalpa Sutra: Life of Rishabha (section 227, Hermann Jacobi translation)",
+      "url": "https://www.wisdomlib.org/jainism/book/kalpa-sutra/d/doc424488.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Wisdom Library (Sacred Books of the East)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official pages from Giridih District (Parasnath / Sammed Shikharji), Incredible India (Dilwara), Karnataka Tourism (Shravanabelagola), and Nalanda District (Pawapuri Jal Mandir), plus Hermann Jacobi's Kalpa Sutra translation (primary) for Ashtapada. Ten of the eleven member site records are verified; Ashtapad (Himalaya) is transparently annotated in both its member note and variantsNote as canonical in Jain scripture while physically unpinned (`needs-review`).",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Jain sacred geography distinguishes siddha-kshetras (places where Tirthankaras or ascetics attained liberation), kalyanak-kshetras (sites of auspicious life events of the twenty-four Jinas), and atishaya-kshetras celebrated for miraculous images or architectural patronage. In eastern India, Sammed Shikharji (Parasnath Hill in Jharkhand), Rajgir and the lotus-pond Jal Mandir at Pawapuri in Bihar mark liberation and teaching landscapes associated with Mahavira, Parshvanatha and twenty Tirthankaras.\n\nIn western India, the hilltop temple city of Shatrunjaya at Palitana, Neminatha's mountain sanctuary on Girnar in Gujarat, and the marble Chaumukha and Vimala-Luna Vasahi temples of Ranakpur and Dilwara (Mount Abu) alongside Shri Mahavirji in Rajasthan represent centuries of Shvetambara and Digambara temple building. In Karnataka, Shravanabelagola's tenth-century monolithic Bahubali (Gommateshwara) and Dharmasthala's Jain-administered temple town anchor southern Digambara pilgrimage, while the Kalpa Sutra also reveres Himalayan Ashtapada as the liberation mountain of the first Tirthankara, Rishabhanatha.",
+  "significance": "Spanning both Digambara and Shvetambara traditions, these eleven entries illustrate mountain tonk ascents, Kartika and Chaitra Shatrunjaya yatras, Mahavir Nirvana observances at Pawapuri, and the twelve-yearly Mahamastakabhisheka anointing at Shravanabelagola.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not a fixed traditional canon; dozens of additional Jain siddha-kshetras and atishaya-kshetras (such as Sonagiri, Kundalpur, Champapuri, Taranga and Moodabidri) exist across India. One included entry, Ashtapad (Himalaya), remains unpinned (`needs-review`) on its individual site page because its physical Himalayan identification is unresolved despite its canonical standing in the Kalpa Sutra."
+}

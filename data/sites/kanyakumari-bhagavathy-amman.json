@@ -1,0 +1,196 @@
+{
+  "id": "kanyakumari-bhagavathy-amman",
+  "slug": "kanyakumari-bhagavathy-amman",
+  "name": "Kanyakumari Bhagavathy Amman Temple",
+  "altNames": [
+    "Kumari Amman Temple",
+    "Devi Kanya Kumari Temple",
+    "Bhagavathi Amman Temple",
+    "Arulmigu Bagavathiamman Temple, Kanyakumari"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Devi Kanya Kumari (Bhagavathy Amman)",
+    "Sarvani (Kanyashrama pitha-list tradition)",
+    "Nimisha (Bhairava, pitha-list tradition)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 104700736 (Kumari Temple, Sannathi Street; tagged to Wikidata Q15708023; footprint about 78 by 67 m): centroid 8.079444, 77.551002",
+      "Wikidata Q15708023 coordinate 8.079586, 77.550969 - about 16 m from the OSM centroid, well inside the footprint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanyakumari",
+    "district": "Kanniyakumari",
+    "lat": 8.07952,
+    "lng": 77.55099,
+    "note": "The pin is the mapped temple footprint on the shore, with two witnesses 16 m apart. The previous pin was a town-centre point about 0.74 km north-west; the state tourism page's embedded map point about 1.15 km north is destination-level and also rejected. The offshore Vivekananda Rock and Thiruvalluvar statue are separate sites."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "At the southern tip of peninsular India, where the Arabian Sea, the Bay of Bengal and the Indian Ocean meet, the seaside temple of the virgin goddess Devi Kanya Kumari - Bhagavathy Amman - gives the town of Kanyakumari its name. The stone-walled shrine, administered by the Tamil Nadu HR&CE Department as Arulmigu Bagavathiamman Temple, draws pilgrims and travellers alike, and its sanctity was already noted by first-century Greco-Roman geographers.",
+  "legend": [
+    {
+      "text": "The demon Banasura could be slain only by a virgin; the goddess took the form of Kumari, destroyed him, and at the request of Narada and Parashurama agreed to remain on earth through the Kali age. Parashurama is credited with building the seaside temple and installing her image.",
+      "attributedTo": "Local Puranic tradition, as narrated by Tamil Nadu Tourism"
+    },
+    {
+      "text": "Her wedding failed at dawn: Thanumalayan (Shiva of Suchindram) set out to wed her, but Narada crowed like a cock before sunrise, the auspicious hour passed, and she remains a virgin awaiting him.",
+      "attributedTo": "Temple sthala purana, as given on the HR&CE history page (the Tamil Sthalapurana was composed after 1857)"
+    },
+    {
+      "text": "Her diamond nose-ring, of serpentine origin, is said to have lured a sailor who mistook its glimmer for a guiding beacon to wreck his ship, after which the eastern door of the sanctum was permanently shut.",
+      "attributedTo": "Temple lore, as recounted by the Ministry of Tourism's page"
+    },
+    {
+      "text": "Separately, the Pithanirnaya list of pithas places the fall of Sati's back at Kanyashrama with the goddess Sarvani and the Bhairava Nimisha, popularly identified with this temple; Sircar's 1948 study considered the Kanyashrama reading doubtful, taking it as a possible variant of Varanasi.",
+      "attributedTo": "Pitha-list tradition (Pithanirnaya), via a Sircar-based edition; the doubt is Sircar's"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1st-2nd century CE",
+        "text": "The Periplus of the Erythraean Sea records Comari, a cape and harbour where devotees bathed in celibacy where a goddess once dwelt, and Ptolemy lists Komaria, a cape and town - the classical witnesses to the promontory's goddess.",
+        "confidence": "certain",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Medieval to early modern",
+        "text": "Official pages describe the temple as about three thousand years old and as later part of the Travancore realm; the antiquity claim is traditional, and no dated inscription was opened.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "19th century",
+        "text": "The HR&CE history records that devotees then used the east gate, later closed, and that the Tamil Sthalapurana of Suchindram on which much of the wedding narrative rests was composed after 1857.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "Post-1947",
+        "text": "After Travancore's merger with India the temple passed to the HR&CE Department of Tamil Nadu, which administers it as TM038360.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaisakhi (Vaikasi) festival, ten days in May-June with processions and boat rites",
+    "Navaratri",
+    "Chitra Pournami full-moon",
+    "Float and car festivals",
+    "Kalabham, the sandal anointing in the month of Aadi"
+  ],
+  "visiting": {
+    "bestSeason": "November to March is coolest.",
+    "howToReach": "Buses run to Kanyakumari from Thiruvananthapuram, Madurai, Coimbatore and Chennai; the railway station is about 1 km away and the nearest airport Thiruvananthapuram about 90 km.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38360"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Bhagavathy Amman Temple (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/bhagavathy-amman-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Kumari Amman Temple, Kanniyakumari",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanniyakumari/kumari-amman-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Arulmigu Bagavathiamman Temple, Kanyakumari [TM038360]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38360",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple History, Arulmigu Bagavathiamman Temple (HR&CE)",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=38360",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "The Periplus of the Erythraean Sea (W. Schoff translation, 1912), section 58",
+      "url": "https://sourcebooks.fordham.edu/ancient/periplus.asp",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Internet Ancient History Sourcebook (Fordham University)"
+    },
+    {
+      "title": "The Tamils Eighteen Hundred Years Ago (1904), chapter II",
+      "url": "https://en.wikisource.org/wiki/The_Tamils_Eighteen_Hundred_Years_Ago/Chapter_2",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "V. Kanakasabhai (via Wikisource)"
+    },
+    {
+      "title": "OpenStreetMap way 104700736: Kumari Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/104700736/full",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q15708023 (Bhagavathy Amman Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q15708023.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    },
+    {
+      "title": "The Shakti Peethas: map and list (Sircar-based compilation)",
+      "url": "https://omjaishakti.com/shakti-peethas/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Om Jai Shakti (carries Sircar's textual notes, including his doubt on Kanyashrama)"
+    },
+    {
+      "title": "Devi Kanya Kumari",
+      "url": "https://en.wikipedia.org/wiki/Devi_Kanya_Kumari",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Devi Kanyakumari Amman Temple (Tamil)",
+      "url": "https://ta.wikipedia.org/wiki/தேவி_கன்னியாகுமரி_அம்மன்_கோவில்",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (Tamil)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Re-opened and confirmed both seed officials (TN Tourism, Incredible India) and added the HR&CE temple and history pages (official, TM038360: name, gates, vimana, flagpole, timings, sthala purana with its post-1857 composition note). Primary/scholarly layer: the Periplus section 58 (Comari cape and harbour, the goddess and celibate bathing) via Fordham's sourcebook and Kanakasabhai 1904 via Wikisource (Ptolemy's Komaria). The seed's greenmesg Peetha Nirnaya page is now robot-blocked and is replaced by a Sircar-based compilation carrying the Kanyashrama entry and Sircar's own doubt, with the pitha-list legend kept attributed. Coordinates: the OSM temple footprint (tagged to the temple's Wikidata item) and the Wikidata point agree within 16 m, supporting an exact shore-temple pin; the old town-centre pin 0.74 km north-west and the tourism map point 1.15 km north are both rejected with reasoning. The Vivekananda Rock and Thiruvalluvar statue offshore remain separate records. Failed fetches recorded: both greenmesg.org pages (robots block).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A rectangular walled complex right on the shore: an east-facing sanctum whose public gate is on the north, with the east gate opened only on the new moons of Vrischikam, Edavam and Karkidakam and on festival days; a front hall, Navaratri kolu mandapam and meditation hall; a copper flagpole and Dravidian-style vimana; parivar shrines of Ganesha, Ayyappa, Surya, Bala Sundari and Vijaya Sundari; and the Moola Ganga Theertham well that supplies abhisheka water.",
+  "significance": "The great goddess shrine of India's land's end, counted among 108 peethas by the official tourism pages and as Kanyashrama in the 51-pitha list tradition; women pray here for marriage, and pilgrims bathe where the three waters meet.",
+  "variants": "Peetha counting differs: the two official tourism pages call it one of 108 Shakti Peethas; the Pithanirnaya 51-list places Kanyashrama here (back of Sati, Sarvani, Nimisha) and is popularly identified with the temple, which has its own Kalabhairava shrine called Nimish; some manuscripts give 52, and Sircar held Kanyashrama possibly a variant reading of Varanasi - so the 51-list membership is textually contested though devotionally absorbed. The English lead article's 'western door' contradicts the HR&CE page's north gate; the official page is followed. The 3,000-year antiquity claim stays traditional.",
+  "ritualsNote": "Darshan 04:30-12:30 and 16:00-20:30 per HR&CE; the east gate opens only on festival and new-moon days, and processions use the utsava murtis."
+}

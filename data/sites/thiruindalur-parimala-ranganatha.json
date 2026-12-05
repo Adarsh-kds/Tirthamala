@@ -1,0 +1,167 @@
+{
+  "id": "thiruindalur-parimala-ranganatha",
+  "slug": "thiruindalur-parimala-ranganatha",
+  "name": "Parimala Ranganatha Temple, Thiruindalur",
+  "altNames": [
+    "Indalur",
+    "Tiruindalur",
+    "Thiruindalur",
+    "Parimala Ranganathar Temple",
+    "Mayiladuthurai Parimala Ranganathar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Parimala Ranganathar (Vishnu, reclining east-facing in Veera Sayanam; also Sugandha Vana Nathar)",
+    "Parimala Ranganayaki Thayar (Chandrasapa Vimochana Valli)",
+    "Chandra (worshipped in the garbhagriha)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 359871636 'Parimala Ranganathaswamy Temple' (the mapped temple building, addressed to Thirunindalur, Mayiladuthurai): centroid 11.109871, 79.646264 - the adopted pin",
+      "TN Temples Project field pin 11.109848, 79.646153 - about 12 m west-south-west, two temple-level witnesses agreeing closely",
+      "The mapped 'Parimala Ranganathaswamy Temple Tank' way about 135 m east-south-east - corroborating the complex and matching the entrance-pushkarini tradition"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruindalur (Mayiladuthurai)",
+    "district": "Mayiladuthurai",
+    "note": "Exact: the mapped temple feature with an independent field witness 12 m away, and the mapped tank fixing the complex. The record's previous pin (11.10985, 79.64615, the TNTP value) moves about 12 m east onto the mapped building - a confirmation, and the class rises from approximate to exact. The verified thalachangadu-nanmadiya-perumal sibling stands about 15.4 km east, matching its own account of the distance from Mayiladuthurai - the two Chandra-chain shrines kept distinct. District: Mayiladuthurai (the Nagapattinam in the Dinamalar entries reflects the pre-bifurcation arrangement). Which bank of the Kaveri the temple sits on is stated by no opened source and is not asserted.",
+    "lat": 11.10987,
+    "lng": 79.64626
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Parimala Ranganatha temple at Thiruindalur, within Mayiladuthurai town (Mayiladuthurai district, Tamil Nadu), is a Divya Desam where Vishnu reclines east-facing in Veera Sayanam as Parimala Ranganathar - 'the fragrant Ranganatha', from the fragrance the tradition says he gave the Vedas after rescuing them from Madhu and Kaitabha - with Parimala Ranganayaki Thayar, called Chandrasapa Vimochana Valli, 'she who released Chandra from his curse'. Thirumangai Alvar's corpus names the deity of the place exactly once - Periya Tirumadal verse 63 - with no dedicated decad anywhere in the opened corpus; the shrine is also counted among the Pancha Ranga Kshetrams on the Kaveri, and is a parikara sthalam for Chandra dosha.",
+  "legend": [
+    {
+      "text": "King Ambarisha, on his hundredth Ekadasi vow (a thousandth, in the other telling), was schemed against by Durvasa at the Devas' behest; fleeing the sage's demon he took refuge at Vishnu's feet here, and begged the Lord to remain at this place blessing his devotees - the tradition behind the shrine's eminence as the seat of Ekadasi fasting.",
+      "attributedTo": "The sthala purana, as told by Dinamalar and the TN Temples Project (the 100th-versus-1000th variance carried)"
+    },
+    {
+      "text": "Cursed by Daksha with waning lustre for favouring Rohini, Chandra - on his guru Brihaspati's advice - prayed to Vishnu here, as well as at Srirangam and Thalachangadu, and to Shiva at Needur; the Thayar together with Perumal released him, earning her name, and he bathed in the entrance Chandra (Indu) Pushkarini. This is the prayer stage of the chain the Thalachangadu sibling's account describes - the two tellings differ only in where the release is emphasized.",
+      "attributedTo": "The sthala purana, as told by the TN Temples Project and Dinamalar; kept consistent with this atlas's verified thalachangadu-nanmadiya-perumal record, both sides attributed"
+    },
+    {
+      "text": "Vishnu playfully shut the doors on a late-coming Thirumangai Alvar, and opened them only after the Alvar had sung.",
+      "attributedTo": "The TN Temples Project field account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar corpus",
+        "text": "The name occurs exactly once in the opened corpus: Periya Tirumadal verse 63 (global no. 2775) names 'the holy one of Indalur' - a deity-naming catalogue verse three verses before the sibling Thalachangadu's own Madal mention. The complete Periya Thirumozhi (both parts) and the whole Tiruvaymoli were searched: no dedicated decad, no other occurrence - correcting the record's earlier 'hymns' claim to the single verified verse.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "No dated evidence in the opened sources",
+        "text": "The field accounts give only the loose '1,000-2,000 years old' age tag; no inscriptions or dynastic patronage are reported by the opened sources, and HR&CE records were not opened this pass - so no historical period is asserted.",
+        "confidence": "traditional",
+        "sources": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chithirai new-year-day procession (April)",
+    "Aadi Pooram Andal utsavam, ten days (July-August)",
+    "Five-day Kannan procession in Avani",
+    "Thayar Navaratri (Purattasi)",
+    "Aipasi Tula Brahmotsavam, ten days (October-November)",
+    "Margazhi Vaikunta Ekadasi, twenty days",
+    "Thai Makara Sankranti",
+    "Panguni Brahmotsavam, ten days"
+  ],
+  "visiting": {
+    "howToReach": "Thiruindalur is 2-3 km from Mayiladuthurai town on the Aduthurai road; Mayiladuthurai is the railhead and Trichy the airport. Darshan about 06:30-11:30 and 17:00-20:30; lodging in Mayiladuthurai."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: searched in full, no Indalur occurrence)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check continued: no occurrence through the complete work - the basis for correcting the 'hymns' claim)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (Thirumangai's shorter works incl. the Periya Tirumadal)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the single occurrence read in the Tamil: Periya Tirumadal verse 63, 'the holy one of Indalur' - three verses before the sibling Thalachangadu's Madal-66 mention)"
+    },
+    {
+      "title": "Tiruvaymoli part 1 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence; the colour-verse Dinamalar quotes was not found here)"
+    },
+    {
+      "title": "Tiruvaymoli part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence through the whole work)"
+    },
+    {
+      "title": "Parimala Ranganathar, Tiru Indalur, Mayiladuthurai",
+      "url": "https://tntemplesproject.in/2018/12/25/parimala-ranganathar-tiru-indalur-mayiladuthurai/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (promoted from the seed's lead type: a substantive field account - the Chandra chain with Needur and Srirangam, the Ambarisha legend, the Parimala and Indu etymologies, the Pancha Ranga standing, the garbhagriha Chandra, the field pin)"
+    },
+    {
+      "title": "Sri Parimala Ranganathar temple (Dinamalar page 316, English)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=316",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the Veda Chakra vimana, the five-tier gopuram with the measured precinct, the festival list, the timings)"
+    },
+    {
+      "title": "Arulmigu Parimala Ranganathar Thirukkovil (Dinamalar page 316, Tamil)",
+      "url": "https://temple.dinamalar.com/new.php?id=316",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the Tamil entry: the Sugandha Vana Nathar name - closing the seed-era gap - the Chandrasapa Vimochana Valli epithet, the Chandra Pushkarini bathing, the Veera Sayanam posture, the 26th Divya Desam ordering, the quoted pasuram whose source text was not locatable)"
+    },
+    {
+      "title": "OpenStreetMap way 359871636: Parimala Ranganathaswamy Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/359871636",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building - the adopted pin)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The three-lead stub is grounded in five opened Project Madurai corpus files - the single Tirumadal occurrence read in the Tamil with the complete Periya Thirumozhi and Tiruvaymoli as negative checks, correcting the record's Alvar claim from 'hymns' to one verified verse - plus the TNTP field account promoted to secondary on its substance (the Chandra chain consistent with the verified thalachangadu sibling, both tellings attributed) and the two Dinamalar entries (the Tamil one closing the seed's Sugandha-vana gap). No dated history is asserted: the age tag stays traditional and the period structure says so plainly. Coordinates: the class rises to exact - the mapped OSM temple way with the TNTP pin 12 m away and the mapped tank corroborating the complex; a 12 m confirmation of the previous pin, with the Chandra-chain sibling distinct at 15.4 km.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A five-tier rajagopuram fronts a precinct about 350 by 230 feet; the sanctum bears the Veda Chakra vimana over the east-facing reclining moolavar in Veera Sayanam, with Chandra installed in the garbhagriha, an Ekadasi Mandapam, sculpted pillars before the ardha mandapam, and the Indu (Chandra) Pushkarini at the entrance. At the reclining Lord's head the Kaveri is worshipped, and the Ganga at his feet - the tradition holding the Kaveri holier than the Ganga here.",
+  "significance": "One of the 108 Divya Desams (ranked 26th in Dinamalar's ordering), counted among the Pancha Ranga Kshetrams on the Kaveri, and a parikara sthalam for Chandra dosha. It is also the seat where Ekadasi fasting is said to have gained its eminence - devotees traditionally begin the vrata here.",
+  "ritualsNote": "Devotees perform tulsi archanas in thanksgiving, and intending Ekadasi observers customarily begin the practice at this shrine.",
+  "variants": "The Alvar attribution is corrected from the opened corpus: Thirumangai's work names the place ONCE - Periya Tirumadal 63, a catalogue verse - with no dedicated Periya Thirumozhi decad anywhere (both parts and both Tiruvaymoli parts searched as negative checks); the finding parallels the Thalachangadu sibling's own Madal-66 result, the two mentions sitting three verses apart in the same work. Dinamalar quotes a colour-verse ending 'Indalurre!' attributed to Thirumangai that is not locatable in any opened e-text - recorded as an unverified quotation, not asserted. The seed-era gap is closed: the 'Sugandhavanesan' epithet no opened source had carried is now verified in Dinamalar's Tamil entry as Sugandha Vana Nathar, and the Thayar epithet is respelled Chandrasapa Vimochana Valli (the seed's 'Chandrasaabha'). District confirmed Mayiladuthurai (the Nagapattinam of the Dinamalar entries is the pre-bifurcation arrangement). Variances carried, not reconciled: the 100th-versus-1000th Ekadasi of the Ambarisha legend (Dinamalar against TNTP), the Indu-versus-Chandra naming of the same pushkarini (Indu = the moon), and the release-point emphasis of Chandra's curse between this account and the sibling's. The Kaveri bank side is stated by no opened source; the Chola-era history and green-stone claims of unopened leads are not carried; HR&CE and TN Tourism were not opened this pass. Failed fetches: one initial http-form e-text fetch (302; recovered via https)."
+}

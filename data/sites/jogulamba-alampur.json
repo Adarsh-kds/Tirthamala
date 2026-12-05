@@ -1,0 +1,170 @@
+{
+  "id": "jogulamba-alampur",
+  "slug": "jogulamba-alampur",
+  "name": "Jogulamba Temple, Alampur",
+  "altNames": [
+    "Alampur Jogulamba",
+    "Jogulamba Ammavari Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Jogulamba",
+    "Balabrahmeswara"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for Jogulamba Temple, Alampur",
+      "Mapcarta entry for Alampur village (about 0.4 km away)"
+    ],
+    "state": "Telangana",
+    "city": "Alampur",
+    "district": "Jogulamba Gadwal",
+    "lat": 15.877,
+    "lng": 78.132
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "The Jogulamba temple at Alampur, beside the Tungabhadra in Telangana, honours a goddess shown seated on a corpse with scorpion, frog and lizard on her head. It stands near the Nava Brahma temples of the Badami Chalukya period, and the present shrine was rebuilt in 2005 after earlier destruction.",
+  "legend": [
+    {
+      "text": "The goddess is said to be a form of Shakti whose name means mother of yogis in Telugu. In the Sati narrative, sources connected with the temple say her upper teeth fell at Alampur; no Bhairava is named in the sources consulted.",
+      "attributedTo": "Shakti Peetha tradition, as summarised by encyclopaedic sources"
+    },
+    {
+      "text": "A separate local story links the site with Renuka, wife of Jamadagni, and with a widow whose son built temples here after a blessing from Shiva.",
+      "attributedTo": "Local tradition, as retold by a temple-information site"
+    },
+    {
+      "text": "Local tradition links the neighbouring Nava Brahma temples with a sage called Rasa Siddha, said to have worked with the Chalukya king Pulakesin II, and treats the group as connected with alchemical herbs as described in the Siddha Rasarnavam tantra text. Telangana Tourism repeats this as the account of the site.",
+      "attributedTo": "Local tradition as recorded by Telangana Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th to 8th century",
+        "text": "The Archaeological Survey of India places the Nava Brahma temples of Alampur in the mid-7th century Chalukya period. The earliest inscription there dates to the reign of Vikramaditya I (654 to 681 CE). It says worship at the Bala Brahma complex has continued since 702 CE. The Jogulamba shrine itself is popularly dated to the same age, but the ASI text quoted here concerns the Shiva temples.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "14th century",
+        "text": "The Bahmani sultans are said to have destroyed the Jogulamba temple. Sources give 1390 in one case and the mid-14th century following 1323 in another, so the exact year is uncertain. The image is said to have been kept safely in the Bala Brahma temple.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri",
+    "Dasara",
+    "Krishna Pushkaralu (every twelve years)"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is generally comfortable; Shivaratri and Dasara are the main festival times.",
+    "howToReach": "Alampur lies on the Tungabhadra near the Andhra Pradesh border, reached by road from Hyderabad, Kurnool and Gadwal."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nava-Brahma Temples, Archaeological Survey of India, Hyderabad Circle",
+      "url": "https://asihyderabadcircle.com/menu_menuid-20-l-1",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Jogulamba Temple, Alampur",
+      "url": "https://en.wikipedia.org/wiki/Jogulamba_Temple,_Alampur",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Alampur temple complex bearing the brunt of 700 years of utter neglect",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/alampur-temple-complex-bearing-the-brunt-of-700-years-of-utter-neglect-896186",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Deccan Chronicle"
+    },
+    {
+      "title": "Jogulamba Temple in Alampur",
+      "url": "https://behindeverytemple.org/hindu-temples/shakti/jogulamba-temple/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Behind Every Temple"
+    },
+    {
+      "title": "Alampur Map",
+      "url": "https://mapcarta.com/Pavanaputra_Residency_1974101",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Hindupedia (text attributed to Adi Shankara)"
+    },
+    {
+      "title": "Divine in Mahabubnagar: Alampur Jogulamba Temple",
+      "url": "https://telanganatourism.gov.in/partials/destinations/divine-destinations/mahabubnagar/alampur-jogulamba-temple.html",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Telangana Tourism"
+    },
+    {
+      "title": "Alampur destination",
+      "url": "https://rural.tourism.gov.in/Alampur-destination.html",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Ministry of Tourism, Government of India (Rural Tourism)"
+    },
+    {
+      "title": "Navabrahma Temples",
+      "url": "https://uniquelytelangana.in/?p=5506",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Uniquely Telangana"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "ASI Hyderabad Circle page opened (primary) but concerns the Nava Brahma temples, not the Jogulamba shrine's own date. Upper-teeth attribution, the 1390 date and the 2005 site come from Wikipedia and press, which conflict. Coordinates: Wikipedia temple point plus Mapcarta village centre, marked approximate. | 2026-10-04 pass: Telangana Tourism and the Ministry of Tourism rural page (both official) confirm location on the Tungabhadra near its Krishna confluence, the Shakti Peetha claim (as the fifth of eighteen) and the 7th-century Nava Brahma context. Both give no coordinates and no date for the Jogulamba shrine itself; the destruction and relocation account stays press/Wikipedia-only. No temple-level second coordinate was found, so status remains needs-review. | Exact-data pass 2026-10-04: stotra verse reads 'Alampure Jogulamba' (primary); location on the Tungabhadra in Jogulamba Gadwal district confirmed by Telangana Tourism and the Ministry of Tourism rural page (official); two coordinate sources within 0.4 km (approximate). Promoted to verified for identity, place and membership; destruction and relocation dates stay in variants.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The Jogulamba shrine is in the Dravidian manner with a gopura and flag pillar. The goddess is shown seated on a corpse with her tongue out, with a scorpion, frog and lizard. The Nava Brahma group nearby are nine Shiva temples in the early Chalukya northern style, including Kumara Brahma, Arka Brahma, Vira Brahma and Bala Brahma; they are protected by the Archaeological Survey of India.",
+  "rebuilding": "The shrine was rebuilt and consecrated in 2005. Sources disagree about where: one says at its original site, another at a new location south of the original. The temple was included in the national PRASAD pilgrimage scheme in 2019.",
+  "significance": "The Jogulamba temple is counted among the eighteen Maha Shakti Peethas, and the Archaeological Survey of India describes the goddess as one of the eighteen Saktis. The hymn attributed to Shankara names 'Alampure Jogulamba'. Lists of Peethas differ between texts, and this site belongs to the eighteen-site list rather than to the 51 named in the Tantrachudamani and Pithanirnaya traditions. Telangana Tourism counts the goddess as the fifth of the eighteen Shakti Peethas and describes her fierce iconography: seated on a corpse, with a scorpion, frog and lizard on her hair, and with her tongue extended. The name Jogulamba is explained as 'mother of yogis' in Telugu. The town stands where the Tungabhadra meets the Krishna and is called the western gateway to Srisailam, a position that gives it importance on the Srisailam pilgrimage route. The Ministry of Tourism's rural tourism page lists both the Jogulamba temple and the Nava Brahma group, which it dates to the 7th century CE, as the main attractions of Alampur.",
+  "ritualsNote": "Regular worship at the Jogulamba shrine resumed after the 2005 rebuilding.",
+  "variants": "Bahmani destruction: 1390 in one source, mid-14th century after 1323 in another. Rebuilding in 2005: original site in one source, new site to the south in another. Body part: upper teeth in the stotra table at Hindupedia; Alampur is not in the Peetha Nirnaya list of 51 as transcribed at Green Message."
+}

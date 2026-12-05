@@ -1,0 +1,157 @@
+{
+  "id": "nandgaon",
+  "slug": "nandgaon",
+  "name": "Nandgaon",
+  "altNames": [
+    "Nandagaon",
+    "Nandigrama"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 3429749321 (place=village 'Nandgaon', wikidata Q2627110): 27.7109688, 77.3856842 - the surveyed town feature",
+      "Wikivoyage 'Barsana and Nandgaon' page geo: 27.71083, 77.38556 - about 20 m",
+      "GeoNames Nandgaon, Mathura > Chhata: 27.7108, 77.3864 - the record's previous value, about 73 m east, same town core"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Nandgaon",
+    "district": "Mathura",
+    "lat": 27.71097,
+    "lng": 77.38568,
+    "note": "Town-record convention per the verified barsana sibling: the pin marks the town core on the surveyed OSM village node, approximate by design, no single shrine forced (Wikivoyage's Nand Bhavan hill POI lies about 40 m north - hill and core are contiguous). The old pin moves 73 m west onto the village node. The Wikipedia infobox value (27.72, 77.38) is a one-decimal rounding about a kilometre north and is not used. Distinct from Nandigram in the Ayodhya landscape (this atlas's nandigram-bharat-kund record) and from the Bengali Nandigram."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Nandgaon is a hill-village town in Mathura district's Braj region, revered in tradition as the home of Nanda Maharaja, Krishna's foster father, who is said to have settled here with Yashoda and the children after leaving Gokul. Its Nand Bhavan temple crowns the Nandishwar hill, and with neighbouring Barsana, Radha's village across the valley, it shares the famous Lathmar Holi. Devotional tradition calls it a capital of Braj; the scholarly record adds an older stratum, for the hill was associated with Shiva as Nandishwar before the Krishna link took hold.",
+  "legend": [
+    {
+      "text": "Braj tradition holds that Nanda, alarmed by the demons sent by Kansa, moved his household from Gokul to the Nandishwar hill, where Krishna spent his boyhood; Vrishabhanu, Radha's father, settled opposite at Barsana, and the twin villages have faced each other across the valley since.",
+      "attributedTo": "Braj tradition (the Gokul-move narrative as told in regional pilgrimage guides; the twin-village geography per Entwistle's Braj study)"
+    },
+    {
+      "text": "Krishna of Nandgaon came to Barsana to tease Radha and her friends and was driven off with sticks - re-enacted each spring as Lathmar Holi, with Barsana's turn and Nandgaon's on the following day.",
+      "attributedTo": "Braj Holi tradition (Entwistle; a Hindustan Times festival report)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before the 16th century",
+        "text": "The village, formerly Nandigrama, and its hill were associated primarily with Shiva as Nandishwar: Entwistle's study of the Braj corpus finds no text earlier than the sixteenth century associating Nandgaon with Krishna.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "16th century",
+        "text": "The Krishna association gained acceptance alongside the growth of the Radha-Barsana courtship stories; a temple halfway up the hill bears an inscription of 1578.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Mid-18th century",
+        "text": "The present Nand Bhavan was built by Rup Singh, a Sinsinwar Jat, in the account Growse recorded; in 1748 Rani Rajyeshwari of Burdwan built the Bihariji temple and the masonry ghats of Pan Sarovar.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1818 onward",
+        "text": "The hill steps were made in 1818 by Baba Gaur Prasad of Calcutta, and the pilgrim quarters around the square below are attributed to Rani Kishori, wife of Suraj Mal.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Lathmar Holi (Rangili Holi) - Nandgaon's day follows Barsana's, the men of Barsana facing the staves of Nandgaon's women in the village chowk",
+    "Braj's forty-day Holi season from Basant Panchami"
+  ],
+  "visiting": {
+    "howToReach": "About 50 km from Mathura (the nearest major rail junction) and roughly 8-9 km north of Barsana by road, reachable via Kosi (8 km) by bus and tempo.",
+    "bestSeason": "October to March; the Holi season (February-March) for Lathmar Holi."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Braj: A Center of Krishna Pilgrimage (A. W. Entwistle, 1987), section 40",
+      "url": "https://archive.org/details/entwistles-braj-center-of-krsna-pilgramage",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Egbert Forsten, Leiden (via Internet Archive, the full text opened and read: the pre-sixteenth-century Shaiva association, the Nand Bhavan deities and the Sanatan Goswami cave-finding tradition of the Gaudiyas, the Rup Singh and 1578/1748/1818 datings from Growse and Fuerer's inscriptions, the priest lineage of Kharaut, the reciprocal Holi, the parikrama itinerary)"
+    },
+    {
+      "title": "Brij Parikrama",
+      "url": "https://mathura.nic.in/brij-parikrama/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Mathura, Government of Uttar Pradesh (the Nandgaon parikrama row: the 4 km route, the kunds, Charan Pahadi, Pawan Sarovar, Nand Mandir, and the 84-kos yatra list)"
+    },
+    {
+      "title": "OpenStreetMap node 3429749321: Nandgaon (village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3429749321",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Barsana and Nandgaon",
+      "url": "https://en.wikivoyage.org/wiki/Barsana_and_Nandgaon",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikivoyage (the twin-village orientation, temple deities, Rangili Holi timing, POI coordinates)"
+    },
+    {
+      "title": "Now, 'Latha-maar Holi' in Nandgaon",
+      "url": "https://www.hindustantimes.com/cities/lucknow-news/now-latha-maar-holi-in-nandgaon-101647109210450.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Hindustan Times (Nandgaon's Saturday Lathmar; the Growse anecdote via scholar M. S. Bhatia)"
+    },
+    {
+      "title": "Nand Bhavan, Nandgaon (temple guide)",
+      "url": "https://www.vrindavantoursandpackages.com/mathura-vrindavan-temples/nand-bhavan-nandgaon",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Vrindavan Tours and Packages (a commercial travel site - used only for the traditional Gokul-move narrative and distances, flagged as commercial)"
+    },
+    {
+      "title": "Nandgaon, Uttar Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Nandgaon,_Uttar_Pradesh",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (cites Entwistle and Vaudeville; its census and identity data)"
+    },
+    {
+      "title": "GeoNames: Nandgaon, Mathura > Chhata",
+      "url": "https://www.geonames.org/search.html?q=Nandgaon+Mathura&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the village point retained from the record's earlier sources; not re-opened this pass, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub is built out on a genuine scholarly primary - Entwistle's Braj: A Center of Krishna Pilgrimage opened in full on archive.org - which grounds the record's most important correction: the village's pre-sixteenth-century association was with Shiva as Nandishwar, the Krishna link being a later development attested from the 1500s (with the 1578 hill inscription, the Rup Singh Nand Bhavan, the 1748 Burdwan rani's works and the 1818 steps all sourced through it). The official layer is the District Mathura brij-parikrama page (the parikrama route, kunds and 84-kos membership); the festival layer is a Hindustan Times report on Nandgaon's Lathmar day. Coordinates: the pin moves 73 m onto the surveyed OSM village node under the town convention (approximate by design, per the barsana sibling). The commercial guide site is cited only for the traditional narrative with its commercial nature flagged. Siblings kept distinct: barsana, gokul, mathura, vrindavan all exist and none is absorbed. Failed fetches listed in variants; three web searches used, all productive.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "A fixed station of the traditional Braj circumambulation - three days' camp in Entwistle's itinerary - and of the district's 84-kos yatra listing; the devotional counterweight to sister-town Barsana in the Radha-Krishna landscape, and a centre of devotion to Krishna's foster family, worshipping Nanda and Yashoda alongside Krishna.",
+  "architecture": "A town-scale sacred geography. The settlement clusters around and upon the Nandishwar hill, whose crowning Nand Bhavan (Nandarayaji ka Mandir) is the principal landmark - identical images of Krishna and Balarama flanked by Nanda and Yashoda, a Nandishwar ('Burhe Babu') shrine at the entry, a composite Radha-Krishna image nearby, and the inscribed shrine halfway up the hill. The four-kilometre Nandgaon parikrama links the ring of sacred waters around the village - Pavan (Pan) Sarovar on the north with its baithak shrines, and the Yashoda, Moti, Lalita and Mor kunds - with Charan Pahari to the west.",
+  "ritualsNote": "Worship centres on Krishna's foster family; the temple's custodians, descendants of Anandghan of Kharaut, claim hereditary service to Nanda going back generations. Parikrama times: Sharad Purnima, Akshaya Tritiya, Govardhan Puja and eclipses.",
+  "variants": "The founding datings all trace to Growse and Fuerer's inscriptions via Entwistle's study: the Nand Bhavan to Rup Singh, a Sinsinwar Jat, mid-eighteenth century (a '19th century' claim on commercial travel sites and a 'Hat ruler Roop Singh' on Wikivoyage are recorded and not followed). Name variants: Nandagaon, historical Nandigrama/Nandagrama, and Nandigram in older transliteration - the last easily confused with this atlas's nandigram-bharat-kund record in the Ayodhya landscape and with the Bengali Nandigram, both different places. The tank is Pan, Pavan or Pani Sarovar across sources (Entwistle documents the variants); a Braj Foundation restoration of Pavan Sarovar appears only in the lead article and is unverified. The Gaudiya tradition of the images being found in a cave by Sanatan Goswami is tradition, recorded by Entwistle. Vaudeville's scholarship reaches this record only through the lead article's citations (her Brill volume is paywalled) - flagged. The hill-as-Nandishwar (Shiva) belief coexists with the Nanda framing; Entwistle notes the custodians' own genealogy claims service to 'Nandababa' rather than descent from Nanda's family. Failed fetches: the Incredible India Nandgaon URL (404) and two archive.org fulltext endpoints (worked around via the direct OCR text)."
+}

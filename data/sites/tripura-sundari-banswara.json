@@ -1,0 +1,96 @@
+{
+  "id": "tripura-sundari-banswara",
+  "slug": "tripura-sundari-banswara",
+  "name": "Tripura Sundari Temple, Banswara",
+  "altNames": [
+    "Tripura Sundari Mata",
+    "Tartai Mata",
+    "Tripura Sundari Temple, Umrai",
+    "Tripura Sundari Temple, Talwara",
+    "Tripur Sundari"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Tripura Sundari"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 11543315169 (TRIPURA SUNDARI MANDIR, amenity place_of_worship, address Umrai/Talwara/Banswara 327001)"
+    ],
+    "state": "Rajasthan",
+    "city": "Umrai, near Talwara",
+    "district": "Banswara",
+    "lat": 23.5324,
+    "lng": 74.3218,
+    "note": "The mapped OSM node at Umrai village replaces the seed's Talwara town point (23.5658, 74.3217), which sits about 3.7 km north of the shrine. Accuracy approximate: a single mapper-edited OSM feature with no independent second coordinate source (the Incredible India map marker is the Banswara city centroid, not the shrine)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Tripura Sundari temple at Umrai village near Talwara in Rajasthan's Banswara district is the chief Shakta shrine of the Vagad region, where an eighteen-armed black stone image of the goddess rests on her mount with the Shri Yantra at her feet.",
+  "legend": [
+    {
+      "text": "The goddess is said to appear in three forms through the day - a girl in the morning, a young woman at noon and an older woman at dusk.",
+      "attributedTo": "Local tradition, as reported by Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Foundation unestablished (conflicting tradition)",
+        "text": "Rajasthan Tourism states the exact date of construction is not known and that the temple is said to have been built before the Kushan emperor Kanishka; Incredible India refers to an inscription of Vikram Samvat 1540 (about 1483 CE) found in the area and to renovations in 1157 CE and 1977. These claims do not agree with each other, no epigraphic publication was opened, and all dates are recorded as conflicting tradition rather than history.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri, with its fair, in both Chaitra and Ashwin"
+  ],
+  "visiting": {
+    "bestSeason": "November to February.",
+    "howToReach": "About 19 to 20 km from Banswara town on the Banswara-Dungarpur road near Talwara; the nearest railhead is Ratlam and the nearest airport Maharana Pratap Airport, Udaipur."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tripura Sundari Temple, Banswara",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/banswara/tripura-sundari-temple",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Banswara Tourism (Tripura Sundari, Talwara)",
+      "url": "https://tourism.rajasthan.gov.in/banswara.html",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Department of Tourism, Government of Rajasthan"
+    },
+    {
+      "title": "OpenStreetMap node 11543315169 (Tripura Sundari Mandir, Umrai)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/11543315169",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from two official tourism sources (Incredible India re-opened; Rajasthan Tourism's Banswara page opened - it names the goddess Tartai Mata, which is added to altNames) plus the mapped OSM shrine node. COORDINATE UPGRADE: the seed's Talwara town area-point is replaced by OSM node 11543315169 at Umrai (~3.7 km away); accuracy stays approximate (single mapper, no second source), and the Incredible India marker is identified as the Banswara city centroid and rejected. DATING: kept wholly attributed and conflicting (pre-Kanishka vs VS 1540 vs 1157/1977); no epigraphic source opened. MOUNT CONFLICT disclosed (lion vs tiger). The Shakti-pitha claim of the tourism pages is NOT adopted as a 51-pitha listing (no opened scholarly list includes it) - recorded as an official-tourism claim only. Same-name guard: entirely distinct from tripura-sundari-udaipur (Matabari, Tripura state); india.gov.in 403 twice (moved on); no official temple/trust site found.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "The black stone image is about five feet tall, with eighteen arms each holding a symbol or weapon, seated on her mount with the Shri Yantra at her feet; the walls carry carvings of the Navadurga and the sixty-four Yoginis, and the temple is described in the Indo-Aryan style with a towering spire over a plain sanctum and courtyard. The mount is given as a lion by Incredible India and as a tiger by Rajasthan Tourism; the lion reading (the fuller official description) is used with the variant recorded.",
+  "rebuilding": "Incredible India records destruction in medieval invasions and restorations across the centuries, with a renovation in 1977; a devotional account instead credits a third-century rebuilding by Chanda Bhai Luhar of the Panchal community, which maintains the temple. No corroborated chronology exists.",
+  "significance": "The major Shakta pilgrimage centre of the Vagad region of southern Rajasthan, drawing devotees from Rajasthan, Gujarat, Madhya Pradesh and beyond. Both official tourism pages call it 'one of the Shakti Peeths', but no opened scholarly edition of the pitha lists includes it, so it is not recorded as one of the 51 pithas here.",
+  "ritualsNote": "During Navratri the goddess is worshipped with garba and dandiya, Sahasra Chandi recitation, havan, ghata sthapana and the sowing of jawara, with immersions in the Mahi river; the Navami-Ashtami havans draw thousands per Incredible India. Attendance figures in lakhs circulate only in unverified accounts and are not repeated.",
+  "variants": "Dating: the pre-Kanishka claim, the VS 1540 inscription 'found in the area', and the 1157/1977 renovations cannot be reconciled from opened sources and stay attributed and conflicting. The mount is a lion (Incredible India) or a tiger (Rajasthan Tourism). Local names: Tartai Mata; the shrine's locality is called Matabari locally - a toponym it shares with the Tripura-state temple, though the two are entirely distinct. This is NOT one of the 51 pithas in any opened scholarly list."
+}

@@ -1,0 +1,98 @@
+{
+  "id": "gandaki-chandi-shaktipeeth",
+  "slug": "gandaki-chandi-shaktipeeth",
+  "name": "Gandaki Chandi Shakti Peetha",
+  "altNames": [
+    "Gandaki Shakti Peetha",
+    "Gandaki Chandi Peeth"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Gandaki Chandi",
+    "Chakrapani (Bhairava)"
+  ],
+  "location": {
+    "country": "Nepal",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Muktinath religious compound, OpenStreetMap way72224120, landuse=religious, acquired through https://mapcarta.com/14911740 : 28.81659,83.87136. This is a complex reference for the proposed Muktinath identification, not a separately identified Gandaki Chandi shrine.",
+      "The old Muktinath temple coordinates 28.8171,83.8717 came from mutually dependent GeoNames/Wikipedia references. Agreement with the complex does not locate an individual Chandi or Chakrapani shrine; no independent shrine-level coordinate was established."
+    ],
+    "state": "Gandaki Province",
+    "city": "Muktinath",
+    "lat": 28.81659,
+    "lng": 83.87136,
+    "district": "Mustang",
+    "note": "Muktinath complex reference only, for a proposed identification of the Gandaki peetha. The individual Gandaki Chandi and Chakrapani shrines have not been reliably located. This point is not verified directions to either shrine."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "Gandaki Chandi is a Shakti Peetha of the Gandaki sacred landscape in Nepal, paired in the textual tradition with Chakrapani Bhairava. Modern accounts associate it with Muktinath in Mustang, but the individual goddess shrine has not yet been reliably located for this record.",
+  "legend": [
+    {
+      "text": "In the Shakti Peetha Stotram edition of the Pitha Nirnaya consulted here, verse 14 associates Gandaki with the falling of Sati's cheek and names Gandaki Chandi and Chakrapani Bhairava. This belongs to the sacred narrative in which Sati's scattered body becomes a network of places of goddess worship. The Sanskrit verse names Gandaki; it does not name Muktinath or supply directions to a temple.",
+      "attributedTo": "Pitha Nirnaya / Shakti Peetha Stotram, verse 14 in the Green Message online edition; the Muktinath caption is modern editorial identification"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Modern documentation of the identification",
+        "text": "Holly Walters's 2018 doctoral ethnography explicitly records the identification of Muktinath with Gandaki Chandi and Chakrapani. It supports documenting that association, but does not establish a separately mapped shrine or its foundation date.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "notes": "No dated foundation inscription, patron or construction sequence has been established for an individual Gandaki Chandi shrine. The history of Muktinath's main Vishnu temple should not be transferred to it."
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Muktinath is in the high Himalayan district of Mustang, approached through the Jomsom area. Use current Nepal Tourism Board guidance for access to the complex. Ask locally for the Gandaki Chandi and Chakrapani shrines before treating a general Muktinath temple pin as the intended destination.",
+    "officialUrl": "https://ntb.gov.np/en/muktinath--mustang"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shakti Peetha Stotram / Pitha Nirnaya, verse 14: Gandaki",
+      "url": "https://greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "publisher": "Green Message, online Sanskrit text and translation; modern location captions distinguished from the verse",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shaligram: Sacred Stones, Ritual Practices, and the Politics of Mobility in Nepal, pp140-141",
+      "url": "https://hdl.handle.net/10192/35920",
+      "type": "primary",
+      "publisher": "Holly Walters, Brandeis University PhD dissertation, 2018; relevant full-text PDF pages consulted",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Muktinath, Mustang",
+      "url": "https://ntb.gov.np/en/muktinath--mustang",
+      "type": "official",
+      "publisher": "Nepal Tourism Board",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Muktinath religious compound: OpenStreetMap way72224120",
+      "url": "https://mapcarta.com/14911740",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors and associated gazetteers",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "notes": "Actual Sanskrit verse14, Walters2018 printed140-141 and Nepal Tourism Board body read. Textual Gandaki association and modern Muktinath identification supported, but individual Chandi/Chakrapani shrine identity and visitor destination remain unresolved. Do not force a Verified badge. Corrected the seed's conflation of Sanskrit verse and modern location caption; retained cheek/forehead variants with attribution. Map is OSM religious compound only, approximate and explicitly conditional; it does not solve the shrine-level blocker. Stable scholarly handle used for citation; repository metadata open returned403, while its publicly indexed PDF opened and relevant pages were read. Grenner2026 chapter PDF exceeded browser size limit and native retrieval returned zero bytes after sandbox escalation; its search excerpt is not adopted. Separate muktinath-salagrama record remains untouched. Resume only with new primary/local institutional evidence identifying the actual shrines and usable map evidence; do not retry the same general Muktinath references as if they resolve the gap.",
+    "lastChecked": "2026-11-09"
+  },
+  "variants": "The Sanskrit edition consulted gives Sati's cheek, while Walters's Muktinath account gives the forehead. Preserve these as different devotional accounts. Muktinath is a documented modern identification of the peetha, rather than a location explicitly named by the cited Sanskrit verse. Jwala Mai's presence nearby does not by itself establish that it is the Gandaki Chandi shrine.",
+  "architecture": "The Nepal Tourism Board describes Muktinath's main Vishnu temple as a pagoda-style building, with the Jwala Mai shrine and 108 ritual waterspouts nearby. These describe the surrounding pilgrimage complex; they do not establish the architecture or position of an individual Gandaki Chandi shrine.",
+  "significance": "The peetha tradition joins goddess worship to the Gandaki landscape. Muktinath is also sacred to Hindu and Buddhist pilgrims, with worship of Vishnu and Avalokiteshvara. Those traditions help explain the area's layered sacred geography, while the identity of a particular Chandi shrine still needs direct evidence."
+}

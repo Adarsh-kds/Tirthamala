@@ -1,0 +1,117 @@
+{
+  "id": "ramayana-circuit",
+  "slug": "ramayana-circuit",
+  "name": "Ramayana Circuit",
+  "altNames": [
+    "Ram Circuit",
+    "Shri Ramayana Yatra"
+  ],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "regional",
+  "ordered": false,
+  "description": "Twelve major pilgrimage centres across India and Nepal associated with the narrative of Rama and Sita, gathered as a regional-editorial selection rather than a single canonical route.",
+  "members": [
+    {
+      "siteSlug": "ayodhya",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nandigram-bharat-kund",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sitamarhi",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "janakpur-janaki-mandir",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "shringverpur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "prayagraj",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "chitrakoot",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "panchavati-nashik",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bhadrachalam-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "hampi-kishkindha",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "rameshwaram-ramanathaswamy",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dhanushkodi",
+      "role": "standard"
+    }
+  ],
+  "variantsNote": "There is no single fixed traditional list or mandatory travel order for a Ramayana pilgrimage. Government tourism schemes (such as Swadesh Darshan's fifteen-destination list), rail yatras and regional traditions add or substitute further sites — including Buxar, Darbhanga, Jagdalpur, Mahendragiri, Lepakshi and Sri Lankan Ramayana-trail shrines — so the twelve verified records linked here should be read as a representative selection of this atlas.",
+  "sources": [
+    {
+      "title": "Ayodhya",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/ayodhya",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Punaura Dham, Sitamarhi",
+      "url": "https://tourism.bihar.gov.in/en/destinations/sitamarhi/punaura-dham",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Bihar"
+    },
+    {
+      "title": "Janakpur and Vivah Panchami: A Timeless Journey into Nepal's Sacred Heritage",
+      "url": "https://ntb.gov.np/en/janakpur-and-vivah-panchami",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Nepal Tourism Board"
+    },
+    {
+      "title": "Valmiki Ramayana, Ayodhya Kanda, Sarga 50 (Shringiberapura crossing)",
+      "url": "https://valmikiramayan.net/utf8/ayodhya/sarga50/ayodhyaitrans50.htm",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Valmiki Ramayana e-text"
+    },
+    {
+      "title": "Chitrakoot Darshan",
+      "url": "https://chitrakoot.nic.in/chitrakoot_tourism-2/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chitrakoot District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Dhanushkodi",
+      "url": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Ramanathapuram District, Government of Tamil Nadu"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened Incredible India (Ayodhya), Bihar Tourism (Sitamarhi Punaura Dham), Nepal Tourism Board (Janakpur), Valmiki Ramayana Ayodhya Kanda Sarga 50 (primary), Chitrakoot District, and Ramanathapuram District (Dhanushkodi) pages, together with all twelve verified member records. Framed transparently as a representative regional-editorial selection since government and devotional Ramayana itineraries vary.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Across Valmiki's Sanskrit Ramayana, Kampan's Tamil Iramavataram, Tulsidas's sixteenth-century Avadhi Ramcharitmanas and regional Telugu and Marathi retellings, towns, river crossings, forest hermitages and coastal shrines from the Gangetic plain and Mithila to the Deccan and Pamban Island became enduring pilgrimage centres. Royal courts, Ramanandi monastic orders and temple endowments built ghats and sanctuaries along this sacred geography — from Ayodhya, Nandigram, Sitamarhi and Janakpur in the north, through Shringverpur, Prayagraj and Chitrakoot at the threshold of forest exile, to Panchavati on the Godavari, Bhadrachalam in the Godavari valley, Hampi-Kishkindha on the Tungabhadra, and Rameswaram and Dhanushkodi facing the Palk Strait. In recent decades both state tourism boards and the Ministry of Tourism's Swadesh Darshan scheme have also promoted curated 'Ramayana Circuit' itineraries.",
+  "significance": "Celebrated especially during Chaitra Ram Navami, Vivah Panchami (commemorating the wedding of Rama and Sita at Janakpur and Ayodhya) and Kartika Deepotsav/Diwali, these twelve entries trace the principal narrative arc from Bala Kanda and Ayodhya Kanda through Aranya, Kishkindha and Yuddha Kandas."
+}

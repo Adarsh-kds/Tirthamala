@@ -1,0 +1,159 @@
+{
+  "id": "bhimashankar-temple",
+  "slug": "bhimashankar-temple",
+  "name": "Bhimashankar Temple",
+  "altNames": [
+    "Bhimashankar Jyotirlinga",
+    "Shri Kshetra Bhimashankar",
+    "Bhimashankara",
+    "Bhimshankar",
+    "Bhimasankara",
+    "Bheemashankar",
+    "Bhimashankar Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Bhimashankar)",
+    "Parvati (Kamalaja, honoured at a nearby shrine)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap temple footprint, way 373720739, presented by Geoview: 19.07200,73.53604 (https://in.geoview.info/bhimashankar_temple,20373720739w), checked 2026-10-31. This is the place-of-worship feature, not village node 3077355144.",
+      "Bhakti Bharat temple listing and photo guide: 19.071540,73.536637 (https://www.bhaktibharat.com/en/mandir/bhimashankar-jyotirlinga), checked 2026-10-31. Separate publisher; its visitor point is approximately 81 metres southeast of the OSM temple point."
+    ],
+    "state": "Maharashtra",
+    "city": "Bhimashankar",
+    "district": "Pune",
+    "note": "Exact identifies the mapped temple site using the OpenStreetMap place-of-worship footprint, not the village centre. A separately published Bhakti Bharat temple point lies approximately 81 metres away. The map on the website publishing under Shree Kshetra Bhimashankar Trust also identifies this temple locality, but its viewport centre is not counted as an independent shrine coordinate. These are map references, not a surveyed sanctum position or a confirmed entrance.",
+    "lat": 19.072,
+    "lng": 73.53604
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Bhimashankar Temple is a Shiva pilgrimage shrine in the Sahyadri hills of Khed taluka, Pune district, Maharashtra, recognised among the twelve Jyotirlingas by national and state tourism authorities. Its setting combines a living temple, the source region of the Bhima river and the forests of Bhimashankar Wildlife Sanctuary.",
+  "legend": [
+    {
+      "text": "Maharashtra Tourism retells the story of Bhimasura, a son of Kumbhakarna, who gained power through penance and then oppressed others. Shiva answered the prayers of the gods and sages, appeared as Bhimashankar and defeated him. The account explains the shrine through a divine victory and the restoration of order. It belongs to the temple's religious tradition rather than the chronology of its surviving buildings. [2]",
+      "attributedTo": "Bhimasura tradition, retold by the Department of Tourism, Government of Maharashtra (source 2)"
+    },
+    {
+      "text": "A different local narrative recorded by the C.P.R. Environmental Education Centre connects the shrine with Shiva's battle against Tripurasura. After the battle, Shiva's perspiration is said to have formed the Bhimarathi, or Bhima, river. Kamalaja, a form of Parvati honoured near the main temple, is associated with assisting Shiva. This river-origin story is presented as sacred tradition. [4]",
+      "attributedTo": "Tripurasura and Bhima river tradition, recorded by C.P.R. Environmental Education Centre (source 4)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Medieval shrine: date not securely established",
+        "text": "Pune district's official description places the temple's architecture in the thirteenth century. The C.P.R. Environmental Education Centre distinguishes literary references to the shrine from that period from the substantially later building it describes. These accounts support an older pilgrimage tradition, but the sources consulted do not provide an inspected foundation inscription establishing a precise construction year. The date of the first shrine therefore remains uncertain.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "Eighteenth-century expansion",
+        "text": "Pune district attributes the sabhamandap, or assembly hall, and the shikhara to Nana Phadnavis in the eighteenth century. Incredible India similarly credits him with renovating and expanding the temple. The two descriptions support a substantial phase of Maratha-period work on the present complex. A later enlargement is compatible with an older sacred site; it should not be treated as proof that worship began only when those additions were made.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivratri, with special worship and devotional gatherings. [2]",
+    "Shravan is an important pilgrimage period, with offerings of holy water. [2]",
+    "Kartik Purnima is also observed with special prayers. [2]"
+  ],
+  "visiting": {
+    "bestSeason": "Maharashtra Tourism recommends October to February for cooler conditions. Monsoon rains bring greenery but can make walking routes slippery. [2]",
+    "howToReach": "Pune provides the main airport and railway connections for a road visit to Bhimashankar. National tourism information places the shrine in Khed taluka, about 110 kilometres from Pune; distance varies with the starting point and route. Check current transport and temple access information before travelling. [3]",
+    "officialUrl": "https://pune.gov.in/en/tourism/religious-places/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Religious Places: Bhimashankar, temple dating and Nana Phadnavis",
+      "url": "https://pune.gov.in/en/tourism/religious-places/",
+      "type": "official",
+      "publisher": "Pune District Administration, Government of Maharashtra",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Bhimashankar: temple, Bhimasura legend, festivals and seasons",
+      "url": "https://maharashtratourism.gov.in/temple/bhimashankar/",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Maharashtra",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Bhimashankar Temple: architecture, sacred pools and building history",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/pune/bhimashankar-temple",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Bhimashankar: ecological heritage, local tradition and subsidiary shrines",
+      "url": "https://ecoheritage.cpreec.org/bhimashankar/",
+      "type": "secondary",
+      "publisher": "C.P.R. Environmental Education Centre; compilation citing travel and temple websites",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "About the Temple; construction notice",
+      "url": "https://shreebhimashankar.com/en/about-temple/",
+      "type": "lead",
+      "publisher": "Website publishing under Shree Kshetra Bhimashankar Trust; institutional ownership not independently authenticated",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Contact page and embedded temple map",
+      "url": "https://shreebhimashankar.com/en/contact/",
+      "type": "lead",
+      "publisher": "Website publishing under Shree Kshetra Bhimashankar Trust",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Bhimashankar Temple map: OSM place-of-worship way 373720739",
+      "url": "https://in.geoview.info/bhimashankar_temple,20373720739w",
+      "type": "lead",
+      "publisher": "Geoview, OpenStreetMap-derived temple footprint",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Bhimashankar Jyotirlinga: separate temple coordinates and photo guide",
+      "url": "https://www.bhaktibharat.com/en/mandir/bhimashankar-jyotirlinga",
+      "type": "lead",
+      "publisher": "Bhakti Bharat; used for location corroboration only",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Reporting on the Assam Bhimashankar identification, 15 February 2023",
+      "url": "https://www.indiatodayne.in/assam/story/we-are-not-shifting-the-jyotirlinga-from-maharashtra-bhimashankar-already-exists-in-assam-himanta-biswa-sarma-513053-2023-02-15",
+      "type": "secondary",
+      "publisher": "India Today NE",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Researched against Pune district administration, the Ministry of Tourism, Maharashtra Tourism and supplementary ecological-heritage material. This verified article adopts the Maharashtra identification of Bhimashankar Jyotirlinga under the owner's policy; an alternative Assam tradition is retained as context. No numerical majority survey is claimed. Temple-specific OSM footprint 373720739 at 19.07200,73.53604 replaces the village point. A separate Bhakti Bharat listing at 19.071540,73.536637 is approximately 81 m away and corroborates the temple locality. Exact is used at temple-site level, not survey-grade sanctum or entrance accuracy. Geoview and Outdooractive both derive the same OSM location and are not independent sources. The trust-branded website's Google Maps viewport is contextual only. Removed unsupported elevation, Chalukya attribution, Jnaneshwar visit, unconditional thirteenth-century foundation claim and assertion that the deity is a figurative Ardhanarishvara image. Qualified chronology: the district describes thirteenth-century architecture; national tourism and CPREEC describe eighteenth-century work; Nana Phadnavis's additions are corroborated. No bell date is adopted. CPREEC is secondary compilation, not independent archaeological proof. The trust-branded site is not authenticated as official and its undated construction notice is not reproduced as current opening hours. Official visitor URL is the district page. No circuit changes.",
+    "lastChecked": "2026-10-31"
+  },
+  "nameDevanagari": "भीमाशंकर मंदिर",
+  "architecture": "Official tourism descriptions identify the temple with the Nagara architectural tradition and also note similarities with Hemadpanthi construction in the Deccan. Its assembly hall and rising shikhara are prominent parts of the complex, while the sanctum contains the linga revered as self-manifested. [3]\n\nThe C.P.R. Environmental Education Centre describes a combination of older and newer structures and notes that the sanctum lies below the surrounding level. It also identifies Mokshakund Tirtha behind the temple and a nearby shrine to Kamalaja. Together these features place the main sanctuary within a wider sacred landscape of shrines and water bodies. [4]",
+  "rebuilding": "The additions associated with Nana Phadnavis are the clearest corroborated building phase in the sources consulted. Incredible India also records a bell associated with Chimaji Appa outside the shrine. No exact casting or installation year is asserted here, because the available accounts have not been reconciled against the bell itself. [3]",
+  "significance": "The article follows the identification of the Maharashtra shrine as Bhimashankar Jyotirlinga used by Pune district and the national tourism authority. It is a major Shaiva pilgrimage place rather than simply a viewpoint or trekking destination. [1, 3]\n\nThe surrounding sanctuary adds an ecological dimension to the visit. Its forest is known for the Indian giant squirrel, locally called shekru. The temple and the protected landscape are closely associated, although visiting a shrine and entering a forest trail involve different access arrangements. [2]",
+  "variants": "This article follows the Maharashtra shrine's Jyotirlinga identification used by Pune district, Maharashtra Tourism and the Ministry of Tourism. A separate tradition associates Bhimashankar with Dakini Hill near Guwahati in Assam; India Today NE documented that identification and the resulting public disagreement in February 2023. That alternative is recorded for context without changing the adopted Maharashtra identification. [1, 2, 3, 9]\n\nThe building chronology is treated separately: an older shrine tradition and later additions are not the same event. The original foundation date remains uncertain, and no precise bell date is asserted. [1, 3, 4]",
+  "ritualsNote": "Worship centres on the Jyotirlinga. State tourism describes holy-water offerings during Shravan and special worship at Maha Shivratri. Check current arrangements for sanctum access, abhishek and worship before visiting. [2]"
+}

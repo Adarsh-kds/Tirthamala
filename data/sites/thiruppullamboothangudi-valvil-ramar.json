@@ -1,0 +1,126 @@
+{
+  "id": "thiruppullamboothangudi-valvil-ramar",
+  "slug": "thiruppullamboothangudi-valvil-ramar",
+  "name": "Valvil Ramar Temple, Thiruppullamboothangudi",
+  "altNames": [
+    "Thirupullabhoothangudi",
+    "Tiruppullabhutankudi",
+    "Pullabhoothangudi",
+    "Pullabhuthangudi",
+    "Budhapuri"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Valvil Ramar (Vishnu as Rama, reclining, four-armed with conch and discus; Sita does not stand in the sanctum)",
+    "Hemambujavalli (Potramaraiyal) Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox",
+      "TN Temples Project (about 45 m)",
+      "OpenStreetMap node 10632605179 (village point, about 4 m; no temple polygon is mapped)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruppullamboothangudi",
+    "district": "Thanjavur",
+    "note": "Thiruppullamboothangudi village in Papanasam taluk (not Kumbakonam taluk as earlier recorded), on the Kumbakonam-Thiruvaiyaru road via Swamimalai.",
+    "lat": 10.9715,
+    "lng": 79.3035
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Valvil Ramar temple at Thiruppullamboothangudi is the Divya Desam of Jatayu's release, where a four-armed Rama lies reclining and Thirumangai Alvar sang a decad ending every verse at Pullam Boothangudi.",
+  "legend": [
+    {
+      "text": "Jatayu, wounded by Ravana, fell here and received moksha from Rama, who performed the bird's last rites - the place read as pullam bootham, the bird's birth. Bhudevi, arising from a golden lotus, stands beside Rama, the origin of the consort's name Potramaraiyal, the golden-lotus lady; a king named Krita is said to have won darshan of Valvil Raman by penance here.",
+      "attributedTo": "Brahmanda and Padma Purana sthala tradition as recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Medieval Chola (reported)",
+        "text": "A ninth-century Chola core with later Pandya additions is the received account; no inscription detail was opened, and one encyclopedic sixth-century date is itself flagged uncited.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikuntha Ekadasi in Margazhi",
+    "Panguni Uttiram perum thiruvizha"
+  ],
+  "visiting": {
+    "howToReach": "The village lies near Kumbakonam (8-17 km by the account) on the Kumbakonam-Thiruvaiyaru road via Swamimalai; Kumbakonam is the railhead."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Periya Thirumozhi 5.1)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt Ib (Perumal Thirumozhi, negative check)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Irandamayiram index (Periya Thirumozhi decad list: 5.1 aRivadhariyAn, thiruppuLLampUthangkuDi, 1348)",
+      "url": "http://acharya.org/dp/svDp.php?dp=2",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Srivaishnava Sampradayam (acharya.org)"
+    },
+    {
+      "title": "Valvil Raman, Tiruppulaboothangudi",
+      "url": "https://tntemplesproject.in/2017/12/29/valvil-raman-tiruppulaboothangudi-thanjavur/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Thiru Pullabhoothangudi Temple",
+      "url": "https://www.astroved.com/astropedia/en/temples/south-india/thirupullabhoothangudi-temple",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "AstroVed"
+    },
+    {
+      "title": "OpenStreetMap node 10632605179 (Pullapoothangudi village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/10632605179",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Thirupullabhoothangudi Temple",
+      "url": "https://en.wikipedia.org/wiki/Thirupullabhoothangudi_Temple",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Periya Thirumozhi e-text (decad 5.1, verses 1348-1357 with the closing refrain, and 5.1.4 naming Valvil Raman) with an independent e-text as second witness, plus the TN Temples Project and AstroVed. POSTURE CONFIRMED: the moolavar is RECLINING, four-armed with conch and discus, with Sita absent from the sanctum - unanimous across the opened sources, with one stray self-contradictory line in the Tamil encyclopedic account noted. KULASEKHARA REFUTED: his Perumal Thirumozhi was swept clean of Pullam/Bootham stems in the opened e-text - the encyclopedia's one-hymn credit is dropped. Taluk corrected to Papanasam. Coordinates: Wikipedia and TNTP agree ~45 m with the OSM village node 4 m from the mean - exact, with the absence of a temple polygon disclosed. No HR&CE tid found (two searches) and no festival detail beyond the two carried; the English encyclopedic page is itself contaminated with two other temples' text and none of its prose was lifted. Distinct from Thiruvelliyangudi's Kolavilli Ramar, a different Divya Desam.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "A small east-facing shrine with a five-tiered rajagopuram and the Sopana vimana over the sanctum, the Jatayu theertham north of the temple and the punnai as sthala vriksham; shrines of Yoga (Udyoga) Narasimha, the Alvars and Ramanuja stand in the enclosure.",
+  "rebuilding": "No rebuilding records were opened.",
+  "significance": "One of the 108 Divya Desams, counted the Budhan (Mercury) station of the Vaishnava navagraha round and sought for pitru-dosha worship. Thirumangai Alvar's Periya Thirumozhi decad 5.1 ('Him none can grasp') holds its ten verses, 1348-1357, each ending at Pullam Boothangudi, and verse 5.1.4 itself names 'Valvil Raman', the temple's very name inside the hymn. Kulasekhara Alvar's claimed hymn is refuted: his Perumal Thirumozhi contains no Pullam Boothangudi verse.",
+  "ritualsNote": "The temple's agama and administration are differently given - Pancharatra worship with six rituals under the Ahobila Mutt's care in one account, Vaikhanasa with four rituals under hereditary trustees in another - the disagreement recorded rather than settled.",
+  "variants": "The English encyclopedic article mixes in the text of two other Divya Desams (Kolavilli Ramar of Thiruvelliyangudi and Vijayaraghava of Thiruputkuzhi) and its prose was not used. The Kulasekhara credit is dropped as corpus-absent. Potramaraiyal and Hemambujavalli are two names of one goddess. The taluk is Papanasam, correcting Kumbakonam."
+}

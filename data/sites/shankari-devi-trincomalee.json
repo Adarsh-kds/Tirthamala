@@ -1,0 +1,175 @@
+{
+  "id": "shankari-devi-trincomalee",
+  "slug": "shankari-devi-trincomalee",
+  "name": "Shankari Devi Peetha, Trincomalee",
+  "altNames": [
+    "Sankari Peetham",
+    "Shankari Devi Peetham",
+    "Lanka Shankari Peetha"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Shankari",
+    "Rakshaseshwara (Bhairava, in the Peetha Nirnaya list entry for Lanka)"
+  ],
+  "location": {
+    "country": "Sri Lanka",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for Koneswaram Temple (whole promontory complex)"
+    ],
+    "state": "Eastern Province",
+    "city": "Trincomalee",
+    "district": "Trincomalee",
+    "lat": 8.5825,
+    "lng": 81.2456
+  },
+  "outsideIndia": true,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "Shankari Devi is the goddess shrine of the Koneswaram temple complex on Swami Rock at Trincomalee, Sri Lanka, and the first-named place in the Ashtadasha Shakti Peetha stotra. The medieval temples were destroyed in the early 17th century and a modern shrine was built in the 20th century.",
+  "legend": [
+    {
+      "text": "The Ashtadasha Shakti Peetha Stotra, traditionally ascribed to Adi Shankara, opens its list with the goddess Shankari in Sri Lanka. In the transcription we read the place is given as Trincomalee. The stotra names the goddess and place but not a body part.",
+      "attributedTo": "Ashtadasha Shakti Peetha Stotra (traditional attribution to Adi Shankara); Hindupedia transcription"
+    },
+    {
+      "text": "Temple accounts connect the hill with Ravana, who is said to have consecrated a shrine there after Shiva rewarded his devotion, and with a story that three peaks of Kailash were set down in the south.",
+      "attributedTo": "Local Hindu tradition as retold by Behind Every Temple (a lead source; not verified)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early period",
+        "text": "Britannica says the Koneswaram temple at Trincomalee came into use as a Hindu temple in the 7th century or earlier. A regional heritage website reports that the earliest written reference is in the hymns of the Shaiva saint Tirujnana Sambandar, and that the Pallava king Manavamma (668 to 703) patronised the shrine, citing Sanskrit inscriptions at nearby Tiriyayi. These claims are from secondary and heritage sources and were not checked against inscriptions.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Medieval period",
+        "text": "Encyclopedic accounts describe the Koneswaram complex as containing three great stone temples with gateway towers, of which the goddess temple was one, near the seaward end of the promontory. We have not seen inscriptions or excavation reports for the goddess temple itself, and some sources note that the site may have had both Hindu and Buddhist elements before its destruction. Scholars differ on the early religious character of the site.",
+        "confidence": "traditional",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "1622 to 1624",
+        "text": "The Central Cultural Fund of Sri Lanka says the Portuguese destroyed much of the ancient Koneswaram temple and used its stones to build the fort, dating this to 1622, and Britannica places the destruction in the 17th century. Other accounts give 1624. A news feature adds that the fort, begun by the Portuguese, is entered by an archway through which visitors reach the temple today.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "The shrine is on Swami Rock, the headland at Trincomalee on the east coast of Sri Lanka, which is reached by road from other Sri Lankan cities."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Trincomalee Fort",
+      "url": "https://ccf.gov.lk/?p=1849",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Central Cultural Fund, Sri Lanka"
+    },
+    {
+      "title": "Koneswaram: a sacred jewel of Trincomalee",
+      "url": "https://sundayobserver.lk/2025/01/19/news-features/42879/a-sacred-jewel-of-trincomalee",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Sunday Observer (Sri Lanka)"
+    },
+    {
+      "title": "Trincomalee",
+      "url": "https://www.britannica.com/place/Trincomalee",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Hindupedia"
+    },
+    {
+      "title": "Koneswaram, Sacred Sites of Lanka",
+      "url": "https://mail.kataragama.org/sacred/koneswaram.htm",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "kataragama.org"
+    },
+    {
+      "title": "Koneswaram Temple",
+      "url": "https://en.wikipedia.org/wiki/Koneswaram_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Shankari Devi Temple in Sri Lanka",
+      "url": "https://behindeverytemple.org/hindu-temples/shakti/shankari-devi-temple/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Behind Every Temple"
+    },
+    {
+      "title": "Trincomalee",
+      "url": "https://en.wikipedia.org/wiki/Trincomalee",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    },
+    {
+      "title": "Lanka Shakti Peetha (Peetha Nirnaya Tantra, verse 54)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/lanka_shakti_peetha.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "Progress: an official Sri Lankan source (Central Cultural Fund) and Britannica now confirm that the Koneswaram temple stood on the Swami Rock headland inside the fort, was destroyed by the Portuguese in the 1620s and was rebuilt from 1963. Still missing: any source (official, scholarly or temple-trust) that names a Shankari Devi shrine at Trincomalee, since the CCF page and the news feature do not mention one; the only evidence is the stotra transcription (Trimkomali) and a devotional site. Coordinates remain a single source for the whole headland (approximate). Dates for the destruction differ (1622, 1623, 1624) and are shown as such. Draft: under 600 words. | Verified from the stotra: the first-named place is Lanka, goddess Shankari. Membership of the 18: yes (Lanka), but the town is disputed (Trincomalee vs Nainativu) and the Peetha Nirnaya entry has a different goddess (Indrakshi). Bhairava Rakshaseshwara and the anklet are from the Peetha Nirnaya list (secondary transcription), body part groin from Hindupedia; both recorded as variants. Removed altName 'Koneswaram area' (a place description, not a name of the shrine). Status set to disputed with variants; still no source naming a Shankari shrine at Trincomalee.",
+    "lastChecked": "2026-10-04"
+  },
+  "rebuilding": "After a long gap, local Tamil Hindus rebuilt the shrines in the 20th century. One account gives 1952 for the goddess temple, and another describes a major restoration in the 1950s with a reopening ceremony in 1963. The Central Cultural Fund says the present Koneswaram temple was reconstructed on Swami Rock from 1963, within the fort area, and a heritage website says that three stone images were recovered in 1950. The sources do not separately describe the goddess shrine's rebuilding, so those details are tied to the Koneswaram complex as a whole.",
+  "significance": "Shankari Devi at Trincomalee is placed first in the Ashtadasha (eighteen) list of Shakti Peethas, and is the one site in that list that lies in Sri Lanka, where it forms part of the Koneswaram pilgrimage tradition.",
+  "variants": "The stotra names only 'Lankayam Shankari Devi' and gives no town or body part. Trincomalee (Koneswaram) is the traditional identification in the Shankara tradition. The Peetha Nirnaya list names Lanka with the anklet (nupura), the goddess Indrakshi and the Bhairava Rakshaseshwara, and a published list marks the site as unidentified; another set of popular lists places the Lanka peetha at Nainativu (Nagapooshani Amman), Jaffna district. One transcription of the stotra table gives the groin as the body part; the Peetha Nirnaya entry gives the anklet. Coordinates here are those of the Koneswaram promontory, not of a separately located Shankari shrine.",
+  "related": [
+    {
+      "siteSlug": "nainativu-nagapooshani",
+      "relation": "claimant",
+      "note": "Competing identification of the Lanka peetha (Nagapooshani Amman, Indrakshi in the Peetha Nirnaya list)."
+    }
+  ]
+}

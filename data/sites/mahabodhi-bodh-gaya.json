@@ -1,0 +1,137 @@
+{
+  "id": "mahabodhi-bodh-gaya",
+  "slug": "mahabodhi-bodh-gaya",
+  "name": "Mahabodhi Temple, Bodh Gaya",
+  "altNames": [
+    "Bodh Gaya",
+    "Mahabodhi Mahavihara",
+    "Mahabodhi Temple Complex"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre listing (N24 41 43 E84 59 38)",
+      "Wikipedia infobox (24 41 46 N, 84 59 29 E); the two sources differ by about 250 m"
+    ],
+    "state": "Bihar",
+    "city": "Bodh Gaya",
+    "district": "Gaya",
+    "lat": 24.6957,
+    "lng": 84.9927
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Mahabodhi Temple at Bodh Gaya in Bihar marks the place where, in Buddhist tradition, Siddhartha Gautama attained enlightenment beneath the Bodhi tree; its brick tower, the Bodhi tree and the Vajrasana form one of the four holiest sites of Buddhism and a UNESCO World Heritage Site.",
+  "legend": [
+    {
+      "text": "According to Buddhist tradition, Siddhartha Gautama sat under the Bodhi tree at this place and attained enlightenment, and then spent the following weeks near the tree in meditation and reflection. UNESCO notes that the complex contains the Bodhi tree, the Vajrasana (Diamond Throne) and several places associated with the seven weeks after the enlightenment.",
+      "attributedTo": "Buddhist tradition, as summarised by UNESCO and the Ministry of Tourism"
+    },
+    {
+      "text": "The great Bodhi tree to the west of the temple is regarded as a direct descendant of the original tree under which the Buddha sat. UNESCO words this as a 'supposed' descent, and it is a matter of tradition and devotion, not documented lineage.",
+      "attributedTo": "UNESCO World Heritage listing for the Mahabodhi Temple Complex"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "3rd century BCE: Ashoka",
+        "text": "UNESCO states that Emperor Ashoka built the first temple here on a visit to worship the Bodhi tree, giving a date of 260 BCE; Britannica describes a simple shrine of the third century BCE. UNESCO also credits Ashoka with the balustrades and the memorial column, and the Vajrasana is said to date from his time.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "1st century BCE to 2nd century CE",
+        "text": "Britannica dates the stone railing around the shrine to the first century BCE and says that a Mahabodhi temple replaced the older shrine in the Kushan period, in the second century CE. This differs from UNESCO's dating of the present temple; see variants.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "5th to 6th century CE: the present temple",
+        "text": "UNESCO describes the present temple as one of the earliest and most imposing structures built entirely in brick from the late Gupta period, dating it to the fifth or sixth century. Later refurbishment during the Pala and Sena periods (about 750 to 1200 CE) is recorded by Britannica.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "19th century: restoration",
+        "text": "After centuries of decay, the temple was restored in the nineteenth century. Britannica names Sir Alexander Cunningham as directing major work and Burmese Buddhists as completing the last restoration in 1882.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "notes": "The date of the present temple, second century CE or fifth to sixth century CE, differs between sources."
+  },
+  "festivals": [
+    "Buddha Jayanti (Buddha Purnima), in May or June",
+    "Magha Puja Day, in February or March",
+    "Dharma Chakra Day, in July, remembering the first sermon at Sarnath"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the most comfortable period according to the Ministry of Tourism; summers are very hot.",
+    "closedSeason": "Not seasonally closed.",
+    "howToReach": "Bodh Gaya is in the Gaya district of Bihar; the Ministry of Tourism names Gaya Junction as the railway station and an airport at Gaya as the nearest air link."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mahabodhi Temple Complex at Bodh Gaya - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1056",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Bodh Gaya",
+      "url": "https://www.britannica.com/place/Bodh-Gaya",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Mahabodhi Temple",
+      "url": "https://www.incredibleindia.gov.in/en/bihar/gaya/mahabodhi-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Mahabodhi Temple",
+      "url": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "UNESCO and the Ministry of Tourism (official), Britannica (secondary), Wikipedia as a lead for coordinates and the composition of the committee. Coordinates agree within about 250 m so accuracy is approximate. Seed name is correct. Recommend keeping in Four Holy Sites and Eight Great Places circuits. Audit 2026-09-30: re-opened UNESCO, Britannica, Incredible India and Wikipedia; 260 BCE, supposed descent, 5th-6th c. brick, 5 criteria, 2002, four holy sites, 1949 Act, heights 50/54/55 m, 1882 Burmese, Kushan-period replacement all confirmed. Nothing removed.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The main temple has a tall pyramidal tower, given as 55 m (180 ft) by the Ministry of Tourism, about 54 m by Britannica and about 50 m in UNESCO's summary. Four smaller towers of the same design stand at its corners. UNESCO stresses that it is one of the earliest large brick temples still standing and that its stepped, tapering tower influenced later temple design across the subcontinent. The complex, about 4.8 hectares according to the Ministry of Tourism, includes the Bodhi tree, the Vajrasana, the balustrades and six further sites linked with the Buddha's weeks after the enlightenment. Britannica notes that the stone railing carries carved figures, including Vedic deities and mythical creatures.",
+  "rebuilding": "The temple was restored under Cunningham in the 1880s, and Burmese Buddhists completed work in 1882 according to Britannica. Since independence the complex has been managed under the Bodh Gaya Temple Act of 1949, which set up the Bodhgaya Temple Management Committee under the State Government of Bihar; published accounts add that the committee has both Hindu and Buddhist members and that the temple's governance has been contested. UNESCO inscribed the complex in 2002.",
+  "significance": "For Buddhists the Mahabodhi complex is the place of the enlightenment, one of the four holiest sites of Buddhism according to UNESCO. UNESCO recognises it under five criteria, citing its architecture, its influence on later temples and its direct association with the enlightenment.",
+  "ritualsNote": "The Ministry of Tourism lists the annual observances above and describes the Bodhi tree, standing within the grounds, as believed to descend from the original. Worship at the site consists of veneration of the Bodhi tree, the Vajrasana and the temple's Buddha image, in which pilgrims of many Buddhist traditions take part; the sources consulted do not describe specific rites, so none are given here.",
+  "variants": "UNESCO dates the present temple to the 5th to 6th century CE (late Gupta), while Britannica says a Mahabodhi temple replaced Ashoka's shrine in the 2nd century CE, in the Kushan period; a lead source suggests some elements may be restorations of 2nd to 3rd century work. Ashoka's temple is dated to 260 BCE by UNESCO and to about 250 BCE in a lead source. The height of the tower is given as 50, 54 and 55 metres by different sources. The management of the temple, under the 1949 Act, has been discussed by Buddhist and Hindu groups over time; this page records only the structure of the Act."
+}

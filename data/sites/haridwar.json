@@ -1,0 +1,139 @@
+{
+  "id": "haridwar",
+  "slug": "haridwar",
+  "name": "Haridwar",
+  "altNames": [
+    "Hardwar",
+    "Mayapuri",
+    "Gangadwar",
+    "Haridvar"
+  ],
+  "kind": "town",
+  "traditions": [
+    "other",
+    "vaishnava",
+    "shaiva"
+  ],
+  "deities": [
+    "Ganga",
+    "Vishnu",
+    "Shiva"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames populated place 1270351: 29.94791,78.16025; https://www.geonames.org/1270351/haridwar.html (history records NGA coordinate movement in 2012)",
+      "OSM city node 1211180500: 29.9384,78.1453; https://mapcarta.com/Haridwar (different town reference; not shrine-level corroboration)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "district": "Haridwar",
+    "lat": 29.94791,
+    "lng": 78.16025,
+    "note": "Approximate town reference from GeoNames, not a pin for Har Ki Pauri, a bathing platform or any individual temple. Published city references lie in different parts of the urban area."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Haridwar is a Ganga pilgrimage city in Uttarakhand at the transition from the Himalayan foothills to the plains. It is counted among the seven Sapta Puri and is one of the four Kumbh Mela cities.",
+  "legend": [
+    {
+      "text": "Haridwar's sacred geography is associated with Bhagiratha's bringing the Ganga to earth for his ancestors. Local tradition also venerates a footprint of Vishnu at Har Ki Pauri; these are religious narratives, distinct from the history of the surviving ghats.",
+      "attributedTo": "Haridwar traditions recorded by the district administration"
+    },
+    {
+      "text": "Kumbh tradition associates Brahmakund with drops of the nectar of immortality. The district's account links this belief to the churning of the ocean and the struggle over the nectar vessel.",
+      "attributedTo": "Kumbh traditions recorded by Haridwar district"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early twentieth-century documentation",
+        "text": "The 1911 Encyclopaedia Britannica describes Hardwar as a pilgrimage and trading town, with the Ganges Canal taking off from the river and a branch railway to Dehra opened in 1900. Its account documents bathing and fairs at that period; its historical administrative boundaries and population figures do not describe the present city.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "The district attributes Har Ki Pauri to King Vikramaditya. This is retained as a traditional attribution rather than a securely dated construction record."
+  },
+  "festivals": [
+    "Kumbh Mela and Ardh Kumbh gatherings",
+    "Ganga Aarti at the ghats"
+  ],
+  "visiting": {
+    "howToReach": "Haridwar has a railway station and road connections to Delhi and other parts of Uttarakhand. Jolly Grant Airport near Dehradun is the regional air approach. Plan onward travel to the particular ghat or temple you intend to visit rather than using a town-centre pin as final directions.",
+    "officialUrl": "https://haridwar.nic.in/history/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Hardwar, Encyclopaedia Britannica, 1911",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hardwar",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Encyclopaedia Britannica; public-domain text hosted by Wikisource"
+    },
+    {
+      "title": "Haridwar district history",
+      "url": "https://haridwar.nic.in/history/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Haridwar"
+    },
+    {
+      "title": "Har Ki Pauri",
+      "url": "https://haridwar.nic.in/tourist-place/har-ki-pauri/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Haridwar"
+    },
+    {
+      "title": "Garuda Purana, Uttarakhanda 38.5–6 and 49.114",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "GRETIL / SUB Göttingen; Sansknet transcription of Venkatesvara Press edition"
+    },
+    {
+      "title": "Hinduism: Places, printed page 86",
+      "url": "https://www.edu.gov.mb.ca/k12/docs/support/world_religions/hinduism/places.pdf",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Manitoba Education"
+    },
+    {
+      "title": "How to reach Haridwar",
+      "url": "https://haridwar.nic.in/how-to-reach/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Haridwar"
+    },
+    {
+      "title": "Haridwar populated place 1270351",
+      "url": "https://www.geonames.org/1270351/haridwar.html",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Haridwar, OSM city node 1211180500",
+      "url": "https://mapcarta.com/Haridwar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Substantive district text, original Garuda Purana Sanskrit, Manitoba educational account and 1911 Britannica opened. Original Maya verses read; source names and traditional identifications distinguished. Removed unestablished ghat-extension dates, Xuanzang identification, railway-arrival date, maintenance schedule and altitude. UNESCO pages challenged retrieval, so the old inscription claim is omitted rather than asserted from search snippets. GeoNames actual town feature and OSM city feature inspected; differing urban references are disclosed, approximate under D15. No single-shrine or bathing-point precision implied. Evidence: research/five-sites-haji-ali-to-hemis-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Har Ki Pauri is a principal riverfront ghat, organised around steps and platforms for bathing and worship. The city's sacred landscape extends beyond it: Maya Devi, Mansa Devi and Chandi Devi are individual shrines with their own identities, rather than alternative names for the whole town.",
+  "significance": "The Garuda Purana's Uttarakhanda 38.5–6 and 49.114 include Maya in the list of seven cities associated with liberation. Maya is the traditional name connected with Haridwar. Its Kumbh role is centred on pilgrimage, sacred bathing and gatherings of religious communities, distinct from the everyday life of its ghats.",
+  "ritualsNote": "Bathing and evening worship of the Ganga are central practices. The district describes lamps and flowers offered at the riverfront. Consult current local guidance for arrangements during large gatherings.",
+  "variants": "Haridwar and Hardwar reflect traditional associations with Hari (Vishnu) and Hara (Shiva). Mayapuri and Gangadwar are additional sacred names recorded by the district administration."
+}

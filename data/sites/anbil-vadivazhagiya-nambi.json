@@ -1,0 +1,146 @@
+{
+  "id": "anbil-vadivazhagiya-nambi",
+  "slug": "anbil-vadivazhagiya-nambi",
+  "name": "Vadivazhagiya Nambi Temple, Anbil",
+  "altNames": [
+    "Thiruvanbil",
+    "Thiru Anbil",
+    "Tiruvanbil",
+    "Anbil Sundararaja Perumal",
+    "Sundararaja Perumal Temple, Anbil",
+    "Premapuri",
+    "Dakshina Gaya"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sundararaja Perumal (Vishnu, reclining on Adisesha, with Sridevi and Bhudevi; Brahma in the sanctum)",
+    "Vadivazhagiya Nambi (utsavar)",
+    "Azhagiya Valli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 757780542 (temple building)",
+      "TN Temples Project",
+      "Wikipedia infobox"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Anbil",
+    "district": "Tiruchirappalli",
+    "lat": 10.86779,
+    "lng": 78.88219,
+    "note": "Anbil village on the north bank of the Kollidam near Lalgudi, about 15 km south-east of Srirangam."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Sundararaja (Vadivazhagiya Nambi) temple at Anbil on the Kollidam near Tiruchirappalli is a Divya Desam where Vishnu reclines on Adisesha as Sundararaja, praised in one verse of Thirumazhisai Alvar that ranks Anbil among the serpent-bed shrines of the Kaveri delta.",
+  "legend": [
+    {
+      "text": "A sage performing penance underwater was cursed by Durvasa to become a frog and was freed when Vishnu appeared as Sundararaja, the origin of the temple's Manduka Theertham. A second story tells that Brahma, proud of his own beauty, was cured of his pride by Vishnu's more beautiful form here, and a third reads the village name from 'anbu', love.",
+      "attributedTo": "Temple tradition as recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "11th century (Chola inscription)",
+        "text": "Temple inscriptions record the use of a temple car in the eleventh century under Chola rule, with land donations endowed for the Brahmotsavam.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Medieval Chola foundation (tradition)",
+        "text": "A medieval-Chola foundation is the received tradition, with the TN Temples Project naming Sundara Chola as the praying builder and Hoysala and Vijayanagara patrons as later additions; no epigraphic confirmation of the builder was opened.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "2020 (revival)",
+        "text": "The Brahmotsavam and chariot festival were revived in 2020 after a long interruption, with a rebuilt Serthi Mandapam, a new chariot and vahanas, recovered temple lands and an annadhanam scheme; the temple is administered by HR&CE under the Srirangam group.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Visakam Brahmotsavam with the temple car",
+    "Panguni Uthiram serthi utsavam"
+  ],
+  "visiting": {
+    "howToReach": "Anbil lies 25-30 km from Tiruchirappalli and about 15 km south-east of Srirangam, reached by road via Lalgudi, with which buses and minibuses ply.",
+    "bestSeason": "Cooler months, November to February."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Festival returns to Anbil",
+      "url": "https://www.thehindu.com/society/history-and-culture/festival-returns-to-anbil/article31049050.ece",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "The Hindu"
+    },
+    {
+      "title": "Sundararaja Perumal, Anbil, Tiruchirappalli",
+      "url": "https://tntemplesproject.in/2018/12/24/sundararaja-perumal-anbil-tiruchirappalli/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Sundararaja Perumal Temple, Anbil",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=167",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Nalayira Divya Prabandham (Naanmugan Thiruvandhadhi 36; Thiruchchanda Viruttam negative check)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Naanmugan Thiruvandhadhi (verse 36)",
+      "url": "https://www.uveda.org/divya-prabandam/NMT/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Uveda.org"
+    },
+    {
+      "title": "OpenStreetMap way 757780542 (Anbil Sri Sundaraja Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/757780542",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Sundararaja Perumal temple, Tiruchirapalli",
+      "url": "https://en.wikipedia.org/wiki/Sundararaja_Perumal_temple,_Tiruchirapalli",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from The Hindu's 2020 report on the revived Brahmotsavam (11th-century inscriptional chariot record), the TN Temples Project page, Dinamalar, and the Divya Prabandham e-texts (Naanmugan Thiruvandhadhi 36 read in Project Madurai with uveda.org as independent witness). CORPUS CORRECTION: Thirumazhisai Alvar's credit resolves to ONE verse, Naanmugan Thiruvandhadhi 36 (global 2417); the Thiruchchanda Viruttam was swept clean in both editions, refuting the seed's '2 hymns'. DEITY CORRECTION: the reclining moolavar is Sundararaja; Vadivazhagiya Nambi is the utsavar, not the same image; the consort is Azhagiya Valli (temple-attested) rather than Sundaravalli. The Pallava Narasimhavarman II builder claim stays rejected (aggregator-only). Coordinates: OSM way 757780542 with TNTP and Wikipedia agreeing within ~25 m - exact. Honest negatives: no HR&CE per-temple tid found (the register's list page is form-driven and returns no data); the seed's Tirthavari (February-March) and Vaikuntha Ekadashi festival claims found no opened source and are dropped. Distinctness from Nagapattinam's Sundararaja temple (a separate Divya Desam with a like-named consort in lists) maintained; no source conflation found.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "An east-facing temple with a three-tiered gateway tower and a granite enclosure; the sanctum roof is itself described as styled in the form of a gopuram, an unusual arrangement. The Andal shrine holds a rare seated bronze of the goddess, and the ubaya-nachiyar, the two consorts, are placed so as to conceal the reclining Lord's feet.",
+  "significance": "One of the 108 Divya Desams. Thirumazhisai Alvar's Naanmugan Thiruvandhadhi (verse 36) names Anbil in a single verse that groups it with Kudanthai, Vehkaa, Srirangam and the milk ocean as seats of the serpent-bed Vishnu. The TN Temples Project records the epithets Dakshina Gaya and Premapuri, and a local Triveni tradition of the Kaveri meeting the subterranean Savitri and Phalguni, with ancestral rites attached.",
+  "variants": "The alvar count is one verse, not two: Thirumazhisai's Thiruchchanda Viruttam contains no Anbil verse in the opened texts. The builder dispute stands unresolved (medieval Chola tradition against a Pallava Narasimhavarman II claim found only in an unreliable aggregator, rejected here). The consort name is Azhagiya Valli in the temple-attested sources against Sundaravalli in encyclopedia lists.",
+  "rebuilding": "The Serthi Mandapam has been reconstructed and a new chariot and vahanas made for the 2020 revival of the festivals; administration rests with the HR&CE Department under the Srirangam Joint Commissioner's group.",
+  "ritualsNote": "The temple is honoured as a prarthana sthalam for marriage, with Andal worshipped for it."
+}

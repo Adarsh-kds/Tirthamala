@@ -1,0 +1,100 @@
+{
+  "id": "sapta-puri",
+  "slug": "sapta-puri",
+  "name": "Sapta Puri",
+  "altNames": [
+    "Mokshadayini Puris",
+    "Seven Sacred Cities"
+  ],
+  "traditions": [
+    "vaishnava",
+    "shaiva",
+    "other"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "The seven sacred cities enumerated in classical Sanskrit tradition — Ayodhya, Mathura, Maya (Haridwar), Kashi (Varanasi), Kanchi (Kanchipuram), Avantika (Ujjain) and Dvaravati (Dwarka) — revered as grantors of liberation (moksha).",
+  "members": [
+    {
+      "siteSlug": "ayodhya",
+      "role": "standard",
+      "note": "Ayodhya on the Sarayu in Uttar Pradesh."
+    },
+    {
+      "siteSlug": "mathura",
+      "role": "standard",
+      "note": "Mathura on the Yamuna in Uttar Pradesh."
+    },
+    {
+      "siteSlug": "haridwar",
+      "role": "standard",
+      "note": "Named Maya (Mayapuri) in the classical verse — Uttarakhand."
+    },
+    {
+      "siteSlug": "varanasi",
+      "role": "standard",
+      "note": "Named Kashi in the classical verse — on the Ganga in Uttar Pradesh."
+    },
+    {
+      "siteSlug": "kanchipuram",
+      "role": "standard",
+      "note": "Named Kanchi in the classical verse — Tamil Nadu."
+    },
+    {
+      "siteSlug": "ujjain",
+      "role": "standard",
+      "note": "Named Avantika in the classical verse — on the Shipra in Madhya Pradesh."
+    },
+    {
+      "siteSlug": "dwarka",
+      "role": "standard",
+      "note": "Named Puri Dvaravati in the classical verse — Saurashtra coast, Gujarat."
+    }
+  ],
+  "countInTradition": 7,
+  "sources": [
+    {
+      "title": "Garuda Purana, Uttarakhanda 38.5–6 (GRETIL critical e-text)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL)"
+    },
+    {
+      "title": "Ayodhya",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/ayodhya",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "History — District Mathura",
+      "url": "https://mathura.nic.in/history/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Mathura District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Kancheepuram",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/kancheepuram",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Auspicious Dwarka — Sacred City of Lord Krishna",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified directly against the opened GRETIL Sanskrit text of Garuda Purana 2.38.5 ('ayodhya mathura maya kasi kanci avantika // puri dvaravati jneya saptaita moksadayikah'), alongside official Incredible India, Mathura District and Tamil Nadu Tourism city pages and all seven verified member city records. Clarified the grammatical 'puri dvaravati' (city of Dwarka, not Jagannath Puri) point in variantsNote.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "A celebrated Sanskrit couplet attested in the Garuda Purana (Pretakalpa / Uttarakhanda 38.5–6: 'ayodhya mathura maya kasi kanci avantika | puri dvaravati jneya saptaita moksadayikah') groups seven historic urban centres across northern, western, central and southern India as mokshadayika puris. Each city possessed deep independent antiquity well before medieval Puranic synthesis: Ayodhya and Mathura as early Gangetic-Yamuna janapada and epic capitals, Avantika (Ujjain) on the Shipra and Kashi (Varanasi) on the Ganga as major first-millennium BCE urban and ritual hubs, Maya (Mayapuri, modern Haridwar) at the Ganga's Himalayan gateway, coastal Dwarka in Saurashtra, and Pallava-Chola Kanchipuram in Tondaimandalam as the sole southern metropolis of the seven.",
+  "significance": "Cutting across sectarian boundaries, the Sapta Puri weave Vaishnava, Shaiva, Shakta and river-tirtha traditions into a single pan-Indian sacred map: Rama at Ayodhya, Krishna at Mathura and Dwarka, Shiva at Kashi and Ujjain, Ganga-and-Maya worship at Haridwar, and simultaneous Shiva, Vishnu and Kamakshi temple complexes at Kanchipuram.",
+  "variantsNote": "In the Sanskrit verse's second line ('puri dvaravati caiva / jneya'), 'puri' functions grammatically as 'the city [of] Dvaravati' (Dwarka), so the classical seven are Ayodhya, Mathura, Haridwar, Varanasi, Kanchipuram, Ujjain and Dwarka. Occasional modern summaries misread 'Puri' as Jagannath Puri in Odisha (which belongs instead to the four-abode Char Dham). There is no prescribed travel route among the seven cities."
+}

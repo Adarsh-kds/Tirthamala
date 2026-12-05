@@ -1,0 +1,165 @@
+{
+  "id": "darbaranyeswarar-tirunallar",
+  "slug": "darbaranyeswarar-tirunallar",
+  "name": "Darbaranyeswarar Temple, Tirunallar",
+  "altNames": [
+    "Thirunallar",
+    "Tirunallar Saniswaran Temple",
+    "Dharbaranyeswarar Temple",
+    "Thirunallar Sri Saneeswara Bhagavan Temple",
+    "Dharbaranyeswara Swamy Devasthanam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "navagraha"
+  ],
+  "deities": [
+    "Shiva (Darbaranyeswarar)",
+    "Pranambigai (Praneswari, Parvati)",
+    "Shani (Saturn)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project's temple-specific Current location link has Google directions destination 10.925687,79.791992, rounded to five decimals: https://tntemplesproject.in/2015/10/04/darbaranyeswarar-tirunallar-karaikal/ . Linked target: https://www.google.com/maps?daddr=10.925687%2C+79.791992&saddr=My+Location . Target parameters read; interactive map fetch failed. Independent coordinate acquisition is undocumented."
+    ],
+    "state": "Puducherry",
+    "city": "Tirunallar",
+    "district": "Karaikal",
+    "lat": 10.92569,
+    "lng": 79.79199,
+    "note": "Approximate reference for the named Darbaranyeswarar temple complex. The village reference is not counted as independent shrine evidence. The point does not survey the Shani niche, main doorway or Nala Tirtha tank, which are different parts of the pilgrimage setting."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Darbaranyeswarar Temple at Tirunallar in Karaikal district, Puducherry, is a Shiva sanctuary with a prominent Saneeswara shrine. It belongs to the Tevaram pilgrimage tradition and the Sapta Vidanga group, and is the Shani destination in the traditional Navagraha pilgrimage of the Kaveri delta.",
+  "legend": [
+    {
+      "text": "Temple tradition relates that King Nala, after misfortunes attributed to Shani, found relief through worship and sacred bathing at Tirunallar. Accounts connect his visit with the tank named Nala Tirtha. This is a devotional narrative, not a dated historical founding record.",
+      "attributedTo": "Tirunallar Devasthanam's Puranic Stories and Karaikal district's temple account"
+    },
+    {
+      "text": "The Sapta Vidanga tradition tells how Muchukunda received seven divine images from Indra and installed them at seven shrines. Tirunallar's Naga Vidangar is associated with Unmatha Nadanam, the ecstatic dance.",
+      "attributedTo": "Tirunallar Devasthanam, Saptha Vidanga Sthalas"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tamil hymn tradition",
+        "text": "Sambandar's first Tirumurai includes a hymn addressing the lord of Nallaaru and Aalavaai. The temple administration and Karaikal district also identify Tirunallar with the Nayanmar hymn tradition. Literary association establishes the shrine's devotional place without dating every part of its present masonry.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Present administration",
+        "text": "The Devasthanam identifies its Executive Officer's office at Tirunallar, Karaikal, under Puducherry's Hindu Religious Institutions administration. Its current religious identity is a Shiva temple containing the celebrated Shani shrine, rather than a separate Saturn-only monument.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sani Peyarchi, the Saturn-transit observance",
+    "Vaikasi Brahmotsavam",
+    "Tamil New Year procession",
+    "Navratri and Karthikai Deepam"
+  ],
+  "visiting": {
+    "howToReach": "Tirunallar is reached by road west of Karaikal town. Continue to the Darbaranyeswarar temple complex; the temple, its tanks and the town centre are distinct map features. Use current Devasthanam notices for access and arrangements during Sani Peyarchi, when visitor numbers can be much larger.",
+    "officialUrl": "https://thirunallarutemple.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History of the Tirunallar temple: Nayanmar hymn association",
+      "url": "https://thirunallarutemple.org/?page_id=4170",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Dharbaranyeswaraswamy Devasthanam"
+    },
+    {
+      "title": "Places of Interest: Tirunallar Darbaranyeswarar and Nala Tirtha",
+      "url": "https://karaikal.gov.in/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Karaikal District Administration, Government of Puducherry"
+    },
+    {
+      "title": "Sambandar, first Tirumurai, hymn 7: Nallaaru and Aalavaai; Tamil text, explanation and English translation",
+      "url": "https://shaivam.org/scripture/Tamil/sambandhar-thevaram-first-thirumurai-english-translation-tamil-explanation-part-1/",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Shaivam.org; hymn text distinguished from modern commentary"
+    },
+    {
+      "title": "Tirunallar temple administration",
+      "url": "https://thirunallarutemple.org/?page_id=3698",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Dharbaranyeswaraswamy Devasthanam"
+    },
+    {
+      "title": "Devasthanam home and responsible authority",
+      "url": "https://thirunallarutemple.org/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Dharbaranyeswaraswamy Devasthanam, Government of Puducherry"
+    },
+    {
+      "title": "Saptha Vidanga Sthalas and Naga Vidangar",
+      "url": "https://thirunallarutemple.org/?page_id=3683",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Dharbaranyeswaraswamy Devasthanam"
+    },
+    {
+      "title": "Holy tanks and temple precinct",
+      "url": "https://thirunallarutemple.org/?page_id=3636",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Dharbaranyeswaraswamy Devasthanam"
+    },
+    {
+      "title": "Puranic Stories: Nala's redemption",
+      "url": "https://thirunallarutemple.org/?page_id=3673",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Dharbaranyeswaraswamy Devasthanam"
+    },
+    {
+      "title": "Temple festivals",
+      "url": "https://thirunallarutemple.org/?page_id=3703",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Dharbaranyeswaraswamy Devasthanam"
+    },
+    {
+      "title": "Darbaranyeswarar, Tirunallar: named temple directions",
+      "url": "https://tntemplesproject.in/2015/10/04/darbaranyeswarar-tirunallar-karaikal/",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "TN Temples Project, personal temple documentation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Devasthanam and district directly establish Shiva-primary temple, Shani shrine, present Karaikal/Puducherry identity and qualified traditions; opened Sambandar hymn 1.7 text independently supports Nallaaru religious association. Modern commentary has an incorrect district label and is not geographic authority. Do not derive present masonry date from hymn or repeat unsupported 9th-century/Chola-Vijayanagara chronology. Preserve Nala-tank retelling difference. Official site identifies Naga Vidangar and Unmatha dance; no exclusivity or healing guarantee. Map uses temple-specific TN Project Google daddr 10.925687,79.791992; one acquired source, approximate under D15; prior village point removed as shrine corroboration. Different Shaivam daily-prayer pages failed cache; primary text accessed through full Tirumurai page instead. Census handbook PDF 502 not counted as read. Independent thirunallartemple.com information site is not the Devasthanam, and no donations/bookings/contact messages sent. Stable slug, tier, images and circuits preserved. Evidence: research/five-sites-dagdusheth-to-dehu-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The entrance has a five-tier rajagopuram decorated with sculptural figures. Enclosures contain the principal Shiva shrine, the goddess shrine, subsidiary deities and representations of the Shaiva saints. The temple's description places Saneeswara within the Shiva precinct. Several sacred tanks belong to the setting; Nala Tirtha is especially associated with pilgrimage and bathing.",
+  "significance": "Tirunallar brings together Shiva worship, the Nayanmar hymn tradition, the Sapta Vidanga association and devotion to Shani. The temple's religious connections extend into the Tamil-speaking Kaveri delta while its administrative location remains Puducherry, not Tamil Nadu.",
+  "rebuilding": "The sources directly examined do not securely date the original foundation or provide an inscription-based sequence for the present structure. A ninth-century Chola foundation and later Vijayanagara building work are therefore not asserted as newly established facts.",
+  "ritualsNote": "The Devasthanam describes regular worship, offerings to Saneeswara and festivals of Tyagaraja. Practices associated with Nala Tirtha and relief from Shani's influence are matters of devotional belief. Transit observance dates follow the temple's published calendar and should be checked directly.",
+  "variants": "Naga Vidangar, Navagavidanga and Nagavidanga are forms used for the local Vidanga association. The mother's names include Pranambigai, Praneswari and Bhogamartha Poonmulaiyal. The temple site's Nala account names Brahma Tirtha for his initial bath and then the creation of Nala Tirtha; shorter accounts associate his relief with Nala Tirtha generally. These retellings are not forced into one literal sequence. Modern commentary's outdated Nagapattinam district label is not adopted."
+}

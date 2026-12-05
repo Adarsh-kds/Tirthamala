@@ -1,0 +1,92 @@
+{
+  "id": "buddhist-heritage-sites",
+  "slug": "buddhist-heritage-sites",
+  "name": "Buddhist Heritage and Monastery Sites",
+  "altNames": [],
+  "traditions": [
+    "buddhist"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of major Buddhist archaeological monuments and living Himalayan monasteries in India outside the canonical Four and Eight Great Places.",
+  "members": [
+    {
+      "siteSlug": "nalanda-mahavihara",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sanchi-stupa",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ajanta-caves",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ellora-caves",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "tawang-monastery",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "tsuglagkhang-dharamshala",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "hemis-monastery",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiksey-monastery",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "alchi-monastery",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "rumtek-monastery",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Ajanta Caves 01 to 29",
+      "url": "https://asi.nic.in/about-ajanta-caves-01-to-29/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Discover the Tawang Monastery, Tawang",
+      "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/tawang/tawang-monastery",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Thiksey Monastery",
+      "url": "https://leh.nic.in/tourist-place/thiksey-monastery/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Leh District, Administration of UT Ladakh"
+    },
+    {
+      "title": "Hemis Monastery",
+      "url": "https://www.sahapedia.org/hemis-monastery",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Sahapedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened Archaeological Survey of India, Incredible India, Leh District and Sahapedia documentation, together with the ten already-verified member records (Nalanda, Sanchi, Ajanta, Ellora, Tawang, Tsuglagkhang, Hemis, Thiksey, Alchi, Rumtek). Explicitly labelled as an atlas editorial convenience distinct from the canonical Four and Eight Great Places.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "The sites brought together here span two broad historical horizons of Buddhism in the subcontinent. The earlier peninsular and Gangetic monuments — the Mauryan-to-Gupta stupas and gateways of Sanchi, the rock-cut chaityas and viharas of Ajanta and Ellora in Maharashtra, and the monastic university ruins of Nalanda Mahavihara in Bihar — preserve over a millennium of Buddhist art, epigraphy and scholasticism between the third century BCE and the twelfth century CE.\n\nThe second group represents living Vajrayana monastic traditions across the Himalaya: eleventh-century Kashmiri-idiom wall paintings at Alchi and later Gelug and Drukpa Kagyu gompas at Thiksey and Hemis in Ladakh, the seventeenth-century Gelug monastery of Tawang in Arunachal Pradesh, the Karma Kagyu seat at Rumtek in Sikkim, and Tsuglagkhang at McLeodganj (Dharamshala), established in Himachal Pradesh following the Fourteenth Dalai Lama's arrival in India in 1959.",
+  "significance": "Unlike the canonical Four Holy Sites and Eight Great Places tied to episodes in Shakyamuni Buddha's life, this page is an atlas convenience grouping so readers can locate India's principal Buddhist World Heritage monuments alongside living Himalayan monastic centres that draw both pilgrims and visitors.",
+  "variantsNote": "This is an editorial grouping of this atlas, not a scriptural or traditional Buddhist pilgrimage list. Canonical life-event circuits are covered separately under The Four Holy Sites of Buddhism and The Eight Great Places."
+}

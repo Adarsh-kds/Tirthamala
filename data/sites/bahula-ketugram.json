@@ -1,0 +1,104 @@
+{
+  "id": "bahula-ketugram",
+  "slug": "bahula-ketugram",
+  "name": "Bahula Devi Temple, Ketugram",
+  "altNames": [
+    "Ketugram Bahula",
+    "Bahula Shakti Peeth",
+    "Bahula Devi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Bahula Devi",
+    "Bhiruka, the Bhairava named in the peetha tradition"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia Bahula Temple article, https://en.wikipedia.org/wiki/Bahula_Temple : 23.70028,88.04167, a named temple point rather than the former Ketugram village point.",
+      "Romam1988's own-work temple photograph, https://commons.wikimedia.org/wiki/File:Shri_Bahula_Shaktipeeth_Temple,_Ketugram.jpg : manually supplied camera location23.700278,88.041389, about29m west. No original EXIF GPS found; independence from the article point is not established."
+    ],
+    "state": "West Bengal",
+    "city": "Ketugram",
+    "district": "Purba Bardhaman",
+    "lat": 23.70028,
+    "lng": 88.04167,
+    "note": "Approximate temple reference replacing the former village-centre point. A nearby photographic camera-location annotation supports the locality but is not a surveyed shrine/entrance or an established independent GPS observation. Do not substitute Bahulakshi/Maraghat or same-named Bahula places elsewhere."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Bahula Devi Temple at Ketugram in Purba Bardhaman, West Bengal, is revered in the fifty-one Shakti Peetha tradition. The published Peetha Nirnaya verse associates Bahula with Sati's left arm and names Bhiruka as the accompanying Bhairava.",
+  "legend": [
+    {
+      "text": "The peetha narrative links the shrine with the scattering of Sati's body after Daksha's sacrifice. In the Peetha Nirnaya text reproduced by Green Message, the relevant verse names the left arm, Bahula and Bhiruka. Bengali reporting also follows the left-arm identification. This is an attributed sacred geography rather than an archaeological account of the temple's foundation.",
+      "attributedTo": "Peetha Nirnaya verse15 in Green Message's published text and Bengali pilgrimage reporting in Ei Samay"
+    }
+  ],
+  "history": {
+    "periods": [],
+    "notes": "The sources reviewed establish the temple's living peetha identity, including a dated 2018 temple photograph and 2024 Bengali coverage. They do not establish a founder, construction year or dated rebuilding sequence. The age of the goddess's image should not be used to assign an unsupported date to the present building."
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach Ketugram by road from the Katwa area in Purba Bardhaman. Published journey distances differ, so use the named temple destination and confirm the final local approach. The map is a shrine-area reference, not a surveyed entrance or a route to the neighbouring Bahulakshi shrine."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shakti Peethas: Sanskrit Peetha Nirnaya text with translation, verse 15",
+      "url": "https://www.greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "publisher": "Green Message, devotional transcription and translation; not a critical edition",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "West Bengal's Shakti Peethas, including Bahula at Ketugram, 27 October 2024",
+      "url": "https://eisamay.com/lifestyle/travel/must-visit-13-shakti-peeth-of-west-bengal/200319800.cms",
+      "type": "secondary",
+      "publisher": "Ei Samay, Megha Mandal",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Ketugram Bahula: local devotional description and Bahulakshi distinction",
+      "url": "https://www.greenmesg.org/bharatavarsha/pilgrimages/west_bengal/ketugram-bahula.php",
+      "type": "lead",
+      "publisher": "Green Message",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Shri Bahula Shaktipeeth Temple, Ketugram: own-work photograph, 4 June 2018",
+      "url": "https://commons.wikimedia.org/wiki/File:Shri_Bahula_Shaktipeeth_Temple,_Ketugram.jpg",
+      "type": "primary",
+      "publisher": "Romam 1988, Wikimedia Commons, CC BY-SA 4.0",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Bahula Temple: approximate temple coordinate lead",
+      "url": "https://en.wikipedia.org/wiki/Bahula_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Bahula directory: companion-image variant; map point rejected",
+      "url": "https://sannidhi.net/sannidhi/shri-bahula-shaktipeeth-arm-ketugram-west-bengal/",
+      "type": "lead",
+      "publisher": "Sannidhi",
+      "accessed": "2026-11-07"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Primary Peetha Nirnaya verse read in devotional transcription, independently published Bengali coverage and own-work temple photograph support shrine/peetha identity. No claim that transcription is a critical edition. Removed unsupported foundation legend, fixed companion-deity certainty, omitted unconfirmed festival/fair list and architectural details. Distinguished Bahula from nearby Bahulakshi/Maraghat. Map now uses temple article23.70028,88.04167 rather than village; photo annotation23.700278,88.041389 ~29m away has no original EXIF GPS, not enough for exact. Sannidhi reverses headings and even corrected23.4881734,87.6828454 lies ~43km away, rejected. Commons caption's Birbhum district label is erroneous; current Ketugram identification follows Purba Bardhaman evidence. Brill chapter PDFs exceeded tool size limit; HTML metadata is not full chapter text, no unread scholarly details adopted. Official tourism page inaccessible. Approximate under D15. Evidence: research/five-sites-thirukkurungudi-to-velankanni-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The local devotional description centres on an image of Bahula and accompanying figures. Guides differ on the identities of those figures: one describes Ganesha and Lakshmi, while another describes Ganesha and Kartikeya. A complete sculptural inventory and architectural chronology have not been independently established, so no dynasty, dome type or precise material dimensions are asserted.",
+  "significance": "Bahula belongs to the Shakta sacred landscape around Ketugram and Katwa. A devotional guide distinguishes the image-bearing Bahula shrine from the nearby Bahulakshi or Maraghat Mahapith, where it describes worship through a ritual pot. Similar names are sometimes combined in travel accounts; visitors should specify the Bahula temple at Ketugram when seeking directions. The names in a peetha text identify a religious association and do not necessarily mean that every associated deity occupies the same building.",
+  "ritualsNote": "Bengali reporting includes Bahula among pilgrimage destinations visited around Kali Puja. A reliable temple-specific annual calendar and current worship hours were not established from the reviewed evidence. Confirm the local programme directly before planning a festival visit.",
+  "variants": "The left-arm identification follows the opened Peetha Nirnaya verse and independent Bengali coverage. A left-foot version in an older village compilation is not adopted as the principal account. Sources also differ on companion images and the location/name of the Bhairava shrine; Bhiruka is retained as the textual association without forcing a co-located sanctum or substituting a Ganesha epithet."
+}

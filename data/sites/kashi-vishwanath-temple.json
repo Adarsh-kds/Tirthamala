@@ -1,0 +1,156 @@
+{
+  "id": "kashi-vishwanath-temple",
+  "slug": "kashi-vishwanath-temple",
+  "name": "Kashi Vishwanath Temple",
+  "altNames": [
+    "Vishveshwara",
+    "Vishweshwara",
+    "Vishwanath Temple",
+    "Golden Temple of Varanasi",
+    "Kashi Vishwanath",
+    "Kashi Vishwanath Mandir",
+    "Kashi Vishwanath Jyotirlinga",
+    "Visvesvara",
+    "Vishwanath Jyotirlinga",
+    "Kashi Vishwanath Temple, Varanasi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Vishwanath, Vishweshwara)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (25.31078, 83.01061)",
+      "Kashi Official Web Portal listing (25.310556, 83.010278)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "district": "Varanasi",
+    "lat": 25.3107,
+    "lng": 83.0104
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "The present Kashi Vishwanath Temple in Varanasi was built in 1780 by Ahilyabai Holkar of Indore and is revered as the Vishweshwara Jyotirlinga. Earlier temples at or near the site have a long and debated history, which this entry reports from its sources without taking a side.",
+  "legend": [
+    {
+      "text": "In the Jyotirlinga tradition Shiva appeared as an endless column of light, and Brahma and Vishnu set out to find its top and its base. Brahma falsely claimed to have reached the summit, while Vishnu honestly admitted that he could not find the base. Varanasi's shrine is counted among the twelve places where this light is held to be present, and the temple's own website says that a single visit here carries the merit of visiting all twelve.",
+      "attributedTo": "Jyotirlinga tradition, as retold in the Wikipedia article on the temple; the merit statement is from the Shri Kashi Vishwanath Temple Trust website"
+    },
+    {
+      "text": "A local account holds that when invaders threatened the shrine, its chief priest carried the lingam into the Jnana Vapi, the 'well of wisdom' north of the present temple, to protect it.",
+      "attributedTo": "Local tradition, as reported on Wikipedia"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before 1669",
+        "text": "Sources agree that a Vishweshwara or Vishwanath temple stood in Varanasi before the present one and that it was damaged or destroyed more than once and rebuilt. They differ on the sequence. The two chronologies opened for this record both report a demolition under Sikandar Lodi in 1490 and a rebuilding in the 1580s with the backing of Raja Todar Mal under Akbar. Earlier events are dated differently: Wikipedia has a destruction by Ghurid forces in 1194 and a rebuilding in the late thirteenth century, whereas Outlook India lists a rebuilding in 1236 and partial damage between 1436 and 1458. The atlas does not choose between these earlier dates.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1669",
+        "text": "A demolition order for the Vishwanath temple in Banaras is dated 9 April 1669 in the Mughal chronicle Maasir-i-Alamgiri, and a report of its completion is dated 2 September 1669, according to an article on the India Knowledge Consortium site that cites the 1947 Royal Asiatic Society of Bengal edition. Wikipedia and Outlook India both report that the Gyanvapi Mosque was built on the site afterwards and that parts of the older structure can be seen in it. Historians are described as debating what motivated the order, with some pointing to religious policy and others to armed resistance. The Gyanvapi Mosque and the temple stand side by side today, and their relationship is the subject of ongoing legal proceedings. Outlook India reports that a lower court ordered an ASI survey in April 2021 and that the parties interpret a discovered object differently, as a shivling or as part of a fountain. This entry takes no position on those claims.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "1780",
+        "text": "Both the Shri Kashi Vishwanath Temple Trust and the Kashi Official Web Portal state that the present temple was built in 1780 by Maharani Ahilyabai Holkar of Indore. Wikipedia describes it as built on a site adjacent to the earlier one.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri",
+    "Rangbhari Ekadashi, when Shiva's return to Kashi is celebrated",
+    "Vasant Panchami"
+  ],
+  "visiting": {
+    "howToReach": "The temple is in Vishwanath Gali in the old city of Varanasi, near the Ganga ghats, and is reached on foot along the lanes. The corridor completed in 2021 now gives a direct pedestrian approach from the riverbank.",
+    "officialUrl": "https://shrikashivishwanath.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Kashi Vishwanath",
+      "url": "https://kashi.gov.in/listing-details/shri-kashi-vishwanath",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kashi Official Web Portal"
+    },
+    {
+      "title": "Shri Kashi Vishwanath Temple Trust",
+      "url": "https://shrikashivishwanath.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Kashi Vishwanath Temple Trust"
+    },
+    {
+      "title": "The Uttar Pradesh Sri Kashi Vishwanath Temple Act, 1983",
+      "url": "https://prsindia.org/files/bills_acts/acts_states/uttar-pradesh/1983/1983UP29.pdf",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "Government of Uttar Pradesh (via PRS India)"
+    },
+    {
+      "title": "Kashi Vishwanath Temple",
+      "url": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Gyanvapi: Whose Land Is It? Check History Of Temples And Mosques In Gyanvapi Complex",
+      "url": "https://www.outlookindia.com/amp/story/national/gyanvapi-whose-land-is-it-check-history-of-the-temples-and-mosques-magazine-198653",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Outlook India"
+    },
+    {
+      "title": "Historical Evidence from 16th and 17th Centuries on the Gyanvapi Masjid",
+      "url": "https://indiaknowledge.org/research_articles/historical-evidence-from-16th-17th-centuries-on-the-gyanvapi-masjid/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "India Knowledge Consortium"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Present temple date (1780), 1839 gilding and 1983 state administration confirmed by two official sources and the 1983 Act. Coordinates from Wikipedia and the Kashi Official Web Portal, about 35 m apart. The pre-1780 and 1669 history rests on lead sources only (Wikipedia, Outlook India, India Knowledge Consortium, which cites Maasir-i-Alamgiri); it is reported neutrally as probable and earlier dates are not asserted. The Act's commencement date was not visible in the fetched text. Independent scholarly sources (books, ASI) should be added before the contested section is treated as settled. NAMES/IDENTITY 2026-10-04: Name: 'Kashi Vishwanath Temple' is the trust and state name; Vishweshwara/Visvesvara is the Sanskrit form (stotra: 'Varanasyam tu Vishvesham'). Distinct from the Vishalakshi shrine (a separate Shakti Peetha temple) and from the Gyanvapi Mosque; no relation is recorded for either. One record per temple: no duplicate. 4A-1 PASS 2026-10-04: altNames re-checked (Vishveshwara/Visvesvara are Sanskrit forms of the same deity name); stotra Varanasyam tu Vishvesham; no change.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "काशी विश्वनाथ मंदिर",
+  "architecture": "The present temple is a compact quadrangular complex in the lanes of old Varanasi. According to Wikipedia, its main spire is about 15.5 metres high and the sanctum lingam is about 60 centimetres tall and 90 centimetres in circumference, set in a silver altar. The Kashi Official Web Portal records that two of the temple's three domes were covered in gold donated by Maharaja Ranjit Singh in 1839 and that the third dome remained ungilded. The same portal notes a ceremonial gatehouse, the Naubatkhana, built in 1785 by the collector Mohd. Ibrahim Khan on the instruction of Governor General Warren Hastings.",
+  "rebuilding": "The 1780 construction is the last major rebuilding. The gilding is dated 1839 by both official sources, while Wikipedia gives 1835, so the official date is used. Since 1983 the temple has been administered under a Uttar Pradesh law, the Uttar Pradesh Sri Kashi Vishwanath Temple Act, 1983 (Act 29 of 1983), which provides for a Board of Trustees to manage the temple and its endowment. The Kashi Official Web Portal gives 28 January 1983 as the date the state government assumed management, with the Divisional Commissioner as chair. In 2019 a redevelopment known as the Kashi Vishwanath Corridor was launched to link the temple with the Ganga, and Wikipedia reports that it was inaugurated on 13 December 2021 after some 1,400 residents and businesses were relocated with compensation and older shrines within the site were uncovered and restored.",
+  "significance": "Kashi Vishwanath is one of the twelve Jyotirlingas and stands at the centre of Varanasi's sacred geography. Devotees hold that a visit combined with a bath in the Ganga leads towards liberation. The temple's own website lists Adi Shankaracharya, Ramakrishna Paramahamsa and Swami Vivekananda among the notable figures who came here.",
+  "ritualsNote": "According to Wikipedia the day is structured around four aartis, known as Mangala, Bhog, Saptarishi and Shringar, and on Vasant Panchami a tilak is applied to the deity. The temple trust's website emphasises online darshan and rites such as Rudrabhishek. Exact hours change and are not recorded here.",
+  "variants": "Earlier chronology differs by source: Wikipedia gives destruction in 1194 and rebuilding in the late 13th century, Outlook India gives a 1236 rebuilding and partial damage in 1436 to 1458. Gilding of the domes is dated 1839 (official portals) or 1835 (Wikipedia). The relationship of the Gyanvapi Mosque to the earlier temple is contested and subject to legal proceedings.",
+  "related": [
+    {
+      "siteSlug": "varanasi",
+      "relation": "part-of",
+      "note": "Temple within the city of Varanasi (Kashi); the city record also repeats some of its history."
+    }
+  ]
+}

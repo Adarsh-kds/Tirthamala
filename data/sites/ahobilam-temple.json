@@ -1,0 +1,151 @@
+{
+  "id": "ahobilam-temple",
+  "slug": "ahobilam-temple",
+  "name": "Ahobilam Narasimha Temples",
+  "altNames": [
+    "Singavelkundram",
+    "Thiru Singavel Kundram",
+    "Singavel Kundram",
+    "Ahobila",
+    "Nava Narasimha Kshetra"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Narasimha (Divya Desam: Singavel Kundram, Azhagiya Singar)",
+    "Prahladavarada Narasimha (Lower Ahobilam)",
+    "Senji (Chenchu) Lakshmi Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Temple-specific coordinate for Eguva Ahobilam, S-AP-241:15.124385,78.736898; https://en.wikipedia.org/wiki/List_of_State_Protected_Monuments_in_Andhra_Pradesh, checked2026-10-31. Lead location reference only, not independently verified official inventory coordinates.",
+      "Original geotagged photograph by P.Madhusudan,24March2021: camera15.124428,78.737064, about18m from temple-specific point; https://commons.wikimedia.org/wiki/File:14th_century_Ahobila_Narasimha_Swamy_temple,_Upper_Ahobilam,_Andhra_Pradesh_India_-_11.jpg. Metadata consulted in readable indexed result2026-10-31; direct page returned cache miss."
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Ahobilam, Allagadda mandal",
+    "district": "Nandyal",
+    "note": "Reference pin specifically identifies the Ahobila/Ugra Narasimha temple at Upper Ahobilam. The record covers a larger network of shrines; this is not the location of Lower Ahobilam or all nine temples. Original photo GPS corroborates the separately published temple point; exact does not mean surveyed entrance precision.",
+    "lat": 15.12439,
+    "lng": 78.7369
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Ahobilam is a Narasimha pilgrimage landscape in the Nallamala hills of Nandyal district, Andhra Pradesh. Nine shrines form the Nava Narasimha group, while the Prahladavarada temple stands at Lower Ahobilam. Upper Ahobilam contains the cave sanctuary of Ahobila Narasimha. [1-3]",
+  "legend": [
+    {
+      "text": "Vaishnava tradition locates Narasimha's appearance to protect Prahlada and defeat Hiranyakashipu at Ahobilam. The man-lion deity emerges from a pillar, and the surrounding landscape is interpreted through that narrative. Scholarly analysis of the Kanchimahatmya shows how this local identification also connects Ahobilam with Kanchipuram and Sholingur. These narratives describe sacred geography rather than an archaeologically dated event. [3]",
+      "attributedTo": "Ahobilam Narasimha tradition and Kanchimahatmya narrative analysed by Ewa Debicka-Borek"
+    },
+    {
+      "text": "The Matha records Garuda's wish to behold Narasimha and the deity's manifestation in nine forms in the hills. This explains the devotional unity of the separate Nava Narasimha shrines. [2]",
+      "attributedTo": "Garuda tradition recorded by Ahobila Matha"
+    },
+    {
+      "text": "Another local tradition tells of Narasimha's marriage to a Chenchu huntress, identified in temple tradition with Chenchu Lakshmi. Research on the Sanskrit drama Vasantikaparinayam examines its adaptation of this vernacular love story. The account connects the deity with local communities as well as with the wider Sri Vaishnava tradition. [5]",
+      "attributedTo": "Ahobilam Chenchu marriage tradition, studied through the Vasantikaparinayam"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tamil hymn and Sanskrit literary traditions",
+        "text": "Debicka-Borek identifies Periya Tirumoli1.7.1-10 as Tirumangai Alvar's praise of Singavelkundram, the Tamil name used for Ahobilam. Her study also discusses the Ahobilamahatmya and the Vasantikaparinayam as different kinds of Sanskrit writing associated with the site. Together, these devotional poems, sacred-place narratives and drama show how Ahobilam acquired meanings in more than one language and literary setting. They should not be treated as contemporary architectural surveys or as evidence for one building date. [5]",
+        "confidence": "traditional",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "Medieval pilgrimage and monastic development",
+        "text": "Scholarly research places Ahobilam within the Divya Desam tradition under the Tamil name Singavelkundram and discusses its praise by Tirumangai Alvar. It also examines medieval steps, royal patronage and the growth of the Ahobila Matha. The institution's early history is not sufficiently clear to assign one uncontested foundation date to the whole pilgrimage landscape. [3]",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Sixteenth-century inscriptions",
+        "text": "Sucharita Adluri's research identifies numerous Telugu inscriptions as evidence of Ahobilam's importance to Vijayanagara rulers. Her study treats them both as written records and as visible elements encountered within a pilgrimage site. They illuminate the social, political and economic setting of sixteenth-century South India. This provides firmer evidence for patronage than a general claim that every temple was built at the same time. [4]",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Brahmotsavam in the February-March period; confirm the current dates and programme with the temple. [1]"
+  ],
+  "visiting": {
+    "howToReach": "Approach Ahobilam by road from Allagadda or Nandyal. The district administration distinguishes the lower Prahladavarada temple from the upper shrine group. Plan visits to the individual temples separately and confirm current routes locally; the map reference here identifies Upper Ahobilam. [1]",
+    "officialUrl": "https://ahobilamutt.org/visit-ahobilam/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Places of Interest: Ahobilam",
+      "url": "https://nandyal.ap.gov.in/places-of-interest/",
+      "type": "official",
+      "publisher": "Nandyal District Administration",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Visit Ahobilam: shrines, temple tradition and worship",
+      "url": "https://ahobilamutt.org/visit-ahobilam/",
+      "type": "official",
+      "publisher": "Ahobila Matha",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "From Kancipuram to Ahobilam and Back: Narasimha Chasing the Demons in the Kancimahatmya3,2019",
+      "url": "https://journals.pan.pl/Content/114148/PDF/FoliaOrientalia%2056-19%2010D%C4%99bicka-Borek.pdf",
+      "type": "primary",
+      "publisher": "Ewa Debicka-Borek / Folia Orientalia, Polish Academy of Sciences",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Viewing Telugu Inscriptions at Ahobila,2019: published abstract",
+      "url": "https://architexturez.net/doc/doi-10-1080/02666030-2019-1641968",
+      "type": "primary",
+      "publisher": "Sucharita Adluri / South Asian Studies; abstract reproduced by Architexturez",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "When the God Meets a Tribal Girl: Narasimha's Second Marriage in the Vasantikaparinayam,2016",
+      "url": "https://journals.akademicka.pl/cis/article/download/1573/1865",
+      "type": "primary",
+      "publisher": "Ewa Debicka-Borek / Cracow Indological Studies",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "State Protected Monuments in Andhra Pradesh: Eguva Ahobilam coordinate",
+      "url": "https://en.wikipedia.org/wiki/List_of_State_Protected_Monuments_in_Andhra_Pradesh",
+      "type": "lead",
+      "publisher": "Wikipedia; coordinate reference only",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Upper Ahobilam temple photograph11,24March2021: original GPS metadata",
+      "url": "https://commons.wikimedia.org/wiki/File:14th_century_Ahobila_Narasimha_Swamy_temple,_Upper_Ahobilam,_Andhra_Pradesh_India_-_11.jpg",
+      "type": "primary",
+      "publisher": "P.Madhusudan / Wikimedia Commons; indexed metadata readable, direct open failed",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Cross-checked Nandyal jurisdiction and Upper/Lower distinction against district administration, Matha and readable2019scholarly paper.2026district used instead of old Kurnool references. Nine-shrine scheme distinguished from additional lower temple. Precise reference relocated to Upper Ahobila/Ugra temple,15.12439,78.73690, with original photo GPS within18m of temple-specific published coordinate. Temple coordinate lead is not represented as official ASI geodetic evidence; photo GPS provides separate primary corroboration. Photo metadata readable in search index; direct page cache miss documented.2019Adluri study used from abstract only, no specific inscription transcription or exact dynastic building date claimed.2016paper full PDF read for marriage narrative and hymn/literary references. Removed unsupported1579raid narrative, exact foundation dates, fixed climbing times and numerical bathing vessels. Reader can distinguish a precise single-shrine reference from the wider pilgrimage network. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The Upper Ahobilam sanctuary incorporates a natural cave, while Lower Ahobilam has the larger Prahladavarada temple, with enclosing precincts and pillared halls. The nine named forms are Ahobila, Bhargava, Jwala, Yogananda, Chatravata, Karanja, Pavana, Malola and Kroda, also called Varaha. The lower temple is additional to this nine-shrine scheme. Its sanctuaries and processional images serve a different setting from the cave and hillside temples; the places should not be collapsed into one building or one map point. [2, 3]",
+  "rebuilding": "The Matha describes renovations undertaken with the Andhra Pradesh Endowments Department. This establishes an ongoing history of care, without treating the visitor page as a current engineering condition report or assigning one rebuilding year to the entire group. [2]",
+  "significance": "Ahobilam is both a Divya Desam and a centre of Narasimha worship. Its importance lies in the relationship between distinct local forms of Vishnu and a shared sacred landscape. The Chenchu marriage narrative adds a further connection between local devotional traditions and the temple institution. [3, 5]",
+  "ritualsNote": "The Matha describes Malola Narasimha as its travelling deity. Worship also continues at the individual shrines, with Swati nakshatra observances bringing devotees to the Nava Narasimhas. [2]",
+  "variants": "Kroda and Varaha name the same member of the nine-shrine group. Prahladavarada at Lower Ahobilam is additional to the Nava Narasimha group; counting it does not change the traditional nine. [2, 3]",
+  "nameNative": "திருச்சிங்கவேள்குன்றம்"
+}

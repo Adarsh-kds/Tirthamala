@@ -1,0 +1,122 @@
+{
+  "id": "alangudi-abathsahayesvarar",
+  "slug": "alangudi-abathsahayesvarar",
+  "name": "Abathsahayesvarar Temple, Alangudi",
+  "altNames": [
+    "Apatsahayesvarar Temple, Alangudi",
+    "Abathsagayeswarar Temple",
+    "Alangudi Guru Sthalam",
+    "Kasi Aranyeswarar",
+    "Thiruirumpoolai"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha",
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Abathsahayesvarar / Kasi Aranyeswarar)",
+    "Umayammai (Elavarkuzhali, Parvati)",
+    "Dakshinamurthy, worshipped as Guru"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project temple-specific direction link: 10.829915,79.410526, https://tntemplesproject.in/2017/04/29/abatsahayeswarar-alangudi-tiruvarur/, checked 2026-10-31.",
+      "Wikipedia temple infobox: 10.83000,79.41028, https://en.wikipedia.org/wiki/Apatsahayesvarar_Temple,_Alangudi, checked 2026-10-31; approximately 28 metres from the temple guide point.",
+      "Independent original photograph by Shankaran Murugan,20August2014, camera10.829844,79.410892, approximately40m from guide point; https://commons.wikimedia.org/wiki/File:Alangudi,_Tamil_Nadu_612801,_India_-_panoramio.jpg, checked2026-10-31."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Alangudi",
+    "district": "Tiruvarur",
+    "lat": 10.82992,
+    "lng": 79.41053,
+    "note": "Temple-site point from the illustrated TN Temples Project guide, independently corroborated within approximately40m by a geotagged2014 temple photograph. HR&CE confirms the locality and district. Exact identifies the temple site, not survey-grade precision or an entrance."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Abathsahayesvarar Temple at Alangudi in Tiruvarur district is a Shiva shrine recognised as the Guru, or Jupiter, destination of the Kumbakonam-area Navagraha pilgrimage. Guru worship is directed to Dakshinamurthy, the teaching form of Shiva; the presiding linga is Abathsahayesvarar.",
+  "legend": [
+    {
+      "text": "Local tradition connects the name Alangudi with Shiva consuming the poison released during the churning of the ocean. His intervention protects the world and explains the name Abathsahayesvarar as the deity who helps in distress. This is the sacred origin narrative, not a dated account of the masonry temple. [3, 4]",
+      "attributedTo": "Alangudi sthala-purana tradition recorded by Dinamalar and TN Temples Project (sources 3 and 4)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tevaram tradition",
+        "text": "The official HR&CE temple page identifies Alangudi as a shrine celebrated in the Devaram, also called Tevaram. Dinamalar specifically associates it with the hymns of Tirugnanasambandar. This establishes its place in the Tamil Shaiva devotional tradition; the sources consulted do not establish a precise construction year for the surviving temple.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Guru Peyarchi, marking the transit of Jupiter, with special worship. [2]",
+    "Chittirai observances and Dakshinamurthy chariot festival, recorded by Dinamalar. [3]"
+  ],
+  "visiting": {
+    "howToReach": "HR&CE places the shrine about 17 kilometres south of Kumbakonam and 7 kilometres north of Needamangalam railway station, on the road towards Mannargudi. Use the Alangudi in Valangaiman taluk of Tiruvarur district, since several other places share the village name. [1]",
+    "officialUrl": "https://alangudiapathsagayeeswarar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=14252"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Abathsagayeswaraswamy Temple, TM014252: official temple description",
+      "url": "https://alangudiapathsagayeeswarar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=14252",
+      "type": "official",
+      "publisher": "Tamil Nadu Hindu Religious and Charitable Endowments Department",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Places of Interest: Alangudi Guru shrine",
+      "url": "https://tiruvarur.nic.in/tourism/places-of-interest/",
+      "type": "official",
+      "publisher": "Tiruvarur District Administration",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Aabathsahayeswarar Temple: deity, festivals and temple description",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=927",
+      "type": "secondary",
+      "publisher": "Dinamalar temple guide",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Abatsahayeswarar, Alangudi: illustrated guide and coordinate link",
+      "url": "https://tntemplesproject.in/2017/04/29/abatsahayeswarar-alangudi-tiruvarur/",
+      "type": "lead",
+      "publisher": "TN Temples Project; used for supplementary tradition and location",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Apatsahayesvarar Temple, Alangudi: coordinate corroboration",
+      "url": "https://en.wikipedia.org/wiki/Apatsahayesvarar_Temple,_Alangudi",
+      "type": "lead",
+      "publisher": "Wikipedia; location corroboration only",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alangudi temple: geotagged original photograph,20August2014",
+      "url": "https://commons.wikimedia.org/wiki/File:Alangudi,_Tamil_Nadu_612801,_India_-_panoramio.jpg",
+      "type": "primary",
+      "publisher": "Shankaran Murugan / Panoramio, preserved on Wikimedia Commons",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, district, Guru association and Tevaram status verified against the live official HR&CE description and Tiruvarur district page; Dinamalar is a separate publisher for deity details, festivals and architecture. Corrected Guru deity field to Dakshinamurthy, the form worshipped here, rather than implying a separate Jupiter idol. TN Temples Project point is independently corroborated within approximately40m by a geotagged original2014 photograph by Shankaran Murugan. An encyclopedic coordinate is additional corroboration only. Removed unsupported Chola/Nayak construction chronology, six-daily-service assertion and unsourced seasonal claims. No precise foundation date is established. Primary hymns were not directly collated; Tevaram association is explicitly attributed to official and specialist references. Dinamalar has an outdated Thanjavur address in one field; current HR&CE and district jurisdiction, Tiruvarur, is used. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "Dinamalar describes a five-tier entrance tower and subsidiary shrines within the temple corridors. Dakshinamurthy has particular prominence, alongside the presiding Shiva linga and the goddess shrine. The distinction between the principal deity and the Guru worship associated with the site helps explain why a Shiva temple is widely known as Alangudi Guru Sthalam. [3]",
+  "significance": "The district administration identifies Alangudi as a place of Guru worship within the Abathsahayesvarar temple. Its Navagraha importance is therefore part of a larger Shaiva sanctuary and should not be confused with other temples dedicated to Guru in different regional pilgrimage traditions. [2]",
+  "ritualsNote": "Devotees particularly worship Dakshinamurthy as Guru. Check the HR&CE temple portal for current puja arrangements and festival notices. No fixed daily timetable or promise of astrological results is asserted here. [1, 3]",
+  "variants": "Spellings such as Abathsahayesvarar, Abathsagayeswarar and Apatsahayesvarar refer to this same Alangudi shrine. Guru temples in other regional pilgrimage groups are different places; this record follows the Alangudi identification used by HR&CE and Tiruvarur district. [1, 2]"
+}

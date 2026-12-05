@@ -1,0 +1,174 @@
+{
+  "id": "manikyamba-draksharamam",
+  "slug": "manikyamba-draksharamam",
+  "name": "Manikyamba Temple, Draksharamam",
+  "altNames": [
+    "Draksharama",
+    "Daksharamam",
+    "Dakshavatika",
+    "Manikyamba Shakti Peetham",
+    "Daksharama",
+    "Manikyamba Devi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta",
+    "shaiva"
+  ],
+  "deities": [
+    "Manikyamba",
+    "Shiva (Bhimeswara)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia temple infobox (16.7919 N, 82.0633 E)",
+      "Mapcarta, OpenStreetMap-derived Daksharamam town point (16.7914 N, 82.0640 E), about 80 m away"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Draksharamam",
+    "district": "Konaseema",
+    "lat": 16.7928,
+    "lng": 82.0635,
+    "note": "Both points fall in the temple town; the Manikyamba shrine within the Bhimeswara complex was not separately pinned."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Manikyamba is the goddess of the Bhimeswara temple complex at Draksharamam in coastal Andhra Pradesh, which is both one of the five Pancharama Shiva shrines and a Shakti Peetha in the Ashtadasha list. Published accounts date the temple to the Eastern Chalukya period.",
+  "legend": [
+    {
+      "text": "The place name is explained as the abode of Daksha, the father of Sati, and pilgrims visit it as the site of his sacrifice. A modern devotional account states that Sati's left cheek, described by the word for a ruby, fell here and that the goddess is therefore called Manikyamba; this body-part attribution is not found in every list of Peethas.",
+      "attributedTo": "Daksha-yajna tradition; body-part detail from a modern devotional website (HinduPad), not from a named scriptural verse we could open"
+    },
+    {
+      "text": "The Ashtadasha Shakti Peetha Stotra, traditionally ascribed to Adi Shankara, names Draksharamam with the goddess Manikyamba as one of the eighteen.",
+      "attributedTo": "Ashtadasha Shakti Peetha Stotra (traditional attribution to Adi Shankara)"
+    },
+    {
+      "text": "Draksharamam is one of the five Pancharama shrines. In the account given on the Andhra Pradesh district government page, a sacred linga of Shiva was divided into five pieces and the pieces were installed at the five places. The same page says that Sati's body was divided into eighteen pieces according to the Skanda Purana and lists Manikyamba of Draksharama as the twelfth of these peethas.",
+      "attributedTo": "Pancharama and Ashtadasha Peetha tradition, as given by the East Godavari district page (which cites the Skanda Purana for the peetha count)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th to 10th century (as commonly dated)",
+        "text": "Both a state government transport-corporation page and a published account say the Bhimeswara temple was built in the ninth or tenth century by an Eastern Chalukya king named Bhima, and describe the carving as showing Chalukya character. One devotional guide gives a longer building span from about 800 CE into the 11th century. The inscriptions and any archaeological report were not opened, so the dating rests on these secondary summaries.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          7
+        ]
+      },
+      {
+        "era": "Later medieval additions",
+        "text": "The large mandapa is credited to Ganga Mahadevi, described as a daughter-in-law of the Eastern Ganga king Narasimha I. The temple's style is described as a blend of Chalukya and Chola traditions.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, described as the grandest festival",
+    "Kartika Purnima and the Kartika month observances",
+    "Navaratri and Dasara"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from October to February are generally most comfortable; Maha Shivaratri draws large crowds.",
+    "howToReach": "The temple town lies in the Godavari delta, roughly 28 km from Kakinada, 50 km from Rajahmundry and 25 km from Amalapuram according to the district government page, with local road connections to the temple. Rajahmundry and Kakinada are the usual gateway cities."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Daksharamam (Bhimeswara Swamy Temple)",
+      "url": "https://en.wikipedia.org/wiki/Daksharamam",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Draksharamam Bhimeswara Swamy Temple",
+      "url": "https://www.thedivineindia.com/draksharamam-bhimeswara-swamy-temple/7611",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "The Divine India"
+    },
+    {
+      "title": "Draksharamam Bhimeswara Swamy Temple: history and timings",
+      "url": "https://www.astroved.com/astropedia/en/temples/south-india/draksharamam-temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Astroved"
+    },
+    {
+      "title": "Manikyamba Katha and Shakti Peetham",
+      "url": "https://hindupad.com/manikyamba-story/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "HinduPad"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Hindupedia"
+    },
+    {
+      "title": "Draksharamam",
+      "url": "https://en.wikipedia.org/wiki/Draksharamam",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Daksharama (Bhimeswara temple), East Godavari district website",
+      "url": "https://eastgodavari.ap.gov.in/?p=8103",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Government of Andhra Pradesh, district administration"
+    },
+    {
+      "title": "Draksharamam (temple page)",
+      "url": "https://apsrtc.ap.gov.in/fp_draksharamam.php",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Andhra Pradesh State Road Transport Corporation"
+    },
+    {
+      "title": "Daksharamam (map feature)",
+      "url": "https://mapcarta.com/Daksharamam",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official pages (East Godavari district government page; APSRTC state corporation page) agree on the Pancharama membership, the Ashtadasha peetha listing with Manikyamba, the Eastern Chalukya Bhima dating (9th-10th century), the ten-foot linga and the layout, and match Wikipedia and Mapcarta. Coordinates: Wikipedia temple infobox and OSM-derived Mapcarta agree within about 100 m (approximate; temple town, not the separate shrine). Caveats: the district page is largely a Samalkot page that mentions Daksharama in passing, and 'protected monument' is not attributed to a named authority; the Ganga Mahadevi mandapa and the left-cheek body-part attribution rest on Wikipedia and a devotional site and are hedged. No inscription or ASI report opened. Seed district was blank; Konaseema follows Wikipedia and Mapcarta (district boundaries changed; the district page still says East Godavari). Identity: Bhimeswara temple and Manikyamba shrine are one complex; not a duplicate of the Samalkot (Kumararama) record. | Exact-data pass 2026-10-04: removed three altNames that name the Bhimeswara Shiva temple ('Bhimeswara Swamy Temple', 'Draksharama Bhimeswara Temple', 'Bhimeswara Temple') because they name the neighbouring Shiva shrine of the Pancharama group, not the Manikyamba shrine; the complex is shared. Stotra (primary) 'Manikya Daksha vatike'; district and state pages (official) confirm place.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The Andhra Pradesh State Road Transport Corporation's temple page describes the Bhimeswara complex as having two enclosing walls, called prakarams, with a gateway tower on each of the four sides, the western one rising in five tiers. The main Shiva linga is described there as about ten feet high, and the sanctum is reached by two flights of steps to its upper level, which gives the shrine its two-storeyed appearance. Smaller shrines within the complex are dedicated to Lakshmi Narayana, Sankaranarayana, Ganapati and the Navagrahas, and the carving of the entrance hall is called Chalukyan in character. The goddess Manikyamba has her own shrine within the complex. A published account describes the wider style as a blend of Chalukya and Chola traditions, and devotional writing speaks of a holy tank connected with the Godavari. Dimensions and details other than those on the official page come from secondary sources and should be checked on site or against a survey report.",
+  "significance": "Draksharamam is a Pancharama Kshetra, one of five major Shiva shrines of the Andhra region, and is also counted in the Ashtadasha list of Shakti Peethas, so it matters to both Shaiva and Shakta pilgrims. The district page places it with Varanasi, where Vishwanatha and Annapurna are honoured together, and with Srisailam, where Mallikarjuna and Bhramaramba are honoured together, as a place where the god and goddess are worshipped as a pair, here Bhimeswara and Manikyamba. The place name is read in devotional tradition as the abode of Daksha, which links the temple with the story of Sati.",
+  "variants": "Body part and Bhairava for the Ashtadasha Peetha are not given uniformly; the stotra table at Hindupedia gives the left cheek. The stotra names 'Manikya Dakshavatike'. Draksharamam is not in the Peetha Nirnaya list of 51 as transcribed at Green Message. Lists differ across Pithanirnaya, Tantrachudamani and Devi Bhagavata traditions, and we could not open those texts for this site.",
+  "rebuilding": "The district government page describes the temple as a protected monument and says it is administered by the Endowments Department through an Executive Officer. A published account credits the large mandapa to Ganga Mahadevi, described as a daughter-in-law of the Eastern Ganga king Narasimha I, which would be a later medieval addition. No reliable account of rebuilding after the Chalukya period was found in the sources opened.",
+  "ritualsNote": "Worship follows Shaiva and Shakta custom at the two shrines within one complex, under the Endowments Department. Daily schedules and offering arrangements are set by the temple administration and are not given here."
+}

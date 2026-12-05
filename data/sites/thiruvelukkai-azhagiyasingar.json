@@ -1,0 +1,111 @@
+{
+  "id": "thiruvelukkai-azhagiyasingar",
+  "slug": "thiruvelukkai-azhagiyasingar",
+  "name": "Thiruvelukkai Temple, Kanchipuram",
+  "altNames": [
+    "Thiruvelukkai",
+    "Tiruvelukkai",
+    "Thiruvelukkai Azhagiyasingar Temple",
+    "Azhagiya Singar Temple, Kanchipuram",
+    "Mukunda Nayakan Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Azhagiyasingar (Yoga Narasimha, Vishnu; earlier Mukunda Nayakan)",
+    "Amruthavalli Thayar (Velukkaivalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 5471056091 (temple)",
+      "Google Maps place card (~30 m)",
+      "Wikipedia infobox"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram (Vishnu Kanchi)",
+    "district": "Kanchipuram",
+    "lat": 12.82215,
+    "lng": 79.70674,
+    "note": "Ennaikaran in Vishnu Kanchi, about 280 m south of the Thiruthanka shrine and 620 m west of Thiruvekka; the smallest of Kanchipuram's Divya Desam temples."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiruvelukkai in Vishnu Kanchipuram is the Divya Desam of Yoga Narasimha as Azhagiya Singar, Kanchipuram's only Narasimha-moolavar Divya Desam, praised by Peyalvar and Thirumangai Alvar.",
+  "legend": [
+    {
+      "text": "After slaying Hiranya, Narasimha chose to stay here in yoga, the name being read as 'vel irukkai', the chosen place of residence; tradition adds a darshan granted to Bhrigu beneath the golden vimana and demons slain for Brahma's yajna.",
+      "attributedTo": "Temple sthala purana as recorded in devotional directories"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava to Chola (reported)",
+        "text": "A late-eighth-century Pallava foundation is believed, and three wall inscriptions, two of Kulottunga I and one of Rajadhiraja, are reported from epigraphic collections cited in encyclopedia accounts; the reports themselves were not opened.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikuntha Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "At Ennaikaran in Vishnu Kanchi, about 1 km from the Kanchipuram bus stand and railway station, with the Thiruthanka and Ashtabhujam shrines walkable."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham e-texts (Thiruvandhadhikal, Periya Thirumadal; negatives across parts I-V)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham (full text)",
+      "url": "https://thevaarams.blogspot.com/p/check.html",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Thevaarams full-text mirror"
+    },
+    {
+      "title": "Thiruvelukkai temple (Dinamalar)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=264",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "OpenStreetMap node 5471056091 (அழகிய சிங்க பெருமாள் / திருவேலுக்கை)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/5471056091",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Tiruvelukkai",
+      "url": "https://en.wikipedia.org/wiki/Tiruvelukkai",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Divya Prabandham e-texts with a full-text mirror as second witness (honest negatives: no Velukkai verse in Bhoothathalvar, Thirumalisai, Poigai, the Periya Thirumozhi or the later Alvars' works) and Dinamalar for temple detail. No HR&CE page could be found (search gated) and none is cited — disclosed. Coordinates: OSM node 5471056091 with a Google Maps place card about 30 m away as the non-Wikipedia witness and Wikipedia corroborating — exact. Corrections: the seed's Bhoothathalvar and Thirumalisai credits dropped; 'Thirumangai (4 verses)' was a garble of the four-verse total; 'Mukunda Nayakan' is an epithet of the same moolavar rather than an earlier deity; the seed's greenmesg source is robot-blocked and dropped. The 'Azhagiya Singar' of Thiruvali-Thirunagari is a different Divya Desam; no conflation.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A compact Dravidian temple with a three-tier rajagopuram (one source says four), a granite wall enclosing the shrine and its two tanks, the Kanaka Saras and Hema Saras, and the Kanaka vimana over the seated Yoga Narasimha sanctum. Shrines of Amruthavalli Thayar, Garuda and Sudarshana stand nearby.",
+  "rebuilding": "The temple has been under renovation through 2025-26 while worship continues.",
+  "significance": "One of the 108 Divya Desams: Peyalvar's Moonram Thiruvandhadhi (verses 26, 34 and 62, the last ranking Velukkai with Tirupati, Kumbakonam and Srirangam) and one verse of Thirumangai Alvar's Periya Thirumadal carry its four verses, verified in the Project Madurai text with a full-corpus mirror concurring. It is the only Divya Desam of Kanchipuram whose moolavar is Narasimha, and Vedanta Desika's Kamasikashtakam is associated with this deity.",
+  "ritualsNote": "Six daily rituals are observed in the Vaikhanasa manner.",
+  "variants": "Encyclopedia attributions to Bhoothathalvar and Thirumalisai Alvar found no verses in the opened corpus; Peyalvar (three verses) and Thirumangai (one) carry the hymns. The deity's facing is west in some accounts and east in another."
+}

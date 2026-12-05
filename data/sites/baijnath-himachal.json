@@ -1,0 +1,138 @@
+{
+  "id": "baijnath-himachal",
+  "slug": "baijnath-himachal",
+  "name": "Baijnath Temple, Himachal Pradesh",
+  "altNames": [
+    "Baijnath Shiva Temple",
+    "Vaidyanath Temple, Baijnath",
+    "Baijnath Temple, Kangra",
+    "Baijnath Shiv Temple",
+    "Baidyanath Temple, Baijnath",
+    "Vaidyanath Temple",
+    "Vaidyanatha Temple, Baijnath",
+    "Baijnath Mahadev",
+    "Kiragrama"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Vaidyanath)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Kangra district's named shrine Direction link: https://www.google.com/maps/dir//32.05080613964754,76.64590968751794 . Selected temple reference rounded to6 decimals.",
+      "Nitinnn's own-work14June2017 photograph with original iPhone EXIF coordinates: https://commons.wikimedia.org/wiki/File:Baijnath_Temple_Himachal.jpg ;32d03m03.6sN,76d38m44.95sE=32.051000,76.645819, about23m from district target."
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Baijnath",
+    "district": "Kangra",
+    "lat": 32.050806,
+    "lng": 76.64591,
+    "note": "Identified Kangra temple reference, independently corroborated by original photographic GPS. Exact denotes the temple site, not a surveyed sanctum or guaranteed entrance. Replaces the town point; the former town elevation is omitted. This is distinct from Baijnath in Uttarakhand."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Baijnath Temple in Kangra district, Himachal Pradesh, is a stone shrine of Shiva as Vaidyanath beside the Binwa valley. Its present medieval temple is dated to 1204 CE through inscriptions reported by official sources, while its religious traditions describe a much earlier sacred presence.",
+  "legend": [
+    {
+      "text": "The local Ravana tradition says Shiva granted him a linga to take to Lanka on condition that it never be placed on the earth. When it was set down near Kiragrama it became fixed there. Accounts differ on the helper, Ravana's reason for stopping and the resulting form of Shiva. These stories explain the place's sanctity and names without dating its surviving masonry.",
+      "attributedTo": "Regional tradition retold by Kangra district, Incredible India and The Tribune"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1204 CE",
+        "text": "Kangra district and the Ministry of Tourism date the present temple to 1204 and name the donors Ahuka and Manyuka. They identify inscriptions in the hall as the evidence and describe a sacred Shiva presence preceding the building. The date concerns the medieval construction, rather than the first worship of the linga.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Late eighteenth century",
+        "text": "The Ministry of Tourism and The Tribune attribute additions or repairs to Sansar Chand of Kangra. The reviewed evidence supports this general period; a precise 1786 completion date is not imposed on the whole complex.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Twentieth and twenty-first-century conservation",
+        "text": "The Ministry describes restoration after the 1905 earthquake. An April 2024 Tribune report quotes the ASI superintending archaeologist on repairs to the shikhara's joints during the preceding year. This documents continuing conservation and should be distinguished from original construction.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "notes": "The inscriptional date is supported through institutional descriptions and reporting; a full critical edition of the two inscriptions was not examined for this review. No earlier foundation year is inferred from legend or older sculpture."
+  },
+  "festivals": [
+    "Maha Shivaratri",
+    "Monthly Shivaratri worship"
+  ],
+  "visiting": {
+    "bestSeason": "Check current Kangra weather and road conditions when planning the approach.",
+    "howToReach": "The temple is in Baijnath town on the road corridor between Palampur and Mandi. Kangra's district page identifies road access, Gaggal airport and the nearby narrow-gauge railway area. Check current train operation and final local transport before travelling; the temple map point is not the railway station.",
+    "officialUrl": "https://hpkangra.nic.in/tourist-place/shiv-temple-baijnath/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shiv Temple Baijnath",
+      "url": "https://hpkangra.nic.in/tourist-place/shiv-temple-baijnath/",
+      "type": "official",
+      "publisher": "Kangra District Administration, Government of Himachal Pradesh",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Baijnath Temple, Kangra",
+      "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/kangra/baijnath-temple",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Tracking Heritage: Famous Baijnath Shiva temple gives insight into history of Kangra, 8 April 2024",
+      "url": "https://www.tribuneindia.com/news/himachal/tracking-heritage-baijnath-temple-famous-baijnath-shiva-temple-gives-insight-into-history-of-kangra-608561/amp",
+      "type": "secondary",
+      "publisher": "The Tribune, Raghav Guleria",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Baijnath Temple Himachal: original geotagged photograph, 14 June 2017",
+      "url": "https://commons.wikimedia.org/wiki/File:Baijnath_Temple_Himachal.jpg",
+      "type": "primary",
+      "publisher": "Nitinnn, Wikimedia Commons, CC BY-SA 4.0",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Baijnath shrine destination linked by Kangra district",
+      "url": "https://www.google.com/maps/dir//32.05080613964754,76.64590968751794",
+      "type": "lead",
+      "publisher": "Google Maps; destination selected by Kangra district",
+      "accessed": "2026-11-07"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District, national tourism and independent Tribune reporting reviewed;1204/merchant patrons are attributed to reported inscriptions. ASI protection and2023 joint conservation supported by quoted ASI officer in2024 report. Precise1786 scope not independently established, removed;1905 restoration attributed to Ministry. Corrected stale note: current Incredible India explicitly calls it a Jyotirlinga. Preserved regional alternatives without claiming sole identification or changing circuits. District shrine target32.05080613964754,76.64590968751794 agrees within23m with Nitinnn original iPhone EXIF32.051000,76.645819; GPS and manual Commons fields agree, camera date/time plausible. Exact temple-site reference, no surveyed entrance. Removed town altitude998m; EXIF camera altitude is not site survey. Sarah Welch267 manual point independently nearby but no EXIF GPS, not needed. IGNCA/NCF PDFs exceeded tool limits, not claimed read. Evidence: research/five-sites-thirukkurungudi-to-velankanni-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The temple follows the North Indian Nagara manner, with a curved shikhara over the linga sanctum, a connecting vestibule, a pillared hall and an entrance porch. The Tribune describes carved sandstone and exterior images including Ganesha, Harihara and scenes of Shiva's marriage and victory over Andhaka. Smaller shrines and sculpture contribute to the enclosure's character. Both government tourism and reporting identify the monument as protected by the Archaeological Survey of India.",
+  "rebuilding": "The surviving complex reflects medieval construction and later repairs. Accounts of Sansar Chand's patronage, earthquake restoration and recent pointing work should not be compressed into a claim that the entire temple is unchanged since 1204.",
+  "significance": "Vaidyanath means the Lord of Physicians, and Shiva's healing character is central to the shrine's devotion. Religious beliefs concerning healing and sacred water are presented as beliefs, not medical claims. The temple is also important for its inscriptions, which preserve information about donors, rulers and architectural patronage.",
+  "ritualsNote": "Kangra district and The Tribune describe the local custom of avoiding Ravana-effigy burning at Dussehra out of regard for his devotion to Shiva. Incredible India highlights Shivaratri worship. Confirm current arrangements directly rather than relying on a fixed historical timetable.",
+  "variants": "The national Incredible India page explicitly presents Baijnath as a Jyotirlinga. Other Vaidyanath identifications, including Deoghar and Parli, also have substantial traditions; a shared deity name does not make these the same physical temple. This article verifies the identified Kangra shrine without asserting an exclusive resolution of those religious claims. The Ravana narrative itself has several regional forms.",
+  "nameDevanagari": "बैजनाथ मंदिर",
+  "related": []
+}

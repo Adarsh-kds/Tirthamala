@@ -1,0 +1,149 @@
+{
+  "id": "vishalakshi-varanasi",
+  "slug": "vishalakshi-varanasi",
+  "name": "Vishalakshi Temple, Varanasi",
+  "altNames": [
+    "Vishalakshi Gauri",
+    "Vishalakshi Devi",
+    "Manikarni Devi",
+    "Vishalakshi Mandir",
+    "Visalakshi",
+    "Vishalakshi Shakti Peetha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Vishalakshi",
+    "Kala Bhairava (as guardian)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 7107002877 (Maa Kashi Vishalakshi Temple, mapped place of worship)",
+      "Google Maps place pin embedded in the Varanasi Temples directory page (25.3099723, 83.0119104; about 5 m from the OSM node)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Varanasi (Mir Ghat)",
+    "district": "Varanasi",
+    "lat": 25.30997,
+    "lng": 83.01196,
+    "note": "The pin is the mapped shrine in the lane at Mir Ghat; the two witnesses agree within about 5 m. Wikipedia's infobox figure (25.3089, 83.0108) is about 150 m south-west in the same lane; the Kashi portal's coordinate (25.3783, 83.0242) is about 8 km north, contradicting the Mir Ghat address the same page prints, and is judged wrong. The Kashi Vishwanath temple's own record stands about 185 m north-west."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Vishalakshi temple stands in the lane at Mir Ghat beside Manikarnika in the old city of Varanasi, counted in the Shakta tradition as the peetha where Sati's earring fell and the goddess is worshipped as Vishalakshi, the wide-eyed one. The present building was raised in 1893 by Nattukottai Nagarathar merchants from Tamil Nadu and reconsecrated in 1908, and the shrine ranks in the list of eighteen great peethas attributed to Adi Shankara and in Tamil devotion alongside Kamakshi and Meenakshi.",
+  "legend": [
+    {
+      "text": "In the peetha corpus of the Pithanirnaya (Tantrachudamani) the gem of Sati's right earring (kundala) fell at Kashi, where the goddess is Vishalakshi and the Bhairava Kala Bhairava, the fallen gem giving the goddess her other name, Manikarni. Other texts divide on the body part, some naming the face and one a chest wound, and the variance is recorded rather than resolved.",
+      "attributedTo": "Shakta peetha tradition: Pithanirnaya list as edited and translated by D. C. Sircar, with the Kashi portal's retelling"
+    },
+    {
+      "text": "A story from the Skanda Purana, retold in pilgrim guides, says that when the people of Kashi would not feed the sage Vyasa, Vishalakshi herself appeared as a householder and fed him, establishing her as the feeding mother of the city.",
+      "attributedTo": "Skanda Purana tradition, as retold by the Kashi Arrival pilgrim guide"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1893 and 1908",
+        "text": "The present building was raised in 1893 by the Nattukottai Nagarathar (Chettiar) merchants of Chettinad, who combined a north Indian courtyard house with a small south Indian gopura, and was reconsecrated by kumbhabhishekam in 1908; a Tamil foundation inscription on the wall records the building, and the shrine is still in Nagarathar care. Earlier shrines on the site are undocumented in the opened sources, and the temple's peetha standing is textual rather than architectural.",
+        "confidence": "probable",
+        "sources": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chaitra Navaratri",
+    "Ashwin (Sharad) Navaratri",
+    "Kajali Teej, the temple's own annual festival of kajali songs",
+    "Dussehra, with the goddess touring the city on a wooden horse"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the most comfortable period (Incredible India).",
+    "howToReach": "In the vehicle-free lanes of the old city at Mir Ghat, a short walk from the Dashashwamedh and Kashi Vishwanath side or up from Mir Ghat and Manikarnika Ghat on the river; Varanasi Junction and the airport (about 25 km) are the arrival points, with the last stretch on foot.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/vishalakshi-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vishalakshi Temple, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/vishalakshi-temple",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Vishalakshi Devi Temple, Kashi Official Web Portal",
+      "url": "https://kashi.gov.in/listing-details/vishalakshi-devi-temple",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Kashi (Varanasi) official web portal"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally ascribed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "The Sakta Pithas (D. C. Sircar, Journal of the Royal Asiatic Society of Bengal XIV, 1948), text",
+      "url": "https://archive.org/download/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "D. C. Sircar, via Internet Archive"
+    },
+    {
+      "title": "OpenStreetMap node 7107002877 (Maa Kashi Vishalakshi Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7107002877",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vishalakshi Gauri (Varanasi temples directory, with embedded Google Maps place pin)",
+      "url": "https://varanasitemples.in/devi-temples/vishalakshi-gauri/",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "varanasitemples.in"
+    },
+    {
+      "title": "Vishalakshi Mata Temple, Varanasi",
+      "url": "https://kashiarrival.com/vishalakshi-mata-temple",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Kashi Arrival"
+    },
+    {
+      "title": "Vishalakshi Temple",
+      "url": "https://en.wikipedia.org/wiki/Vishalakshi_Temple",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Tier A deepened from ~380 words. SOURCE REPLACEMENT: the seed's greenmesg.org Peetha Nirnaya citation (robot-blocked host, never citable) is replaced by Sircar's Sakta Pithas (1948) opened at archive.org (entry 23: Manikarnika-Varanasi, kundala, Vishalakshi, Kala) and the sanskritdocuments stotra (re-opened today with browser headers; 'varanasyam vishalakshi' verified; the site lists the author as traditional, so the Shankara ascription is 'traditionally ascribed', corrected from the seed). COORDINATES: upgraded to exact at the mapped shrine (OSM node 7107002877, opened, named with the 51-peetha description), with the Google Maps place pin embedded in the varanasitemples.in directory page ~5 m away as the second witness; Wikipedia's 150 m figure kept as corroboration only and the Kashi portal's 8 km error documented in the note. HISTORY: 1893 Nagarathar build + 1908 kumbhabhishekam at probable, on the directories plus a photographed Tamil foundation inscription the research agent opened on Wikimedia Commons (not carried as a source URL because of its Tamil filename); no scholarly Chettiar-patronage study opened (a ResearchGate dissertation 403'd), recorded. The 'wrist' body-part reading dropped (unopened Hindupedia). ResearchGate 403 and the 'Devi Vishalakshi Purana' of the Kashi portal unverifiable as a text are the honest negatives.",
+    "lastChecked": "2026-11-23"
+  },
+  "architecture": "The sanctum holds two black-stone images of the goddess side by side, the smaller and older Adi Vishalakshi behind and a taller one installed in front later, in a haveli-like north Indian courtyard crowned by a modest Dravidian gopura bearing a Gajalakshmi panel. The hall's ceiling is set with twelve zodiac squares, a relief of Shiva and Meenakshi's wedding stands in the complex, with a statue of Adi Shankaracharya, a Navagraha shrine and a Vishalakshieshvar linga.",
+  "rebuilding": "The 1893 rebuilding and the 1908 reconsecration are the documented events; the Nagarathar community's care of the shrine continues, and no earlier phases are recorded in the opened sources.",
+  "significance": "Vishalakshi is one of Kashi's nine Gauri temples in the Kashi Khanda's Nau Gauri round and, in the Pithanirnaya's fifty-one-peetha list as settled by D. C. Sircar (entry 23: Manikarnika at Varanasi, kundala, Vishalakshi, Kala), the city's peetha. The Ashtadasha Shakti Peetha stotra traditionally ascribed to Adi Shankara reads 'varanasyam vishalakshi', and Tamil devotees rank the shrine with Kamakshi of Kanchi and Meenakshi of Madurai, a triad the mapped shrine's own description repeats. Sircar's study notes that the oldest peetha lists likely carried only one of Varanasi and Kanyashrama and that one tradition demotes the city to an upa-pitha, which is recorded rather than resolved.",
+  "ritualsNote": "Devotees bathe at the Vishal Tirtha on the Ganga before worship; Navaratri in Chaitra and Ashwin is the main period, with Kajali Teej the temple's own festival for brothers' welfare. On the bright third of Ashvin the directory tradition has devotees fast and offer new clothes to girls (kanya pujan), and a forty-one-Tuesday kumkum vow is observed here.",
+  "variants": "The body part differs across the corpus: the Pithanirnaya list gives the earring (kundala), the Devi Bhagavata's hundred-and-eight list the face, and a Chandimangala passage quoted by Sircar the chest; a 'wrist' reading found on an unopened web page was dropped. Sircar's table ranks the Varanasi entry as he reconstructs the list, with the upa-pitha demotion noted. One official page places the temple near Manikarnika Ghat and the directories at Mir Ghat, the lane immediately south; the Mir Ghat address (D.3/85) is kept.",
+  "related": [
+    {
+      "siteSlug": "varanasi",
+      "relation": "part-of",
+      "note": "Temple within the city of Varanasi (Kashi)."
+    }
+  ]
+}

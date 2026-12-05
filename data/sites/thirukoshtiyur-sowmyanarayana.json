@@ -1,0 +1,176 @@
+{
+  "id": "thirukoshtiyur-sowmyanarayana",
+  "slug": "thirukoshtiyur-sowmyanarayana",
+  "name": "Sowmyanarayana Perumal Temple, Thirukoshtiyur",
+  "altNames": [
+    "Thirukkoshtiyur",
+    "Tirukoshtiyur",
+    "Thirukkottiyur",
+    "Goshtipuram",
+    "Sowmya Narayana Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Uraga Mellanayan (Sowmyanarayana) Perumal",
+    "Thirumagal (Mahalakshmi) Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 442381043 'Sowmya Narayana Perumal Koil (Thirukoshtiyur)' (denomination=vaishnavism): footprint 10.060462-10.0613311 N, 78.5593381-78.5607058 E - the pin 10.061, 78.5603 lies inside the mapped feature, the grounded basis",
+      "The TN Temples Project field pin 10.060954, 78.560336 - about 38 m away, inside the same footprint, the independent field witness",
+      "The Wikipedia/Wikidata value 10.06083, 78.56 - about 38 m away, agreeing"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukoshtiyur",
+    "district": "Sivaganga",
+    "lat": 10.061,
+    "lng": 78.5603,
+    "note": "Exact - the Thirucherai configuration: the mapped temple footprint with two independent witnesses 38 m away. The pin does not move; the seed's approximate class is earned exact on the mapped feature. Separations a validation script asserts: about 40.6 km from thirumohur-kalamegha (9.95097, 78.20715) and 38.1 km from thirumaliruncholai-kallazhagar (10.07483, 78.21344) - distinct Divya Desams of the Pandya country - and >100 m from every other record (no other atlas site within ~30 km)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Pandya-country Divya Desam at Thirukoshtiyur near Thirupathur in Sivaganga district, where Periyalvar sang Krishna's birth and the presiding Vishnu rests as Uragamellayan on the serpent bed beneath a rare three-tiered Ashtanga Vimana that shows him dancing, reclining, standing and seated. The temple is remembered above all as the place where Ramanuja, taught the Narayana mantra in secret on pain of hell, broadcast it to everyone from the vimana's top - and was blessed, not cursed, for preferring the many's salvation to his own.",
+  "legend": [
+    {
+      "text": "Terrorized by Hiranyakashipu, the devas with Brahma and Shiva met in assembly at Kadamba rishi's place of ceaseless ashtakshara chanting to plan the Narasimha avatar; Vishnu granted them darshan of the form - thrice over: standing, seated and reclining - and the assembly (the koshti) gave the village its name.",
+      "attributedTo": "The temple's sthala purana, as told by the TN Temples Project and the encyclopaedic article"
+    },
+    {
+      "text": "Ramanuja, rejected seventeen times for the ego of announcing 'I, Ramanuja, have come', received the secret Narayana mantra from Thirukkoshtiyur Nambi on the eighteenth approach (bringing Dasarathi and Koorathazhvan as his 'staff and pennant', in the fuller telling), then proclaimed it from the vimana's height to all the people below. Answering that he would gladly accept hell if many reached Vaikuntha, he won from his pleased teacher the title Emperumanaar.",
+      "attributedTo": "Sri Vaishnava tradition, retold by the TN Temples Project, Dinamalar and the encyclopaedic accounts - traditional, not documented history"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar age (about the 6th-9th centuries)",
+        "text": "Corpus-verified in the opened e-texts: Periyalvar's first decad visualizes Krishna born at Tirukkottiyur and his 4.4 decad praises its devotees - twenty-one verses; Bhoothathalvar (two verses, the reclining Lord 'within the dark koshti'), Peyalvar (one), Thirumangai (one, in the Periya Tirumadal shrine list) and Nammalvar (one, Tiruviruttam 34) each name it, the short form kOTTi of the early antatis. The corpus orthography is Tirukkottiyur with the strong-tta letter-form - the search path stated for the record.",
+        "confidence": "certain",
+        "sources": [
+          5,
+          10
+        ]
+      },
+      {
+        "era": "9th-10th centuries onward",
+        "text": "The structural temple is grouped by the art historian K. V. Soundararajan with the ninth-to-tenth-century Anantasayi temples (Koviladi, Thiruvallur, Mannargudi, Srirangapatna) for its subsidiary-deity layout; it is named in the 108 Tirupathi Anthathi of the eighteenth-nineteenth centuries. Both layers are lead-reported.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Masi float festival (February-March)",
+    "Vaikuntha Ekadasi (December-January)",
+    "Purattasi Navarathri (September-October)",
+    "The once-in-twelve-years Mahamaga Garuda darshan"
+  ],
+  "visiting": {
+    "howToReach": "8-9 km from Thirupathur (62 km from Madurai) on the Thirupathur-Sivaganga road; Karaikudi 30 km; buses at set hours; rail via Karaikudi or Madurai, whose airport is the nearest."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Soumya Narayana Perumal, Tiru Koshtiyur, Sivaganga (TN Temples Project)",
+      "url": "https://tntemplesproject.in/2019/04/28/soumya-narayana-perumal-tiru-koshtiyur-sivaganga/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "TN Temples Project (the substantive field account, opened and deepened: the seventeen rejections with the ego lesson, the third-level proclamation spot under the Ashtanga Vimana, the assembly etymology, the four forms on the tiers, the field coordinate)"
+    },
+    {
+      "title": "Sowmya Narayana Perumal temple",
+      "url": "https://en.wikipedia.org/wiki/Sowmya_Narayana_Perumal_temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the Ashtanga Vimana's eight parts and ~25 m height over the gopuram, the tier forms, the Soundararajan grouping, the inscriptions note, the infobox coordinate)"
+    },
+    {
+      "title": "Thirukoshtiyur",
+      "url": "https://en.wikipedia.org/wiki/Thirukoshtiyur",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (the village article, re-opened: the koshti-assembly etymology spelled out; its tier assignment diverges from the field account's and is carried in variants)"
+    },
+    {
+      "title": "Sri Soumya Narayana Perumal temple (Dinamalar)",
+      "url": "https://temple.dinamalar.com/en/new.php?id=421",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Dinamalar temple pages (the four forms on the tiers agreeing with the field account, the hell-for-many reply and the Emperumanaar title, the festivals and timings, the Mahamaga well of the Ganga telling)"
+    },
+    {
+      "title": "Periyalvar (Project Madurai e-text)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the Kalyanasundaram e-text - the decisive primary: Periyalvar's decad 1 with Krishna born at Tirukkottiyur and the 4.4 decad, twenty-one verses verified in the Tamil)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 4 (the antatis, thandakams and madals)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the further alvar mentions verified: Nammalvar's Tiruviruttam 34, Thirumangai's Periya Tirumadal 62, Bhoothathalvar's 2nd Antati 46 and 87 with the reclining Lord, Peyalvar's 3rd Antati 62 - the kOTTi short forms)"
+    },
+    {
+      "title": "Tiruvaymoli, parts 1 and 2 (Nammalvar) - the negative checks",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (both centum-files searched: ZERO Tirukkottiyur verses in the whole Tiruvaymozhi - the negative check that declines the listings' 'Nammalvar 10')"
+    },
+    {
+      "title": "Periya Thirumozhi, parts 1 and 2 (Thirumangai Alvar) - the negative checks",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (both parts searched: ZERO verses in the Periya Thirumozhi - the negative check that declines the listings' 'Thirumangai 13')"
+    },
+    {
+      "title": "OpenStreetMap way 442381043: Sowmya Narayana Perumal Koil",
+      "url": "https://www.openstreetmap.org/api/0.6/way/442381043",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple footprint - the exact-class basis)"
+    },
+    {
+      "title": "Photon geocoder: Thirukoshtiyur Perumal temple",
+      "url": "https://photon.komoot.io/api/?q=Thirukoshtiyur%20Perumal%20temple&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the way's resolution - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Thirukoshtiyur Sri Sowmya Narayana Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/pudukkottai/tirukostiyoor-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "Divyadesam.com (retained from the seed, not re-opened - disclosed; the six-alvar listing whose counts this pass's corpus audit partially confirms and partially corrects)"
+    },
+    {
+      "title": "GeoNames search: Thirukoshtiyur",
+      "url": "https://www.geonames.org/search.html?q=Thirukoshtiyur&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the Wikipedia-layer landmark entry of the old pin)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's stated gap - single-sourced alvar counts, independence unestablished - closes on a six-file corpus audit with two decisive negative checks (the 'Nammalvar 10' and 'Thirumangai 13' of the listing declined against the opened texts), Periyalvar's twenty-one verses verified in the Tamil, and the Ramanuja layer carried as the attributed tradition it is with its telling-variants disclosed. The ashtanga vimana verified on two agreeing accounts. Coordinates: exact - the mapped footprint with the field and encyclopaedic witnesses 38 m away, the pin unmoved; the two Pandya separations asserted at 40.6 and 38.1 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "nameNative": "திருக்கோட்டியூர்",
+  "significance": "The Pandya Nadu Divya Desam of the Ramanuja proclamation - the mantra opened to all castes from the vimana's height - and Periyalvar's Krishna-birthplace. A standard member of this atlas's Divya Desams circuit at order 104 (Pandya Nadu), per the circuit's regional-sequence framing.",
+  "architecture": "A walled complex of about two acres with a five-tiered rajagopuram; the Ashtanga Vimana - eight components, about 25 m, taller than the gopuram itself - rises in three tiers over the base: dancing Krishna below, the reclining Uragamellayan with Sridevi and Bhoodevi on the first tier, standing Upendra Narayana on the second, seated Paramapada Nathar on the third (the tier assignments vary across the accounts and are carried as the field account and Dinamalar give them), with stucco Narasimha panels. Two life-size Narasimhas stand in the precinct, with ground-level shrines of Brahma, Shiva, Nambi and Ramanuja, and a large tank opposite the entrance holding the Mahamaga well.",
+  "ritualsNote": "Tenkalai worship with the Vaikanasa agama and six daily rituals; open roughly 6-12 and 4-8. Devotees keep the coin-and-tulsi lamp returned on the Masi float day; the child boon is sought at Santhanakrishna's cradle.",
+  "variants": "THE SINGLE-SOURCED ALVAR COUNTS ARE NOW CORPUS-AUDITED, with the corrections recorded: Periyalvar 21 CONFIRMED exactly (decad 1 plus 4.4); Bhoothathalvar 2 and Peyalvar 1 confirmed via the kOTTi short forms (the identification standard but unconfirmed by commentary - flagged); Nammalvar's '10' DECLINED - zero in the whole Tiruvaymozhi, one verse only (Tiruviruttam 34); Thirumangai's '13' DECLINED - zero in the Periya Thirumozhi, one verse only (Periya Tirumadal 62); Thirumazhisai's '1' UNVERIFIED (his Tirucchanda Viruttam file not opened; the Nanmukan Tiruvantati searched, nil). THE RAMANUJA LAYER varies across the tellings, all traditional: the sender (Periya Nambi per the field account against Thirukachi Nambigal per the encyclopaedic one); the proclamation spot (the third level under the vimana against 'climbed the vimana'); the tier assignments (the village article's top-standing reading against the field account's and Dinamalar's agreeing tiers); the utsavar's material (silver against panchaloha, with the Indra-to-Kadamba origin telling); the etymology (koshti-assembly against Dinamalar's 'Thirukkai-hardship' aside); the Ganga spring (in the tank per the field account against a north-east well per Dinamalar). The Soundararajan grouping and the inscription notes are lead-reported only. Failed fetches (honest list): one encyclopaedic title form (404) and two Project Madurai index accesses (403s - the work files themselves opened cleanly)."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "parsi-fire-temples",
+  "slug": "parsi-fire-temples",
+  "name": "Parsi Fire Temples",
+  "altNames": [
+    "Atash Behrams of India"
+  ],
+  "traditions": [
+    "parsi"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial entry for Zoroastrian Atash Behram ('Cathedral Fire') sanctuaries of the Parsi and Irani communities in western India, currently represented in this atlas by the oldest consecrated fire, Iranshah at Udvada.",
+  "members": [
+    {
+      "siteSlug": "udvada-atash-behram",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Udvada Parsi Fire Temple",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/valsad/udvada-parsi-fire-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Udvada Parsi Fire Temple",
+      "url": "https://gujarattourism.com/south-zone/valsad/udvada-parsi-pilgrims.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Gujarat Tourism, Government of Gujarat"
+    },
+    {
+      "title": "Iranshah: A Legacy Restored — Project Press Note (25 October 2023)",
+      "url": "https://www.shapoorjipallonji.com/pdfs/press-releases/Iranshah-A-Legacy-Restored-Press-Note.pdf",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Shapoorji Pallonji Restoration Project Team"
+    },
+    {
+      "title": "Iranshah Atash Behram Restoration Project Brochure (2021)",
+      "url": "https://zoroastrians.net/wp-content/uploads/2021/12/1-12-21_Iranshah-Brochure_9.25X7-inch-copy.pdf",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Shapoorji Pallonji Restoration Team / Zoroastrians.net"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened Incredible India and Gujarat Tourism pages for Udvada Parsi Fire Temple and two primary conservation documents (2021 brochure and 2023 press note), together with the verified Udvada Atash Behram site record. Encyclopaedia Iranica returned an HTTP 403 anti-bot challenge today and was excluded from circuit sources. Documented transparently in variantsNote that India has eight Atash Behrams in total, of which only Udvada is currently modelled in this atlas.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "In Zoroastrian ritual hierarchy, an Atash Behram ('Fire of Victory') is the highest grade of consecrated sacred fire, compounded through elaborate liturgy from sixteen distinct sources of fire and tended continuously by hereditary priests (mobeds). India's oldest sacred fire, revered as Iranshah, traces its community narrative back to the early Parsi settlement at Sanjan in Gujarat and subsequent custodianship through Bahrot caves, Bansda, Navsari, Surat and Valsad before being installed at coastal Udvada in 1742, where the present stone-and-timber sanctuary funded by Bai Motlibai Wadia was consecrated in 1894 and conserved in 2021.",
+  "significance": "Udvada's Iranshah Atash Behram is the foremost pilgrimage centre of Zoroastrians worldwide, especially on Bahram roj and during its Salgiri observance in Adar month. Consistent with Parsi Zoroastrian religious custom, entry into Atash Behram sanctuaries in India is restricted strictly to Zoroastrians.",
+  "variantsNote": "Eight Atash Behrams exist in India — four in Mumbai (Dadiseth, Wadiaji, Banaji and Anjuman), two in Surat (Modi and Vakil), one in Navsari (Desai/Bhagarsath) and one in Udvada (Iranshah) — alongside numerous Agiaries (Atash Adaran and Dadgah grades). This page is an editorial grouping of this atlas and currently includes only Udvada's Iranshah Atash Behram as a standalone verified record."
+}

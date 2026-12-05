@@ -1,0 +1,148 @@
+{
+  "id": "nandigram-bharat-kund",
+  "slug": "nandigram-bharat-kund",
+  "name": "Nandigram (Bharat Kund)",
+  "altNames": [
+    "Bharatkund",
+    "Nandigrama"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Bharata"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 260795572, the 'Darshan Nagar - Bharat Kund Marg' road: its southern terminus node 26.6446466, 82.1344863 - the road built from Ayodhya to Bharat Kund, ending at the village approach (the adopted pin)",
+      "OpenStreetMap node 8999708463, 'Bharatkund' railway station: 26.6357947, 82.1267065 - about 1.25 km south-south-west",
+      "Wikipedia's coarse two-decimal village point 26.65, 82.15 - about 1.65 km north-east, village-level agreement"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Nandigram (Bharat Kund)",
+    "district": "Ayodhya",
+    "lat": 26.64465,
+    "lng": 82.13449,
+    "note": "Approximate, village-level: no OpenStreetMap node exists for the village, the tank or the temple (checked; photon returns only the rail station), so the pin rests on the named road-terminus feature at the village approach with the station 1.25 km and the Wikipedia point 1.65 km away - a deliberate placement at the village, not the station. The record's previous pin was effectively the Bharatkund station area (GeoNames) and moves about 1.2 km north-north-east. Sanity check: the pin lies 18.6 km straight-line from this atlas's ayodhya town pin - inside the opened 15-to-22 km band (Wikipedia's 15 km, the Puranic Encyclopedia's 'nearly fourteen miles'). Distinct from the Bengali Nandigram and from this atlas's nandgaon record in Braj."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Nandigram, today generally called Bharat Kund, is a village and tank-shrine in Sohawal tehsil of Ayodhya district, Uttar Pradesh, roughly 15-22 km south of Ayodhya city near the Ayodhya-Sultanpur road. Tradition identifies it as the Nandigrama of the Ramayana, where Bharata, refusing the throne, governed Kosala in Rama's name throughout the exile with Rama's sandals enthroned beside him - the ethical heart of the Ayodhya narrative, held in this atlas as a record quite separate from the ayodhya town hub.",
+  "legend": [
+    {
+      "text": "When Rama went into exile, Bharata declined to rule in his own right. Retiring to Nandigrama outside Ayodhya, he placed Rama's wooden sandals on the royal throne under a canopy and governed as regent, living in the bark dress of an ascetic with matted locks until Rama returned - the road from Ayodhya levelled for the homecoming - and received the kingdom back from his hands.",
+      "attributedTo": "Valmiki Ramayana, Ayodhya Kanda chapter 115 and Yuddha Kanda chapter 130 (Shastri translation, opened), as localized at Nandigram by UP Tourism and the Puranic Encyclopedia"
+    },
+    {
+      "text": "A pond at the site is believed to be where Rama performed the shraddh ceremony for his father Dasharatha on returning from exile.",
+      "attributedTo": "Uttar Pradesh Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Epic tradition (Ramayana)",
+        "text": "In the Ayodhya Kanda Bharata retires to Nandigrama, enthrones Rama's sandals and rules the kingdom from the village in the dress of an ascetic; the Yuddha Kanda describes the road levelled for Rama's return, Bharata emaciated by his long fast, and the kingdom rendered back in trust. The Puranic Encyclopedia places his stay at twelve years of worshipping the sandals (travel lore often says the full fourteen of the exile - both attributed, neither imposed).",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Modern village",
+        "text": "Nandigram is today a village in Sohawal tehsil with a Bharatkund post office (pincode 224202) and a railway station of the same name on the Ayodhya-Sultanpur line.",
+        "confidence": "certain",
+        "sources": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "About 15-22 km south of Ayodhya (opened figures differ: 15 km in the tourism listings, nearly fourteen miles in the Puranic Encyclopedia) off the Ayodhya-Sultanpur NH 330; Bharatkund railway station adjoins the village, and Ayodhya's junction and airport are the main gateways.",
+    "bestSeason": "October to March, in common with Ayodhya."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Bharat Kund - Nandigram",
+      "url": "https://uptourism.gov.in/en/article/bharat-kund-nandigram",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Uttar Pradesh (opened live: the sandals on the chowki, the regency framing, the Rama-Bharata meeting on the return, the shraddh pond for Dasharatha)"
+    },
+    {
+      "title": "Nandigram (Bharat Kund)",
+      "url": "https://web.archive.org/web/20200403122916/http://www.ayodhya.gov.in/en/details/nandigram-bharat-kund/32003900",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Uttar Pradesh (via Wayback - the live ayodhya.gov.in capture is a parked domain: the kund 15 km from Faizabad, Bharata's tapasya, the shraddh-and-dip ritual, the guesthouses)"
+    },
+    {
+      "title": "Ramayana of Valmiki (Shastri translation), Ayodhya Kanda, chapter 115",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424092.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdom Library / Motilal Banarsidass (the regency passage opened in the translation: the sandals enthroned under the canopy, Bharata in bark dress and matted locks ruling from Nandigrama)"
+    },
+    {
+      "title": "Ramayana of Valmiki (Shastri translation), Yuddha Kanda, chapter 130",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424759.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdom Library / Motilal Banarsidass (the road from Ayodhya to Nandigrama levelled for Rama's return; the kingdom rendered back 'in trust')"
+    },
+    {
+      "title": "Nandigrama (Puranic Encyclopedia and Purana Index entries)",
+      "url": "https://www.wisdomlib.org/definition/nandigrama/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdom Library (the twelve-year stay worshipping the sandals; the 'nearly fourteen miles from Ayodhya' distance; the lexicon variant placing another Nandigrama near Daulatabad)"
+    },
+    {
+      "title": "Nandigram, Ayodhya",
+      "url": "https://en.wikipedia.org/wiki/Nandigram,_Ayodhya",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the village and tehsil identification, the NH 330 proximity, the 15 km figure, the village point)"
+    },
+    {
+      "title": "OpenStreetMap node 8999708463: Bharatkund (railway station)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/8999708463",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the station feature, Sohawal)"
+    },
+    {
+      "title": "OpenStreetMap way 260795572: Darshan Nagar - Bharat Kund Marg",
+      "url": "https://www.openstreetmap.org/api/0.6/way/260795572",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the named road whose southern terminus is the village approach)"
+    },
+    {
+      "title": "GeoNames: Bharatkund railway station",
+      "url": "https://www.geonames.org/search.html?q=Bharatkund&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the station point that the record's previous 'area' pin reproduced; retained with disclosure, not re-opened this pass)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub is grounded on two opened Ramayana chapters in the Shastri translation (the sandals enthroned and the regency of Ayodhya Kanda 115; the levelled road and the trust returned of Yuddha Kanda 130 - verse numbers deliberately not invented) plus the Puranic Encyclopedia entry (the twelve-year stay, the fourteen-miles distance), with two UP Tourism officials (one live article, one archived page from the now-parked ayodhya.gov.in, disclosed) supplying the localized tradition, the shraddh pond and the ritual framing. Corrections: the roots-diet detail and the Chakrathirtha association are dropped as unverified; the stay-length and distance conflicts are presented as ranges. Coordinates: the class rises from 'area' to 'approximate' - no village or temple node exists in OSM, so the pin rests on the named Bharat Kund Marg road terminus at the village approach, 1.25 km from the station and 1.65 km from the Wikipedia point, with the previous station-area pin moved 1.2 km; the 18.6 km separation from the ayodhya hub pin is stated. The ayodhya, hanuman-garhi-ayodhya and merged ramachandra records are kept distinct. Failed fetches: one Wayback capture (parked-domain page) and three photon query forms (empty or irrelevant).",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Nandigram embodies Bharata's renunciation and the paduka-regency, and serves pilgrims as a quiet shraddh tirtha on the Ramayana circuit south of Ayodhya city.",
+  "architecture": "A rural complex around the sacred tank - Bharat Kund or the Bharat sarovar - with an aarti pavilion on its bank, a Bharat Mandir showing Rama's paduka on the throne, a Ram Charan footprint shrine, and neighbouring Ram-Janaki and Shiva shrines; the state tourism listings note pilgrim guesthouses.",
+  "ritualsNote": "Pilgrims perform shraddh ceremonies for ancestors here and bathe in the kund; an evening aarti is held at the Bharat sarovar.",
+  "variants": "Two seed-era claims are dropped as unverified: the 'kanda-mula roots' diet of Bharata (the opened passages give bark dress, matted locks and fasting instead) and any Chakrathirtha association (no opened source carries it - likely confusion with a separate Chakra Tirtha in Ayodhya town). The stay's length varies: twelve years per the Puranic Encyclopedia against the fourteen of travel lore, both attributed. Distances disagree across opened sources (15 km, 15 km from Faizabad, nearly fourteen miles) and a range is stated. The lexica place another Nandigrama near Daulatabad - a lexicon variant, not this site; and a Buddhist-geography speculation equates the epic Nandigrama with a Nandgaon of Oudh, also not adopted. Unopened snippets name a Bharat Koop fed by the waters of twenty-six tirthas, a Gaya Koop and a Bharat Gufa - none adopted without an opened source. The modern political Nandigrams (Bengal, and the UP election village) are different places entirely."
+}

@@ -1,0 +1,150 @@
+{
+  "id": "madhaveshwari-alopi-prayagraj",
+  "slug": "madhaveshwari-alopi-prayagraj",
+  "name": "Alopi Devi Temple, Prayagraj",
+  "altNames": [
+    "Alopi Devi Mandir",
+    "Alopi Bagh Mandir",
+    "Alopshankari Devi Temple",
+    "Alopi Shankari",
+    "Alopi Mata Mandir",
+    "Madhaveshwari Shakti Peetha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Alopi Devi (Alopshankari)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Bhakti Bharat temple listing: 25.4441531, 81.8708747",
+      "Mapcarta Alopibagh locality: 25.44524, 81.86561; independent locality corroboration, approximately 550 m west"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj",
+    "district": "Prayagraj",
+    "lat": 25.44415,
+    "lng": 81.87087,
+    "note": "Pin represents the Alopi temple vicinity in Alopibagh. The second independent reference locates the neighbourhood, not the sanctum; entrance and cradle positions are not surveyed."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Alopi Devi Temple in Alopibagh, Prayagraj, centres worship on a cloth-covered cradle rather than a sculpted goddess. It is a recognised local Shakti Peetha, associated with the wider Prayaga traditions of Madhaveshwari and Lalita.",
+  "legend": [
+    {
+      "text": "In the Shakti Peetha tradition, the sacred geography of Prayaga is connected with the dismemberment of Sati’s body. Rana P. B. Singh and Ravi S. Singh associate Prayaga with the fingers, the goddess Lalita and Bhairava Bhava, identifying the modern place as Alopi Devi. A separate devotional account describes the right hand disappearing here. These are explanations of sacred presence, rather than evidence for a bodily relic or a dated event.",
+      "attributedTo": "Shakta peetha tradition; Singh and Singh, Sacred Places of Goddesses in India; local account recorded by Trawell"
+    },
+    {
+      "text": "Another local story concerns a newly married woman travelling in a wedding party. When robbers attacked the procession and opened her carriage, the bride had vanished. Devotees understood the disappearance as a manifestation of the goddess and began worshipping the doli. This account explains the cradle through the vanished bride, while the Sati account explains it through the disappearance of the goddess’s body. Neither story supplies a securely established foundation date.",
+      "attributedTo": "Local vanished-bride tradition recorded by Trawell"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Foundation date unknown",
+        "text": "The district administration calls the shrine ancient, but provides no dated inscription, patron or construction record. Its account establishes the temple’s location and continuing worship rather than the age of the standing fabric. A precise founding century cannot presently be assigned, and the antiquity of Prayaga as a pilgrimage centre does not itself date this particular temple.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Early twentieth-century social history",
+        "text": "Historian Ramnarayan S. Rawat discusses Alopi Devi in his account of campaigns for temple entry and access to public wells. He records Purshottam Das Tandon and Madan Mohan Malaviya leading members of the Chamar community to Alopi Devi temples in Prayag, followed by priestly purification. The passage places the shrine within the contested history of caste and religious access. It does not establish a foundation date or a building phase, and the passage does not supply an exact date for this particular visit.",
+        "confidence": "certain",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri fair"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months are generally more comfortable for a city pilgrimage; Navratri brings festival crowds.",
+    "howToReach": "Reach Prayagraj by rail, road or air, then continue by local transport to Alopibagh, west of Daraganj. Specify Alopi Devi Temple when arranging the final journey: Lalita Devi at Mirapur is a separate shrine. The map is a temple-vicinity reference and should not be used as a surveyed entrance.",
+    "officialUrl": "https://prayagraj.nic.in/top-attractions/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Places of Interest: Alopi Devi and Lalita Devi",
+      "url": "https://prayagraj.nic.in/top-attractions/",
+      "type": "official",
+      "publisher": "District Prayagraj",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alopi Devi Mandir",
+      "url": "https://www.trawell.in/uttar-pradesh/prayagraj/alopi-devi-mandir",
+      "type": "lead",
+      "publisher": "Trawell",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Sacred Places of Goddesses in India: Singh and Singh, tables 2.2 and 2.3",
+      "url": "https://mantra-yoga.org/Singh_Rana_2010.pdf",
+      "type": "primary",
+      "publisher": "Rana P. B. Singh and Ravi S. Singh",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "publisher": "Sanskrit Documents",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Dalit Studies: Rawat, Colonial Archive versus Colonial Sociology, p. 68",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/93/79/2020719379/2020719379.pdf",
+      "type": "primary",
+      "publisher": "Duke University Press, 2016",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alopi Devi Mandir: coordinates and devotional practices",
+      "url": "https://www.bhaktibharat.com/en/mandir/alopi-devi-mandir",
+      "type": "lead",
+      "publisher": "Bhakti Bharat",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alopibagh locality map",
+      "url": "https://mapcarta.com/33716138",
+      "type": "lead",
+      "publisher": "Mapcarta / GeoNames locality 10685230",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Re-reviewed disputed record under the prevailing-identification policy. District government and independent scholarship support Alopi as a living Prayaga peetha; Madhaveshwari remains an associated peetha name, not a separately demonstrated principal image. Kept Lalita Devi claimant relation and brief alternatives. Removed unsupported building materials/style, Maratha attribution, visitor-growth history and uncorroborated festivals. Approximate point uses Bhakti Bharat, corroborated only at neighbourhood scale by independent Mapcarta locality data; no surveyed cradle/entrance. Old contradictory verification notes superseded. mahakumbh.in government attribution was not established and is removed. No foundation date established.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The distinctive feature is the arrangement of the inner worship space: the district description records a round platform, coloured cloth and a small cot. The cradle is the focus of goddess worship, although this does not mean the entire complex lacks images. The official account also mentions an image of Shiva and a Shivalinga. No measured architectural survey was established for this review, so the temple is not assigned a specific historical style or a dated masonry phase.",
+  "rebuilding": "A reliable sequence of repairs or replacement buildings has not been established. Accounts of Maratha improvements around the Sangam should not automatically be read as records of work on this shrine. The present temple’s continued use and the traditions attached to it are better documented than its successive construction campaigns.",
+  "significance": "Alopi belongs to Prayagraj’s living goddess pilgrimage landscape. Its peetha identification has support beyond travel directories: the geographical study by Singh and Singh explicitly links Prayaga and Alopi Devi. The eighteen-seat hymn names Madhaveshwari at Prayaga, but gives neither an Alopibagh street address nor the name of the present temple. Lalita Devi in Mirapur is also recognised in local peetha worship. These overlapping identifications are retained as context rather than made into a claim that only one modern shrine can express the sacred seat.",
+  "ritualsNote": "Devotees offer reverence before the covered cradle. Published devotional descriptions also record protective threads and touching the doli; fulfilment of vows is a matter of faith, not a guaranteed result. Navratri brings a substantial fair, confirmed by the district administration. Follow the temple’s instructions around the central worship space and confirm any special observances locally.",
+  "variants": "Prayaga is named Madhaveshwari in the eighteen-seat hymn. Singh and Singh identify the fingers/Lalita/Bhava peetha with Alopi Devi; other scholarship and local worship also recognise Lalita Devi at Mirapur. The right-hand disappearance and vanished-bride narratives are local alternatives, not proof that the shrines are identical.",
+  "related": [
+    {
+      "siteSlug": "prayagraj",
+      "relation": "part-of",
+      "note": "Temple within the Prayagraj town record."
+    },
+    {
+      "siteSlug": "lalita-devi-prayagraj",
+      "relation": "claimant",
+      "note": "Both temples are identified with the Prayaga Shakti Peetha (fingers of Devi; goddess Lalita); sources disagree on which, or whether both."
+    }
+  ]
+}

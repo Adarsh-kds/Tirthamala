@@ -1,0 +1,145 @@
+{
+  "id": "mookambika-kollur",
+  "slug": "mookambika-kollur",
+  "name": "Mookambika Temple, Kollur",
+  "altNames": [
+    "Kollur Mookambika",
+    "Sri Mookambika Devi Temple",
+    "Kollur Sri Mookambika Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Mookambika"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 205016790 ('Kollur Sri Mookambika Temple', the mapped temple footprint of roughly 80 by 90 metres, wikidata-linked): node centroid about 13.86387, 74.81462",
+      "Wikidata Q3595863 P625: 13.86377778, 74.81461111 - about 10 m from the OSM centroid; unlike the record's previous point this value differs from the English-Wikipedia infobox and reads as an independent gazette-style measurement",
+      "Wikipedia infobox DMS 13.86389, 74.81444 (the record's previous, single source) - about 22 m north-east, still inside the mapped footprint"
+    ],
+    "state": "Karnataka",
+    "city": "Kollur",
+    "district": "Udupi",
+    "lat": 13.86378,
+    "lng": 74.81461,
+    "note": "The pin is the Wikidata point confirmed inside the mapped OpenStreetMap temple footprint, with the OSM centroid 10 m away (exact). The old pin was the Wikipedia DMS value and moves 22 m south-west - a refinement within the same building, not an error fix. Taluk: Byndoor in current official use (carved from Kundapur; the temple's older postal addresses still say Kundapur taluk)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A major Shakta temple at Kollur village in Udupi district's Byndoor taluk, Karnataka, at the foot of the Kodachadri range on the southern bank of the Souparnika river. The sanctum centres on a self-manifested (swayambhu) Jyotirlinga divided by a golden line into a left half identified with Shakti - Mahakali, Mahalakshmi and Mahasaraswati - and a right half with Brahma, Vishnu and Shiva, so that goddess and gods are worshipped in a single emblem. A four-armed panchaloha image of Mookambika, seated in padmasana with conch and discus, stands before the linga. Karnataka counts the shrine among the seven Mukti Sthalas of Parashurama's creation, and pilgrims - very many from Kerala - revere the goddess as a bestower of learning and speech.",
+  "legend": [
+    {
+      "text": "The demon Kaumasura won Shiva's favour through penance; before he could claim the boon of invincibility the goddess struck him mute, earning him the name Mookasura. Slain by the Devi at the spot called Marana Katte, he gave her the name Mookambika - she who subdued Mooka.",
+      "attributedTo": "Temple tradition, as told by the Karnataka HR&CE Department and Karnataka Tourism (Dinamalar's variant has the demon surrender rather than die)"
+    },
+    {
+      "text": "The sage Kola Maharshi worshipped the linga here and asked that Shiva and the Goddess remain at the place forever; a Jyotirlinga crossed by a golden line appeared, and Kollur is named for his worship.",
+      "attributedTo": "Temple tradition, reported by Dinamalar and the lead article"
+    },
+    {
+      "text": "Adi Shankaracharya, meditating near Kodachadri - the Sarvajna Peetha above Kollur preserves his seat - had a vision of the goddess and installed her panchaloha image on a Sri Chakra pedestal.",
+      "attributedTo": "Local tradition; every opened source frames the Shankara association as tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "8th century CE (tradition)",
+        "text": "The Shankaracharya association is the anchor of the temple's own dating: Karnataka Tourism places the shrine around the 8th century CE on this basis, and the lead article credits a king Halugallu Veera Sangayya with building the temple around 800 CE - a claim carried there without citation. No inscription or dated record was found in any opened source, so the whole early chronology stays traditional.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "16th to 18th century",
+        "text": "Rulers of the Keladi dynasty funded much of the temple's construction and expansion, leaving a complex that blends Dravidian, Vijayanagara and Hoysala styles.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navaratri (Ashvina), with the Saraswati Puja procession",
+    "Vijayadashami - Vidyarambham, when thousands of children write their first letters",
+    "Rathotsava in Phalguna (March-April), with the float festival on the Moola nakshatra day",
+    "Ashtami rituals in June-July"
+  ],
+  "visiting": {
+    "howToReach": "By road from Udupi (about 75 km) or Kundapur (36 km), with buses from Mangaluru (about 130-140 km); the railhead is Mookambika Road/Byndoor (30 km) and the nearest airport Mangaluru.",
+    "bestSeason": "October to March; Navaratri and Vidyarambham bring the largest crowds.",
+    "officialUrl": "https://itms.kar.nic.in/hrcehome/index_temple.php?tid=62"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Mookambika Temple, Kolluru (HR&CE temple page)",
+      "url": "https://itms.kar.nic.in/hrcehome/index_temple.php?tid=62",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious Institutions and Charitable Endowments Department, Government of Karnataka (re-opened live; the Kannada account of the linga's halves, the golden chain, Kaumasura, the Shankara establishment and the timings)"
+    },
+    {
+      "title": "Sri Mookambika Devi Temple",
+      "url": "https://udupi.nic.in/en/tourist-place/sri-mookambika-devi-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Udupi, Government of Karnataka (the Mukti Sthala listing, the Souparnika and access distances; also cites the Skanda Purana for the kshetra)"
+    },
+    {
+      "title": "Sri Mookambika Temple, Kollur",
+      "url": "https://karnatakatourism.org/en/attractions/sri-mookambika-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Karnataka Tourism (the Byndoor taluk location, the legend with Marana Katte, Vidyarambham, the 8th-century dating frame and the Keladi patronage)"
+    },
+    {
+      "title": "Mookambika - Kollur (Dinamalar page 102)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=102",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the Sarvajna Peetha and Kola etymology, the abhisheka-only visibility of the golden line, rituals; carries the inverted-halves iconography variant)"
+    },
+    {
+      "title": "Kollur Mookambika Temple",
+      "url": "https://en.wikipedia.org/wiki/Kollur_Mookambika_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (its Halugallu Veera Sangayya c. 800 CE builder claim is uncited and stays tradition)"
+    },
+    {
+      "title": "Wikidata item Q3595863 (Kollur Mookambika Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3595863.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (P625 coordinate 13.86377778, 74.81461111, differing from the English-Wikipedia DMS value)"
+    },
+    {
+      "title": "OpenStreetMap way 205016790: Kollur Sri Mookambika Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/205016790",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple footprint)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Re-opened both seed officials live - the Karnataka HR&CE ITMS temple page (whose Kannada text settles the iconography: the golden chain dividing the linga, goddess triad left, Trimurti right) and the Udupi district page (Mukti Sthala, Souparnika) - and added Karnataka Tourism's attraction page (a third official: taluk, legend, Vidyarambham, Keladi patronage) and Dinamalar's temple page. The old blockers are closed: the coordinate now rests on the mapped OpenStreetMap temple footprint with the Wikidata point 10 m from its centroid (exact; the old Wikipedia-only pin moves 22 m within the same building); architecture and festivals are now sourced (abhisheka-only visibility of the golden line per Dinamalar; the four festivals per the officials); and the early chronology is honestly traditional with the uncited builder claim named as such. The Sarvajna Peetha seat above Kollur and the Kodachadri connection are recorded as tradition. Failed fetches recorded: wisdomlib twice (404 - no opened Purana translation), kollurmookambikatemple.org (403); the aggregator site opened but is not cited as the temple's own.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The sanctum holds the swayambhu Jyotirlinga with its golden line (the HR&CE's Kannada account calls it the chinnada sarapali, the golden chain); abhisheka is offered only to the linga, and the line is visible to devotees mainly then. The four-armed panchaloha goddess sits in padmasana with conch and discus; the roof is copper with gilded crests under a tall gopuram. Subsidiary shrines serve Dashabhuja and Panchamukha Ganapathi, Subrahmanya, Vishnu, Hanuman, Virabhadra and the nagas, and the Saraswati Mandapam stands in the southern outer courtyard.",
+  "significance": "One of Karnataka's seven Mukti Sthalas and a supreme vidya-sthana of the south: thousands of children begin their letters here at Vijayadashami. The shrine is especially beloved of Malayali pilgrims, and the abhisheka water and the herbal kashayam prasadam are its distinctive offerings.",
+  "variants": "The halves of the linga are the record's main variance: the two official sources (HR&CE and Karnataka Tourism) and the lead article agree on the goddess triad (Mahakali, Mahalakshmi, Mahasaraswati) on the left and Brahma-Vishnu-Shiva on the right, while Dinamalar inverts this - the officials' reading is followed and Dinamalar's kept as variant. The demon is Kaumasura in the official accounts (mute, hence Mookasura) with Dinamalar's variant a surrender rather than a slaying; the spelling 'Kamhasura' sometimes seen was not found in opened sources. Taluk: Byndoor currently, Kundapur in the temple's older postal address - the same area. The Wikipedia builder (Halugallu Veera Sangayya, c. 800 CE) is uncited. The Skanda Purana attribution for the kshetra comes from the district page; no translation of that mahatmya could be opened (two wisdomlib searches 404), so no Purana passage is quoted. The sites kollurmookambika.co.in (an SEO aggregator linked from Wikidata) and kollurmookambikatemple.org (403) are not the temple's own and are not cited.",
+  "ritualsNote": "Darshana hours are 05:00-13:30 and 15:00-21:00 per the HR&CE temple page. The Maha Chandika Yaga is performed on Mahanavami; unusually, worship continues here during eclipses."
+}

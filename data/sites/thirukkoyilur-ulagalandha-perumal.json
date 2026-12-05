@@ -1,0 +1,128 @@
+{
+  "id": "thirukkoyilur-ulagalandha-perumal",
+  "slug": "thirukkoyilur-ulagalandha-perumal",
+  "name": "Ulagalandha Perumal Temple, Thirukkoyilur",
+  "altNames": [
+    "Thirukkovalur",
+    "Tirukkovilur",
+    "Thirukovilur",
+    "Tirukoilur",
+    "Trivikrama Perumal Temple, Thirukkoyilur",
+    "Thiruvikramaswamy Temple, Tirukkovilur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Ulagalandha Perumal (Trivikrama; colossal wooden moolavar, one foot raised aloft)",
+    "Poongodhai (Poongoval) Nachiyar; Pushpavalli in some lists"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 178119229 (Sri Ulagalandha Perumal temple)",
+      "TN Temples Project (about 55 m)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukkoyilur",
+    "district": "Kallakurichi",
+    "note": "On the Thenpennai (South Pennar) at Thirukkoyilur, Kallakurichi district (Viluppuram before 2019).",
+    "lat": 11.96706,
+    "lng": 79.20202
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Ulagalandha (Trivikrama) Perumal temple at Thirukkoyilur on the Thenpennai is the Divya Desam of Vamana's three strides at Mahabali's sacrifice, the traditional meeting-place of the first three Alvars, and one of the Pancha Krishna Kshetrams.",
+  "legend": [
+    {
+      "text": "Vishnu came as the dwarf to Mahabali's sacrifice and grew into Trivikrama, covering the worlds in two strides and placing the third upon the king - the sthala of the strides is here by local tradition. A further telling has the sage Mrikandu and his queen Mitravati, tested with the feeding of the Lord's universal form by the Thenpennai, granted darshan here; Brahma's foot-washing of the raised foot is said to have made the Chakra Theertha.",
+      "attributedTo": "Bhagavata Purana tradition and the TN Temples Project's sthala account"
+    },
+    {
+      "text": "The meeting of the first three Alvars belongs to Sri Vaishnava hagiographic tradition: Poigai, Bhoothath and Pey, sheltering in a narrow space in Mrikandu's ashrama here - room for one, then two, then three - each lit his inner lamp and found a fourth presence among them, Vishnu himself, and the place is honoured as a mukti-sthalam.",
+      "attributedTo": "Sri Vaishnava hagiographic tradition as recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early-medieval Chola to Nayak",
+        "text": "An early-medieval Chola core with Vijayanagara and Madurai Nayak additions is the received account; no inscription or epigraphic edition was opened for the temple. Sangam-age associations (the Malayaman chief Tirumudikari, the poet Kapilar) remain lead-sourced tradition.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Thirukkoyilur is a taluk town on the Thenpennai, reached by road and rail via Viluppuram, with Chennai the far terminus."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Periya Thirumozhi 2.10)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Thiruvandhadhikal; Thirunedunthandakam; Thirumadal)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Trivikrama Perumal, Tirukovilur",
+      "url": "https://tntemplesproject.in/2017/12/30/trivikrama-perumal-tirukovilur-viluppuram/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Temples of Tamil Nadu (listing)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/temples",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "OpenStreetMap way 178119229 (Sri Ulagalandha Perumal temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/178119229",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Ulagalantha Perumal Temple, Thirukkoyilur",
+      "url": "https://en.wikipedia.org/wiki/Ulagalantha_Perumal_Temple,_Thirukkoyilur",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Periya Thirumozhi (Tamil wiki text, second decad witness)",
+      "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AE%BF%E0%AE%AF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81%E0%AE%B3%E0%AE%BF%E0%AE%9A%E0%AF%8D%E0%AE%9A%E0%AE%BF",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Divya Prabandham e-texts (Poigai MTA 77/86, Bhoothath ITA 70, Thirumangai PT 2.10 with its refrain, TNT 6/7/17 and the Thirumadal verse; the Tamil wiki PT text as second witness on the decad boundary) and the TN Temples Project page; Tamil Nadu Tourism's temples listing opened as the official source. THE FAMOUS ATTRIBUTION RESOLVED WITH AN HONEST NEGATIVE: Peyalvar's own verses never name Kovalur - the three-Alvars meeting (Poigai's MTA 86 praising 'the narrow passage of Koval' is the closest textual anchor) is carried as hagiographic tradition, exactly as the protocol requires. The moolavar is wood - a notable iconographic fact from the TNTP page. Thayar corrected to Poongodhai with Pushpavalli as the list variant. Coordinates: OSM way 178119229 with TNTP ~55 m - exact. No HR&CE tid was found (two search failures; the scrollable register is a PDF, unfetchable) and no festival details could be confirmed - gaps recorded, festivals left empty.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "The sanctum holds a colossal wooden Trivikrama, one foot raised aloft (the TN Temples Project describes the left leg raised), the discus in the left hand and the conch in the right, with a Vamana shrine behind the sanctum and - unusually - a Durga (Vishnudurga) shrine near it, and a saligrama Krishna beside. An eleven-tier rajagopuram of about 59 m rises over roughly five acres.",
+  "rebuilding": "Vijayanagara and Nayak additions are the recorded renewals; the temple is administered under HR&CE.",
+  "significance": "One of the 108 Divya Desams and one of the five Pancha Krishna Kshetrams. The corpus: Poigai Alvar's Mudal Thiruvandhadhi verses 77 and 86 - the latter praising 'the narrow passage of beautiful Koval', read as the very spot of the Alvars' meeting - Bhoothathalvar's Irandam Thiruvandhadhi 70, and Thirumangai Alvar's full decad Periya Thirumozhi 2.10 ('Him I saw at holy Thirukkovalur') with his Thirunedunthandakam 6, 7 and 17 and a Periya Thirumadal verse. An honest negative: Peyalvar's own hundred verses never name Kovalur - his presence at the meeting rests on the tradition and the work's invocatory taniyan.",
+  "ritualsNote": "No ritual details were confirmed from opened sources; the gap is recorded.",
+  "variants": "The consort is Poongodhai (Poongoval) Nachiyar in the better-attested sources against Pushpavalli in one list. Peyalvar's traditional presence is distinguished from his corpus absence. The gopuram's 'third tallest in Tamil Nadu' claim rests on a single lead and is not asserted. This is one of three Trivikrama Divya Desams verified this batch - Sirkazhi's Thadalan (left foot lifted in asking) and Kanchipuram's Thiruooragam colossus are distinct shrines with distinct iconography."
+}

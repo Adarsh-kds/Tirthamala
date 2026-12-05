@@ -1,0 +1,153 @@
+{
+  "id": "thiruthetriambalam-senganmal",
+  "slug": "thiruthetriambalam-senganmal",
+  "name": "Lakshmiranga Perumal Temple, Thiruthetriambalam",
+  "altNames": [
+    "Thiruthetriyambalam",
+    "Tirutetriambalam",
+    "Thiru Thetriambalam",
+    "Pallikonda Ranganathar Temple",
+    "Palli Konda Perumal Temple",
+    "Senkanmal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Senganmal Ranganatha (Lakshmiranga Perumal, Pallikonda Ranganathar, Vishnu, reclining)",
+    "Sengamalavalli Thayar",
+    "Lakshmi Narayana (utsavar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3759849398 ('Thiru Thetriambalam', amenity=place_of_worship, hindu): 11.176515, 79.777380",
+      "Field-visitor map pin (Veludharan, 2023) 11.176502, 79.777455 - about 8 m",
+      "TN Temples Project 11.176557, 79.777275 - about 12 m"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thiruthetriambalam)",
+    "district": "Mayiladuthurai",
+    "note": "The pin is the mapped temple node, with three further witnesses within 22 m; the Tamil Wikipedia's point about 210 m away appears to be a village point and is rejected. The English Wikipedia point also lies within 22 m. The Thiruarimeya Vinnagaram record (a separate Divya Desam) lies about 230 m south-west; the two shrines are distinct.",
+    "lat": 11.17652,
+    "lng": 79.77738
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Lakshmiranga Perumal Temple at Thiruthetriambalam, near Thirunangur in Sirkazhi taluk, Mayiladuthurai district, Tamil Nadu, is one of the 108 Divya Desams and one of the eleven Thirunangur Tirupathis. Vishnu is worshipped as Senganmal Ranganatha - the red-lotus-eyed Lord - in bhujanga sayana, reclining on Adisesha with four arms and facing east, Sridevi at his head and Bhudevi at his feet, with Sengamalavalli Thayar in a separate east-facing shrine. It is the only Divya Desam called an Ambalam and the only reclining deity among the eleven Thirunangur shrines. Thirumangai Alvar sang it in Periya Tirumozhi 4.4.",
+  "legend": [
+    {
+      "text": "After slaying Hiranyaksha in his Varaha form, Vishnu rested here, his eyes reddened from battle - hence Senganmal, the red-eyed Lord.",
+      "attributedTo": "Sthala purana, as retold by the TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "The eleven Tirunangur shrines share one legend: after Sati's death Shiva danced in fury, and at the gods' plea Vishnu appeared in eleven forms to calm him; the Ranganatha of Srirangam is believed to have come here at Shiva's request, so worship here is held equal to Srirangam's.",
+      "attributedTo": "Thirunangur sthala tradition, as retold by the TN Temples Project"
+    },
+    {
+      "text": "Surya, fearing Rahu, is said to have hidden in the temple's Pushkarini and received Vishnu's blessing; the tank is called Surya Pushkarini. The place-name comes from tetri, a raised ground - the temple sits on a mound.",
+      "attributedTo": "Local tradition, as retold by the TN Temples Project and Dinamalar"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally 6th-9th century)",
+        "text": "Thirumangai Alvar sang the shrine in the ten verses of Periya Tirumozhi 4.4, read in the opened transliteration; the Tamil tradition records him as the sole singer with exactly ten pasurams.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Pallava-Chola (attributed)",
+        "text": "A field observer suggests a 7th-8th century Pallava core with Chola-period rebuilding; no inscriptions are published in the opened sources, so the dating stays attributed and tentative.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Living management",
+        "text": "The temple is administered under the Thirunangur Ezhu Koil Adheenam, whose trustees manage the Nangur shrines' joint festivals.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Tirumangai Alvar Mangalasasana Utsavam with Garuda Sevai in the month of Thai, on the day after the new moon, when the eleven Thirunangur deities assemble and each temple's pasurams are recited at its shrine",
+    "Vaikunta Ekadasi (Margazhi)",
+    "Aadi new-moon theerthavari to the sea at Poompuhar"
+  ],
+  "visiting": {
+    "howToReach": "About 10 km east of Sirkazhi toward Thiruvenkadu and about 3 km off the Chennai-Nagapattinam road by the Annankoil-Nangur road; Sirkazhi is the nearest railway station, with lodging at Mayiladuthurai (23-26 km) or Sirkazhi."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Pallikonda Ranganathar, Tirunangur",
+      "url": "https://tntemplesproject.in/2019/12/19/pallikonda-ranganathar-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Sri Senganmal Ranganathar Temple (Dinamalar page 306)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=306",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Sri Senganmal Ranganathar Temple, Thiruthetriambalam (field visit, July 2023)",
+      "url": "https://veludharan.blogspot.com/2023/07/sri-senganmal-ranganathar-temple.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Veludharan (heritage field-visit blog, with the PTm 4.4.8 verse and architectural detail)"
+    },
+    {
+      "title": "Periya Thirumozhi 4.4 (Sri Vaishnava Bhakti List archives)",
+      "url": "https://ramanuja.org/sri/BhaktiListArchives/Article?p=jul99/0055.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "ramanuja.org (full ten-verse decad in transliteration)"
+    },
+    {
+      "title": "Thiruthetriyambalam (Tamil)",
+      "url": "https://ta.wikipedia.org/wiki/திருத்தெற்றியம்பலம்",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (Tamil)"
+    },
+    {
+      "title": "Thiruthetriyambalam",
+      "url": "https://en.wikipedia.org/wiki/Thiruthetriyambalam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (its Poigai Alvar attribution and tank story are contradicted by the opened sources and are not used)"
+    },
+    {
+      "title": "OpenStreetMap node 3759849398: Thiru Thetriambalam",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3759849398",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the TN Temples Project and Dinamalar pages, a 2023 field-visit heritage blog with the PTm 4.4.8 verse and architectural observation, and the full ten-verse decad of Periya Tirumozhi 4.4 in transliteration on ramanuja.org (primary) - fixing the Alvar attribution as Thirumangai alone and supporting the 'only Ambalam' and 'only sayana among the eleven' distinctions. No HR&CE page could be opened (the site renders as a JS app in search), recorded honestly; the Pallava-Chola dating stays attributed to a single field observer with no published inscriptions. The proposed 'Pancha Krishna' and 'Pancha Rama' groupings found no support in opened sources and are rejected; the verified grouping is the eleven Tirunangur Tirupathis. Coordinates: the OpenStreetMap node named for the temple with three witnesses within 22 m (a Tamil Wikipedia village-point outlier rejected) - exact; the pin moves about 12 m. Distinctness from the Thiruarimeya Vinnagaram record 230 m away confirmed. Failed fetches recorded: two English Wikipedia pages (404) and an empty photon query.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A single-prakaram east-facing temple with an entrance arch crowned by stucco Ranganatha and a rectangular garbhagriha built to hold the reclining image, its kapota-bandha adhishthanam and Vishnukanta pilasters supporting a two-tier sala-kara stucco Veda Vimanam. The mahamandapa holds the twelve Alvars and Hanuman, and the utsava images of Lakshmi Narayana, Sridevi, Bhudevi and Santana Gopala stand before the moolavar.",
+  "significance": "The only sayana-kolam Perumal among the eleven Thirunangur temples, and unusually four-armed for a reclining image; worship here is believed to equal Srirangam darshan, and it is the only Divya Desam styled an Ambalam.",
+  "ritualsNote": "Pancharatra agama worship is followed, with tulsi archana and sarkarai pongal offerings; the temple is open 06:00-11:00 and 17:00-20:00.",
+  "variants": "The seed's Thayar alias 'Rakthapankajavalli' is unconfirmed in any opened source and is dropped; Sengamalavalli is the attested form. The utsavar is called Lakshmi Narayana by the field visitor but Senganmal/Pallikonda Ranganathar by Dinamalar - recorded as variance. The English Wikipedia's Poigai Alvar attribution and its Arjuna-dug tank story are contradicted (the tank story belongs to Thiruppaarththanpalli) and are treated as errors. District attributions to Nagapattinam on older pages predate the 2020 reorganization; the current district is Mayiladuthurai (Sirkazhi taluk)."
+}

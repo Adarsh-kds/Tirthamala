@@ -1,0 +1,111 @@
+{
+  "id": "chandrabhaga-prabhas",
+  "slug": "chandrabhaga-prabhas",
+  "name": "Chandrabhaga Shakti Peetha, Prabhas",
+  "altNames": [
+    "Prabhas Shakti Peeth",
+    "Chandrabhaga Devi",
+    "Chandrabhaga Devi Temple",
+    "Prabhas Shaktipeeth",
+    "Chandrabhaga Shakti Peeth"
+  ],
+  "kind": "shrine",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Chandrabhaga",
+    "Vakratunda (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "BhaktiBharat's named Chandrabhaga Shakti Peeth listing and photographed visit account:20.883719,70.409745; https://www.bhaktibharat.com/en/mandir/chandrabhaga-shakti-peeth. Located east of Ram Mandir near Harihar Van and Triveni Check Dam Road. Coordinate acquisition method not documented.",
+      "Old20.8881,70.4011 was a Somnath/locality proxy, about1.02km northwest of this reference, not evidence for the peetha. Green Message identifies the sangam and a Mahakali temple but supplies no independent temple coordinate."
+    ],
+    "state": "Gujarat",
+    "city": "Prabhas Patan (near Veraval)",
+    "district": "Gir Somnath",
+    "lat": 20.883719,
+    "lng": 70.409745,
+    "note": "Approximate reference for the Chandrabhaga shrine described by BhaktiBharat near Triveni Sangam, replacing the old Somnath/locality point. This is one documented contemporary identification of the peetha. The confluence and Mahakali identifications remain acknowledged; no surveyed entrance or exclusive identification is claimed."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Chandrabhaga is the goddess named for Prabhasa in the Shakti Peetha tradition, with Vakratunda as Bhairava. A contemporary pilgrimage account identifies a worshipped shrine near Triveni Sangam, east of the Somnath Trust's Ram Mandir in Prabhas Patan. Other accounts associate the peetha with the confluence or a nearby Mahakali temple.",
+  "legend": [
+    {
+      "text": "Verse 43 of the Peetha Nirnaya text transcribed and translated by Green Message places Sati's stomach, udara, at Prabhasa. It names the goddess Chandrabhaga and her Bhairava Vakratunda. This is an attributed sacred tradition, not archaeological evidence for a bodily relic or the age of a modern temple. The edition's association with Triveni Sangam and a Mahakali temple is a modern editorial identification, separate from the Sanskrit verse.",
+      "attributedTo": "Peetha Nirnaya, verse 43, Green Message online transcription and translation; its Prabhasa location commentary"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Contemporary shrine identification",
+        "text": "BhaktiBharat publishes a visit account and photograph gallery identifying a present shrine as Chandrabhaga Shakti Peeth, also called Maa Maha Laxmi Mandir. This supplies evidence for a worshipped destination, but does not establish its foundation date, historical patron or continuity with an earlier building.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri, reported by the contemporary shrine guide"
+  ],
+  "visiting": {
+    "howToReach": "Reach Prabhas Patan through the Somnath-Veraval area, then ask for Chandrabhaga Shakti Peeth near Triveni Sangam. BhaktiBharat describes the approach beside Ram Mandir towards Harihar Van, using Triveni Check Dam Road. Confirm the shrine name locally because guides use differing identifications. Somnath Trust's visitor pages describe the surrounding pilgrimage places."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Peetha Nirnaya: Sanskrit text and translation, verse 43",
+      "url": "https://greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Green Message online transcription and translation; textual variants acknowledged"
+    },
+    {
+      "title": "Prabhasa Shakti Peetha: modern location commentary",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/prabhasa_shakti_peetha.php",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Green Message"
+    },
+    {
+      "title": "Shri Chandrabhaga Shakti Peeth: visit account, photographs and named coordinate",
+      "url": "https://www.bhaktibharat.com/en/mandir/chandrabhaga-shakti-peeth",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "BhaktiBharat"
+    },
+    {
+      "title": "Nearest places: Triveni Ghat and Ram Mandir context",
+      "url": "https://somnath.org/nearest-places/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Shree Somnath Trust; surrounding geography, not endorsement of an exclusive peetha identification"
+    },
+    {
+      "title": "Chandrabhaga Shakti Peeth: alternative confluence-only account",
+      "url": "https://www.hindu-blog.com/2025/12/chandrabhaga-shakti-peeth-temple-gujarat.html",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Hindu Blog, Abhilash Rajendran"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Textual triad directly read in Sanskrit/translation verse43; distinguish modern Green Message Mahakali/sangam commentary from the verse. Independent BhaktiBharat visit/gallery provides a present named shrine and coordinate; Somnath Trust confirms surrounding Triveni/Ram Mandir geography but does not establish peetha exclusivity. D25 adopt documented contemporary identification retaining Mahakali and confluence alternatives. Replace unsupported universal no-temple/ruined-platform assertion. One named approximate coordinate under D15, acquisition unestablished; old Somnath proxy about1.02km away rejected. Remove contradictory same-complex relation to Somnath: proximity is not a valid same-complex relationship. No new entity or circuit edits. Temple Purohit403 respected; newer derivative/AI pilgrimage directories not counted as independent corroboration. No dated foundation, fixed hours or images added. Evidence:research/five-sites-chandi-devi-to-hirapur-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "A built worship place is documented in BhaktiBharat's gallery. Its description lists a goddess shrine with additional images and sacred features. No measured architectural inventory, securely dated building phase or excavated predecessor was established; an ancient ruined platform is therefore not presented as the surviving monument.",
+  "significance": "The peetha belongs to the wider Prabhas pilgrimage landscape on Gujarat's Saurashtra coast. Somnath Trust describes Triveni Ghat as the sacred confluence of the Hiran, Kapila and Saraswati. The goddess identification adds a Shakta association to this landscape; it does not make this shrine part of Somnath's enclosed temple precinct.",
+  "variants": "Green Message identifies the Triveni confluence and additionally a nearby Mahakali temple. BhaktiBharat identifies and photographs a built shrine near Ram Mandir under the names Chandrabhaga and Maa Maha Laxmi. Hindu Blog describes worship at the confluence without a built temple. These accounts should not be collapsed into proof that every named shrine is the same structure. The present record adopts the documented contemporary shrine reference while retaining the broader sacred-geography alternatives.",
+  "related": [],
+  "rebuilding": "No dated rebuilding sequence for the Chandrabhaga shrine was established. Construction dates belonging to Somnath or the nearby Ram Mandir should not be transferred to this place.",
+  "ritualsNote": "BhaktiBharat also lists Shivaratri, Shravan observances and Bhairav Jayanti. Confirm present worship arrangements locally; a guide's festival list does not establish the current programme or daily opening hours."
+}

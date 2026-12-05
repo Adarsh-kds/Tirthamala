@@ -1,0 +1,122 @@
+{
+  "id": "erumely-dharma-sastha",
+  "slug": "erumely-dharma-sastha",
+  "name": "Erumely Dharma Sastha Temple",
+  "altNames": [
+    "Erumeli Sree Dharmasastha Temple",
+    "Erumely Valiyambalam",
+    "Valiya Ambalam, Erumeli"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ayyappa"
+  ],
+  "deities": [
+    "Sastha (Dharmasastha, Ayyappa)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap Erumeli Sastha Temple building way337624742, 9.47996,76.84398, acquired through https://mapcarta.com/W337624742; nearby KSRTC bus station and larger temple location distinguish Valiyambalam from Kochambalam.",
+      "Waze named Sree Dharma Sastha Temple listing gives short plus code FRJV+2HQ, Erumeli, Google place ID ChIJGd_bMQxIBjsRu5WkPiZLZvk: https://www.waze.com/live-map/directions/in/kl/erumeli/sree-dharma-sastha-temple%2C-erumely?to=place.ChIJGd_bMQxIBjsRu5WkPiZLZvk. This corroborates the immediate area, not an independently surveyed entrance. Kerala Tourism's festival address places the temple near KSRTC Bus Stand."
+    ],
+    "state": "Kerala",
+    "city": "Erumely",
+    "district": "Kottayam",
+    "lat": 9.47996,
+    "lng": 76.84398,
+    "note": "Approximate reference for the larger Dharma Sastha temple, Valiyambalam, near Erumeli's KSRTC bus stand. Kochambalam, also called Petta Sastha Temple, and the Vavar mosque are separate nearby stops on the traditional procession route."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Erumely's Dharma Sastha temple, commonly called Valiyambalam, is an important Ayyappa shrine in Kottayam district and a gathering place for Sabarimala pilgrims. It is distinct from the smaller Kochambalam, where the traditional Petta Thullal procession begins.",
+  "legend": [
+    {
+      "text": "Kerala's pilgrimage tradition associates Erumeli with Ayyappa's victory over the buffalo demoness Mahishi. Petta Thullal celebrates this victory in one account; another connects the dance with Ayyappa's campaign against Udayan and the assistance of his Muslim companion Vavar. These are traditional explanations of the rite, rather than dated accounts of the temple's construction.",
+      "attributedTo": "Local Ayyappa traditions recorded by Kerala Tourism"
+    }
+  ],
+  "history": {
+    "periods": [],
+    "notes": "Official tourism and regional planning accounts document the temple's place in the Sabarimala pilgrimage. The checked evidence does not establish its original foundation or the date of the surviving building. The temple is administered by the Travancore Devaswom Board."
+  },
+  "festivals": [
+    "Petta Thullal during the Dhanu pilgrimage season (December-January)",
+    "Thiruvutsavam in Kumbham (February-March)"
+  ],
+  "visiting": {
+    "bestSeason": "The Mandala-Makaravilakku pilgrimage season brings the main Petta Thullal gatherings; the temple's annual festival is a separate observance.",
+    "howToReach": "Reach Erumeli by road through Kottayam district. The larger temple is near the KSRTC bus stand. Confirm local arrangements separately if continuing along the forest pilgrimage route to Sabarimala.",
+    "officialUrl": "https://www.keralatourism.org/sabarimala/temple-associated-with-sabarimala"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Temples associated with Sabarimala: Erumely Sree Dharma Sastha",
+      "url": "https://www.keralatourism.org/sabarimala/temple-associated-with-sabarimala",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Sabarimala rituals: Erumeli Petta Thullal",
+      "url": "https://www.keralatourism.org/sabarimala/rituals",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Master Plan for Sabarimala, Regional Module, section3.4.3.2, printed p18 / PDF p20",
+      "url": "https://ntca.gov.in/assets/uploads/Reports/sabarimala/Vol2_Regional_module.pdf",
+      "type": "primary",
+      "publisher": "IL&FS Ecosmart Ltd; government copy hosted by National Tiger Conservation Authority",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "In Sabarimala temple's shadow, a Kerala mosque stands witness to a long history of communal amity, 25October2018",
+      "url": "https://scroll.in/article/899503/in-sabarimala-temples-shadow-a-kerala-mosque-stands-witness-to-a-long-history-of-communal-amity",
+      "type": "secondary",
+      "publisher": "T. A. Ameerudheen, Scroll",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Thiruvutsavam, Dharmasastha Temple, Erumeli: festival and address",
+      "url": "https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=619",
+      "type": "official",
+      "publisher": "Kerala Tourism, Festival Information System",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Travancore Devaswom Board: Erumeli Devaswom directory",
+      "url": "https://travancoredevaswomboard.org/contact-us/",
+      "type": "official",
+      "publisher": "Travancore Devaswom Board",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Erumeli Sastha Temple, OSM building way337624742",
+      "url": "https://mapcarta.com/W337624742",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Sree Dharma Sastha Temple, Erumely: named location listing",
+      "url": "https://www.waze.com/live-map/directions/in/kl/erumeli/sree-dharma-sastha-temple%2C-erumely?to=place.ChIJGd_bMQxIBjsRu5WkPiZLZvk",
+      "type": "secondary",
+      "publisher": "Waze",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official tourism bodies, primary regional planning study section3.4.3.2 and independent2018 on-site reporting directly read; Board directory independently lists Erumeli Devaswom. Identified primary reference as Valiyambalam. Removed Petta Sastha as an interchangeable alias: it names Kochambalam, a separate nearby temple. No new place or merge. Unsupported Uthira Kulam detail, exact festival duration and tantric-rights claim omitted. Foundation/construction date remains unestablished. Old pin9.4801,76.844 agrees within16m with actual OSM temple building9.47996,76.84398; selected mapped building, not distant town coordinate9.4711,76.765. Waze's named plus-code address and official bus-stand address corroborate locality; not independent surveyed entrance evidence. D15 approximate retained. Multiple Kerala Tourism pages are one publisher, distinct from the planning study and original reporting. Precise riverbank claim not needed. Pancha Sastha list recommendation deferred to later circuit review; circuit files untouched. Stable slug, kind, tier, traditions and images preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The larger shrine stands within the town's pilgrimage and market setting, near the bus stand. Kochambalam and Valiyambalam are separate temple sites linked by a route through the Vavar mosque; they are not two sanctums within a single enclosure.",
+  "significance": "Erumeli is a traditional starting point for the forest approach to Sabarimala and is particularly associated with first-time pilgrims. Its linked temple and mosque visits preserve a shared pilgrimage custom. The sacred route through the town is part of the religious experience, alongside worship inside the individual shrines.",
+  "variants": "Lists of Sastha pilgrimage temples vary. Erumeli's established role on the Sabarimala route does not by itself establish a single universal five-temple list. Kochambalam/Petta Sastha and Valiyambalam are linked shrines with different processional roles.",
+  "ritualsNote": "Petta Thullal is a devotional dance accompanied by drums and symbolic martial dress. The Ambalappuzha and Alangad groups have distinct observances. The processional sequence links Kochambalam, the Vavar mosque and Valiyambalam; participants should follow their group's local guidance."
+}

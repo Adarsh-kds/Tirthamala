@@ -1,0 +1,171 @@
+{
+  "id": "dakor-ranchhodraiji",
+  "slug": "dakor-ranchhodraiji",
+  "name": "Ranchhodraiji Temple, Dakor",
+  "altNames": [
+    "Dakor Temple",
+    "Ranchhodrai Temple, Dakor",
+    "Dakorji",
+    "Shri Ranchhodraiji Maharaj Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Ranchhodrai (Krishna)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 476976966 'Ranchhodrai Temple, Dakor' (building=temple, extent 22.75405-22.75456 N, 73.14866-73.14933 E): centroid 22.7544106, 73.1490273 - the adopted pin. The feature's identity is unusually strong: its tags carry the construction year 1772 AND the temple trust's own phone number and website",
+      "The Wikipedia Dakor town coordinate 22.75 N, 73.15 E - coarse town-scale corroboration only (about 600 m south-west), disclosed as such; the load-bearing identification is the mapped building's own tags"
+    ],
+    "state": "Gujarat",
+    "city": "Dakor",
+    "district": "Kheda",
+    "lat": 22.75441,
+    "lng": 73.14903,
+    "note": "Exact: the pin is the centroid of the mapped temple building, whose OpenStreetMap tags carry the trust's contact data - a survey feature of unambiguous identity; the only other opened coordinate is town-scale and is carried as weak corroboration with that basis disclosed. The pin marks the temple itself, not the town or the Gomti lake (which the temple adjoins). The record's previous pin (22.7515, 73.1498, the town-centre value) moves about 330 m north onto the temple. A Wikidata entity encountered in the search (Q63343140) proved to be a DIFFERENT temple (Mul Dwarka, Porbandar) and was excluded - a conflation recorded so it is not reintroduced."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Ranchhodraiji temple at Dakor, in Thasra taluka of Gujarat's Kheda district, stands within fort-like walls beside the Gomti lake in the town's main bazaar. It houses a black touchstone image of Krishna as Ranchhodrai - 'the lord who left the battlefield' - which local tradition holds came from Dwarka in the days of the devotee Bodana. The great temple of 1772, the tallest in the district, is one of Gujarat's foremost Vaishnava pilgrimage centres, drawing streams of walking pilgrims on full-moon days.",
+  "legend": [
+    {
+      "text": "The temple's own account tells of Vijayanand Bodana - a Rajput devotee of Dakor, called Vijayasimha in the Dakor-mahatmya - who carried a tulsi plant on his palm to Dwarka every six months well into old age. Pleased by his devotion, Krishna bade him bring a bullock-cart and rode with him to Dakor. When Dwarka's Gugli priests pursued, Bodana hid the image in the Gomti tank; a spear meant for him struck the hidden image and the water ran red - the tank's earth where it lay is still shown as red. Asked to give gold equal to the deity's weight, the devotees found that by a miracle the widow Gangabai's single nose-ring outweighed the image; the priests returned home, where a replacement image later appeared of itself.",
+      "attributedTo": "Dakor temple tradition (the temple trust's own history page); the Dakor-mahatmya narrative as summarised in the scholar-cited lead account - the two naming traditions (Vijayanand and Vijayasimha) both carried"
+    },
+    {
+      "text": "An earlier strand names the place after Dank Rishi, whose hermitage stood in the Hidamba forest; Shiva, pleased with him, remained there as the Danknath linga, and the town was anciently called Dankor.",
+      "attributedTo": "Dakor temple tradition (the temple trust's history page)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tradition",
+        "text": "Dank Rishi's hermitage and the Danknath Mahadev shrine stand at the town's origin; the idol's arrival with Bodana is placed in the year 1151 by the mahatmya tradition.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "1625",
+        "text": "The Pushtimarg gosvami Hariray reformed the worship, introducing Vallabhite rites and appointing Khedaval and Shrigaud Brahmins alongside the older Tapodhan priests.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Early 18th century",
+        "text": "A first formal temple was built - attributed to one Nandana in the mahatmya, or to Ratan Singh, a minister of Marwar, in 1734.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "1769-1772",
+        "text": "Gopal Jagannath Tambwekar, a shroff of the Peshwa's court at Poona, received the villages of Dakor and Kanjari in grant in 1769 and raised the present great temple - dated 1772 by the trust and Gujarat Tourism, while scholarly accounts place construction in 1769-70 with the image installed in 1770-71 by Ramasing, Bodana's descendant. The black touchstone image, about a metre tall, sits on a gold- and silver-plated throne presented by the Gaekwad of Baroda.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "1879-1952",
+        "text": "A Sansthan Scheme framed in 1879, the Temple Committee of 1905, a Privy Council-approved scheme of 1916 and registration as a Public Religious Trust in 1952 shaped the present administration under the Dakor Temple Committee.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Janmashtami",
+    "Rath Yatra",
+    "Sharad Purnima rasa",
+    "Patotsav (the installation anniversary)",
+    "Holi",
+    "Diwali and Annakut",
+    "Full-moon (Purnima) observances through the year"
+  ],
+  "visiting": {
+    "howToReach": "Dakor is in Thasra taluka, 43 km north-east of Anand and 35 km east of Nadiad, with state and private buses from Ahmedabad, Vadodara and Anand; the nearest major railheads are Nadiad and Anand (with a branch terminus at Umreth about 7-8 km away), and the nearest airports Vadodara (78 km) and Ahmedabad (90 km).",
+    "bestSeason": "October to March; full-moon days are extremely crowded with walking pilgrims.",
+    "officialUrl": "https://ranchhodraiji.org"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Ranchhodraiji Maharaj Mandir - History and Legend",
+      "url": "https://ranchhodraiji.org/history",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Dakor Temple Committee (the temple's own trust: the full Bodana telling with the spear and the nose-ring, the Dank Rishi strand, the Tambwekar grants of 1769, the 1772 temple, the 1879-1952 administrative chronology, the padyatri tradition)"
+    },
+    {
+      "title": "Shri Ranchhodraiji Maharaj Mandir (home)",
+      "url": "https://ranchhodraiji.org",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Dakor Temple Committee ('established in 1772'; the darshan schedule; the address)"
+    },
+    {
+      "title": "Purnima and Utsav (calendar)",
+      "url": "https://ranchhodraiji.org/purnima-utsav",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Dakor Temple Committee (the utsav calendar: Janmashtami, Patotsav, Rath Yatra, the Purnima observances)"
+    },
+    {
+      "title": "Ranchhodrai Temple, Dakor (destination page)",
+      "url": "https://gujarattourism.com/central-zone/kheda/ranchhodrai-temple.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Tourism Corporation of Gujarat, Government of Gujarat (opened live: the 1772 date, the builder with the 'Ambekar' spelling glossed as a Peshwa-court shroff, the epithet's meaning, the architecture with the domes and 27-metre central dome, the idol and the Gaekwad throne, the access)"
+    },
+    {
+      "title": "Dakor",
+      "url": "https://en.wikipedia.org/wiki/Dakor",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the town coordinate; the 1151/1625/1734/1769-70 datings with scholarly citations; the Dankanath shrine as the town's oldest)"
+    },
+    {
+      "title": "Ranchhodraiji Temple",
+      "url": "https://en.wikipedia.org/wiki/Ranchhodraiji_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (citing Majmudar 1947, Mallison 1983 and Majamudara 1984: the mahatmya narrative with the Vijayasimha naming and the Jarasandha framing of the epithet, the build history variants, the festival table, the four-shikhara count)"
+    },
+    {
+      "title": "OpenStreetMap way 476976966: Ranchhodrai Temple, Dakor",
+      "url": "https://www.openstreetmap.org/api/0.6/way/476976966",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building - its tags carrying the 1772 date and the trust's own phone number and website)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated need - a second official or scholarly source beyond the utsav portal - is met and exceeded: the temple trust's own site (three pages, primary - the full legend, the grants, the administrative chronology) and Gujarat Tourism's destination page live (official), with the two scholar-cited lead articles supplying the datings and the mahatmya layer. Every conflicting figure is carried as a variant rather than flattened; the two unsupported tellings and the erroneous commercial claims are excluded; the unconfirmed Falgun fair is omitted. Coordinates: exact - the centroid of the mapped temple building whose OSM tags carry the trust's own contact data (an identity beyond doubt), with the town-scale Wikipedia value carried as disclosed weak corroboration; the pin corrects 330 m from the town centre onto the temple. The circuit membership is stated per the circuit's own 'editorial grouping' wording. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A multi-storeyed temple within fort-like walls, covered with eight domes and twenty-four turrets (a scholarly account counts instead four gold-capped shikharas and seven domes - the variance recorded), its 27-metre central dome crowned by a golden kalash and a white silken flag, the cupola showing Maharashtrian influence. A twelve-step raised mandapa; a music room above the gate where shehnai and drums play; paintings of Krishna's life; and the richly ornamented black touchstone image on its Gaekwad throne.",
+  "significance": "One of the major Krishna centres of Gujarat, and a member of this atlas's 'Krishna Sites Beyond Braj' grouping - an editorial collection of major Krishna centres outside Braj that is a convenience of this atlas, not a traditional list. The tradition of the image's journey from Dwarka links it to the Dwarka sites of this atlas (the link is one-way in the sources: the Dwarka records do not mention Dakor).",
+  "ritualsNote": "Darshan is held in two daily sessions with several darshans each; devotees throw tulsi garlands toward the sanctum, and on Ekadashis and Fridays the Gopala Lal image visits Lakshmi's temple. Full-moon days bring mass influxes of padyatris - the walking pilgrims of Gujarat - and the temple's laddu and rasmalai prasad is famous.",
+  "variants": "The builder's name varies with the carrier: Tambwekar (the trust's own spelling) against Tambekar, Tambvekar and Ambekar (Gujarat Tourism and the old utsav portal) - the trust's form is preferred and the variants recorded. The dates conflict gently: 1772 (the trust, Gujarat Tourism and the OSM tags) against construction 1769-70 and installation 1770-71 (Majmudar via the lead) - all carried as probable. The dome counts conflict (eight domes and 24 turrets per the officials against four shikharas and seven domes per the scholarly account); the nose-ring's weight varies (half a gram per the trust against 1.5 g in a commercial travel account - the latter declined); Bodana's age varies (72 per the trust, 80 per the mahatmya) as does his name (Vijayanand against Vijayasimha). The epithet's framing differs: 'he who left the battlefield' (Gujarat Tourism) against the specific flight from Jarasandha to Dwarka (the scholarly account). A commercial travel page's '16th century' idol arrival and a Kurukshetra etymology are errors against the stronger sources and declined. A Falgun fair figure seen in search snippets was not confirmed from opened sources and is excluded. The seed's official source (the Ministry of Tourism utsav portal) transport-errored this pass and is superseded by the trust's own site; the lake-springing-where-pursuers-dug and Gomti-named-for-Dwarka tellings appeared in no opened source (the trust says the idol was hidden in the EXISTING Gomti tank) and are not carried. The Wikidata entity Q63343140 encountered in mapping is Mul Dwarka (Porbandar), a different temple - excluded, the conflation recorded. Failed fetches: the utsav.gov.in URL (transport error) and two Gujarat Tourism URL forms (404)."
+}

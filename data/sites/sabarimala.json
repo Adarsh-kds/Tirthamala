@@ -1,0 +1,164 @@
+{
+  "id": "sabarimala",
+  "slug": "sabarimala",
+  "name": "Sabarimala Sree Dharma Sastha Temple",
+  "altNames": [
+    "Sabarimala Ayyappa Temple",
+    "Sabarimala Sree Ayyappa Swami Temple",
+    "Sabari Malai",
+    "Sree Dharma Sastha Temple, Sabarimala",
+    "Sabarimala Sastha Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ayyappa"
+  ],
+  "deities": [
+    "Ayyappa",
+    "Dharma Sastha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (9°26'04.6\"N 77°04'53.0\"E)",
+      "findlatitudeandlongitude.com (9.43609 N 77.08019 E, about 200 m away)"
+    ],
+    "state": "Kerala",
+    "city": "Sabarimala",
+    "district": "Pathanamthitta",
+    "lat": 9.43461,
+    "lng": 77.08139
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Sabarimala is a hill shrine in the Western Ghats of Pathanamthitta district, Kerala, dedicated to Ayyappa, also called Dharma Sastha. It is managed by the Travancore Devaswom Board and draws very large numbers of pilgrims each year, mainly in the Mandala and Makaravilakku season.",
+  "legend": [
+    {
+      "text": "In the widely told story the child Manikandan, born of Shiva and Vishnu in his Mohini form, was found on the bank of the Pampa and raised by the king of Pandalam. After defeating the demoness Mahishi he is said to have shot an arrow to show where his shrine should stand, on Sabarimala, and to have asked for eighteen steps to be built up to it.",
+      "attributedTo": "Popular Ayyappa tradition of Kerala"
+    },
+    {
+      "text": "A different tradition credits the sage Parasurama with consecrating the deity, and another holds that Ayyappa meditated here and merged with Sastha after his victory over Mahishi.",
+      "attributedTo": "Travancore Devaswom Board account of local traditions"
+    },
+    {
+      "text": "The hill's name is traditionally linked to Shabari, the ascetic woman of the Ramayana who is said to have lived in this region and to have received Rama.",
+      "attributedTo": "Local tradition, as repeated in published accounts of the place name"
+    },
+    {
+      "text": "Kerala Tourism's account says that after Ayyappa's arrow marked the spot on the hill of Sabari, a king named Rajasekhara built the temple there at the deity's direction, and that the Pandalam royal family, tied to the story of the adopted prince Manikandan, still holds ceremonial privileges connected with the shrine.",
+      "attributedTo": "Kerala Tourism, retelling the Pandalam tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Origins",
+        "text": "The date of the first shrine is not established in the sources consulted. Remains of older temples at nearby Nilackal, Kalaketi and Karimala are pointed out to visitors, according to the Travancore Devaswom Board.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Mid-20th century: fire and new image",
+        "text": "Kerala Tourism says the temple was little known beyond its region until the middle of the twentieth century, that it was damaged in an arson attack in 1950, and that a new image of five-metal alloy (panchaloha) was then installed. It describes the rise of Sabarimala into a major pilgrimage centre as a development of the later twentieth century.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "20th century to present",
+        "text": "The temple is administered by the Travancore Devaswom Board under the Travancore-Cochin Hindu Religious Institutions Act of 1950. The eighteen sacred steps were covered with a five-metal alloy in 1985.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "2018 onward",
+        "text": "The temple's restriction on women of a certain age range entering was the subject of a Supreme Court of India judgment in September 2018, and the matter was later referred for review by a larger bench. The legal and religious positions remain a matter of public debate.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mandala Kaalam, a 41-day season beginning on the first day of the Malayalam month of Vrischikam",
+    "Makaravilakku, following the Mandala season in mid-January",
+    "Monthly opening for the first days of each Malayalam month"
+  ],
+  "visiting": {
+    "bestSeason": "The main pilgrimage season runs from November to January, and the shrine also opens for the first few days of each Malayalam month.",
+    "closedSeason": "The temple is closed outside its scheduled opening periods.",
+    "howToReach": "Routes lead through Pampa, from where the final stretch of about four kilometres is on foot. Traditional trekking routes begin at Erumeli, Chalakkayam and Vandiperiyar. Chengannur is the main railway station for the pilgrimage, and Thiruvananthapuram and Kochi have the nearest major airports.",
+    "officialUrl": "https://sabarimala.kerala.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sabarimala Sree Dharma Sastha Temple",
+      "url": "http://travancoredevaswomboard.org/2012/05/02/sabarimala-sree-ayyappaswami-temple/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Travancore Devaswom Board"
+    },
+    {
+      "title": "Sabarimala Temple",
+      "url": "https://www.keralatourism.org/sabarimala",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "Sabarimala Temple",
+      "url": "https://en.wikipedia.org/wiki/Sabarimala_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sabarimala",
+      "url": "https://en.wikipedia.org/wiki/Sabarimala",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sabarimala Ayyappa Temple coordinates",
+      "url": "https://www.findlatitudeandlongitude.com/l/sabarimala+ayyappa+temple/1241902/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "findlatitudeandlongitude.com"
+    },
+    {
+      "title": "Sabarimala Sree Dharma Sastha Temple official portal",
+      "url": "https://sabarimala.kerala.gov.in/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Government of Kerala"
+    },
+    {
+      "title": "Sabarimala: history and legends",
+      "url": "https://keralatourism.org/sabarimala/history",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Kerala Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official sources (Travancore Devaswom Board; Kerala Tourism, two pages) plus the Government of Kerala portal agree on deity, district, administration, steps, 1950 fire/new image and 1985 panchaloha cover. Coordinates: Wikipedia infobox and findlatitudeandlongitude.com agree within about 200 m. Elevation not stated (sources vary). Panch Sastha membership was NOT confirmed by any source opened; check before relying on the seed circuit. Opening dates and daily limits change and are omitted. Identity: separate from the Kulathupuzha Sastha temple; not a duplicate. Kerala Tourism credits King Rajasekhara as builder per the Pandalam tradition; treated as tradition, not history.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The shrine follows the Kerala temple idiom. The sanctum stands on a raised plateau and has a gold-plated roof, with two mandapams and a balikalpura altar. Pilgrims climb the eighteen sacred steps (Pathinettampadi) to reach it. A small shrine associated with Vavar, a companion of Ayyappa in tradition, is often cited as a sign of the place's inclusive character.",
+  "rebuilding": "After the fire of 1950 the sanctum was restored and a new panchaloha image installed, according to Kerala Tourism. The eighteen sacred steps were covered with the same alloy in 1985. The sources consulted give no detailed sequence of earlier rebuildings, and the date of the first shrine is not established. Management lies with the Travancore Devaswom Board, which also arranges the large temporary facilities needed for the pilgrimage season.",
+  "significance": "The shrine is the best-known of the Sastha temples of Kerala and is open, in principle, to devotees of all castes and religions. Pilgrims normally observe a vow of austerity beforehand and go on foot through forest for the final stretch. A published account notes that many pilgrims also pay respects at a mosque at Erumeli associated in tradition with Vavar, a Muslim companion of Ayyappa, and Sabarimala is often cited as an example of shared devotion across communities. The scale of the annual pilgrimage places it among the largest in the world, although published visitor figures vary and are not given here.",
+  "ritualsNote": "Pilgrims traditionally keep a vow of austerity before the journey (a period of 41 days in published accounts), carry an irumudi bundle and climb the eighteen steps to the sanctum. The temple opens only in specified seasons and for short periods each month, not daily all year, and current arrangements are published by the Devaswom Board.",
+  "variants": "Sources give different accounts of the deity's origin (the Pandalam story, a Parasurama consecration, and the Shabari association of the hill's name). Elevation is reported inconsistently: about 1,260 m, about 3,000 ft and over 4,000 ft in different sources, so no figure is given."
+}

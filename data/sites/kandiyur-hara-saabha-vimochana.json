@@ -1,0 +1,102 @@
+{
+  "id": "kandiyur-hara-saabha-vimochana",
+  "slug": "kandiyur-hara-saabha-vimochana",
+  "name": "Hara Saabha Vimochana Perumal Temple, Kandiyur",
+  "altNames": [
+    "Thirukkandiyur",
+    "Tirukkandiyur",
+    "Kandiyur",
+    "Hara Saba Vimochana Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Hara Saabha Vimochana Perumal (Kamalanathan, Vishnu)",
+    "Kamalavalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap named Vishnu temple way 202322572: 10.86014,79.10859; https://mapcarta.com/W202322572",
+      "TN Temples Project actual directions destination: 10.860247,79.108861; https://tntemplesproject.in/2015/10/03/hara-saaba-vimochana-perumal-kandiyur-thanjavur/ (independent provenance not established)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukkandiyur",
+    "district": "Thanjavur",
+    "lat": 10.86014,
+    "lng": 79.10859,
+    "note": "Approximate reference within the identified Vishnu temple compound, distinct from the nearby Brahmasirakandeeswarar Shiva temple. Agreement of published points does not establish independent survey precision."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Hara Saabha Vimochana Perumal Temple at Thirukkandiyur in Thanjavur district is a Vishnu shrine among the Divya Desams. Its name recalls the tradition of Vishnu releasing Shiva from the burden of Brahma's severed skull.",
+  "legend": [
+    {
+      "text": "In the local sacred narrative, Brahma's severed head clung to Shiva's hand as he wandered seeking relief. At Kandiyur, Vishnu released him from that burden. The tradition explains the name Hara Saabha Vimochana, referring to the removal of Hara's curse.",
+      "attributedTo": "Kandiyur temple tradition recorded by Dinamalar; the curse-removal association appears in Tirumangai Alvar's Tirukkurundandagam 19"
+    }
+  ],
+  "history": {
+    "periods": [],
+    "notes": "The shrine's devotional association is attested by Tirumangai Alvar's hymn. The evidence consulted does not establish a precise foundation date or a securely dated sequence for the surviving buildings."
+  },
+  "festivals": [
+    "Panguni Brahmotsavam",
+    "Aippasi Pavitra Utsavam",
+    "Vaikuntha Ekadashi",
+    "Karthikai Deepam"
+  ],
+  "visiting": {
+    "howToReach": "Kandiyur lies on the Thanjavur–Thiruvaiyaru road. Thanjavur is the rail approach, with onward road transport to the village. Ask specifically for the Perumal temple, since Kandiyur also has a separate well-known Shiva temple."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tirumangai Alvar, Tirukkurundandagam, verse 19 (PDF page 8)",
+      "url": "https://www.prapatti.com/slokas/english/naalaayiram/tirumangaiyaazvaar/tirukkurundaandagam.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Sunder Kidambi / Prapatti"
+    },
+    {
+      "title": "Tirukkurunthandakam: annotated commentary, printed page 22",
+      "url": "https://sadagopan.org/ebook/pdf/Thirukkurunthandakam.pdf",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Oppiliappan Koil Varadachari Sathakopan"
+    },
+    {
+      "title": "Sri Hara Shaba Vimochana Perumal Temple, Kandiyur",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=348",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Hara Saaba Vimochana Perumal, Kandiyur: directions link",
+      "url": "https://tntemplesproject.in/2015/10/03/hara-saaba-vimochana-perumal-kandiyur-thanjavur/",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Hara Saabha Vimocchana Perumal Temple, OSM way 202322572",
+      "url": "https://mapcarta.com/W202322572",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Original Tirukkurundandagam 19 opened and read, with named commentary and independent newspaper temple account. Corrected unsupported ten-hymn claim; no precise foundation, Chola patronage sequence or 1984/2003 renovations established. No shrine-specific HRCE record located; no invented official URL. Removed unsupported five-tier gateway and internal Brahma/Shiva shrine claims. OSM Vishnu compound and actual TN Temples Project destination agree closely, but provenance independence is unestablished: approximate under D15, replacing unsupported exact classification. Detailed evidence: research/five-sites-haji-ali-to-hemis-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The presiding Vishnu is worshipped standing and facing east, with Kamalavalli Nachiyar as consort. The sanctum's superstructure is called Kamalakruthi Vimana, and the sacred tank is known as Kapala Moksha Pushkarini. The nearby Kandeeswarar temple is a separate Shiva sanctuary.",
+  "significance": "Verse 19 of Tirumangai Alvar's Tirukkurundandagam names Kandiyur together with other revered Vishnu places. Varadachari Sathakopan's commentary identifies its deity as Hara Saapa Vimochana Murthy. This is textual evidence for the devotional association, rather than a date for the present temple fabric.",
+  "ritualsNote": "Dinamalar records Vaikhanasa worship and offerings of ceremonial bathing and clothing to Perumal. Relief from spiritual burdens is a devotional belief associated with worship here."
+}

@@ -1,0 +1,145 @@
+{
+  "id": "vadaranyeswarar-tiruvalangadu",
+  "slug": "vadaranyeswarar-tiruvalangadu",
+  "name": "Vadaranyeswarar Temple, Tiruvalangadu",
+  "altNames": [
+    "Sri Vadaranyeswarar Temple",
+    "Thiruvalangadu",
+    "Tiruvalangadu",
+    "Arulmigu Vadaranyeeswarar Temple",
+    "Vataranyeswarar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Vadaranyeswarar)",
+    "Vandarkuzhali (Parvati)",
+    "Nataraja (Ratna Sabhai)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 372781084 (Thiruvalangaadu Vadaranyeshwarar Temple, Tamil name tag; centroid)",
+      "TN Temples Project (13.130367, 79.775548; about 90 m)",
+      "Institut Francais de Pondichery Tevaram gazetteer (13 08 N, 79 47 E; minutes-precision agreement)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvalangadu",
+    "district": "Tiruvallur",
+    "lat": 13.13003,
+    "lng": 79.77487,
+    "note": "The mapped OSM temple building with two non-Wikipedia witnesses (TNTP and the IFP gazetteer), so the pin is exact. This is the Tiruvalangadu near Arakkonam in Tiruvallur district - not the same-named shrine near Mayiladuthurai."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Vadaranyeswarar temple at Thiruvalangadu near Arakkonam is the Ratna Sabhai, the ruby hall of the five Pancha Sabhai dance-halls of Nataraja, where Shiva is said to have danced the Oordhva Tandava with his foot raised to his ear and where the saint Karaikkal Ammaiyar is honoured above all other places.",
+  "legend": [
+    {
+      "text": "In the dance contest with the goddess Kali, Shiva is said to have raised one foot to his ear in the Oordhva Tandava, a posture Kali could not match; her shrine of Bhadrakali stands on the tank bund, receives abhishekam on Bharani, and is honoured by devotees before they enter Shiva's hall. The woman saint Karaikkal Ammaiyar is said to have come here walking on her head out of reverence, to have witnessed the dance, and to have been addressed by Shiva as 'Ammai' (mother), playing cymbals beside Nataraja; the Pazhayannur legend of Neeli and the seventy Vellalars and Sambandar's dream are also told of the place.",
+      "attributedTo": "Sthala purana and Periya Puranam tradition, as recorded by HR&CE, the TN Temples Project and Shaivam.org"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola to Vijayanagara (inscriptions)",
+        "text": "Fifty-two inscriptions are reported at the temple, running from Parantaka Chola I to the Vijayanagara period (ARE 1905 nos 468, 482 and 495 among them); a Kulottunga III-era mandapa is credited to one Ammaiyappan Pallavarayan, an epigraph styles Nataraja 'he who danced raised in the hall', and the goddess appears in the records as both Vandarkuzhali Nachiyar and Brahmarambal. The inscriptions themselves were not read; the rejected claim of 'fifth-century inscriptions' stays rejected.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Arudra (Thiruvadirai) darshan with abhishekam, in Margazhi",
+    "Panguni Uthiram and the Margazhi Thiruvadirai processions of the Oordhva Tandava murti to Pazhayannur",
+    "Bharani abhishekam to Bhadrakali"
+  ],
+  "visiting": {
+    "bestSeason": "November to February.",
+    "howToReach": "About 65 km from Chennai and 17 km from Tiruvallur or Arakkonam; the temple's rail branch station is about 4 km away. Open 6:00 to 19:45 (HR&CE).",
+    "officialUrl": "https://thiruvalangaduvadaranyeshwarar.hrce.tn.gov.in/hrcehome/history.php?tid=1518"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "HR&CE temple history (Arulmigu Vadaranyeeswarar, TM001518)",
+      "url": "https://thiruvalangaduvadaranyeshwarar.hrce.tn.gov.in/hrcehome/history.php?tid=1518",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Vataranyeswarar, Tiruvalangadu (TN Temples Project)",
+      "url": "https://tntemplesproject.in/2017/06/24/vataranyeswarar-tiruvalangadu-tiruvallur/",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "IFP Digital Tevaram: alankatu (gazetteer and patikams)",
+      "url": "https://ifpindia.org/digitaldb/site/digital_tevaram/U_TEV/ALPH_26.HTM",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Institut Francais de Pondichery"
+    },
+    {
+      "title": "Thiruvalangadu sthala varalaru (Shaivam.org)",
+      "url": "https://www.shaivam.org/hindu-hub/temples/place/176/thiruvaalankadu-vadaaranyeswarar/",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Shaivam.org"
+    },
+    {
+      "title": "Tirumurai 11 part 1 (Karaikkal Ammaiyar's Tiruvalangadu pathikams)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0127_01.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tamil Virtual University: Karaikkal Ammaiyar",
+      "url": "https://www.tamilvu.org/courses/degree/p202/p2021/html/p202125.htm",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Virtual University"
+    },
+    {
+      "title": "Nataraja - Tiruvalangadu (Government Museum Chennai)",
+      "url": "https://govtmuseumchennai.org/museum-section/saivite-bronzes/nataraja-tiruvalangadu",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Government Museum, Chennai"
+    },
+    {
+      "title": "Saptha Vidanga Sthalas (Thirunallar temple)",
+      "url": "https://thirunallarutemple.org/?page_id=3683",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Thirunallar Saneeswaran Temple"
+    },
+    {
+      "title": "OpenStreetMap way 372781084 (Vadaranyeshwarar Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/372781084",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE subdomain history page (TM001518), TNTP, Shaivam.org, the IFP Digital Tevaram (primary corpus), Project Madurai's Tirumurai 11 e-text (the corrected file pmuni0127_01; the guessed pmuni0126 404s - recorded), the Tamil Virtual University, the Government Museum Chennai and the Thirunallar temple trust's Sapta Vidanga page. GROUP CORRECTION: Tiruvalangadu is NOT one of the Sapta Vidanga seven (three opened lists exclude it) - it is Pancha Sabhai's Ratna Sabhai; the hazard grouping in the handoff is corrected, and the seed's Sapta Vidanga implications are removed. COORDINATE: upgraded to the mapped OSM temple way with TNTP and IFP as witnesses - exact. CORPUS: all three Nayanmars verse-verified (1.45; 4.68 and 6.78; 7.52) plus Ammaiyar's two Tiruvalangadu pathikams (Tirumurai 11.2 and 11.3), explaining HR&CE's '22 verses'. FESTIVAL CORRECTION: Maha Shivaratri dropped (unconfirmed); Arudra, Panguni Uthiram and Bharani added. The '5th-century inscriptions' claim stays rejected. Distinctness: not the Mayiladuthurai Thiruvalangadu (TNTP itself warns of the confusion).",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "A five-tier rajagopuram and three prakarams enclose the sanctum of the swayambhu Vadaranyeswarar ('lord of the banyan forest') and the goddess Vandarkuzhali (Brahmaraalakambal); a three-tiered inner gopura carries stucco panels. The Nataraja shrine of the Ratna Sabhai has a copper-sheeted vimana with five kalasas, and spatika and maragatha lingas are kept; Sundarar's pathikam is carved in stone, a hundred-pillared mandapam stands in the complex, and the banyan is the sthala vriksha beside the Mukti tank with its Kali image. The Pazhayannur mandapam and the Sakshi Boodeswarar shrine lie a kilometre away.",
+  "significance": "One of the Pancha Sabhai shrines of Nataraja - the RATNA (ruby) hall, against Chidambaram's golden, Madurai's silver, Tirunelveli's copper and Courtallam's chitra hall - and a Paadal Petra Sthalam (15th of the Tondai-nadu list). NOT one of the Sapta Vidanga shrines: every opened list of the seven gives Tiruvarur, Tirunallar, Nagapattinam, Tirukkaravasal, Tirukkuvalai, Tiruvaimur and Vedaranyam, excluding Tiruvalangadu. Corpus verified at verse level: Sambandar 1.45 ('thunja varuvarum'), Appar 4.68 and 6.78, Sundarar 7.52 ('mutha muthi tharavalla'), and Karaikkal Ammaiyar's TWO Tiruvalangadu pathikams - the Tiruvalangattu Mootha Tirupathikam of Tirumurai 11.2 and 11.3, eleven verses each, the '22 verses' of the HR&CE listing. The eleventh-century Tiruvalangadu Nataraja bronze in the Government Museum, Chennai, is praised as among the finest of its kind.",
+  "rebuilding": "The temple is administered by the HR&CE Department (Joint Commissioner's office based at the Thiruthani Murugan temple, TM001518); Chola-period construction with later Vijayanagara additions is the published consensus, with no single builder established.",
+  "ritualsNote": "Devotees first honour Bhadrakali at the tank-bund shrine; Saturday worship at the temple is sought for Sani and Mandhi dosha parihara.",
+  "variants": "GROUP CORRECTION: this temple belongs to the Pancha Sabhai (Ratna Sabhai), NOT to the Sapta Vidanga seven - the handoff hazard that grouped it with the Vidanga shrines is corrected from three opened lists. FESTIVAL CORRECTION: Maha Shivaratri, in the seed, is unconfirmed by any opened source and is replaced by the Arudra, Panguni Uthiram and Bharani observances that the sources do carry. The goddess appears as Vandarkuzhali and Brahmaraalakambal in the epigraphs; the moolavar also bears the epithets Devarsingaperuman, Alavana Nathar and Oorthuvadandaveswarar."
+}

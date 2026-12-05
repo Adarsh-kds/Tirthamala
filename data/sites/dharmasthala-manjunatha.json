@@ -1,0 +1,133 @@
+{
+  "id": "dharmasthala-manjunatha",
+  "slug": "dharmasthala-manjunatha",
+  "name": "Dharmasthala (Manjunatha Temple)",
+  "altNames": [
+    "Shri Kshetra Dharmasthala",
+    "Manjunatha Temple, Dharmasthala",
+    "Kuduma"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "jain"
+  ],
+  "deities": [
+    "Manjunatha (Shiva)",
+    "Chandranatha (Jain Tirthankara)",
+    "Dharma Daivas"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikivoyage Dharmasthala, See listing Dharmasthala Temple: actual numbered feature link https://en.wikivoyage.org/wiki/Special%3AMap/17/12.950355/75.380581/en gives 12.950355,75.380581; acquired from https://en.wikivoyage.org/wiki/Dharmasthala, not its town header or map viewport.",
+      "Sannidhi named temple entry https://sannidhi.net/sannidhi/sri-kshetra-dharmasthala-manjunatha-swamy-temple-dharmasthala-karnataka/ prints reversed Latitude/Longitude labels for 12.9537174,75.3787561, about 420m northwest. Its short Google link did not resolve. This is a discrepant lead, not an independent survey confirming the selected point. Institution contact map is only a generic Dharmasthala query."
+    ],
+    "state": "Karnataka",
+    "city": "Dharmasthala",
+    "district": "Dakshina Kannada",
+    "lat": 12.95036,
+    "lng": 75.38058,
+    "note": "Approximate reference at the Manjunatha temple, from a named temple map listing. It is not the wider village centre, Chandranatha basadi or Bahubali hill. No surveyed visitor entrance or independent exact fix was established."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Dharmasthala's Manjunatha temple in Dakshina Kannada, Karnataka, combines Shiva worship, Madhwa Vaishnava priesthood and hereditary Jain stewardship by the Heggade family. The wider sacred centre also includes the Chandranatha Jain basadi and is known for feeding pilgrims.",
+  "legend": [
+    {
+      "text": "The institution's origin tradition tells of Birmanna Pergade and Ammu Ballalthi welcoming the Dharma Daivas at their home in Kuduma. The guardian deities directed the establishment of shrines, and Annappa Swamy is said to have brought the Manjunatha linga from Kadri near Mangaluru.",
+      "attributedTo": "Dharmasthala institution's account of its local founding tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional origins and reconsecration",
+        "text": "The institution traces its beginnings to roughly eight centuries ago and associates a sixteenth-century reconsecration with Vadiraja Swami of Udupi. These are transmitted institutional traditions, rather than an inscription-based foundation date for the surviving temple.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Modern Jain monuments",
+        "text": "University of Bonn field documentation places the commissioning and installation of the Bahubali statue between 1966 and 1982. It also records the replacement of the older wooden Chandranatha temple with a marble building in 2000-2001, independently supporting the institution's account of the basadi's renewal.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Laksha Deepotsava (November-December)"
+  ],
+  "visiting": {
+    "howToReach": "Dharmasthala is reached by road from Mangaluru and other Karnataka towns. Mangaluru provides airport and railway connections, followed by a road journey inland. Consult the institution's current guidance for temple arrangements and accommodation.",
+    "officialUrl": "https://www.shridharmasthala.org"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Dharmasthala: institutional founding tradition",
+      "url": "https://www.shridharmasthala.org/history/",
+      "type": "official",
+      "publisher": "Shri Kshetra Dharmasthala",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Manjunatha temple architecture",
+      "url": "https://www.shridharmasthala.org/architecture/",
+      "type": "official",
+      "publisher": "Shri Kshetra Dharmasthala",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Chandranatha Swamy Basadi",
+      "url": "https://www.shridharmasthala.org/chandranatha-swamy-basadi/",
+      "type": "official",
+      "publisher": "Shri Kshetra Dharmasthala",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Dharmasthala: Bahubali and Chandranatha temple field documentation",
+      "url": "https://www.ioa.uni-bonn.de/aik/de/forschung/projekte-1/jainism-in-karnataka-history-architecture-and-religion/image-database/karnataka-images/dharmastala",
+      "type": "primary",
+      "publisher": "Julia A. B. Hegewald, University of Bonn, Jainism in Karnataka research project",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Dharmasthala: traditions, places and access",
+      "url": "https://karnatakatourism.org/en/destinations/dharmasthala/",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Karnataka",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Dharmasthala: temple administration, pilgrim meals and lamp festival",
+      "url": "https://dk.nic.in/en/tourist-place/dharmasthala/",
+      "type": "official",
+      "publisher": "Dakshina Kannada District Administration, Government of Karnataka",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Dharmasthala: named temple map listing",
+      "url": "https://en.wikivoyage.org/wiki/Dharmasthala",
+      "type": "lead",
+      "publisher": "Wikivoyage contributors",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Institutional history, architecture and basadi pages directly read, together with state/district tourism and independent University of Bonn field documentation. Institutional pages are one witness; overlapping state/district wording is not independent historical research. Removed an unsupported exact1200CE foundation and current-officeholder assertions. Bonn substantiates marble rebuilding2000-2001 and Bahubali project1966-1982; carving and installation distinguished, conflicting district1980 not adopted. Selected named Wikivoyage temple feature12.950355,75.380581 replaces old Wikipedia point12.9601,75.3784 about1.1km north. Sannidhi's reversed-label point and unresolved Google link are not independent same-point corroboration. D15 approximate based on one acquired temple-specific cartographic listing; no exact claim or village-centre substitute. Removed unsupported altitude and empty best-season placeholder. Jain basadi and Bahubali hill are distinguished from main Shiva shrine. Circuit categorisation may later describe this pluralist centre and its genuine Jain monuments; circuit files untouched. Stable identity, traditions, kind, tier and images preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The Manjunatha temple follows Kerala architectural forms, with granite and laterite at its base, extensive woodwork and a sloping pyramidal roof. The white marble Chandranatha basadi and the freestanding Bahubali image on Ratnagiri Hill are distinct monuments in the wider pilgrimage centre.",
+  "significance": "Annadana, the provision of meals to pilgrims, is central to Dharmasthala's religious service. Its Jain institutions and Shaiva temple preserve different forms of worship within a shared sacred town. The Manjusha Museum adds a collection of manuscripts and regional artefacts to the visit.",
+  "ritualsNote": "Madhwa Vaishnava priests conduct worship at the Manjunatha temple. The Chandranatha basadi belongs to the Digambara Jain tradition; a visit to it is distinct from darshan at the Shiva shrine.",
+  "variants": "The district tourism page gives 1980 for the Bahubali statue's erection, while the institution gives 1973 for carving and February 1982 for installation. University field documentation places the project between 1966 and 1982. Carving and installation are separate stages; the 1980 date is not used here."
+}

@@ -1,0 +1,112 @@
+{
+  "id": "kabisthalam-gajendra-varadha",
+  "slug": "kabisthalam-gajendra-varadha",
+  "name": "Gajendra Varadha Perumal Temple, Kabisthalam",
+  "altNames": [
+    "Kapisthalam",
+    "Kabisthalam",
+    "Thirukavithalam",
+    "Tirukavithalam",
+    "Thirukkavithalam",
+    "Gajendra Varadha Temple",
+    "Kavisthalam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Gajendra Varadha Perumal (Vishnu, reclining)",
+    "Ramamanivalli Thayar (Potramaraiyal)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project named Gajendra Varada Perumal entry: actual directions daddr=10.947026,79.256607 and labelled temple map query, https://tntemplesproject.in/2017/04/30/gajendra-varada-perumal-kabisthalam-thanjavur/ ; https://www.google.com/maps?daddr=10.947026%2C79.256607&saddr=My+Location . Acquired from the published link, not a viewport centre; map endpoint returned cache miss.",
+      "Waze named temple entry supplies W7W4+VV3, Thirukavithalam, Papanasam Taluk and Google place ID ChIJh9wv30fOqjsRTcK5UK-xcf8: https://www.waze.com/live-map/directions/in/tn/thirukavithalam/sri-gajendra-varadaraja-perumal-temple%2Ckabhistalam-divya-desam?to=place.ChIJh9wv30fOqjsRTcK5UK-xcf8 . Both links use Google-linked mapping; independent survey provenance is not established."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kabisthalam",
+    "district": "Thanjavur",
+    "lat": 10.94703,
+    "lng": 79.25661,
+    "note": "Approximate temple reference in Thirukavithalam/Kabisthalam near Papanasam. The named shrine directions replace a village-centre point farther east. The published mapping references do not establish a surveyed sanctum or visitor entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Gajendra Varadha Perumal Temple at Kabisthalam, also called Thirukkavithalam, is a Divya Desam near Papanasam in Thanjavur district. Its reclining Vishnu is associated with Gajendra Moksha, the rescue of an elephant devotee from a crocodile.",
+  "legend": [
+    {
+      "text": "The temple's devotional tradition locates here the story of Gajendra, who called on Vishnu when a crocodile seized him. Vishnu answered the elephant's appeal and released him from danger. The shrine also preserves an association with Hanuman, used in the traditional explanation of the name Kapisthalam.",
+      "attributedTo": "Temple traditions described by Varadachari Sadagopan and local pilgrimage accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early Tamil devotional tradition",
+        "text": "R. K. K. Rajarajan's scholarly survey includes Kavittalam among the sacred places associated with Tirumalisai Alvar. Nanmugan Tiruvantati verse 50 describes the reclining Lord by a riverbank; the commentary identifies that setting as Kapisthalam on the Kaveri. This literary association does not establish the date of the surviving temple buildings.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ],
+    "notes": "No dated foundation inscription or independently established rebuilding sequence was found in the opened evidence."
+  },
+  "festivals": [
+    "Gajendra Moksha observance"
+  ],
+  "visiting": {
+    "howToReach": "Reach Kabisthalam near Papanasam by road from Kumbakonam or Thanjavur. Ask for the Gajendra Varadha Perumal temple in Thirukavithalam; village-centre and temple map points have sometimes been confused. Confirm the current festival calendar with the shrine."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nanmugan Tiruvantati50: original verse and commentary identifying Kapisthalam",
+      "url": "https://divyaprabandham.koyil.org/index.php/2018/08/nanmugan-thiruvandhadhi-50/",
+      "type": "primary",
+      "publisher": "Tirumalisai Alvar; KOYIL edition and T. N. Krishnan's commentary translation",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Historical sequence of the Vaishnava Divyadesas, Acta Orientalia74 (2013), pp37-90; printed45,50",
+      "url": "https://www.wisdomlib.org/uploads/journals/acta-orie/vol-74-2013/4468-3923-13440.pdf",
+      "type": "primary",
+      "publisher": "R. K. K. Rajarajan, Acta Orientalia; public PDF mirror on Wisdom Library",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "108 Tirupathi Anthathi, verse28: original Tamil and named English rendering; additional guide distinguished",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876039.html",
+      "type": "primary",
+      "publisher": "Pillai Perumal Iyengar; Varadachari Sadagopan's rendering, hosted by Wisdom Library",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Gajendra Varada Perumal, Kabisthalam: local account and published temple directions",
+      "url": "https://tntemplesproject.in/2017/04/30/gajendra-varada-perumal-kabisthalam-thanjavur/",
+      "type": "lead",
+      "publisher": "TN Temples Project, personal temple research site",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Sri Gajendra Varadaraja Perumal Temple, Kabhistalam Divya Desam: location listing",
+      "url": "https://www.waze.com/live-map/directions/in/tn/thirukavithalam/sri-gajendra-varadaraja-perumal-temple%2Ckabhistalam-divya-desam?to=place.ChIJh9wv30fOqjsRTcK5UK-xcf8",
+      "type": "secondary",
+      "publisher": "Waze",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Primary Nanmugan Tiruvantati50 and its explicitly identified riverbank commentary read; original verse does not name the modern place. Independent Rajarajan2013 survey printed45,50 supports Kavittalam/Kapisthalam and Tirumalisai attribution. Later108 Tiruppathi Andhadhi28 Tamil and named Sadagopan rendering directly read; appended T.SampathKumaran guide and automated commentary are different layers. Automated translation not relied on; guide's Tirumangai misattribution rejected against primary/historical survey. Ramamanivalli/Potramaraiyal supported by named descriptive material, no unsupported Shenbagavalli promotion. No dated foundation/rebuilding inscription established; removed Chola/Vijayanagara/Nayak foundation assertion and exact gateway tiers. Festival month remains qualified. HR&CE-specific record not found; state-tourism guessed path unavailable, not cited as official evidence. Two independent substantive primary/scholarly sources support verification. Map uses actual named temple directions10.947026,79.256607 with Waze's named plus-code locality; no independent survey provenance, D15 approximate. Reject old village point and eastern Wikipedia temple alternative as same-point confirmation. Stable slug, kind, tier, traditions, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The presiding deity reclines on the serpent bed, facing east, and the consort is worshipped as Ramamanivalli. The traditional shrine description names the Gaganakruthi vimana and the sacred waters Gajendra Pushkarani and Kapila Theertham.",
+  "significance": "The temple belongs to the Chola-country group of Divya Desams. Its sacred identity links the elephant's appeal for divine help with the Alvar tradition's devotion to the reclining Lord. A later Tamil pilgrimage poem, the 108 Tiruppathi Andhadhi, also names Tirukkavittalam and praises Vishnu resting upon the serpent.",
+  "variants": "The opened primary verse commentary and scholarly survey support Tirumalisai Alvar; a devotional guide mislabels the related pasuram as Tirumangai. Devotional festival summaries also differ between Aadi and Panguni, so a fixed month is not asserted. Ramamanivalli and Potramaraiyal are retained; the additional consort name Shenbagavalli lacks comparable independent support here."
+}

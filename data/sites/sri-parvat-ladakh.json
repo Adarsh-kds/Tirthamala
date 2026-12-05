@@ -1,0 +1,142 @@
+{
+  "id": "sri-parvat-ladakh",
+  "slug": "sri-parvat-ladakh",
+  "name": "Sri Parvata Shakti Peetha (location unsettled)",
+  "altNames": [
+    "Sri Parvata Shakti Peetha, Ladakh",
+    "Sri Parvata",
+    "Shri Parvat",
+    "Sri Sundari Shakti Peetha"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Sri Sundari",
+    "Sundarananda (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "OpenStreetMap node 245774579 'Leh' (place=city, ele 3500, wikidata-linked): 34.1642029, 77.5848133 via the photon geocoder - a region-capital point only, marking the locality the popular tradition names, NOT a shrine or any identified mountain",
+      "The photon 'Sri Parvat' query (limit 5): ZERO features in Ladakh - the named mountain does not exist on the map layer, the recorded negative that grounds the area class"
+    ],
+    "state": "Ladakh",
+    "lat": 34.1642,
+    "lng": 77.58481,
+    "note": "AREA, the janakpur-unsettled pattern applied in full: no shrine, temple or named mountain exists at any claimed location - the popular lists say only 'Sri Parvat, Ladakh'; the map layer carries no Sri Parvat feature anywhere in the region (the recorded negative); scholarship points elsewhere entirely (Sircar's Srisailam, some 2,060 km away; the apparatus's Sylhet) - so the pin marks LEH, the administrative centre of the region the modern lists name, with the basis fully disclosed and the pin explicitly not journey guidance to any shrine. NEW PIN: the record previously carried none ('unverified'). THE SRISAILAM NON-CO-LOCATION IS DELIBERATE AND ASSERTED: the corpus lists Srisaila separately (row 27: the neck, Mahalakshmi, Samvarananda - the bhramaramba-srisailam record's own row, confirmed in Sircar's table), and Sircar's Sriparvata=Srisailam equation makes this record that shrine's claimant sibling - never co-located with it. Separations a validation script asserts: about 30.0 km from hemis-monastery (33.91269, 77.70315) and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Sri Parvata is a textual seat of the Shakta pitha corpus, not a located shrine: pitha no. 30 of the Pithanirnaya, where Sati's right ankle is said to have fallen, the goddess Sundari worshipped with the Bhairava Sundarananda. Its ground position is unsettled. Modern devotional lists place it in Ladakh without naming a mountain or temple; Sircar's critical scholarship identifies the name with Srisailam in Andhra Pradesh - a hill the corpus itself lists separately as Srisaila, with its own neck-and-Mahalakshmi row - and his manuscript apparatus leaves open a Srihatta (Sylhet) reading. No source names a shrine at any of the three; the record carries the contest rather than resolving it, and its name now says so.",
+  "legend": [
+    {
+      "text": "The Peetha Nirnaya tradition places Sati's right ankle (daksina-gulpha in the printed table; the critical apparatus prefers the right ear) at Sri Parvata, where the Goddess is Sundari and her Bhairava Sundarananda; the Sivacarita's Mahapitha list repeats the row.",
+      "attributedTo": "The Shakta pitha corpus (Pithanirnaya verse 41 and the Sivacarita Mahapitha list), as critically edited by D. C. Sircar"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late medieval (the textual tradition)",
+        "text": "The 51-pitha Pithanirnaya, dated by Sircar's study to roughly the seventeenth or eighteenth century, lists Sriparvata (pitha 30, verse 41) with the right ankle, Sundari and Sundarananda; the Sivacarita Mahapitha list carries the same triad with the right ear.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1948: the critical survey",
+        "text": "Sircar identifies Sriparvata with Srisailam in the Nallamala range south of the Krishna - but holds the row 'probably fantastic': Mallikarjuna and Bhramaramba go unmentioned, and two other verses already claim the ankle; the apparatus also allows a reference to Srihatta, modern Sylhet. The survey holds the row's identity open.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "The modern popular lists",
+        "text": "Devotional directories place the peetha at 'Sri Parvat, Ladakh', naming no mountain, temple or institution; the current encyclopaedic table has merged the row into the Amarnath entry (the anklet, Mahamaya) - evidence that even at lead level the placement is unstable. A pilgrimage-directory page flags the three-way dispute and confirms no temple structure can be sourced.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "No shrine location is established; the tradition names only the Ladakh region, and this record's pin marks Leh, the region's capital - a locality, not a temple. Leh stands at about 3,500 m: high-altitude acclimatisation, seasonal road closures and current permits and access must be confirmed with the responsible authorities. The pin is not journey guidance to any shrine."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar), full text",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Motilal Banarsidass reprint of the JRASB edition, via the Internet Archive (the critical edition opened in full: pitha 30 / verse 41 with the daksina-gulpha printed reading and the apparatus's daksina-karna preference, the Sundari/Sundarananda/Sunandananda triad, the Srisailam-Nallamala identification with the 'probably fantastic' doubt and the gulpha duplication, the Srihatta apparatus note - and the negative: NO Ladakh mention anywhere in the survey)"
+    },
+    {
+      "title": "Shakta pithas",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the current 51-table carrying 'Shri Parvat in Ladakh' only as a merged sub-entry of the Amarnath row - the lead-level instability recorded as the finding it is)"
+    },
+    {
+      "title": "Sri Parvat Shakti Peetha (YatraBeyond)",
+      "url": "https://yatrabeyond.com/tirath/sri-parvat-ladakh",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "YatraBeyond pilgrimage directory (the three-way dispute flagged in its own words - Ladakh most commonly cited, Sylhet and Srisailam also claimed - and the honest 'no source able to independently confirm a specific temple structure')"
+    },
+    {
+      "title": "Photon geocoder: Sri Parvat / Leh Ladakh",
+      "url": "https://photon.komoot.io/api/?q=Sri%20Parvat&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the double negative-and-basis: zero 'Sri Parvat' features anywhere in Ladakh - the mountain does not exist on the map layer - and the Leh city node as the area pin's basis)"
+    },
+    {
+      "title": "OpenStreetMap node 245774579: Leh",
+      "url": "https://www.openstreetmap.org/api/0.6/node/245774579",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped Leh city node - the locality point the area pin marks, disclosed for what it is)"
+    },
+    {
+      "title": "Sri Parvata Shakti Peetha (Peetha Nirnaya Tantra, Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/sri_parvata_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (retained from the seed - the site is robot-blocked and cannot be re-opened, disclosed; the row as the seed's edition read it, with the Ladakh placement, now superseded and contextualised by the opened Sircar edition)"
+    },
+    {
+      "title": "Shrishaila Shakti Peetha (Peetha Nirnaya Tantra, Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/shrishaila_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (retained from the seed - robot-blocked, never re-openable, disclosed; the separate Shrishaila row the seed had already noticed, now confirmed in the opened Sircar table)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated need - variants and sources for a disputed location - closes on the opened Sircar edition: the corpus row verified with its printed-and-apparatus readings, the three-way contest documented from the scholarship's own words (including the survey's own doubt), and the popular Ladakh layer documented as exactly that, with the map-layer negative recorded (no Sri Parvat feature exists anywhere in Ladakh). The verified status rests on every tier being accurately sourced: the row probable-to-certain from the corpus, the contest carried, the absence of any shrine stated as the finding. The pin is the janakpur-unsettled pattern - the Leh locality point satisfying the verified-requires-coordinates gate without inventing a mountain; the srisailam non-co-location deliberate; the hemis separation asserted at 30 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "related": [
+    {
+      "siteSlug": "bhramaramba-srisailam",
+      "relation": "claimant",
+      "note": "Some popular lists equate Sri Parvata with Srisailam; the Peetha Nirnaya Tantra lists Shrishaila separately (neck, Mahalakshmi), so this is an identification dispute."
+    }
+  ],
+  "variants": "THE IDENTIFICATION CONTEST IS THE RECORD'S WHOLE SUBJECT, now grounded in the opened corpus: the corpus row is REAL (pitha 30, verse 41 - the seed's triad confirmed in Sircar's edition), but the three placements are mutually exclusive and none carries a shrine: LADAKH (the modern devotional lists - naming no mountain, temple or institution; no map feature; no Ladakh mention anywhere in Sircar), SRISAILAM (Sircar's own identification - 'the same as the SriSaila in the Nallamalur range' - held by him with the doubt 'probably fantastic', the gulpha already claimed by two other verses, and made delicate by the corpus listing Srisaila separately with its own row 27), and SRIHATTA/SYLSUR (the apparatus note 'may actually be to Srihatta', echoing the Sylhet record's own corpus thread). The body part varies within Sircar himself: the right ankle of the printed table against the right ear the apparatus prefers; the Bhairava's name varies (Sundarananda / Sunandananda); the modern tables say anklet. The current encyclopaedic table has merged the row into Amarnath-Mahamaya - the lead-level instability recorded. THE NAME NOW CARRIES THE JANAKPUR '(location unsettled)' MARKER, the former 'Ladakh' name preserved among altNames; the claimant link to bhramaramba-srisailam stands untouched. Failed fetches (honest list): a devotional 'sundari peethas' page (a soft-404 storefront) and the robot-blocked Green Message (retained per the standing precedent, disclosed as never re-openable).",
+  "architecture": "No shrine is documented at any claimed location; the sources describe a corpus row, not a building. The absence is the honest finding, stated as such.",
+  "significance": "The seat marks a limit-case of the Goddess's body-map: one corpus verse whose name scholarship fixes at Srisailam, the popular lists at Ladakh, and the manuscripts perhaps at Sylhet - three mutually exclusive geographies held in one row, with this record carrying the contest rather than resolving it. A standard member of this atlas's shakti-peethas circuit (the record is in the stotra list itself), with the claimant link to the Srisailam sibling standing.",
+  "ritualsNote": "No ritual programme is established for any shrine holding this peetha; the sources note only the textual triad."
+}

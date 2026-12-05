@@ -1,0 +1,243 @@
+{
+  "id": "shakti-peethas",
+  "slug": "shakti-peethas",
+  "name": "The Shakti Peethas (51, seed list)",
+  "altNames": [
+    "51 Shakti Peethas",
+    "Mahapithas"
+  ],
+  "traditions": [
+    "shakta"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Sacred seats of the Goddess across India, Bangladesh, Pakistan, Nepal, Sri Lanka and Tibet where, in Puranic and Tantric tradition, parts of Sati's body or ornaments fell; this page presents the 45 peetha, claimant and variant entries currently modelled in the atlas toward the 51-peetha Pithanirnaya tradition.",
+  "members": [
+    {
+      "siteSlug": "kamakhya-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kalighat-kali-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "tarapith-temple",
+      "role": "variant",
+      "note": "Appears in modern tables, not in the stotra list."
+    },
+    {
+      "siteSlug": "bakreshwar-mahishmardini",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bahula-ketugram",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nalhateswari-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kiriteshwari-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "tripura-sundari-udaipur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nartiang-durga-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "jwalamukhi-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "chintpurni-temple",
+      "role": "variant",
+      "note": "Appears in modern tables, not in the stotra list."
+    },
+    {
+      "siteSlug": "tripurmalini-jalandhar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "amarnath-cave",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sri-parvat-ladakh",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bhadrakali-kurukshetra",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "manibandh-gayatri-pushkar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bairat-ambika",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "lalita-devi-prayagraj",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "vishalakshi-varanasi",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "katyayani-vrindavan",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "shivani-ramgiri-chitrakoot",
+      "role": "claimant",
+      "note": "Ramagiri: the edition read lists both Maihar and Chitrakoot."
+    },
+    {
+      "siteSlug": "narmada-udgam-amarkantak",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kalmadhav-amarkantak",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "harsiddhi-ujjain",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "chandrabhaga-prabhas",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bhadrakali-nashik",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mahalakshmi-kolhapur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sarvashaila-rajahmundry",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kanyakumari-bhagavathy-amman",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "suchindram-thanumalayan",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "biraja-temple-jajpur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bhramaramba-srisailam",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "baidyanath-deoghar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "hinglaj-mata",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "shivaharkaray-pakistan",
+      "role": "variant",
+      "note": "Variant entry for Karavira, shared with Kolhapur."
+    },
+    {
+      "siteSlug": "sugandha-shikarpur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "chandranath-sitakunda",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "jainpur-sylhet-shaktipeeth",
+      "role": "claimant",
+      "note": "Claimant for the Shrishaila peetha, which the text edition read places at Srisailam."
+    },
+    {
+      "siteSlug": "jeshoreshwari-kali-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "guhyeshwari-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "gandaki-chandi-shaktipeeth",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "janakpur-shakti-peetha",
+      "role": "variant",
+      "note": "Mithila (Uma) peetha: an area named in the text; the exact shrine is unsettled."
+    },
+    {
+      "siteSlug": "kailash-mansarovar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nainativu-nagapooshani",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "saptashrungi-vani",
+      "role": "claimant",
+      "note": "Claimant for the Janasthana peetha, alongside Bhadrakali, Nashik."
+    }
+  ],
+  "countInTradition": 51,
+  "variantsNote": "Even within D. C. Sircar's critical edition of the Pithanirnaya (51-pitha list), manuscript recensions differ between 50, 51 and 52 entries, and modern devotional tables frequently substitute well-known regional temples (such as Tarapith, Chintpurni, Ambaji, Pavagadh or Naina Devi) for obscure or contested classical toponyms such as Ratnavali, Panchasagara, Kalmadhava, Ramagiri, Janasthana, Shrishaila and Karavira. Currently this atlas holds 45 linked site records on this page (38 `standard`, 3 `claimant` and 4 `variant` entries toward `countInTradition: 51`), with two included records (`bairat-ambika` and `gandaki-chandi-shaktipeeth`) still awaiting physical shrine-pin resolution.",
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Śākta Pīṭhas (JRASB Letters Vol. XIV, 1948, critical edition and full text)",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Royal Asiatic Society of Bengal / Internet Archive"
+    },
+    {
+      "title": "Kamakhya Temple",
+      "url": "https://kamrupmetro.assam.gov.in/tourist-place-detail/218",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kamrup Metropolitan District, Government of Assam"
+    },
+    {
+      "title": "Vishalakshi Temple, Varanasi",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/vishalakshi-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Places of Interest (Lalita Devi and Alopi Devi, Prayagraj)",
+      "url": "https://prayagraj.nic.in/top-attractions/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Prayagraj District, Government of Uttar Pradesh"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "notes": "Researched and sourced against D. C. Sircar's critical edition The Sakta Pithas (1948, primary) and official district and Incredible India portals; 39 of the 45 linked member site records are individually verified and 4 are disputed. Status is intentionally retained as `needs-review` (preserving the page's incomplete-list notice and satisfying dataset.ts's countInTradition guard) because only 38 `standard` entries of the 51 Pithanirnaya slots have standalone site records in the atlas so far (adding the remaining ~13 Pithanirnaya entries requires separate owner scope approval), and two included standard records (`bairat-ambika`, `gandaki-chandi-shaktipeeth`) remain unlocated blockers.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "As traced in D. C. Sircar's landmark philological study The Sakta Pithas (1948), the Shakti Peetha tradition evolved across several distinct textual layers. Early Tantras such as the Hevajra Tantra and Kalika Purana celebrated four foundational pithas (Oddiyana, Jalandhara, Purnagiri and Kamarupa). Medieval Puranas and Tantras expanded this sacred map — naming 18 seats in the Ashtadasha stotra, 42 in the Kubjikamata, and 108 in the Matsya Purana and Devi Bhagavata Purana — while connecting the network to the myth of Daksha's sacrifice (Daksha-yajna), where Vishnu's discus divided Sati's body as grieving Shiva roamed the earth.\n\nIn Bengal and pan-Indian Shakta practice from the seventeenth and eighteenth centuries onward, the Pithanirnaya (or Mahapithanirupana, drawn into works such as Krishnananda Agamavagisha's Tantrasara and Bharatchandra's Annadamangal) popularized a canon of 51 pithas correlated with the Sanskrit matrka alphabet, assigning each locus a specific fallen limb or ornament (anga-pratyanga), a form of Devi, and a guardian Bhairava.",
+  "significance": "Spanning the entire South Asian subcontinent — from Hinglaj in Balochistan and Amarnath/Sharada in the northwest to Kamakhya in Assam, Kalighat, Bakreshwar and Tarapith in Bengal, Jeshoreshwari, Sugandha and Sitakunda in Bangladesh, Guhyeshwari and Gandaki in Nepal, and Nainativu in Sri Lanka — the Shakti Peethas form the overarching sacred geography of Shakta Tantric and Puranic pilgrimage."
+}

@@ -1,0 +1,109 @@
+{
+  "id": "ashtapad-himalaya",
+  "slug": "ashtapad-himalaya",
+  "name": "Ashtapad (Himalaya)",
+  "altNames": [
+    "Ashtapada",
+    "Ashtapad",
+    "Aṣṭāpada"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Rishabhanatha"
+  ],
+  "location": {
+    "country": "China",
+    "coordinateAccuracy": "unverified",
+    "coordinateSources": [],
+    "state": "Tibet Autonomous Region",
+    "note": "Country and regional grouping follow the commonly reported Tibetan Kailash association, not a confirmed identification of Ashtapada. Scholars also describe continued searches for its location. No specific mountain, temple remains, summit or visitor destination has been pinned."
+  },
+  "outsideIndia": true,
+  "tier": "C",
+  "contentState": "draft",
+  "summary": "Ashtapada is the sacred mountain where Jain tradition places the final liberation of Rishabhanatha, the first Tirthankara. It is often associated with Mount Kailash in Tibet, but the mountain's precise geographical identification remains unresolved.",
+  "legend": [
+    {
+      "text": "The Kalpa Sutra's Life of Rishabha places his final liberation on the summit of Ashtapada after a concluding fast. This is a statement of the Jain sacred biography; its cosmological timescale is not converted here into a modern historical year.",
+      "attributedTo": "Kalpa Sutra, Life of Rishabha, section 227, in Hermann Jacobi's translation"
+    },
+    {
+      "text": "Another tradition tells of Rishabha's son Bharata establishing a shrine with images of the twenty-four Jinas and making eight great steps that only accomplished ascetics could pass. Gautama's ascent became a subject of devotional art. The account expresses the mountain's sanctity rather than documenting surviving steps or an excavated temple.",
+      "attributedTo": "Jain narrative tradition explained by the Fowler Museum at UCLA and scholar Steven Vose"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Medieval literary description",
+        "text": "Hemacandra's twelfth-century Trishashti Shalaka Purusha Caritra describes Ashtapada as a radiant mountain visited by Rishabha. Helen M. Johnson's published translation preserves its poetic, sacred geography; the passage does not provide a modern survey location.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "1960–1961 devotional textile",
+        "text": "The Fowler Museum documents a Maharashtra textile depicting Gautama's pilgrimage to Ashtapada, made to commemorate completion of a fast. It is evidence of the mountain's continuing devotional representation in India, rather than proof that the original mountain lies in Maharashtra.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "notes": "The reviewed sources establish a longstanding textual and devotional identity. They do not establish an archaeological foundation date, securely identified temple ruins or a continuous construction history at a surveyed mountain site."
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "There is no verified route or destination pin for this record. Mount Kailash is a commonly proposed identification in Tibet, but a Kailash journey or a visit to a modern representation should not be described as arrival at a conclusively located original Ashtapada."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kalpa Sutra: Life of Rishabha, especially section 227",
+      "url": "https://www.wisdomlib.org/jainism/book/kalpa-sutra/d/doc424488.html",
+      "type": "primary",
+      "publisher": "Hermann Jacobi translation (1884), reproduced by Wisdom Library",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Gautama's Pilgrimage to Ashtapada: museum label and interpretation",
+      "url": "https://vitalmatters.fowler.ucla.edu/artworks/gautama-pilgrimage",
+      "type": "secondary",
+      "publisher": "Fowler Museum at UCLA, Vital Matters",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Trishashti Shalaka Purusha Caritra: Description of Ashtapada",
+      "url": "https://www.wisdomlib.org/jainism/book/trishashti-shalaka-purusha-caritra/d/doc212511.html",
+      "type": "primary",
+      "publisher": "Hemacandra; Helen M. Johnson translation (1931), reproduced by Wisdom Library",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Searching for Ashtapada, with Steven Vose",
+      "url": "https://vitalmatters.fowler.ucla.edu/perspectives/v0205",
+      "type": "secondary",
+      "publisher": "Fowler Museum at UCLA, Vital Matters",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Mt. Kailash, Tibet: geographic context for the proposed identification",
+      "url": "https://science.nasa.gov/photojournal/mt-kailash-tibet/",
+      "type": "official",
+      "publisher": "NASA / Jet Propulsion Laboratory",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "notes": "Expanded from unsourced stub using Kalpa Sutra section 227, Hemacandra in Johnson translation, and Fowler Museum's scholarly interpretation. Traditional identity is supported; original mountain's physical identification is not established. Country was an unsupported India seed; required country field now groups the reported Tibetan Kailash identification under China, explicitly qualified in location and public prose, not asserted as a confirmed location. No coordinates or route invented; remains needs-review/draft under the no-location gate. Museum artwork's Maharashtra origin is not mountain provenance. A second Fowler page is the same institution, not an independent witness. OUP abstract, research-project search snippets and denied MEA pages were not claimed fully read. Evidence: research/five-sites-aryankavu-to-uraiyur-2026-11-06.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "significance": "As a place of liberation associated with the first Tirthankara, Ashtapada holds meaning beyond an ordinary travel destination. Its representation in a pilgrimage hanging allows the sacred landscape to be contemplated through art. The Fowler Museum distinguishes that religious significance from the still uncertain physical location.",
+  "architecture": "Bharata's jeweled shrine and the mountain's eight steps belong to the traditional narrative. No measurements, material remains or modern replica are presented here as the verified architecture of the original site.",
+  "variants": "Some Jains identify Ashtapada with Kailash; others continue searching for a distinct site. The Fowler Museum explicitly records this difference and says the exact location remains unknown. This record concerns the traditional mountain, not a modern temple or replica sharing its name."
+}

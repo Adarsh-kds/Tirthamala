@@ -1,0 +1,134 @@
+{
+  "id": "tyagaraja-tiruvarur",
+  "slug": "tyagaraja-tiruvarur",
+  "name": "Thyagaraja Temple, Tiruvarur",
+  "altNames": [
+    "Tiruvarur Thyagarajar Temple",
+    "Thyagarajaswamy Temple",
+    "Arulmigu Thyagarajaswamy Temple",
+    "Thiyagaraswamy Temple, Thiruvarur",
+    "Vanmikanathar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Vanmikanathar; Thyagaraja in procession)",
+    "Parvati (Kamalambika, Neelotpalambal)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox",
+      "TN Temples Project"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tiruvarur",
+    "district": "Tiruvarur",
+    "lat": 10.776,
+    "lng": 79.6343
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The great Shiva temple of Tiruvarur in Tamil Nadu, a Tevaram shrine and the first of the Sapta Vidanga temples, known for its huge tank, its chariot and its association with the Carnatic music trinity.",
+  "legend": [
+    {
+      "text": "The presiding lingam is described as an anthill form, Vanmikanathar, while the processional form of Shiva as Somaskanda is worshipped as Thyagaraja. The emerald lingam, the Vitankar, is linked in tradition with the Chola king Muchukunda and the Sapta Vidanga temples.",
+      "attributedTo": "Sthala purana of the Sapta Vidanga shrines, as recorded by the TN Temples Project"
+    },
+    {
+      "text": "The king Manuneedhi Cholan is said to have condemned his own son to death for killing a calf under his chariot, and Yama in the form of the cow and calf was so moved that the town was spared his authority. A stone chariot in the temple commemorates the tale.",
+      "attributedTo": "Local tradition of Tiruvarur"
+    },
+    {
+      "text": "Vishnu is said to have worshipped a Somaskanda image placed on his chest, and its rise and fall with his breath is remembered as the Ajapa Natanam, the dance of the spontaneous breath performed here by the Vitankar.",
+      "attributedTo": "Sapta Vidanga tradition, as recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th century onward (Tevaram era)",
+        "text": "The temple is celebrated in the Tevaram hymns of Sambandar, Appar and Sundarar, and Sundarar's Tiruthondar Thogai, a list of the Shaiva devotees, is traditionally said to have been composed here. The early structure is credited to either the Pandyas or the Pallavas; sources disagree.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "9th to 11th century",
+        "text": "The stone temple is attributed to the Cholas from the 9th century, and inscriptions, including one from the time of Rajendra Chola I, record gifts of lamps and jewellery. Tiruvarur was one of the Chola capitals.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "Vijayanagara to Maratha periods",
+        "text": "After a period of damage, the temple was restored under Vijayanagara rulers and Maratha chieftains, who added to its gateways and halls.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Aazhi Thiruther, the great chariot festival, in the spring (tourism sources give March-April; another account says April-May)",
+    "Panguni Uttiram",
+    "Margazhi Thiruvathirai"
+  ],
+  "visiting": {
+    "bestSeason": "The spring chariot festival is the traditional high point; the cooler months are also comfortable.",
+    "closedSeason": "Open through the year.",
+    "howToReach": "Tiruvarur town is on the rail and road network of the Kaveri delta, reached from Thanjavur, Kumbakonam and Nagapattinam; Tiruchirappalli has the nearest major airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tiruvarur District",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/tiruvarur-district",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Thyagarajar, Tiruvarur, Tiruvarur",
+      "url": "https://tntemplesproject.in/2017/12/27/thyagarajar-tiruvarur-tiruvarur/",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Exploring the Temple Town of Tiruvarur: The Abode of Carnatic Music and Shaivism",
+      "url": "https://www.epw.in/engage/article/exploring-temple-town-tiruvarur-abode-carnatic",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Economic and Political Weekly (Engage)"
+    },
+    {
+      "title": "Thyagaraja Temple, Tiruvarur",
+      "url": "https://en.wikipedia.org/wiki/Thyagaraja_Temple,_Tiruvarur",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Tamil Nadu Tourism (official, brief) confirms the chariot festival, the tank and the trinity link; TN Temples Project and EPW agree on legends, deities and restoration history. Coordinates: Wikipedia 10.7761, 79.6336 vs TN Temples Project 10.7758, 79.6348 (about 130 m). Variants: area 20/30/32.5 acres, founder Pandya vs Pallava, chariot month. The Pancha Bhoota (earth) claim was deliberately omitted as contested. Seed fields were correct; seed kind and tradition fine. Audit 2026-09-30: re-opened TN Temples Project, EPW, TN Tourism, Wikipedia. Softened: the 'seven emeralds gifted by Indra' detail is not in the opened pages (only Muchukunda and the emerald lingam) and was removed; Pradosha is reported daily, not fortnightly, so frequency dropped; Ardhajama puja claim now stated. Area, founder and chariot-month variants confirmed. Could not re-check: Panguni Uttiram and Margazhi Thiruvathirai, Chola capital remark. | Exact-data pass 2026-10-04: HR&CE title: 'Arulmigu Thiyagaraswamy Temple, Thiruvarur 610003, Thiruvarur District' (Putridangondar = Vanmikanathar). Sapta Vidanga membership (Veedhi Vidangar per standard lists, not re-sourced here) and Tiruvarur district confirmed. GeoNames Thiruvarur town 10.7727, 79.6368 agrees with the stored point within about 0.3 km. No change to verified status.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameNative": "தியாகராஜர் கோயில், திருவாரூர்",
+  "architecture": "Nine gateway towers and a very large rectangular enclosure make this one of the biggest temple complexes in Tamil Nadu; published figures for its area range from about 20 to over 30 acres. Beside the temple lies the Kamalalayam tank, which has a small shrine at its centre. The complex contains many subsidiary shrines, among them the separate shrine of Araneri, itself a Tevaram site, and the Vitankar shrine. The temple is often described as a model for Chola-period layout of the Vitankar and Natarajar shrines.",
+  "rebuilding": "The present structure reflects successive Chola, Vijayanagara and Maratha phases of repair and expansion. The great temple car, about 100 feet tall and reckoned to weigh some 300 tonnes, is one of the largest in Tamil Nadu.",
+  "significance": "Tiruvarur is the foremost of the seven Sapta Vidanga shrines and one of the most important Shaiva towns of the Kaveri delta. It is also the birthplace of the three composers known as the Carnatic music trinity, Thyagaraja, Muthuswami Dikshitar and Shyama Shastri.",
+  "ritualsNote": "Daily worship includes abhishekam to the emerald lingam, and Pradosha worship is observed. The last rite of the day, the Ardhajama puja, is said to be conducted here last among the temples of Tamil Nadu.",
+  "variants": "Sources differ on the temple's area (about 20, 30 or over 32 acres), on who founded the early structure (Pandyas or Pallavas) and on the month of the chariot festival (March-April or April-May). Some lists count Tiruvarur as the earth element among the Pancha Bhoota shrines; that claim is disputed with Kanchipuram and is not repeated here."
+}

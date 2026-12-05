@@ -1,0 +1,170 @@
+{
+  "id": "baidyanath-deoghar",
+  "slug": "baidyanath-deoghar",
+  "name": "Baidyanath Temple, Deoghar",
+  "altNames": [
+    "Baba Baidyanath Dham",
+    "Baidyanath",
+    "Baba Dham",
+    "Baidyanath Dham",
+    "Baba Baidyanath",
+    "Baba Baidyanath Dham, Deoghar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Shiva (Baidyanath)",
+    "Jaya Durga (Shakti of the Baidyanath peetha)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Deoghar District Administration, Baba Baidyanath Dham Temple: Direction link targets 24.492489,86.700039 (https://deoghar.nic.in/tourist-place/baidyanath-temple/; https://www.google.com/maps/dir//24.492489,86.700039), checked 2026-10-31",
+      "Mapcarta, OpenStreetMap way 154382123: 24.49273,86.69991 (https://mapcarta.com/14901236), checked 2026-10-31"
+    ],
+    "state": "Jharkhand",
+    "city": "Deoghar",
+    "district": "Deoghar",
+    "lat": 24.49249,
+    "lng": 86.70004,
+    "note": "Confirmed temple-site location: the Deoghar district administration direction point (24.492489,86.700039) agrees within approximately 30 metres with OpenStreetMap temple feature 154382123 (24.49273,86.69991). The official point is used for this temple-site pin. Exact denotes the identified temple site, not a surveyed position of the linga or a guaranteed entrance."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Baidyanath Temple, also called Baba Baidyanath Dham, is a Shiva pilgrimage shrine in Deoghar, Jharkhand, recognised as one of the twelve Jyotirlingas by the Ministry of Tourism and the Deoghar district administration. The complex is also revered in the Shakti Peetha tradition as the place associated with Sati's heart.",
+  "legend": [
+    {
+      "text": "In the Deoghar legend retold by the Ministry of Tourism, Ravana receives a linga from Shiva on condition that it never touch the ground before reaching Lanka. Forced to interrupt his journey, he gives it to a shepherd boy, identified in this telling as Vishnu. The boy sets it down, and Ravana cannot lift it again. His frustrated attempt leaves a thumb mark on the linga. This is a sacred origin narrative, not a dated account of construction. [3]",
+      "attributedTo": "Deoghar's Ravana tradition, retold by the Ministry of Tourism, Incredible India (source 3)"
+    },
+    {
+      "text": "The Peetha Nirnaya Tantra verse presented by Green Message associates Baidyanath with Sati's heart, names the goddess Jaya Durga and the Bhairava Baidyanath. That website's accompanying pilgrimage commentary identifies the place with Deoghar and locates a Jaya Durga shrine within the complex. The verse and its modern geographical identification are distinct parts of the source. Together they explain the Shakta association of a pilgrimage otherwise centred on Shiva. [7]",
+      "attributedTo": "Peetha Nirnaya Tantra, Shakti Peetha Stotram verse 10, in Green Message's web transcription and accompanying commentary (source 7)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Foundation date unknown",
+        "text": "The Deoghar district administration states that the original builder cannot be traced. It describes the origins of Baidyanath Dham as ancient, but provides no securely established founding year. Its account distinguishes the older religious place from the later name Deoghar. These statements support an account of an established pilgrimage whose beginnings remain uncertain, rather than a precise dynasty or construction date.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1596 CE: attributed building work",
+        "text": "According to the district's history, parts of the front of the temple are said to have been built in 1596 by Puran Mal, an ancestor of the Maharaja of Gidhaur. This is an attributed phase of work on part of the building, not proof that the entire temple or its worship originated in that year. The inscription or historical document underlying the attribution has not been independently examined for this article.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1782 CE: a documented visual record",
+        "text": "The British Library catalogues William Hodges's painting of the Deoghar temples as a work of 1782, under shelfmark Foster 396. Its catalogue records his visit with Augustus Cleveland during their journey south of Bhagalpur that year. It also identifies an aquatint of the same temples in Hodges's Select Views, published in London in 1786. This is a dated record of the temple landscape; it does not establish the original foundation date or date every surviving structure.",
+        "confidence": "certain",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shravani Mela, during Shravan, usually falling in July-August: the water-carrying pilgrimage from Sultanganj. [2]",
+    "Maha Shivaratri; the district administration also lists Shravana Sombari, the Mondays of Shravan, among Deoghar's important seasonal observances. [2]"
+  ],
+  "visiting": {
+    "bestSeason": "Incredible India recommends October to February. Shravan is the principal water-pilgrimage season and brings especially heavy attendance. [3]",
+    "howToReach": "Deoghar is accessible through Deoghar Airport and by rail through Jasidih Junction, Deoghar Junction and Baidyanathdham station. The district's temple page provides directions and transport information. Check current train and flight services, local access arrangements and festival notices before travelling. [4]",
+    "officialUrl": "https://deoghar.nic.in/tourist-place/baidyanath-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History: Baidyanath Dham and Puran Mal's attributed work",
+      "url": "https://deoghar.nic.in/history/",
+      "type": "official",
+      "accessed": "2026-10-31",
+      "publisher": "Deoghar District Administration, Government of Jharkhand"
+    },
+    {
+      "title": "About District: Shravani pilgrimage and seasonal fairs",
+      "url": "https://deoghar.nic.in/about-district/",
+      "type": "official",
+      "accessed": "2026-10-31",
+      "publisher": "Deoghar District Administration, Government of Jharkhand"
+    },
+    {
+      "title": "Baba Baidyanath Dham: legend, architecture and visiting season",
+      "url": "https://www.incredibleindia.gov.in/en/jharkhand/deoghar/baba-baidyanath-dham",
+      "type": "official",
+      "accessed": "2026-10-31",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Baba Baidyanath Dham Temple: transport and official map-direction link",
+      "url": "https://deoghar.nic.in/tourist-place/baidyanath-temple/",
+      "type": "official",
+      "accessed": "2026-10-31",
+      "publisher": "Deoghar District Administration, Government of Jharkhand"
+    },
+    {
+      "title": "Foster 396: William Hodges, A group of temples at Deogarh (1782)",
+      "url": "https://searcharchives.bl.uk/catalog/032-003264646",
+      "type": "primary",
+      "accessed": "2026-10-31",
+      "publisher": "British Library, India Office Oil Paintings catalogue"
+    },
+    {
+      "title": "Shiva Purana: description of the twelve Jyotirlingas, Baidyanath at Deogarh / Parli",
+      "url": "https://kamakoti.org/kamakoti/details/shivapuranam22.html",
+      "type": "official",
+      "accessed": "2026-10-31",
+      "publisher": "Kamakoti.org, devotional summary and textual rendering"
+    },
+    {
+      "title": "Baidyanath Shakti Peetha: verse 10 and Deoghar identification",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/vaidyanatha_shakti_peetha.php",
+      "type": "secondary",
+      "accessed": "2026-10-31",
+      "publisher": "Green Message, devotional transcription and commentary; not a critical edition"
+    },
+    {
+      "title": "Parli Vaijnath: the competing Jyotirlinga identification",
+      "url": "https://maharashtratourism.gov.in/temple/parli-vaijnath/",
+      "type": "official",
+      "accessed": "2026-10-31",
+      "publisher": "Department of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Baidyanath Temple map: OpenStreetMap way 154382123",
+      "url": "https://mapcarta.com/14901236",
+      "type": "lead",
+      "accessed": "2026-10-31",
+      "publisher": "Mapcarta; OpenStreetMap-derived location"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the Deoghar district administration, Ministry of Tourism and an independent British Library historical catalogue record. This article follows the Deoghar identification of Baidyanath Jyotirlinga used by the national tourism authority and local administration. Alternative identifications are documented in the variants note and do not change this temple's verified status under the owner's editorial policy. No numerical survey of all traditions or sources is claimed. Two location references, the district's direction link and the OpenStreetMap temple feature, agree within approximately 30 metres; the pin is confirmed at temple-site level and classified as exact. Exact does not imply survey-grade precision or an entrance location. The original builder and founding date remain unknown. The district attributes work on parts of the front to Puran Mal in 1596; this is not adopted as the founding date. Legends remain attributed, and unsupported historical claims have been removed.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The principal shrine houses the Shiva linga and stands among smaller shrines around a courtyard. Incredible India describes the main temple as east-facing and about 72 feet high, with three gold vessels at its summit. Its account names shrines to Parvati, Kali and Gayatri, among others, and describes sacred red threads connecting the Parvati temple with the main shrine. [3]\n\nKamakoti's devotional account gives a total of about 22 temples and names several of their dedications, including Gauri Shankar, Tara, Annapurna, Lakshmi Narayana and Surya Narayan. This describes a group of shrines, rather than a single building dedicated only to the principal linga. [6]",
+  "significance": "The district administration recognises Deoghar as both a Jyotirlinga pilgrimage centre and a Shakti Peetha. These are religious identifications and should be read alongside the traditions that sustain them. [1]\n\nKamakoti explains the name Baidyanath through Shiva's role as physician in the Ravana story. It also describes the customary continuation of a Baidyanath pilgrimage to Basukinath. The neighbouring pilgrimage belongs to the wider devotional journey; Basukinath is a separate temple, not another name for this shrine. [6]",
+  "ritualsNote": "Offering Ganga water brought from Sultanganj is a defining practice of the Shravan pilgrimage. The Deoghar district account places the journey at approximately 108 kilometres. Pilgrims carry the water to offer to Shiva at Baidyanath; this links the river pilgrimage with worship in the temple. The distance is an approximate description of the pilgrimage, not a measured walking route or a travel-time estimate. [2]",
+  "variants": "This article follows the identification of Deoghar as Baidyanath Jyotirlinga used by the Ministry of Tourism and Deoghar district administration. Maharashtra Tourism identifies Parli Vaijnath with the same Jyotirlinga, and Kamakoti discusses both traditions. This alternative is retained for context; it does not alter the identification adopted for the Deoghar article. [1, 3, 6, 8]\n\nThe original founding date is unknown. The district's attribution of front-portion work to Puran Mal in 1596 concerns a later building phase. The Sati-heart association is presented as religious tradition. [1, 7]",
+  "nameDevanagari": "बैद्यनाथ मंदिर",
+  "related": [
+    {
+      "siteSlug": "vaidyanath-parli",
+      "relation": "claimant",
+      "note": "Maharashtra Tourism identifies Parli Vaijnath as a Jyotirlinga; Kamakoti records the competing Deoghar and Parli traditions. See sources 6 and 8."
+    }
+  ]
+}

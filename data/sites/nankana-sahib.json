@@ -1,0 +1,180 @@
+{
+  "id": "nankana-sahib",
+  "slug": "nankana-sahib",
+  "name": "Gurdwara Janam Asthan, Nankana Sahib",
+  "altNames": [
+    "Nankana Sahib",
+    "Gurdwara Nankana Sahib",
+    "Talwandi"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Nanak"
+  ],
+  "location": {
+    "country": "Pakistan",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap named Janam Asthan religious compound way 633355235 via https://mapcarta.com/W633355235: 31.44528,73.69645",
+      "Waze named Janam Asthan place ChIJmUtIIk-OGDkR123kWiXG970: local plus code CMWW+8H6, Nankana Sahib; resolves to 8J3MCMWW+8H6 near 31.4457875,73.696390625; Google-linked provenance, not a survey",
+      "ETPB directory target 31.4499,73.6878 was rejected as an offset location approximately 970m from the named compound, not used as exact corroboration"
+    ],
+    "state": "Punjab",
+    "city": "Nankana Sahib",
+    "district": "Nankana Sahib",
+    "lat": 31.44528,
+    "lng": 73.69645,
+    "note": "Approximate reference for the named Janam Asthan compound, replacing the old town point. Published directions differ; confirm the local entrance. No surveyed sanctuary or gate position is claimed."
+  },
+  "outsideIndia": true,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Gurdwara Janam Asthan in Nankana Sahib, Punjab, Pakistan, marks Guru Nanak’s birthplace. It is the principal birth shrine within a town containing several distinct gurdwaras associated with the first Sikh Guru’s early life.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Birthplace and early memorial",
+        "text": "Guru Nanak was born in 1469 at the settlement known as Rai Bhoi di Talwandi. The shrine commemorates the home of his family, rather than a building securely dated to the year of his birth. Accounts of its early development credit Baba Dharam Chand, Guru Nanak’s grandson, with establishing the first sanctuary. Other community accounts name the Guru’s son Baba Lakhmi Das as a possible earlier builder. The attribution to Dharam Chand is therefore retained as a received account, without an exact construction year for the first room.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Ranjit Singh’s patronage",
+        "text": "Khola Cheema and Tohid Ahmad’s study of the Lahore Darbar records construction of Janam Asthan under Maharaja Ranjit Singh in 1819–1820. The tourism study hosted by COMSATS gives the same period and distinguishes later work on the foyer, tower and boundary wall. This chronology concerns the development of the shrine complex after Guru Nanak’s lifetime. It should not be read as a claim that every surviving surface, pavilion or ancillary building was completed in one campaign. Ranjit Singh also supported other gurdwaras at Nankana, reflecting the wider sacred geography of the town.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "20 February 1921",
+        "text": "During the Gurdwara Reform movement, Sikh volunteers entering Janam Asthan were attacked by men employed by the custodian, Mahant Narain Das. The event is remembered as Saka Nankana Sahib. The Encyclopaedia of Sikhism describes the reformers’ objections to the administration of the shrine, the assault on the congregation and the ensuing public response. It also describes the transfer of the shrine to Sikh management after the killings. Published casualty estimates differ, so no definitive death toll is adopted here. The massacre belongs to the documented history of religious institutions and reform, distinct from the much earlier traditions of Guru Nanak’s childhood.",
+        "confidence": "certain",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Partition and the modern district",
+        "text": "Partition in 1947 changed the setting of pilgrimage and separated many Sikh devotees from shrines in Pakistan. Nankana’s district history records the migration of Sikh and Hindu residents and the arrival of Muslim refugees. The town had formed part of Sheikhupura district; it became the headquarters of a separate Nankana Sahib district in 2005. The present district identification is therefore used for the gurdwara, while older books may still place it in Sheikhupura.",
+        "confidence": "certain",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Guru Nanak’s birth anniversary, observed as Gurpurab, brings pilgrims to the birth shrine."
+  ],
+  "visiting": {
+    "howToReach": "Nankana Sahib is reached by road from Lahore. International pilgrims should confirm entry and pilgrimage arrangements with the responsible authorities before travel. ETPB lists its Nankana offices at Gurdwara Janam Asthan; its official directory provides the appropriate institutional contact. Use the named shrine rather than the town-centre point for local directions.",
+    "officialUrl": "https://etpb.gov.pk/contact-us/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Important Places: Gurdwara Nankana Sahib",
+      "url": "https://nankana.punjab.gov.pk/important_places",
+      "type": "official",
+      "publisher": "Nankana Sahib district administration",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Tourism Destinations in Pakistan: Sikh Religious Tourism, p.104",
+      "url": "https://lahore.comsats.edu.pk/cif/downloads/TourismDestinations.pdf",
+      "type": "secondary",
+      "publisher": "COMSATS-hosted tourism study",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Nankana Sahib: early shrine account",
+      "url": "https://www.sikhiwiki.org/index.php/Gurdwara_Nankana_Sahib",
+      "type": "lead",
+      "publisher": "SikhiWiki",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Maharaja Ranjit Singh, Court, and Culture of Lahore Darbar (2021), p.96",
+      "url": "https://pu.edu.pk/images/journal/history/PDF-FILES/12_58_2_21.pdf",
+      "type": "primary",
+      "publisher": "Khola Cheema and Tohid Ahmad / Journal of the Research Society of Pakistan",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Nankana Sahib Massacre",
+      "url": "https://eos.learnpunjabi.org/NANKANA%20SAHIB%20MASSACRE.html",
+      "type": "primary",
+      "publisher": "Encyclopaedia of Sikhism / Punjabi University, Patiala",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Revisiting Saka Nankana (1921): Potential Factors and Probable Effects (2025)",
+      "url": "https://jsom.org.pk/index.php/Research/article/download/298/232/2440",
+      "type": "primary",
+      "publisher": "Munish Singh, Muhammad Hassan Rai and Mazhar Abbas / JSOM",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Our History: Nankana district",
+      "url": "https://nankana.punjab.gov.pk/our_history",
+      "type": "official",
+      "publisher": "Nankana Sahib district administration",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Contact Us: Nankana offices",
+      "url": "https://etpb.gov.pk/contact-us/",
+      "type": "official",
+      "publisher": "Evacuee Trust Property Board, Pakistan",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Functional gurdwaras: named Janam Asthan row",
+      "url": "https://etpb.gov.pk/shrines/gurdwaras/functional/",
+      "type": "official",
+      "publisher": "Evacuee Trust Property Board, Pakistan",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Gurdwara Janam Asthan: OSM way 633355235",
+      "url": "https://mapcarta.com/W633355235",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Gurudwara Janam Asthan: named local directions and plus code",
+      "url": "https://www.waze.com/live-map/directions/pk/punjab/nankana-sahib/gurudwara-janam-asthan-nankana-sahib?to=place.ChIJmUtIIk-OGDkR123kWiXG970",
+      "type": "lead",
+      "publisher": "Waze",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Nankana Sahib: visitor practices",
+      "url": "https://greenpaktourism.com/places/nankana-sahib",
+      "type": "lead",
+      "publisher": "Green Tourism Pakistan",
+      "accessed": "2026-11-10"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official district identity and protected-heritage recognition; Ranjit Singh 1819–1820 supported by Cheema/Ahmad and COMSATS-hosted study; latter compiles Qaiser and is not separate original archaeology. Early builder qualified. EOS and 2025 historical article corroborate 1921 event, no definitive toll or invented estate reconciliation. Official anomalous builder claim rejected. Corrected shrine/town confusion: old SikhiWiki point is explicitly town-level. Named OSM compound and Waze plus-code reference agree locally; ETPB target is offset and rejected. D15 approximate, not exact independent survey. Tier A unchanged. See dated batch report.",
+    "lastChecked": "2026-11-10"
+  },
+  "significance": "The site connects remembrance of the first Guru’s birth with the continuing life of the Sikh congregation. The district administration recognises Janam Asthan as a protected heritage monument and a destination for Sikh pilgrims. Its importance also includes the memory of the 1921 reformers: worshippers encounter both the birthplace tradition and the history of the community’s effort to reform shrine administration. A recent historical study considers religious grievances together with the economic interests attached to the gurdwara’s agricultural estate. Such interpretations concern the causes of the massacre; they do not establish a new date for the birth shrine or resolve conflicting acreage figures.",
+  "variants": "Early construction is variously attributed to Baba Lakhmi Das or Baba Dharam Chand. The district history’s anomalous attribution of 1819–1820 work is not adopted over the academic and architectural accounts naming Ranjit Singh. Estate sizes and casualty figures differ between publications and are not asserted as settled numbers.",
+  "architecture": "Janam Asthan has a domed sanctuary and adjoining pavilion within a substantial enclosed compound. The front pavilion and open spaces accommodate congregational worship and pilgrims. The tourism study describes the open veranda as a baradari and attributes work above the foyer, on the tower and on the boundary wall to the gurdwara committee. This layered development helps distinguish the birth-site memorial from the later buildings that surround it. Nearby gurdwaras associated with Guru Nanak’s childhood remain separate destinations; the town’s nine-shrine ensemble does not mean nine sanctuaries all contained within Janam Asthan’s walls.",
+  "ritualsNote": "The shrine remains a place of congregational prayer, scriptural recitation and langar, the communal meal associated with Sikh service and hospitality. Visitors should follow local instructions for head covering and removal of shoes, and allow worshippers space during services."
+}

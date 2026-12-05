@@ -1,0 +1,178 @@
+{
+  "id": "keezhperumpallam-naganathar",
+  "slug": "keezhperumpallam-naganathar",
+  "name": "Naganathaswamy Temple, Keezhperumpallam",
+  "altNames": [
+    "Keelaperumpallam",
+    "Kilperumpallam",
+    "Keezhaperumpallam",
+    "Naganathaswamy Temple, Keelaperumpallam",
+    "Kethu Temple, Keezhperumpallam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha"
+  ],
+  "deities": [
+    "Shiva (Naganathar)",
+    "Soundarya Nayaki (Parvati)",
+    "Ketu"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 285366110 ('Naganathaswamy Temple', amenity=place_of_worship, religion=hindu): the mapped building footprint, centroid 11.13511, 79.83533",
+      "TN Temples Project pin 11.135124, 79.835233 - about 11 m west, inside the footprint",
+      "Wikipedia infobox 11.1351, 79.8353 - about 3 m, inside the footprint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Keezhperumpallam",
+    "lat": 11.13511,
+    "lng": 79.83533,
+    "district": "Mayiladuthurai",
+    "note": "The pin is the centroid of the mapped OpenStreetMap temple building, with two further witnesses inside the footprint (exact; three independent witnesses agree within 11 m). The previous single-source pin (TN Temples Project) was already inside the building and moves 11 m east to the centroid. District: Mayiladuthurai, Tharangambadi taluk, confirmed by a November 2026 press report - the older Nagapattinam attribution in some databases reflects the pre-2020 district boundaries."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Naganathaswamy Temple at Keezhperumpallam, a village near Poompuhar in Mayiladuthurai district (Tharangambadi taluk), Tamil Nadu, is the Ketu sthalam of the nine-temple Navagraha circuit. Although Ketu - the shadow-planet of the descending lunar node - draws the pilgrims, the presiding deity is Shiva as Naganathar, lord of serpents, worshipped as a lingam with his consort Soundarya Nayaki; devotees worship at Ketu's west-facing shrine before entering the sanctum. The temple is the pre-eminent parihara sthalam for Ketu dosham, its offerings red lilies, horse-gram rice and multi-coloured cloth with seven lamps lit.",
+  "legend": [
+    {
+      "text": "When the ocean of milk was churned with the serpent Vasuki as the rope, the Halahala poison emerged and Shiva drank it to save the world. Grieved that his venom had caused this, Vasuki worshipped Shiva at this bamboo grove; pleased, Shiva remained here as Naganathar, lord of serpents.",
+      "attributedTo": "Sthala puranam, as retold by Dinamalar and the TN Temples Project"
+    },
+    {
+      "text": "At the distribution of the amrita the asura Swarnabhanu was struck by Mohini; his severed parts joined a serpent's body and head, becoming Rahu and Ketu. Ketu, granted his place among the planets, is honoured here - Rahu at Tirunageswaram, Ketu at Keezhperumpallam - and Shiva's darshan to Ketu is re-enacted on the third day of the Panguni festival.",
+      "attributedTo": "TN Temples Project's retelling of the Mohini puranam (Dinamalar carries the Shiva-darshan-to-Ketu element)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval (unattested)",
+        "text": "A Tevaram 'Vaippu Sthalam' attribution is widely repeated, but it could not be verified: a search of the opened Project Madurai e-texts of the whole Tevaram corpus (Tirumurai 1-7 - Sambandar, Appar and Sundarar) finds the place-name nowhere, and an independent site survey likewise failed to find the verse. Any seventh-eighth-century temple on this spot therefore remains unattested, and the attribution is not asserted here.",
+        "confidence": "traditional",
+        "sources": [
+          4,
+          7
+        ]
+      },
+      {
+        "era": "Chola, about the 12th century",
+        "text": "The original structural temple is assigned to the later Chola period.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Nayak, 16th century",
+        "text": "The present masonry core is attributed to the Thanjavur Nayaks; the site has no significant inscriptions, and much of the visible fabric - the flat gopuram and the Ketu shrine included - is recent.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          7,
+          1
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The temple is administered under the Tamil Nadu HR&CE; the Navagraha pilgrimage itself is a comparatively recent practice, popularised by astrologers and media.",
+        "confidence": "certain",
+        "sources": [
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Vasuki Utsav (March-April; day three - Shiva's darshan to Ketu, with Ketu in procession)",
+    "Maha Shivaratri (February-March)",
+    "Aipasi Annabishekam (October-November)",
+    "Karthigai (November)",
+    "Navaratri (September-October)",
+    "Rahu-Ketu peyarchi (transit) celebrations, about every eighteen months"
+  ],
+  "visiting": {
+    "howToReach": "Two kilometres from Poompuhar on the Thanjavur-Poompuhar road, about 22-25 km from Mayiladuthurai (the nearest railhead; Trichy the nearest airport). Public transport is sparse except on festival days - a cab from Mayiladuthurai or Sirkali is the practical choice.",
+    "bestSeason": "October to March; the Vasuki Utsav and Shivaratri days are the busiest.",
+    "officialUrl": "https://kethutemple.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Place of interest (Vaitheeswarankoil, Keelaperumpallam, Thiruvengadu)",
+      "url": "https://mayiladuthurai.nic.in/place-of-interest/",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Mayiladuthurai District Administration (the seed's district-page confirmation of the shrine and its Ketu membership; not re-opened in this pass, disclosed)"
+    },
+    {
+      "title": "Naganathar, Kilperumpallam",
+      "url": "https://tntemplesproject.in/2019/12/22/naganathar-kilperumpallam-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (the sthala puranam, layout, Chola dating and the Rahu-Ketu split narrative)"
+    },
+    {
+      "title": "Sri Naganathar Temple (Dinamalar page 212)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=212",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (Ketu's iconography on the lion seat, the Vasuki legend, rituals, festivals, timings)"
+    },
+    {
+      "title": "Arulmigu Naganathaswamy Temple (temple-run site)",
+      "url": "https://kethutemple.org/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "kethutemple.org (temple-run: festivals, timings, deity information)"
+    },
+    {
+      "title": "Tevaram e-texts: Tirumurai 1-7 (Sambandar, Appar, Sundarar)",
+      "url": "https://projectmadurai.org/pmworks.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (fourteen e-text files of the Tevaram corpus searched in full: the place-name Keezhperumpallam occurs nowhere - the basis for declining the Vaippu Sthalam attribution)"
+    },
+    {
+      "title": "OpenStreetMap way 285366110: Naganathaswamy Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/285366110",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple footprint)"
+    },
+    {
+      "title": "Nagannathaswamy Temple, Keelaperumpallam",
+      "url": "https://en.wikipedia.org/wiki/Nagannathaswamy_Temple,_Keelaperumpallam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Nayak 16th-century attribution and the repeated Vaippu claim that the corpus search does not corroborate)"
+    },
+    {
+      "title": "Naganathaswamy Temple no. 108 (site-visit survey)",
+      "url": "https://tamilnadutemples.org/post/temples-of-tamil-nadu-and-pondicherry-108-naganathaswamy-temple-keelaperumpallam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Nadu Temples (June 2025 site visit: 'no significant inscriptions... much of what we see today is recent'; independently unable to find the claimed vaippu verse)"
+    },
+    {
+      "title": "Ketu transit festival report, 13 November 2026",
+      "url": "https://www.dinamani.com/news/tamilnadu/2026/nov/13/keezhaperumpallam-grand-celebrations/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamani (the current district and taluk confirmation: Mayiladuthurai district, Tharangambadi taluk)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub is built out from seven opened sources: the temple-run kethutemple.org (official), the TN Temples Project and Dinamalar pages (secondary), an independent site-visit survey, a November 2026 Dinamani festival report (current district/taluk), the lead article, and the mapped OpenStreetMap temple footprint. The primary layer is the Project Madurai Tevaram corpus itself: fourteen e-text files of Tirumurai 1-7 searched in full, establishing that the place-name occurs nowhere - so the repeated Vaippu Sthalam attribution is declined with the absence stated (and the 'mani-naga-palli' verse found in the sweep is assigned to the Rahu temple at Tirunageswaram, not here). The seed's mayiladuthurai.nic.in district page (opened 2026-10-04) is retained for the membership/district confirmation with its not-reopened status disclosed. Coordinates: upgraded to exact on the mapped OSM building with three independent witnesses within 11 m (the old single-source pin moves 11 m inside the same footprint). The Ketu iconography, the two-strand legend, the Chola-Nayak-modern sequence and the festival calendar are all sourced. Failed checks recorded honestly: photon forward geocoding returned empty for all three name forms (the temple was found via reverse geocode); Nominatim/Overpass unreachable as briefed; hrce.tn.gov.in not cited (JS shell).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A small single-prakaram temple with a flat (mottai) gopuram: an east-facing Shiva sanctum and a south-facing Soundarya Nayaki shrine in the mahamandapam. Ketu's west-facing shrine stands in the prakaram to the left of the sanctum - a black-granite serpent-headed figure with human body on a lion pedestal, hands folded in worship (described as five-headed in some accounts). Unusually there is no Navagraha cluster, Ketu having all the prominence; two separate Surya images (one for Uttarayana worship, one for Dakshinayana) and a Saneeswarar stand alone, with an Anugraha Vinayaka shrine and the Naga Theertham tank completing the complex.",
+  "significance": "The pre-eminent Ketu parihara sthalam of the Tamil Navagraha circuit: Ketu pujas are performed daily through Rahukalam and Yamagandam, and Rahu-Ketu transits are celebrated here roughly every eighteen months.",
+  "ritualsNote": "The customary offerings are red lilies, kollu (horse-gram) rice, multi-coloured vastram and seven gingelly-oil lamps, with milk abhishekam on birth-star days and Mondays; edible prasadam is to be consumed within the premises.",
+  "variants": "The record's decisive finding is an absence: the often-repeated 'Vaippu Sthalam of Appar' attribution is not corroborated by the opened Tevaram corpus (the place-name occurs nowhere in Tirumurai 1-7), and an independent site survey also failed to find the verse - it is recorded as unverified rather than asserted (a mention under an exotic orthography, or in Tirumurai 8-12 outside the Tevaram proper, cannot be wholly excluded). Name variants: Keezhperumpallam / Keelaperumpallam / Kilperumpallam / Keezhaperumpallam (Tamil: கீழப்பெரும்பள்ளம்); deity spellings Naganathar / Naganathaswamy / Nagannathaswamy; the consort Soundarya Nayaki / Soundaryanayaki. Ketu's iconography is a serpent-headed figure with human body on a lion pedestal per Dinamalar and the temple site, described as five-headed by the TN Temples Project - not the serpent-tailed humanoid of some depictions. District: Mayiladuthurai (Tharangambadi taluk) currently, the older Nagapattinam attribution reflecting pre-2020 boundaries. The '1000-2000 years old' claim of temple self-descriptions is tradition, against the scholarly-looking sequence of a 12th-century Chola core, 16th-century Nayak rebuilding and largely modern fabric. Distinct from the other Tamil Naganathar temples (Peraiyur, Pamani, Manambadi) and above all from this atlas's tirunageswaram-naganathaswamy record - the Rahu sthalam at a different village near Kumbakonam; Appar's 'mani-naga-palli' verse found in the corpus sweep belongs to that place, not this one."
+}

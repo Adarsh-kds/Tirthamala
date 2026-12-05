@@ -1,0 +1,97 @@
+{
+  "id": "ashtavinayak",
+  "slug": "ashtavinayak",
+  "name": "Ashtavinayak",
+  "altNames": [
+    "Eight Ganesha Shrines",
+    "Ashtavinayaka Yatra"
+  ],
+  "traditions": [
+    "ganapatya"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "Eight Ganesha shrines of western Maharashtra, each revered in Ganapatya tradition as a self-manifested (svayambhu) image and visited in a customary eight-stop sequence beginning at Morgaon.",
+  "members": [
+    {
+      "siteSlug": "moreshwar-morgaon",
+      "order": 1,
+      "role": "standard",
+      "note": "Customary starting and concluding shrine of the Ashtavinayak yatra."
+    },
+    {
+      "siteSlug": "siddhivinayak-siddhatek",
+      "order": 2,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ballaleshwar-pali",
+      "order": 3,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "varadvinayak-mahad",
+      "order": 4,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "chintamani-theur",
+      "order": 5,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "girijatmaj-lenyadri",
+      "order": 6,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "vighnahar-ozar",
+      "order": 7,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mahaganapati-ranjangaon",
+      "order": 8,
+      "role": "standard"
+    }
+  ],
+  "countInTradition": 8,
+  "sources": [
+    {
+      "title": "Religious Places: Ashtavinayak",
+      "url": "https://pune.gov.in/en/tourism/religious-places/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Pune District, Government of Maharashtra"
+    },
+    {
+      "title": "Religious Places in Raigad District (Varadvinayak, Mahad and Ballaleshwar, Pali)",
+      "url": "https://raigad.gov.in/en/tourist-place/religious-places-in-raigad/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Raigad District, Government of Maharashtra"
+    },
+    {
+      "title": "Morgaon (Ashtavinayak)",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/morgaon/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Ranjangaon (Ashtavinayak)",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/ranjangaon/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Maharashtra"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened Pune District, Raigad District and Maharashtra Tourism Ashtavinayak pages, which list all eight shrines (Morgaon, Siddhatek, Pali, Mahad, Theur, Lenyadri, Ozar, Ranjangaon) and attest the svayambhu tradition. Noted Pune District's loose inclusion of river-bordering Siddhatek alongside the five Pune-district shrines against Siddhatek's actual Ahilyanagar/Karjat administration, and distinguished traditional stotra order from road-tour order. All eight member records are verified.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Although Puranic Ganapatya literature — particularly the Ganesha Purana and Mudgala Purana — celebrates individual kshetras such as Mayureshwar at Morgaon and Siddhatek, the cohesive regional Ashtavinayak circuit coalesced in western Maharashtra around Pune and the Konkan foothills, gaining major patronage during the seventeenth and eighteenth centuries under the Peshwas, their commanders and Maratha noble houses. Moraya Gosavi's devotion centered on Morgaon and Chinchwad shaped regional Ganapatya worship, while Peshwa-era rebuilding, stone sanctums, shikharas and grants are documented across Theur, Morgaon, Siddhatek, Pali, Mahad, Ozar and Ranjangaon; Lenyadri uniquely occupies a rock-cut Buddhist vihara of the early centuries CE adapted for Ganesha worship.",
+  "significance": "Spanning Pune, Raigad and Ahilyanagar (formerly Ahmednagar) districts, the yatra links Moreshwar (Morgaon), Siddhivinayak (Siddhatek), Ballaleshwar (Pali), Varadvinayak (Mahad), Chintamani (Theur), Girijatmaj (Lenyadri), Vighnahar (Ozar) and Mahaganapati (Ranjangaon). In customary shastrokta pilgrimage order, devotees follow the sequence preserved in the traditional Marathi-Sanskrit Mangalashtaka verse, beginning at Morgaon and returning to Morgaon after Ranjangaon for a concluding darshan.",
+  "variantsNote": "While the traditional stotra order (Morgaon, Siddhatek, Pali, Mahad, Theur, Lenyadri, Ozar, Ranjangaon, returning to Morgaon) is the normative devotional sequence, modern road pilgrims from Mumbai or Pune frequently visit the eight temples in geographic convenience order. District summaries also occasionally group Siddhatek with the Pune cluster because it stands just across the Bhima river from Daund taluka, though administratively Siddhatek lies in Karjat taluka of Ahilyanagar (Ahmednagar) district, with Pali and Mahad in Raigad district and the remaining five in Pune district."
+}

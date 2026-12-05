@@ -1,0 +1,123 @@
+{
+  "id": "brihadeeswara-thanjavur",
+  "slug": "brihadeeswara-thanjavur",
+  "name": "Brihadisvara Temple, Thanjavur",
+  "altNames": [
+    "Brihadeeswarar Temple",
+    "Peruvudaiyar Kovil",
+    "Rajarajeswaram",
+    "Big Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Brihadisvara, Peruvudaiyar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (10.78278, 79.13167)",
+      "Megalithic Portal listing (10.782843, 79.132356)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thanjavur",
+    "district": "Thanjavur",
+    "lat": 10.7828,
+    "lng": 79.132
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "An early eleventh-century Shiva temple in Thanjavur, built by the Chola emperor Rajaraja I and crowned by a granite vimana that ranks among the tallest in South India. It is inscribed on the UNESCO World Heritage List as one of the Great Living Chola Temples.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "1003 to 1010 CE",
+        "text": "The temple was raised under the Chola emperor Rajaraja I, who reigned from 985 to 1012 CE by the ASI's reckoning. UNESCO and Britannica give the building span as 1003 to 1010 CE. The Archaeological Survey of India notes that the moulded plinth carries long inscriptions by the royal builder recording endowments and temple affairs, which is why the foundation and patron are regarded as firmly documented. Sources count the consecration year differently: the ASI speaks of an inauguration in the king's nineteenth regnal year (1009 to 1010 CE), while another published account places the final consecration in 1010 CE on the 275th day of his twenty-fifth regnal year. The atlas therefore states only the broad span and the year 1010 as the completion of the work.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "11th century, inscriptions",
+        "text": "A published account reports that the complex holds 64 inscriptions of Rajaraja I and 29 of his son Rajendra I, mostly in Tamil with some Sanskrit, concerned with gifts and temple personnel. This count comes from a single non-specialist source and should be checked against the published epigraphical corpus before it is relied on.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "16th to 19th centuries",
+        "text": "Shrines to Kartikeya (Murugan), Parvati (Amman) and Nandi are attributed to the Nayaka period of the sixteenth and seventeenth centuries, and the fortified outer walls came after the sixteenth century. According to the ASI, the Maratha ruler Sarfoji rebuilt the Ganapati shrine, and the celebrated Thanjavur-school paintings largely overlie the older Chola murals. A published account adds that the Chola frescoes were brought to notice in 1931 by S. K. Govindasami of Annamalai University.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri",
+    "Brahan Natyanjali dance festival, held around February (per published accounts)"
+  ],
+  "visiting": {
+    "howToReach": "The temple stands in the city of Thanjavur in central Tamil Nadu and is reached by road and rail through the city."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Great Living Chola Temples",
+      "url": "https://whc.unesco.org/en/list/250/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Great Living Chola Temples (World Heritage)",
+      "url": "https://asi.nic.in/pages/WorldHeritageCholaTemples",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Brihadishvara temple",
+      "url": "https://www.britannica.com/place/Brihadishvara-temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Brihadisvara Temple",
+      "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sri Brihadeeswara temple",
+      "url": "https://www.megalithic.co.uk/article.php?sid=16253",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "The Megalithic Portal"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Builder, period and UNESCO status confirmed by UNESCO and ASI (official/primary) plus Britannica. Coordinates from two listings within about 70 m; both are lead sources, precise point set to the shrine. Disagreements recorded: vimana height (59.82 m UNESCO, over 60 m Britannica, 63.4 m Wikipedia) and regnal year of consecration (ASI 19th, Wikipedia 25th). Legend field is empty because no attributable legend was found in opened sources. Content is about 690 words. Audit 2026-09-30: re-opened UNESCO, ASI, Britannica and Wikipedia; builder, 1003-1010 span, 59.82 m, 81 karanas, 1987/2004 inscription, ASI 19th regnal year, 7.8 m/80 t block, 8.7 m linga, Sarfoji/Ganapati shrine, inscription counts (lead only), 63.4 m, 275th day, 1931 frescoes and Nandi weight confirmed. Not re-checkable in opened sources: thirteen tiers, Nayaka shrine attributions. Wikipedia named in reader-facing prose was replaced by neutral wording. | Owner-feedback exact-data pass 2026-10-04: Identity pass: unchanged; ASI/UNESCO form is Brihadisvara; coordinates two sources.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is a stone building of the Dravida tradition, and the ASI calls it the most ambitious structural temple built of granite. The vimana rising over the sanctum has thirteen tapering tiers. UNESCO gives its height as 59.82 metres, Britannica as more than 60 metres and another published account as 63.4 metres, so published figures differ by several metres and no single number is used here. The octagonal crowning element rests on one granite block described by the ASI as 7.8 metres square and about 80 tons. Inside the sanctum stands the brihad-linga, given by the ASI as 8.7 metres high. Wall niches and passages hold large sculptures of Durga, Lakshmi, Saraswati, Bhikshatana, Virabhadra, Kalantaka, Natesa, Ardhanarisvara and other forms of Shiva, and UNESCO records that eighty-one of the classical 108 karanas, the dance poses of the Natya Shastra, are carved on the walls. Mural paintings in the lower ambulatory are described by the ASI as among the finest of Chola and later date, showing contemporary scenes alongside legendary ones. A published account records a monolithic seated Nandi weighing about 25 tonnes.",
+  "rebuilding": "The building has been added to rather than rebuilt. The Nayaka and Maratha additions noted above accreted around the Chola core, and the ASI, which protects the monument, treats the vimana and the sanctum as the original eleventh-century work. The temple was inscribed by UNESCO in 1987 as the first component of the Great Living Chola Temples, and the property was extended in 2004 to include the temples at Gangaikondacholapuram and Darasuram. Later ritual consecration ceremonies are not documented in the sources opened for this record.",
+  "significance": "The temple is a Shaiva sanctuary of the first rank and the clearest surviving statement of Chola imperial ambition in stone. UNESCO's citation under criteria ii and iii calls the Great Living Chola Temples an outstanding creative achievement of Dravida temple architecture and an exceptional testimony to the Chola empire. It is still an active place of worship, which is what the word living in the World Heritage name refers to.",
+  "ritualsNote": "Worship at the temple is Shaiva and continues daily. The sources opened for this record do not describe the ritual order, so none is given here.",
+  "variants": "Vimana height is given as 59.82 m (UNESCO), more than 60 m (Britannica) and 63.4 m (Wikipedia). Consecration is placed in the 19th regnal year (ASI) or the 25th regnal year (Wikipedia), both around 1009 to 1010 CE."
+}

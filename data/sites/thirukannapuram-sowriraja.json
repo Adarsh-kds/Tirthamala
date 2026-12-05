@@ -1,0 +1,163 @@
+{
+  "id": "thirukannapuram-sowriraja",
+  "slug": "thirukannapuram-sowriraja",
+  "name": "Sowriraja Perumal Temple, Thirukannapuram",
+  "altNames": [
+    "Thirukkannapuram",
+    "Tirukannapuram",
+    "Neelamegha Perumal Temple, Thirukannapuram",
+    "Krishnapuram",
+    "Kizh Veedu"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sowriraja Perumal (Neelamegha Perumal, Vishnu)",
+    "Kannapura Nayaki Thayar (Thirukannapura Nayagi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 790015005 'Tirukannapuram Sowriraja Perumal Temple' (amenity=place_of_worship, heritage=divya desam, wikidata-linked): footprint 10.8680684-10.8686898 N, 79.703673-79.7048172 E - the pin 10.86840, 79.70436 lies inside the mapped feature, the grounded basis",
+      "The Wikipedia infobox value 10.8684, 79.7042 - about 18 m away, agreeing closely",
+      "The TN Temples Project field pin 10.8684, 79.704521 - about 18 m away, the independent field witness"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukannapuram",
+    "district": "Nagapattinam",
+    "note": "Exact, now EARNED on a proper basis: the seed's 'exact' rested on lead-only agreements; this pass grounds it inside the mapped temple footprint (the way itself tagged heritage=divya desam) with two independent witnesses - the encyclopaedic infobox and the field account - both 18 m away. The pin does not move. The OSM village node about 70 m north-east corroborates the settlement only. THE NAME-FAMILY DISTINCTNESS: Kannapuram (this record) and Kannamangai (thirukannamangai-bhaktavatsala) are different villages about 14.97 km apart - never conflated; the Thanjavur Mamani Koil that shares the Neelamegha name is another record's subject entirely. Separations a validation script asserts: about 14.97 km from thirukannamangai-bhaktavatsala and 27.4 km from thirucherai-saranatha-perumal - distinct Divya Desams - and >100 m from every other record.",
+    "lat": 10.8684,
+    "lng": 79.70436
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Chola Nadu Divya Desam at Thirukannapuram village in Nagapattinam district, where Vishnu stands as Sowriraja (Neelamegha) Perumal with Kannapura Nayaki Thayar. Thirumangai Alvar sang it in a full hundred-verse patthu of his Periya Thirumozhi - the corpus-verified eighth patthu, ten decads whose refrain circles 'the Lord of Kannapuram', with the poet's Kaliyan signature closing each - a volume of mangalasasanam the tradition ranks next only to Srirangam's. One of the five Pancha Krishna Kshetrams and, in tradition, the foremost of them.",
+  "legend": [
+    {
+      "text": "The priest's garland ran late; he worshipped with one made by his wife, and the king, finding a woman's hair in it, moved to punish him - until hair was found growing on the deity itself, saving the priest. Hence Sowriraja; hair is still shown on the processional image on pournami days. A variant tells of a courtesan's garland worn first, and of Vishnu appearing with a sowri - a wig - the word the locals give.",
+      "attributedTo": "Temple tradition, told by the TN Temples Project field account and the encyclopaedic article (the wig variant after Rajagopalan 1993, cited through the lead)"
+    },
+    {
+      "text": "The flying king Vasu (Uparisravas), mistaking sages for demons, attacked them and was subdued by Vishnu as a sixteen-year-old boy; he then gave the Lord his daughter Padmini in marriage.",
+      "attributedTo": "The Padma Purana telling, as carried in the encyclopaedic account"
+    },
+    {
+      "text": "Vibheeshana, who had seen the Lord only reclining at Srirangam, was granted his standing vision here on an amavasya; every amavasya the moolavar still processes to him.",
+      "attributedTo": "Temple tradition, via the TN Temples Project"
+    },
+    {
+      "text": "The devotee Muniyodaran, jailed over tax money spent on famine relief, was freed by Vishnu's dream-command; his pongal remains the nightly offering of the temple.",
+      "attributedTo": "Temple tradition (the TN Temples Project and the encyclopaedic account)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar corpus (about the 6th-9th centuries) onward",
+        "text": "Thirumangai Alvar's mangalasasanam, corpus-verified at decad level: the entire eighth patthu of the Periya Thirumozhi - decads 8.1 to 8.10, a hundred verses with the 'Lord of Kannapuram' refrain and the Kaliyan signatures - plus echoes in the closing verses of the two centums; the negative check finds no kannapuram in the earlier decads (those belong to Oppiliappan, Nachiyar Koil and Thirucherai). The listings credit four further alvars (Periyalvar, Andal, Kulasekhara, Nammalvar) - listing-level attributions, not corpus-verified this pass.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "era": "Medieval",
+        "text": "A Chola foundation with Thanjavur Nayak additions, in the field account's framing; no inscription was opened, and the dynasty layer stays traditional.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Vaikasi twelve-day Brahmotsavam with the chariot (April-May), its seventh day showing Vishnu as the trimurti - Shiva at dawn, Brahma at noon, Vishnu at dusk",
+    "The Masi ten-day Mahotsavam (February-March), enacting Padmasini's wedding",
+    "The amavasya processions to Vibheeshana"
+  ],
+  "visiting": {
+    "howToReach": "22 km from Tiruvarur on the Sannanallur-Nagore route; Nagapattinam 24 km, Mayiladuthurai 33 km, Kumbakonam 45 km."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sowriraja Perumal, Tirukannapuram, Nagapattinam",
+      "url": "https://tntemplesproject.in/2018/12/28/sowriraja-perumal-tirukannapuram-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "TN Temples Project (the substantive field account, opened and upgraded from the seed's lead tier: the hair legend with the priest, the Vibheeshana and Muniyodaran tellings, the kizh-veedu framing, the festivals, the field coordinate)"
+    },
+    {
+      "title": "Neelamegha Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Neelamegha_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the wig variant and the Vasu-Padmini telling, the Pancha Krishna framing, the hymn-count ranking, the architecture with the tank figures - and the Dinamalar citation the negative check exposed)"
+    },
+    {
+      "title": "Periya Thirumozhi, part 2 (decads 6-10)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the Kalyanasundaram e-text - the decisive primary: the whole eighth patthu on Kannapuram read in the Tamil, the refrain, the signatures, and the negative check of the earlier decads)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, English translation, part 2",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai / Kausalya Hart's translation (the English corroboration: the decad titles 71-80 all reading Thirukannapuram - the attribution proof's second half)"
+    },
+    {
+      "title": "OpenStreetMap way 790015005: Tirukannapuram Sowriraja Perumal Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/790015005",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple, itself tagged heritage=divya desam - the exact-class basis)"
+    },
+    {
+      "title": "Photon geocoder: Sowriraja Perumal",
+      "url": "https://photon.komoot.io/api/?q=Sowriraja%20Perumal&limit=10",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the resolution - the first query form returned only Chennai temples, the second the temple way; both disclosed)"
+    },
+    {
+      "title": "Dinamalar temple id=351 (negative check)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=351",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Dinamalar (opened as a check and found to be the THANJAVUR MAMANI KOIL - a different Divya Desam; carried as the recorded negative that kills the Garuda-sevai attribution)"
+    },
+    {
+      "title": "Divya Desams (devotional list with Alvar attributions)",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "lead",
+      "accessed": "2026-10-05",
+      "publisher": "Prapatti.com (retained from the seed, not re-opened - disclosed; the five-alvar listing the corpus layer now partially verifies)"
+    },
+    {
+      "title": "GeoNames search: Tirukkannapuram",
+      "url": "https://www.geonames.org/search.html?q=Tirukkannapuram&country=IN",
+      "type": "lead",
+      "accessed": "2026-10-05",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the village record)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's own stated need - only lead-type sources - closes on the corpus primary opened at patthu level (the hundred-verse eighth patthu, the strongest verse-level verification yet, with its negative check) plus the field account upgraded to a substantive secondary with its coordinate. The seed's 'exact' class is now earned on the mapped feature with two independent witnesses 18 m away. The Garuda-sevai mis-attribution is caught and declined; the hair legend corrected to the sources' own telling; the name-family distinctness (Kannapuram/Kannamangai/Thanjavur) stated. The two delta separations asserted at 14.97 and 27.4 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A granite-walled complex of about one and a half acres (316 by 210 ft) with a seven-tiered rajagopuram of about 100 ft and a 60-ft second tower. In the sanctum stands Neelamegha with Sridevi, Bhudevi, Dandaka and Garuda; the festival Sowriraja carries four consorts - Sridevi, Bhudevi, Padmini and Andal - with Santhana Krishna and Chakrathalvar; shrines of Senai Mudaliar, Nardhana Krishna, the twelve Alvars and Rama stand around, and four tanks serve the temple, the chief being the vast Nityapushkarani opposite (the tank lists diverge across the accounts and are not adjudicated).",
+  "significance": "Foremost of the Pancha Krishna (Krishnaranya) Kshetrams; the 'kizh-veedu' - the east house - against Srirangam's west, Tirupati's north and Azhagar's south; counted among the eight seats of the Ashtakshara mantra and called Bhuloka Vaikuntham - hence, in tradition, no Swarga vasal doorway - and the place where Thirumangai is said to have received the mantra's upadesam. A standard member of this atlas's Divya Desams circuit at order 17 (Chola Nadu).",
+  "ritualsNote": "Six daily Vaikhanasa rituals; the festival image receives tirumanjanam once a year and pada-puja otherwise, and the Muniyodaran Pongal is offered at the night's last worship.",
+  "variants": "THE ALVAR LAYER IS NOW CORPUS-VERIFIED AT THE PATTHU LEVEL - the strongest attribution of this atlas's Divya Desam passes so far: the entire eighth patthu of the Periya Thirumozhi (ten decads, a hundred verses) is on Kannapuram, verified in the Tamil e-text and Hart's translation titles, with the negative check of the earlier decads closing the near-name risk (those belong to Oppiliappan, Nachiyar Koil and Thirucherai). The four further alvar attributions (Periyalvar, Andal, Kulasekhara, Nammalvar) remain listing-level - carried so. THE SOWRIRAJA TELLING CORRECTED: the 'beautiful hair' gloss is wrong - the sources tell of a hair found in a garland and of the deity's sowri (a wig, the encyclopaedic article's own word), the person protected being the PRIEST, not 'a devotee's wife'; both garland variants (the priest's wife against the courtesan) carried. DECLINED: the Garuda-sevai festival - the Dinamalar page the encyclopaedic article cites for it is the THANJAVUR MAMANI KOIL's (a negative check this pass caught); no opened source ties the Garuda seva here. The vimana's name is unattested. The moolavar naming diverges (Sowriraja the field account; Neelamegha with Sowriraja as utsavar the encyclopaedic) - the seed's dual naming stands; the Thayar's shrine name varies (Kannapura Nayagi against Thaylapura Nayagi). The tank lists diverge (Nitya Pushkarini + Ananda Saras against the four-tank list) - not adjudicated. The seed's generic list leads (the 108 list article) are superseded by the corpus primaries and not carried forward. Failed fetches (honest list): one Project Madurai part-file (404), the e-texts index (403), and the first Photon query form (Chennai-only results)."
+}

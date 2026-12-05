@@ -1,0 +1,137 @@
+{
+  "id": "ranakpur-jain-temple",
+  "slug": "ranakpur-jain-temple",
+  "name": "Ranakpur Jain Temple",
+  "altNames": [
+    "Chaumukha Mandir",
+    "Chaturmukha Dharana Vihara",
+    "Trailokya Deepak Prasad (Tribhuvan Vihar)",
+    "Ranakpur Adinath Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Adinatha (the fourfold Chaumukha image)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 264577838 'Adinath Temple' (religion=jain, place_of_worship, attraction-tagged): the mapped chaumukha building, spanning 25.11543-25.11598 N, 73.47248-73.47315 E, centroid 25.11570, 73.47281 - the adopted pin, on the temple building itself",
+      "The lead article's coordinate 25.1157444, 73.4728306 - about 5 m from the centroid, agreeing almost exactly",
+      "OpenStreetMap node 7344511447 'Ranakpur Temple' (religion=jain, attraction) at 25.116021, 73.471941 - about 95 m north-east, the mapped attraction node for the same temple"
+    ],
+    "state": "Rajasthan",
+    "city": "Ranakpur, Pali district",
+    "lat": 25.1157,
+    "lng": 73.47281,
+    "note": "Exact and NEW: the seed carried no coordinates at all (honestly 'unverified'). The pin is the mapped Adinath temple building - the chaumukha main temple, not the village - with the article coordinate 5 m away and the attraction node 95 m off. The compound's other shrines (Parsvanath, Suparshvanatha/Neminath, Surya, Amba Mata) lie within a few hundred metres and stay name-checked within this one record; no sibling atlas site exists nearby. Desuri tehsil, Pali district - the temple-vs-village distinction handled by pinning the building way."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Ranakpur, in a wooded Aravalli valley of Desuri tehsil in Pali district, Rajasthan, near Sadri, holds the Chaumukha - 'four-faced' - temple of Adinatha, also called Chaturmukha Dharana Vihara after its builder. Raised in white marble in the fifteenth century by the Porwal minister Dharna Shah under the patronage of Rana Kumbha of Mewar, it is among the largest and most celebrated Shvetambara Murtipujaka temple complexes in India: a three-storeyed pile of halls, domes and shikharas famed for its 1,444 carved pillars - by the common telling, no two alike - and for the fourfold Adinatha image that faces all four directions at once.",
+  "legend": [
+    {
+      "text": "Dharna Shah dreamt one night of the Nalinigulma Vimana, the most beautiful of celestial vehicles, and resolved to build a temple like it without parallel; of the plans submitted, only that of the ascetic-architect Depa of Mundara matched the dream, and at the foundation he tested his patron with offerings of seven metals, pearls and musk.",
+      "attributedTo": "Jain tradition, as told by the temple trust's own account and Rajasthan Tourism"
+    },
+    {
+      "text": "Rana Kumbha granted the land on condition the foundation bear his name; the township built beside it became Ranpur - popularly Ranakpur - after the Rana.",
+      "attributedTo": "Local tradition, as reported by the trust and by the Incredible India platform's hosted account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1389-1440s CE (VS 1446-1496): building and consecration",
+        "text": "The trust's own account dates the start to Vikram Samvat 1446 (about 1389-90 CE - resolving the seed's dismissed '1389', which is this very Samvat figure) and the installation of the idols, by Acharya Somasundarsuri of the Tapa Gaccha, to VS 1496, after some fifty years. The published datings vary within the same fifteenth-century frame - a 1436 CE copper-plate record, a 1439 pillar inscription naming the architect Deepaka, an 'established 1437 CE' figure, construction 'until 1458 CE' - and are carried with their variance rather than flattened.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "era": "1897-1945: the revival",
+        "text": "In 1897 (VS 1953) the Sangha of Sadri handed the shrine to the Anandji Kalyanji Pedhi, whose renovation of VS 1990-2001 restored it; the ASI's 1907-08 annual report had praised the temple.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mahavir Janma Kalyanak (carried from the lead account)"
+  ],
+  "visiting": {
+    "howToReach": "Udaipur's Maharana Pratap airport and city are about 93 km away by road and Jodhpur 156 km; there is no direct rail - the nearest station is Falna (Pali), 34 km by road.",
+    "officialUrl": "http://www.ranakpurtemple.com"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ranakpur Temple (destination page)",
+      "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/ranakpur-temple.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Rajasthan (opened live: the Dharna Shah founding with the Soma-Saubhagya Kavya and copper-plate references, the pillar and hall counts, the compound's four temples, the evening aarti)"
+    },
+    {
+      "title": "Must visit: Ranakpur Jain Temple",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/udaipur/must-visit-ranakpur-jain-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (a hosted travelogue by Parnashree Devi on the official platform - flagged as such: the Depa tradition, the Ranpur naming, the 1,444/29/80 counts, the Meghanada-mandapas)"
+    },
+    {
+      "title": "About the Ranakpur (the trust's account)",
+      "url": "http://www.ranakpurtemple.com/about-the-ranakpur.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "The Ranakpur temple trust (the temple's own account: the VS 1446 start and VS 1496 installation datings, the four founders, the 72-inch images, the 1897 handover to the Anandji Kalyanji Pedhi, the 'popular belief' pillar hedge)"
+    },
+    {
+      "title": "How to reach Ranakpur",
+      "url": "http://www.ranakpurtemple.com/how-to-reach-ranakpur.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "The Ranakpur temple trust (the access: Falna station 34 km, Udaipur 93 km)"
+    },
+    {
+      "title": "Ranakpur Jain temple",
+      "url": "https://en.wikipedia.org/wiki/Ranakpur_Jain_temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the epigraph datings - the 1436 copper-plate, the 1439 inscription, the 1458 completion - the Maru-Gurjara style, the Anandji Kalyanji management, the coordinate witness 5 m from the mapped building)"
+    },
+    {
+      "title": "OpenStreetMap way 264577838: Adinath Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/264577838",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped chaumukha building - the adopted pin)"
+    },
+    {
+      "title": "OpenStreetMap node 7344511447: Ranakpur Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7344511447",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped attraction node for the same temple, 95 m north-east)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead, no-coordinate seed is rebuilt with the Jain framing kept as the record's own: the trust's own site opened live (the VS datings that resolve the seed's date confusion - the primary layer), Rajasthan Tourism's destination page and the Incredible India hosted account (officials), and the lead article for the epigraph datings and style - every count and date carried with its variance, the frieze and festival details that no source carries omitted. The jain-tirthas circuit membership is stated per the circuit's own grouping, read-only. Coordinates: a NEW exact pin - the mapped chaumukha building way with the article coordinate 5 m away and the attraction node 95 m off; the seed's 'unverified' gap closed. The revival period (the 1897 Pedhi handover, the VS 1990-2001 renovation) grounds what the seed's rebuilding note carried.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A chaumukha plan opened to the four directions in the Maru-Gurjara style: a lofty plinth over cellars, about 48,000 square feet, twenty-nine halls and eighty domes, five shikharas, seventy-six domed sub-shrines and four Meghanada-mandapas. Four 72-inch white-marble Adinatha images face the four directions, and the 1,444 carved pillars - 'popular belief', as the trust itself hedges the count - stand so placed that none obstructs the darshan from any corner. The compound holds the Parsvanath, Suparshvanatha, Surya and Amba Mata shrines.",
+  "significance": "A major Shvetambara tirtha counted among the five holiest Jain shrines by common reckoning, and a member of this atlas's Major Jain Tirthas grouping - managed by the Anandji Kalyanji Pedhi since 1897.",
+  "ritualsNote": "Every evening after sundown the priests set out rows of diyas for the aarti before the principal deity; dharmashalas and a bhojanshala serve the pilgrims.",
+  "variants": "The dating variance is carried, never flattened: VS 1446 / about 1389-90 CE start and VS 1496 / about 1439-40 installation (the trust, primary) against the 1436 CE copper-plate, 'established 1437 CE', the 1439 architect inscription, the 1458 completion, and the lead article's garbled '1496, fifty years from 1446' - a Vikram-Samvat/CE confusion now identified as such (the seed's dismissed '1389' date is REAL, being the trust's VS 1446 in CE terms; the seed-era puzzle is closed). Rajasthan Tourism's 'somewhere around 1394 CE' for the architect search is a further variant. The pillar count is 1,444 in all opened sources, with the trust itself calling it 'popular belief' - the hedge carried. Sub-shrine counts differ (seventy-six domed shrines with eighty-four devakulikas per the trust against '84 bhonyra' and 426 columns per the lead, and twenty-four pillared halls per the state page against twenty-nine halls elsewhere) - recorded. The 108-headed snake carving (state tourism) and the 1008-headed Parsvanatha sahasrafana slab (the lead) are two different carvings kept distinct, only the latter carried, attributed. The elephant-and-bell frieze detail appeared in no opened source and is not carried; Paryushana observance likewise unsourced and omitted, as is any best-season claim. The Incredible India page is a hosted travelogue on the official platform and is flagged as such. The seed's rebuilding note (the Pedhi management) is folded into the history periods. Failed fetches: one Overpass query (HTTP 406)."
+}

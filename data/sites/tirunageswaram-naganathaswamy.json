@@ -1,0 +1,172 @@
+{
+  "id": "tirunageswaram-naganathaswamy",
+  "slug": "tirunageswaram-naganathaswamy",
+  "name": "Naganathaswamy Temple, Tirunageswaram",
+  "altNames": [
+    "Tirunageswaram Naganathar Temple",
+    "Nageswarar Temple, Tirunageswaram",
+    "Thirunageswaram",
+    "Tirunageswaram Rahu Sthalam",
+    "Sembakaranyeswarar Temple",
+    "Arulmigu Naganatha Swamy Temple, Thirunageswaram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha",
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Naganathaswamy / Nageswarar)",
+    "Girigujambikai (Parvati)",
+    "Rahu"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 1458518758 ('Thirunaageswaram - Rahu temple', amenity=place_of_worship, denomination-tagged Navagraha temple, check date March 2025): 10.9636140, 79.4292631",
+      "TN Temples Project pin 10.96364, 79.42917 - about 10 m west",
+      "Wikipedia infobox 10.964279, 79.429269 - about 74 m north, same complex"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tirunageswaram",
+    "district": "Thanjavur",
+    "lat": 10.96361,
+    "lng": 79.42926,
+    "note": "The pin is the mapped OSM node named for the Rahu temple, with the TNTP pin 10 m away (exact). The old single-source pin moves 10 m - a confirmation rather than a correction. Distinctness double-checked: the Oppiliappan (Uppiliappan) Divya Desam lies about 360 m south-east with its own OSM ways and its own record in this atlas (thiruvinnagar-oppiliappan), and the Kethu shrine of this batch - Keezhperumpallam - is a different temple some 70 km away; the namesake 'Nageshwara Swamy Temple, Thirunageshwaram 600069' of Kancheepuram district is another place again and is not this record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Naganathaswamy (Nageswarar) temple at Tirunageswaram, six kilometres east of Kumbakonam on the Kumbakonam-Karaikal road in Thanjavur district, Tamil Nadu, is the Rahu shrine of the Navagraha circuit and a Tevaram temple sung by all three nayanars - Sambandar, Appar and Sundarar. Shiva is worshipped as Naganathaswamy with Girigujambikai, and the sthala puranam names the old champak forest shrine Sembakaranyam. The temple's signature is the Rahu abhishekam of the ragukalam hours, when the milk poured over the image is believed to turn blue; it is a parihara sthalam for Rahu dosha and sarpa dosha.",
+  "legend": [
+    {
+      "text": "The serpent king Adisesha, with Takshaka and Karkotaka, worshipped Shiva in the champak forest of Chenbaga-vanam; pleased, Shiva granted him his boon and took the name Naganathar, lord of serpents.",
+      "attributedTo": "Temple sthala puranam, as told in the HR&CE's own history page and the TN Temples Project"
+    },
+    {
+      "text": "Rahu, cursed for touching the sage Suchila's child, worshipped Naganathar on the night of Maha Sivaratri; freed from the curse, he remained here as benevolent Mangala Rahu with his two consorts. Another telling ties the shrine to the churning of the ocean: when Vishnu severed the nectar-thief, Shiva gave the two halves serpent bodies and their rank among the planets as Rahu and Ketu.",
+      "attributedTo": "Temple sthala puranam (HR&CE history page and TN Temples Project; the consorts are named Simhi and Chitralekha in some retellings)"
+    },
+    {
+      "text": "Girigujambal, angered that the sage Bringi would worship Shiva alone, performed penance here in the company of Lakshmi, Sarasvati, Ganesha, Muruga and Sastha, and received the Lord's right half as Ardhanariswara; her swayambhu image receives no abhishekam, and Maha Bhairava stands guard over her penance.",
+      "attributedTo": "Temple sthala puranam, as told by the TN Temples Project"
+    },
+    {
+      "text": "Indra, cursed by Gautama in the matter of Ahalya, worshipped the goddess here with punugu for forty-five days; Nala, Bhagiratha, Sambumali and Parashara are also said to have worshipped at the shrine.",
+      "attributedTo": "Temple sthala puranam, as told by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th-8th century (Tevaram)",
+        "text": "Tirunagecharam is a paadal petra sthalam sung by all three nayanars, verified in the opened e-texts: Sambandar's two decads (Tevaram 2.24, songs 251-261, and 2.119, songs 1289-1299, the latter naming the old Kaveri's south bank), Appar's three (4.66, 5.52 and the 6.66 tandam, with a passing mention in song 710) and Sundarar's 7.99 (songs 1006-1016). The lead article's 'First and Fifth Tirumurai only' attribution conflicts with the corpus and is corrected.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "10th century (Chola)",
+        "text": "The early structural temple is attributed to Aditya Chola I, with later Chola additions.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "16th-17th century (Nayak period)",
+        "text": "Govinda Dikshitar, minister to Achuthappa and Raghunatha Nayaks, built the mandapa with its yali pillars, and Sadasiva Brahmendra is credited with the Vinayaka shrine and its yantra.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "12th century (tradition)",
+        "text": "Sekkizhar is said to have first recited the Periya Puranam here - a tradition the temple keeps.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Brahmotsavam in Karthigai (November-December)",
+    "Maha Sivaratri",
+    "Kanda Sashti",
+    "Navaratri, with the Vijayadashami horse-chariot",
+    "Sekkizhar Vaikasi Puja",
+    "Rahu Peyarchi - the transit celebrations, about every eighteen months"
+  ],
+  "visiting": {
+    "howToReach": "Six kilometres east of Kumbakonam on the Kumbakonam-Karaikal highway; Kumbakonam is the railhead and Tiruchirappalli the nearest airport.",
+    "bestSeason": "October to March; Sivaratri and the Rahu transit days are the busiest.",
+    "officialUrl": "https://tirunageswaramnaganathar.hrce.tn.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nageswarar, Tirunageswaram, Thanjavur",
+      "url": "https://tntemplesproject.in/2017/12/28/nageswarar-tirunageswaram-thanjavur/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (the full sthala puranam, the Aditya Chola attribution, the milk-turns-blue belief, the three-nayanar listing)"
+    },
+    {
+      "title": "Arulmigu Naganatha Swamy Temple, Thirunageswaram (HR&CE portal)",
+      "url": "https://tirunageswaramnaganathar.hrce.tn.gov.in/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu (the temple's own government portal - the individual temple portals open even though the department's main site renders as a shell: the official name and district, the timings, the ragukala worship)"
+    },
+    {
+      "title": "Thala Varalaru (HR&CE temple history page)",
+      "url": "https://tirunageswaramnaganathar.hrce.tn.gov.in/hrcehome/history.php?tid=17999",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "HR&CE Department (the Chenbaga-vanam naming, the legends, the south-west Rahu shrine)"
+    },
+    {
+      "title": "Tevaram e-texts: Tirumurai 1-7 (Sambandar, Appar, Sundarar)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0157.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (six files read - pmuni0157 and pmuni0162 for Sambandar, pmuni0182, pmuni0188 and pmuni0196 for Appar, pmuni0211 for Sundarar: the Tirunagecharam pathikams with song numbers, establishing all three nayanars and ruling out the Sembakaranyam name in the Tevaram)"
+    },
+    {
+      "title": "Tirunageswaram Naganathar Temple",
+      "url": "https://en.wikipedia.org/wiki/Tirunageswaram_Naganathar_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the milk-miracle framing as belief, the architecture and festival calendar; its Tirumurai attribution corrected by the e-text)"
+    },
+    {
+      "title": "OpenStreetMap node 1458518758: Thirunaageswaram - Rahu temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1458518758",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Photon geocoder: Naganathaswamy Temple Thirunageswaram",
+      "url": "https://photon.komoot.io/api/?q=Naganathaswamy%20Temple%20Thirunageswaram&limit=8",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot / OpenStreetMap (the neighbourhood features fixing the Oppiliappan separation)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "A genuine official layer opened: the HR&CE's own temple portal for Thirunageswaram (the department's individual temple sites work, though its main page renders as a shell - a useful precedent) with the history page giving the Chenbaga-vanam naming and the south-west Rahu shrine. The Tevaram question is settled from the corpus itself: six opened Project Madurai files show all three nayanars singing Tirunagecharam with song numbers, correct the lead article's partial attribution, and establish that Sembakaranyam is sthala-puranam naming rather than a Tevaram name. The stub is built out: legend (four strands), the Chola-Nayak structural sequence with the Sekkizhar tradition separated, architecture, the ragukala ritual calendar and six festivals. Coordinates: the mapped OSM Rahu-temple node with the TNTP pin 10 m away (exact; the old single-source pin moves 10 m), and the Oppiliappan neighbour 360 m south-east explicitly separated with its own record named. Failed fetches recorded: the PM etexts index page (404 - the works list URL is pmworks.html), Dinamalar twice (timeout), and one photon query form (empty).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple of four gopurams and concentric prakarams, roughly 630 by 800 feet overall. The Rahu shrine stands in the second precinct - in the south-west corner per the HR&CE's own pages, though other accounts place it north-east (recorded as an unresolved variance) - with Rahu shown with a human face and his two consorts. The Devi shrine enshrines the Amman with Lakshmi and Sarasvati together; a hundred-pillared mandapa stands by the southern tank (Surya or Sula Theertham in different accounts), and the dvarapalakas are of chunam clay.",
+  "significance": "The eighth of the nine Navagraha sthalas in the usual orderings and one of the Kumbakonam region's great temples; a one-day sarpa-dosha circuit pairs it with the Kumbakonam Nageswarar in the morning, Tirupampuram in the evening and Nagore at night.",
+  "ritualsNote": "Six daily rituals are performed; the Rahu abhishekam has its own calendar, performed daily through the ragukalam hours (about 11:30 and 17:30), when the milk poured over Rahu is believed by devotees to turn blue. The temple keeps darshan hours of about 06:00-13:00 and 16:00-21:00.",
+  "variants": "The Sembakaranyeswarar equation is settled as puranic naming, not Tevaram: the HR&CE's history derives the name from the champak forest (Chenbaga-vanam), but the opened Tevaram corpus uses only Tirunagecharam - Chemgakaranyam appears nowhere in Tirumurai 1-7 - so the altName is kept and attributed to the sthala puranam. The milk-turning-blue claim is carried as devotees' belief per both sources that state it. The Rahu shrine's position is an unresolved variance: south-west per the HR&CE's Tamil and English pages (the official reading, followed), north-east per the lead article and the TNTP. The Amman's name varies - Girigujambikai, the HR&CE's Tamil Kunrumamulaikkumari, the TNTP's Kundramaamulaiyammai, the lead's Piraisoodi - and Rahu's consorts are Simhi and Chitralekha in the TNTP against Nagavalli and Nagakanni in unopened leads. The tank is Surya or Sula Theertham by account. The lead article's 'First and Fifth Tirumurai' singing claim is corrected by the corpus (all three nayanars, six pathikams). Distinct from the Kancheepuram namesake and from the Kethu shrine at Keezhperumpallam. Dinamalar's temple page timed out twice this pass and is not cited; a Hindupedia renovation claim and a 2005 kumbabishekam date were search-snippets only and are excluded."
+}

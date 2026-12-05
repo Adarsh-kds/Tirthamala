@@ -1,0 +1,96 @@
+{
+  "id": "govardhan",
+  "slug": "govardhan",
+  "name": "Govardhan",
+  "altNames": [
+    "Giriraj",
+    "Govardhan Hill"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap town node 2275304393 via https://mapcarta.com/Govardhan: 27.4973,77.4612; town reference, not a shrine or hill summit"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Govardhan",
+    "district": "Mathura",
+    "lat": 27.4973,
+    "lng": 77.4612,
+    "note": "Approximate town reference for Govardhan. The hill, parikrama route and individual shrines extend beyond this point; it is not a starting gate or summit pin."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Govardhan is a pilgrimage town in Mathura district, Uttar Pradesh, associated with the hill that Krishna is believed to have raised to protect the people of Braj.",
+  "legend": [
+    {
+      "text": "In the Bhagavata Purana, Krishna lifts Govardhana with one hand and holds it for seven days while the people of Vraja shelter from the storm. The preceding chapter describes worship offered to the hill, cows and brahmanas at his encouragement.",
+      "attributedTo": "Bhagavata Purana 10.24.38 and 10.25.19–23, Bhaktivedanta Book Trust edition"
+    }
+  ],
+  "history": {
+    "periods": []
+  },
+  "festivals": [
+    "Govardhan Puja",
+    "Guru Purnima"
+  ],
+  "visiting": {
+    "howToReach": "Govardhan is reached by road from Mathura on the Mathura–Deeg route. Check the district pilgrimage guide and local arrangements before planning the full circumambulation.",
+    "officialUrl": "https://mathura.nic.in/brij-parikrama/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Brij Parikrama: Govardhan route",
+      "url": "https://mathura.nic.in/brij-parikrama/",
+      "type": "official",
+      "publisher": "Mathura district administration",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Bhagavata Purana 10.25.19",
+      "url": "https://vedabase.io/en/library/sb/10/25/19/",
+      "type": "primary",
+      "publisher": "Bhaktivedanta Book Trust",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Bhagavata Purana 10.25.23",
+      "url": "https://vedabase.io/en/library/sb/10/25/23/",
+      "type": "primary",
+      "publisher": "Bhaktivedanta Book Trust",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Bhagavata Purana 10.24.38",
+      "url": "https://vedabase.io/en/library/sb/10/24/38/",
+      "type": "primary",
+      "publisher": "Bhaktivedanta Book Trust",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Govardhan: mapped town node 2275304393",
+      "url": "https://mapcarta.com/Govardhan",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap",
+      "accessed": "2026-11-10"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District route and primary Bhagavata passages establish the town/hill pilgrimage identity. Preserve town kind and stable slug; no record split. Removed unsupported altitude, memorial architecture and railway claim. No documentary foundation chronology established: no invented history. D15 approximate town pin from the named OSM feature; derivative GeoNames/Wikidata are not independent witnesses. See research/five-sites-govardhan-to-nankana-2026-11-10.md.",
+    "lastChecked": "2026-11-10"
+  },
+  "architecture": "This destination comprises a town and an extended sacred landscape. The district pilgrimage guide lists Daan Ghati, Jatipura, Poonchri, Kusum Sarovar, Radha Kund and Mansi Ganga among the places on the hill circuit; they are separate stops rather than parts of one temple building.",
+  "significance": "The district administration distinguishes the approximately 21-kilometre Govardhan parikrama from the much larger Braj pilgrimage. The route joins worship at the hill with visits to temples and sacred waters.",
+  "ritualsNote": "Pilgrims circumambulate the hill as a devotional practice. The district guide identifies full-moon observances, Guru Purnima and Govardhan Puja among occasions for the walk."
+}

@@ -1,0 +1,119 @@
+{
+  "id": "vriddha-badri",
+  "slug": "vriddha-badri",
+  "name": "Vriddha Badri Temple",
+  "altNames": [
+    "Briddha Badri",
+    "Vridha Badri",
+    "Animath"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vishnu (Vriddha Badri)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames gazetteer: Animath populated place, Joshimath tehsil (30°31′56″N 79°31′28″E)",
+      "Temple Committee location text: at Animath 7-8 km short of Joshimath towards Pipalkoti on the Badrinath road (village point)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Animath",
+    "district": "Chamoli",
+    "altitudeM": 1380,
+    "lat": 30.5322,
+    "lng": 79.5244,
+    "note": "No OSM feature exists for the temple or the village (a map call over the area was opened and contains no place of worship), so the pin is the gazetteer village point, corroborated in position by the committee's road directions and by the Helang village node about 2 km west; accuracy approximate, disclosed. The official page gives the altitude as 1,380 m while the gazetteer's village figure is about 1,619 m; the official number is kept and the variance recorded."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Vriddha Badri at Animath village, 7-8 km short of Joshimath on the Rishikesh-Badrinath road in Chamoli district, is the Vishnu shrine of the Panch Badri where the god is worshipped in the form of an old man. Unusually for the Badri group it stays open through the year, and the temple committee's tradition holds that the Badrinath image was enshrined and worshipped here before Adi Shankaracharya's revival of the parent shrine.",
+  "legend": [
+    {
+      "text": "The sage Narada is said to have performed penance here, and Vishnu appeared before him in the form of an old man (vriddha), the form the image in the sanctum represents.",
+      "attributedTo": "Local tradition, as recorded by the Shri Badrinath-Kedarnath Temple Committee and regional accounts"
+    },
+    {
+      "text": "The temple committee tells that the image of Badrinath, carved by the divine architect Vishwakarma, was enshrined and worshipped here until, with the coming of the Kali age, Vishnu withdrew it, and that Adi Shankaracharya later found the damaged image in the Narad Kund and installed it at Badrinath. Other accounts place the finding of the image at Narad Kund at Badrinath itself, so the traditions are recorded side by side rather than merged.",
+      "attributedTo": "Temple committee tradition (badarikedar.org), with the Badrinath-side telling noted"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional attribution (8th century association)",
+        "text": "No inscription or firm dating for the shrine appears in any opened source; its traditional attribution links it to Adi Shankaracharya's 8th-century revival of Badrinath, before which, the committee's account holds, the Badrinath image was worshipped here. The temple stands today within the Panch Badri group administered from Badrinath.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Animath is on the Rishikesh-Badrinath road, 7-8 km short of Joshimath in the direction of Pipalkoti, reachable by motorable road with a short walk from the highway. The railhead is Rishikesh (247 km) and the airport Jolly Grant, Dehradun (264 km).",
+    "bestSeason": "Open throughout the year, unlike the main Badrinath shrine; May-June and September-October are the pleasant months.",
+    "officialUrl": "https://web.archive.org/web/20110909223355/http://www.badarikedar.org/content-badari.aspx?id=27"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vriddha Badri (Shri Badrinath-Shri Kedarnath Temple Committee, archived page)",
+      "url": "https://web.archive.org/web/20110909223355/http://www.badarikedar.org/content-badari.aspx?id=27",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Shri Badrinath Kedarnath Temple Committee, Government of Uttarakhand"
+    },
+    {
+      "title": "Vridha Badri",
+      "url": "https://www.uttarakhandi.com/vridha-badri/",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Uttarakhandi.com"
+    },
+    {
+      "title": "Panch Badri Temples",
+      "url": "https://www.uttarakhandi.com/panch-badri/",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Uttarakhandi.com"
+    },
+    {
+      "title": "GeoNames search: Animath (populated place, Joshimath tehsil, Chamoli)",
+      "url": "https://www.geonames.org/search.html?q=Animath&country=IN",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "OpenStreetMap map call over the Animath area (no temple feature mapped; Helang village node 342105686 about 2 km west)",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=79.505,30.520,79.535,30.545",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Sapta Badri",
+      "url": "https://en.wikipedia.org/wiki/Sapta_Badri",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Full build from 127 words and no pin. OFFICIAL: the temple committee's page on badarikedar.org is live-flaky, so the archived copy is the opened official witness (its URL is self-evidently archival), text verbatim-checked: Animath, 7 km from Joshimath towards Pipalkoti, 1,380 m, open throughout the year, Vishwakarma image, Narad Kund finding. COORDINATES: resolved from nothing to the GeoNames Animath village point (gazetteer page opened), position corroborated by the committee's road directions and the Helang node; an OSM map call over the area was opened and contains no mapped worship feature, so the accuracy honestly stays approximate with the village-point basis disclosed; a main-session re-run of the bbox with a corrected latitude span found the same emptiness. MEMBERSHIP RESOLVED: the opened Panch Badri list includes Vriddha Badri in the standard five (Badrinath, Adi Badri, Bhavishya, Yogadhyan, Vriddha), with the Sapta Badri seven and the rare swap variants recorded; this completes the dataset's Panch Badri five. The image-finding traditions (Animath pond vs Narad Kund at Badrinath) are recorded side by side, unmerged. Festivals left empty (only a weak single-source note existed). Failures: chamoli.nic.in transport error, badarikedar.org live x2, euttaranchal 410 x2, incredibleindia deep links 404, the standalone Vriddha Badri Wikipedia article 404 (content lives in Sapta Badri).",
+    "lastChecked": "2026-11-23"
+  },
+  "significance": "One of the Sapta Badri in the wider list (Badrinath, Adi Badri, Bhavishya Badri, Yogadhyan Badri, Vriddha Badri, Ardha Badri and Dhyan Badri) and a member of the standard Panch Badri five (Badrinath, Adi Badri, Bhavishya Badri, Yogadhyan Badri and Vriddha Badri), completing the five in this dataset. Its signature is the old-man form of Vishnu and its year-round worship, which the temple committee states expressly.",
+  "variants": "List membership varies at the margins: rare lists swap Dhyan Badri or Narsingh Badri into the five in place of Vriddha. The altitude is 1,380 m on the official page against the gazetteer's village figure of about 1,619 m. The finding of the Badrinath image is placed at Narad Kund by the committee's own text (at Badrinath), while the seed's legend placed the pond at Animath; both tellings are kept with attribution.",
+  "architecture": "A small temple in the traditional Garhwali Himalayan manner housing the elderly form of Vishnu; the opened sources give no plan or material detail, and none is asserted.",
+  "rebuilding": "Nothing about later rebuilding appears in the opened sources; the shrine's documented particularity is its year-round opening."
+}

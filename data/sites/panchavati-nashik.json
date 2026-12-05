@@ -1,0 +1,150 @@
+{
+  "id": "panchavati-nashik",
+  "slug": "panchavati-nashik",
+  "name": "Panchavati, Nashik",
+  "altNames": [
+    "Panchvati"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava",
+    "shaiva"
+  ],
+  "deities": [
+    "Rama",
+    "Sita",
+    "Lakshmana"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap relation 20140840 'Ram Kund' (natural=water, verified live): centroid 20.00784, 73.79117, extent 20.0073-20.0085 N, 73.7904-73.7920 E - the adopted pin",
+      "The 1883 gazetteer's independent description placing Ram Kund at the left bank where the river takes its first bend, joined by the Aruna stream - the mapped feature matches the described position",
+      "OpenStreetMap way 361247890, the mapped Kalaram temple, at 20.00695, 73.79522 - about 435 m east, fixing the precinct's other anchor"
+    ],
+    "state": "Maharashtra",
+    "city": "Nashik (Panchavati)",
+    "district": "Nashik",
+    "lat": 20.00784,
+    "lng": 73.79117,
+    "note": "Approximate, honestly: the pin sits on a surveyed water feature whose position the gazetteer independently corroborates - which would qualify as exact for the POOL itself - but the record's scope is a multi-shrine precinct roughly 500 m across (Kalaram stands 435 m east), so the class is approximate by scope, the basis disclosed. The pin moves about 413 m west from the seed's Kalaram-infobox value onto the ritual core the witnesses support: Ram Kund, 'the holiest spot', the Kumbh bathing focus. Separations a validation script asserts: about 392 m from the nashik hub pin (20.01125, 73.79024) - distinct records of one city - and about 666 m from the bhadrakali-nashik pin (20.001862, 73.791686), which stays its own shrine record."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Panchavati is the sacred precinct on the Godavari's left (east) bank at Nashik - 'the sacred settlement' of the 1883 gazetteer, one of the city's three divisions - where tradition holds that Rama, Sita and Lakshmana dwelt during their forest exile. Its core is Ram Kund, the pool that gazetteer called 'the holiest spot in Nasik', ringed by temples and rest-houses; Sita Gumpha among the old banyans; and the great black-stone Kalaram temple. The nashik hub record holds the city and the Kumbh framing; this record holds the precinct.",
+  "legend": [
+    {
+      "text": "Ramayana tradition places Rama, Sita and Lakshmana's forest exile here on the Godavari's left bank, and Lakshmana's cutting off of Surpanakha's nose at this place - the event behind the city's name Nasik. The two holes in the trap-rock dam at Tapovan are shown as her nostrils, with eleven rock-cut cells nearby called Lakshman's caves.",
+      "attributedTo": "Ramayana tradition as told by the 1883 Nasik gazetteer, Incredible India and Maharashtra Tourism; the nostril rock and the caves are local tradition recorded in 1883"
+    },
+    {
+      "text": "In the Sita Gumpha tradition, Rama hid Sita in the cave when he left her, and from it Ravana, disguised as a beggar, carried her away. The five banyans that gave Panchavati its name stood near the cave.",
+      "attributedTo": "Local tradition recorded by the 1883 gazetteer; the five-banyan etymology (panch, five; vati, banyan) per Maharashtra Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late 18th century - the great rebuilding",
+        "text": "The precinct's monumental frame rose in one Peshwa-era surge: Naroshankar's richly carved temple (the gazetteer's 1740s figures OCR-uncertain), Kapaleshvar's rebuilding (inner 1738, outer 1763), Lakshman's Pool (1758), Ahalyabai Holkar's Ram temple and rest-house by Ram Kund (1785), and above all Kalaram - black stone hauled from Dhair fort near Ramsej - raised by Sardar Rangarao Odhekar after his dream of the black Rama image in the Godavari, work officially dated 1788-1792 (the gazetteer's own date line is OCR-garbled and its 'twelve years' of work traditional; the trust says 'around 1792' and holds that the pool was named Ram Kund where the images were found).",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "1930 - the Kalaram Satyagraha",
+        "text": "B. R. Ambedkar led the Nashik Satyagraha at the Kalaram temple, demanding Dalits' right to enter and worship - a milestone of the temple-entry movement, now part of the site's official history.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "The living precinct",
+        "text": "The Ram Navami car festival still processes from Kalaram by way of Karta Maruti to Ram Kund, where the cars halt with fireworks - the 1883 gazetteer already counted 75,000-80,000 attendees at the fair - and the Simhastha Kumbh's principal Nashik bathing happens at this bank's Ram Kund.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ram Navami Rath Yatra - the car procession from Kalaram halts at Ram Kund with fireworks (the 1883 fair drew 75,000-80,000)",
+    "Simhastha Kumbh bathing at Ram Kund, every twelve years"
+  ],
+  "visiting": {
+    "howToReach": "In the Panchavati quarter of Nashik: Nashik Road station about 10-11 km away, Ojhar Nashik International Airport about 24 km, and the Mumbai-Agra NH-3 passing the city.",
+    "bestSeason": "October to March, per Maharashtra Tourism.",
+    "officialUrl": "https://maharashtratourism.gov.in/temple/kalaram/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Gazetteer of the Bombay Presidency Vol. XVI: Nasik (1883), OCR full text",
+      "url": "https://archive.org/download/in.gov.ignca.17344/17344_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government Central Press, Bombay (via the Internet Archive/IGNCA scan; the precinct's spine: Panchavati as the sacred settlement on the left bank, Ram Kund 'the holiest spot' with its measured size and the Pravag chain of pools, Sita Gumpha and the banyans, the Surpanakha nostril rock, Kalaram's stone and its cloistered court, the car fair's attendance, the three-nights rule)"
+    },
+    {
+      "title": "Nashik (district page)",
+      "url": "https://maharashtratourism.gov.in/districts/nashik/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Maharashtra (re-opened live: the five-banyan etymology, the 1930 Ambedkar-led Nashik Satyagraha, the Simhastha bathing at Ram Kund, the season)"
+    },
+    {
+      "title": "Kalaram Temple (destination page)",
+      "url": "https://maharashtratourism.gov.in/temple/kalaram/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Maharashtra (opened live: Sardar Rangarao Odhekar with construction initiated 1788 and completed 1792, the dream of the black Rama image, the temple's architecture, the satyagraha, the Ramkund and Sita Gufa grouping)"
+    },
+    {
+      "title": "Nashik (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/nashik",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (re-opened live: the 14-year exile at Panchavati on the left bank, the Surpanakha episode behind the name, the Rath Yatra from Kalaram)"
+    },
+    {
+      "title": "Shree Kalaram Mandir Sansthan (English)",
+      "url": "https://www.shrikalaramsansthannasik.org/english/index.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shree Kalaram Mandir Sansthan, the temple trust (the temple's own account: Odhekar, 'built around in 1792', the dream image, and the naming of Ram Kund where the statues were found)"
+    },
+    {
+      "title": "OpenStreetMap relation 20140840: Ram Kund",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/20140840",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped water feature - the precinct's ritual core)"
+    },
+    {
+      "title": "OpenStreetMap way 361247890: Kalaram Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/361247890",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped Kalaram temple fixing the precinct's eastern anchor, 435 m from the kund)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The two-lead seed is grounded on the 1883 gazetteer opened in full text - giving the precinct its documented spine (Ram Kund's standing and measurements, the pool chain and Pravag, Sita Gumpha and the banyans, the nostril rock, the car fair, the three-nights rule) - with three officials opened live (Maharashtra Tourism's district and Kalaram pages supplying the Odhekar dates 1788-1792 and the 1930 satyagraha; Incredible India the exile material), and the temple trust's own account as the primary layer. The hub/Panchavati division is maintained and script-asserted (392 m pin separation; 666 m from bhadrakali); the OCR uncertainties are disclosed rather than silently resolved. Coordinates: approximate by scope on the mapped Ram Kund relation, the 413 m move taking the pin from the seed's Kalaram value onto the ritual core; the Kalaram way independently fixes the precinct's east end.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A riverbank sacred geography. Ram Kund - eighty-five by forty feet to the 1883 surveyors - sits where the Godavari takes its first great southward bend and the Aruna joins, the anchor of a chain of masonry pools: Lakshman's Pool, the Bone-dissolving pool, Dashashvamadh and Ramgaya, with the whole river-bed between Ram Kund and the Sarasvati's mouth called Pravag, 'the place of sacrifice'. Kapaleshvar's white dome rises behind the kund; Ahalyabai's temples stand seventy feet off; the dark vaulted chambers of Sita Gumpha lie among the old banyans fifty yards north-east of Kalaram, whose seventeen-foot wall, four gates and roughly seventy-foot gilt-crested spire enclose a cloistered court 243 by 105 feet.",
+  "significance": "The ritual heart of Nashik's pilgrimage and the epic geography of the exile: Godavari bathing at Ram Kund is believed the most purifying of all the river's waters - rites for the dead, the gazetteer wrote, being 'never so perfect as when performed after bathing in Ram's Pool' - and no pilgrim, in the traditional rule it recorded, should pass fewer than three nights in Panchavati.",
+  "ritualsNote": "Pilgrims bathe at Ram Kund and perform the shraddha rites for ancestors, with ash immersion continuing today; the Simhastha years bring the Kumbh's mass bathing to this bank.",
+  "variants": "The hub/precinct division of scope holds on both sides: the nashik hub record keeps the city-level framing (the Kumbh cycle, the three-division geography, the name history) and this record keeps Ram Kund, Sita Gumpha, Kalaram and the exile narrative - the gazetteer itself supports the split, describing Panchavati as 'the sacred settlement... on the left or east bank'. Gazetteer OCR is rough and the readings are normalised with the uncertainty flagged: the builder's name prints as 'Kangrao Gdbekar' (read Rangrao Odhekar, confirmed by the officials and the trust), the Kalaram date line reads 1732/1782 (the officials' 1788-1792 adopted as probable), and Naroshankar's dates are similarly uncertain. The enclosure size conflicts (the gazetteer's measured 243x105 feet against Maharashtra Tourism's 'nearly 70,000 sq ft') - the gazetteer's survey figures kept. The bank naming varies (left/east bank in the gazetteer and officials; 'northern banks' in the trust text - the river bends there; variant recorded). The Ram Kund naming carries two traditions (the trust's found-images story against the epic bathing association - both attributed). The Laxman Rekha story appeared in no opened source and is excluded; the gazetteer's 'five holiest places' framing is city-level and stays with the hub. The 1930 satyagraha rests on the Government of Maharashtra's own pages (two web searches for an independent press witness returned empty - the honest gap recorded). Failed fetches: two empty web searches."
+}

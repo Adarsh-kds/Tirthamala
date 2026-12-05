@@ -1,0 +1,153 @@
+{
+  "id": "padmanabhaswamy-thiruvananthapuram",
+  "slug": "padmanabhaswamy-thiruvananthapuram",
+  "name": "Padmanabhaswamy Temple",
+  "altNames": [
+    "Sree Padmanabhaswamy Temple",
+    "Sree Padmanabha Swamy Temple",
+    "Anantha Shayanam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Padmanabha (Vishnu in Anantashayana)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (8.48278, 76.94361)",
+      "Mapcarta, OpenStreetMap-derived neighbouring temple parking area, about 300 m away (8.48071, 76.94272)"
+    ],
+    "state": "Kerala",
+    "city": "Thiruvananthapuram",
+    "district": "Thiruvananthapuram",
+    "lat": 8.4828,
+    "lng": 76.9436
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Sree Padmanabhaswamy Temple in the East Fort area of Thiruvananthapuram enshrines Vishnu reclining on the serpent Ananta and is a Divya Desam. It was the family deity of the rulers of Travancore, who in 1750 dedicated their kingdom to the deity.",
+  "legend": [
+    {
+      "text": "According to temple records cited by the Thiruvananthapuram district administration, the shrine was consecrated by a Tulu Brahmin hermit named Divakara Muni. The records date a re-installation of the image to the 950th year of the Kali Yuga.",
+      "attributedTo": "Temple records, as cited by the Thiruvananthapuram district administration"
+    },
+    {
+      "text": "Another telling names the sage Divakara Vilwamangalam. Vishnu is said to have come before him as a small boy, then vanished into a tree, which took the form of the deity lying on the thousand-hooded serpent; the sage is said to have founded the temple at that spot.",
+      "attributedTo": "Temple tradition, as recounted by the Incredible India portal of the Ministry of Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Origins",
+        "text": "The district administration says it is not possible to determine exactly when the original image was consecrated and gives the tradition of the Tulu Brahmin hermit Divakara Muni. Kerala Tourism dates the temple to the 8th century and the Incredible India portal to the 9th century. The Divya Desam listing reflects praise of the shrine in the hymns of the Alvar saint Nammalvar, whom the district page places in the 9th century.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "15th to 18th centuries",
+        "text": "Incredible India records a 15th-century roof reconstruction and mid-17th-century renovations under Marthanda Varma. A published account dates a large reconstruction and the re-consecration to 1731, with the present image made of 12,008 saligrama stones brought from the Gandaki river in Nepal; Kerala Tourism also describes the image as made of 12,008 saligramas from Nepal.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "1750",
+        "text": "Kerala Tourism records that in 1750 Marthanda Varma dedicated the kingdom of Travancore to Padmanabha, and the district page calls the deity the tutelary deity of the Travancore royal family. Published accounts add that the rulers styled themselves Padmanabha Dasa and that the royal family has remained the temple's hereditary trustee.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "21st century",
+        "text": "In 2011 an inventory of the temple's underground vaults drew international attention. In 2020 the Supreme Court of India ruled on the temple's administration and upheld the role of the former Travancore royal family, according to published accounts. These matters concern management and property and are outside the scope of religious history.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ],
+    "notes": "Dates of the reconstructions rest mostly on official tourism pages and published accounts; the origin is unsettled."
+  },
+  "festivals": [
+    "Painkuni and Alpashi, the two ten-day annual festivals held in the Malayalam months of Meenam and Thulam",
+    "Murajapam, a continuous chanting observance held every six years",
+    "Laksha Deepam, a lamp offering held once every six years, according to published accounts"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the cooler season. The two ten-day festivals are cultural high points but bring large crowds.",
+    "howToReach": "The temple is in the East Fort area, about 1 km from Thiruvananthapuram Central railway station and the KSRTC bus station, and about 4 km from the airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sree Padmanabha Swamy Temple (District Thiruvananthapuram, Government of Kerala)",
+      "url": "https://trivandrum.nic.in/en/tourist-place/sree-padmanabha-swamy-temple/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Thiruvananthapuram District Administration"
+    },
+    {
+      "title": "Sree Padmanabhaswamy Temple, Thiruvananthapuram (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/destination/padmanabha-swamy-temple-thiruvananthapuram/13/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kerala Tourism, Government of Kerala"
+    },
+    {
+      "title": "Sree Padmanabhaswamy Temple (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/kerala/thiruvananthapuram/sree-padmanabhaswamy-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Padmanabhaswamy Temple",
+      "url": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Padmanabhaswamy Temple (Encyclopaedia Britannica)",
+      "url": "https://www.britannica.com/place/Padmanabhaswamy-Temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Temple Parking Area (map feature near the temple)",
+      "url": "https://mapcarta.com/W893884262",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: re-read district page (Divakara Muni, 950th year of Kali Yuga, origin undetermined, tutelary deity, Nammalvar, distances 4/1/1 km), Kerala Tourism (8th century, 1750, 18 ft, 12,008 saligrams, 80 ft flagstaff, 365 pillars, Ottakkal Mandapam, dress code, Hindus only, Meenam/Thulam festival, Murajapam every six years), Incredible India (9th century, 15th-century roof, mid-17th-century renovation, seven-tier gopuram, three doors, tree legend) and Wikipedia (1731, Laksha Deepam, 2020 ruling, 2011 vaults). Corrections: the 18th-century renovation rested only on Wikipedia and is now worded as a published account; Incredible India says mid-17th century for Marthanda Varma renovations; the 100 ft gopuram height was not found and was removed; 1750 confidence lowered from certain to probable; Padmanabha Dasa and hereditary-trustee statements hedged as published accounts (not in official pages opened). Could not re-check: Britannica 2020 ruling, Painkuni/Alpashi ten-day festival names beyond the Meenam/Thulam months, Wikipedia coordinates agree with stored point; Mapcarta not re-opened.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The temple combines the Kerala and Dravidian styles. Incredible India describes a seven-tier gopuram with fine carving. The presiding image, about 18 feet long, shows Vishnu reclining on the serpent Adisesha and is viewed through three doors that offer different views of the deity. In front of the sanctum is the Ottakkal Mandapam, a single-stone platform which Kerala Tourism says was quarried at Tirumala. Kerala Tourism also describes a gold-plated copper flagstaff about 80 feet high, a corridor with about 365 carved granite pillars and murals of Vishnu and other deities.",
+  "rebuilding": "The temple has been renovated repeatedly, with work recorded by official pages in the 15th and 17th centuries and, in published accounts, a large reconstruction in 1731. The present form is largely the product of the work under Marthanda Varma. Management arrangements have been the subject of court proceedings in recent decades.",
+  "significance": "Padmanabhaswamy is a Divya Desam of the Vaishnava tradition and the centre of the religious identity of Travancore. Its association with the ruling house, the monumental reclining image and its temple architecture make it one of the principal Vishnu temples of Kerala.",
+  "ritualsNote": "Worship follows a fixed daily timetable of several sessions in the morning and evening. Only Hindus are admitted, and Kerala Tourism sets out a traditional dress code: men wear a mundu or dhoti without a shirt, and women wear a sari or other traditional attire. Rules are set by the temple administration and can change.",
+  "variants": "Origin: district page says the date and founder cannot be determined; Kerala Tourism says 8th century; Incredible India says 9th century. Founder: Divakara Muni (district page) or Divakara Vilwamangalam (Incredible India)."
+}

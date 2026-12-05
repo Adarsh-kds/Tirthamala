@@ -1,0 +1,146 @@
+{
+  "id": "chintamani-theur",
+  "slug": "chintamani-theur",
+  "name": "Chintamani Temple, Theur",
+  "altNames": [
+    "Shri Chintamani, Theur",
+    "Theur Ganpati",
+    "Chintamani Vinayak"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Chintamani)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "The temple trust's own Theur page embeds a Google Maps feature named Shree Chintamani Vinayaka Temple Theur, feature 0x3bc2dd38a375b43b:0xadd28743999b72f9, with target latitude 18.5238441 and longitude 74.0463799. Rounded to five decimals. https://theur.chinchwaddeosthan.org/theur/?lang=en . The embedded map could not be rendered by the research fetcher; the linked feature and coordinate parameters were read.",
+      "The previous encyclopedia point 18.5238,74.0463 is about 10m away, but independent acquisition is unproven and it is not counted as a second witness."
+    ],
+    "state": "Maharashtra",
+    "city": "Theur",
+    "district": "Pune",
+    "lat": 18.52384,
+    "lng": 74.04638,
+    "note": "Approximate reference for the named Chintamani temple, taken from its managing trust's map link. A second independently acquired shrine coordinate was not established. The point is not a surveyed doorway or sanctum position."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Chintamani Ganesha temple at Theur in Haveli taluka, Pune district, is one of Maharashtra's eight Ashtavinayak shrines. The pilgrimage sequence commonly places it fifth. The temple is associated with the Chinchwad Deo family and the patronage of Peshwa Madhavrao I, within the Mula-Mutha river landscape east of Pune.",
+  "legend": [
+    {
+      "text": "The temple trust relates that the prince Gana seized the wish-granting Chintamani jewel from the sage Kapila. Ganesha recovered it, but Kapila declined to take it back. Ganesha remained at the sacred place under the name Chintamani.",
+      "attributedTo": "Chinchwad Devasthan Trust's Marathi account of Theur's sacred traditions"
+    },
+    {
+      "text": "Another trust tradition tells how Brahma's troubled mind became steady through devotion to Ganesha. It connects the place with the name Sthavara Kshetra and the deity with relief from anxiety.",
+      "attributedTo": "Chinchwad Devasthan Trust, About Shri Chintamani"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Deo-family building phase, broadly sixteenth-seventeenth century",
+        "text": "The managing trust credits Chintamani Maharaj Deo, son of Morya Gosavi, with building the temple, followed by additions under later members of the family. The Heritage Temples survey proposes the sixteenth or seventeenth century for this rebuilding. This broad attribution does not establish a precise foundation date for the original shrine.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Eighteenth-century patronage",
+        "text": "Madhavrao I is credited with the large teakwood assembly hall and enlargement of the temple. Haripant Phadke and other patrons made further additions. The temple's memorial observance for Madhavrao and Ramabai preserves its Peshwa association alongside its Ganesha pilgrimage role.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhadrapada Chaturthi and the four-day Dvarayatra",
+    "Magha Shuddha Chaturthi and the Magha pilgrimage",
+    "Rama-Madhav remembrance on Kartika Krishna Ashtami"
+  ],
+  "visiting": {
+    "bestSeason": "Festival visits require planning around the lunar calendar and local crowd arrangements.",
+    "howToReach": "Theur is reached from Pune through the Pune-Solapur road corridor and Theur Phata. Continue into the village to the Chintamani temple. Use the managing trust's temple map for the final approach and its current information for access, rather than treating a generic village or river-confluence pin as the shrine.",
+    "officialUrl": "https://theur.chinchwaddeosthan.org/theur/?lang=en"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Chintamani temple: building, image and precinct, Marathi",
+      "url": "https://theur.chinchwaddeosthan.org/sri-k%E1%B9%A3etra-theur/about-srichi%E1%B9%81tama%E1%B9%87i-temple/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Chinchwad Devasthan Trust, Theur"
+    },
+    {
+      "title": "Chintamani Temple, Theur: Pune Project survey and photographs",
+      "url": "https://heritagetemples.org/pune-project/chintamani-temple",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Tattva Heritage Foundation, Heritage Temples"
+    },
+    {
+      "title": "Theur sacred-place traditions, Marathi",
+      "url": "https://theur.chinchwaddeosthan.org/sri-k%E1%B9%A3etra-theur/about-srik%E1%B9%A3etra-theur/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Chinchwad Devasthan Trust"
+    },
+    {
+      "title": "Festivals at Theur",
+      "url": "https://theur.chinchwaddeosthan.org/festivals/?lang=en",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Chinchwad Devasthan Trust"
+    },
+    {
+      "title": "Theur temple: managing authority and temple map",
+      "url": "https://theur.chinchwaddeosthan.org/theur/?lang=en",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Chinchwad Devasthan Trust"
+    },
+    {
+      "title": "About Shri Chintamani: Brahma tradition",
+      "url": "https://theur.chinchwaddeosthan.org/sri-chi%E1%B9%81tama%E1%B9%87i/?lang=en",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Chinchwad Devasthan Trust"
+    },
+    {
+      "title": "Religious Places: Ashtavinayak",
+      "url": "https://pune.gov.in/en/tourism/religious-places/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Pune District, Government of Maharashtra"
+    },
+    {
+      "title": "About the Pune Project and its archaeological field team",
+      "url": "https://heritagetemples.org/about-us",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Tattva Heritage Foundation"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Theur trust's own Marathi/English pages now accessible: establish identity, management, attributed legends, north gate versus east idol, patron sequence and lunar festivals. Pune district independently identifies Theur/Chintamani as Ashtavinayak. Heritage Temples is Tattva Heritage Foundation's archaeological field project led by Vijay Sarde, with original temple photographs; classify secondary and do not count its shared ritual narrative as independent proof of tradition. Broad building date qualified; exact original foundation and unexamined Purana references omitted. Gazetteer pages timed out/502 despite indexed passages; not counted as opened and not used to assert exact death date. Temple-specific trust Google embed target read; embed renderer failed, one acquired coordinate only, approximate under D15. Old pin agreement does not establish independence. No volatile hours/phone/routes adopted. Stable slug, tier, images and circuits preserved. Evidence: research/five-sites-khajuraho-yogini-to-chitrakoot-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The main entrance faces north, while the seated Ganesha image faces east and has a trunk turned to the left. The enclosure contains a wooden hall, stone assembly space, lamp pillars and subsidiary shrines. Heritage Temples documents the hall and courtyard bell in photographs. The trust associates the bell with Chimaji Appa's victory over the Portuguese at Vasai; that provenance is retained as the trust's account.",
+  "significance": "Theur belongs to the Ganapatya devotional landscape and is administered by Chinchwad Devasthan Trust. Pune district's religious-place directory independently identifies Theur with Chintamani among the Ashtavinayak shrines. Its sacred narratives and architectural additions represent different aspects of the temple's identity.",
+  "variants": "The river surrounds Theur village on three sides; this does not mean the temple stands at the precise confluence of all the named rivers. The deity's east-facing orientation differs from the north-facing main entrance. Building dates remain broad. The legends are attributed to the trust's living tradition; a specific Purana chapter was not independently examined.",
+  "ritualsNote": "The trust describes processions, offerings and visits to associated local shrines during the Bhadrapada and Magha celebrations. These follow the lunar calendar. Consult the trust's current notices for ceremony and darshan arrangements."
+}

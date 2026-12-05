@@ -1,0 +1,141 @@
+{
+  "id": "mansa-devi-haridwar",
+  "slug": "mansa-devi-haridwar",
+  "name": "Mansa Devi Temple, Haridwar",
+  "altNames": [
+    "Mansa Devi Mandir",
+    "Bilwa Parvat Temple",
+    "Manasa Devi Temple, Haridwar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Mansa Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 567473869 (name-tagged 'Mansa Devi Temple', amenity=place_of_worship, linked to the temple's Wikidata item): 29.9579..., survey version 3 of 2022",
+      "Wikidata Q6751543 gives 29.9580556, 78.1647222 - about 52 m north-west, but it is the same English-Wikipedia import as the record's previous pin and so is not an independent witness"
+    ],
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "district": "Haridwar",
+    "lat": 29.95793,
+    "lng": 78.16524,
+    "note": "Approximate: the pin is the surveyed OpenStreetMap node named for the temple, moved about 52 m east-south-east of the old enwiki-derived point; the only other coordinate is that same Wikipedia import, so a single identified witness carries the position (disclosed). Bilwa Parvat, Haridwar district."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Mansa Devi Temple stands atop Bilwa Parvat on the Shivalik ridge above Haridwar, Uttarakhand, its presence visible across the Ganga valley. Mansa - from mansa, wish - is a folk-to-Puranic, wish-fulfilling form of Shakti, and pilgrims climb the roughly two-kilometre hill path or ride the Udan Khatola cable car to her hilltop shrine. The sanctum holds two images of the goddess, one eight-armed and one three-headed and five-armed, and devotees tie threads on the temple's sacred tree as a vow, returning to untie them when a wish is granted.",
+  "legend": [
+    {
+      "text": "The goddess is said to have emerged from the mind of Shiva, and as the wish-fulfilling Mansa she grants the desires of sincere devotees; popular tradition also makes her a sister of the serpent Vasuki.",
+      "attributedTo": "Puranic and local tradition, as reported by Incredible India and the lead article"
+    },
+    {
+      "text": "A cow was seen daily pouring its milk over three adjoining stones on the hilltop; the stones were recognised as sacred and enshrined. Incredible India links them to Sati's brow - a link found in no other opened source and given only as reported.",
+      "attributedTo": "Local tradition as reported by Incredible India; the Sati-brow association is theirs alone"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early 19th century (disputed)",
+        "text": "Government tourism material states that Maharaja Gopal Singh of Manimajra built the temple between 1811 and 1815, but no independent source confirms this for Haridwar, and the same patronage and dates are the documented history of the Mansa Devi temple at Panchkula in Haryana - so the attribution is disputed and possibly a conflation. The lead article names no builder.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navaratri, the temple's busiest period (festival name lead-sourced; the official page gives timings but no festival calendar)"
+  ],
+  "visiting": {
+    "bestSeason": "Cooler months; Navaratri is the busiest time.",
+    "howToReach": "Climb the roughly two-kilometre hill path or take the Udan Khatola ropeway from the Upper Road station - a 540-metre line of some 178 metres' rise operated by Usha Breco, in service since the 1980s per the operator's history. Haridwar Junction is the railhead; the nearest airports are Jolly Grant, Dehradun and Delhi.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/mansa-devi-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mansa Devi Temple, Haridwar",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/mansa-devi-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Mansa Devi Temple, Haridwar",
+      "url": "https://en.wikipedia.org/wiki/Mansa_Devi_Temple,_Haridwar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (ropeway specifications, Panch Tirth listing, creator 'Unknown')"
+    },
+    {
+      "title": "Devotion and harmony by the Ganga (The Hindu, 25 June 2006)",
+      "url": "https://web.archive.org/web/20080318175940/http://www.hindu.com/mag/2006/06/25/stories/2006062500440800.htm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (archived copy; the summit location, the two images, the two-kilometre trail and ropeway)"
+    },
+    {
+      "title": "Religious Places in Haridwar district",
+      "url": "https://web.archive.org/web/20100222195621/http://haridwar.nic.in/touristplaces.htm",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "haridwar.nic.in (archived 2010 district listing; live page not used - the iconography description and the note that Maya Devi holds the Sati heart-and-navel claim)"
+    },
+    {
+      "title": "Udan Khatola ropeway (operator site)",
+      "url": "https://www.udankhatola.com/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Usha Breco Limited (ropeway operator; confirms the Mansa Devi line and operation since 1969 per company history)"
+    },
+    {
+      "title": "OpenStreetMap node 567473869: Mansa Devi Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/567473869",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q6751543 (Mansa Devi Temple, Haridwar)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6751543.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (coordinate is an English-Wikipedia import and so not an independent witness)"
+    },
+    {
+      "title": "Mata Mansa Devi Mandir (Panchkula)",
+      "url": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (used as negative evidence: the 1811-1815 Gopal Singh patronage is the documented history of the Panchkula temple)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Incredible India's attraction page (official: the trio framing, the two images' iconography, the legend, the timings, and - as its sole assertion - the 1811-1815 construction claim), an archived 2010 haridwar.nic.in district listing (official via Wayback, disclosed: the three-mouthed five-armed and eight-armed images independently confirmed, no builder named, and the explicit statement that Maya Devi holds Haridwar's Sati heart-and-navel tradition), an archived 2006 Hindu feature (press: summit, two images, two-kilometre trail or ropeway), and the ropeway operator's own site. The construction date is downgraded to disputed with the Panchkula conflation documented; Navaratri is lead-sourced only and marked as such; the Sati-brow stone link is reported as Incredible India's alone. No failed fetches this pass (the anticipated uttarakhandtourism/GMVN traps were avoided). Coordinates: the pin is the surveyed OSM node named for the temple, moved 52 m from the old enwiki-derived point, which remains the only other coordinate and is disclosed as the same import - so the class stays approximate on a single identified witness.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The hilltop sanctum holds two forms of the goddess - one with eight arms, the other with three heads and five arms - a pairing confirmed both by Incredible India and by the district administration's temple listing. The precinct includes the sacred tree where votive threads are tied.",
+  "significance": "Mansa Devi is counted with Maya Devi and Chandi Devi as one of Haridwar's three Siddh Peeths, and as Bilwa Tirth one of the town's Panch Tirth - both local Haridwar traditions. She appears in no classical 51-pitha list; the Sati body-part pitha tradition of Haridwar attaches to Maya Devi instead, as the district administration's own listing records.",
+  "ritualsNote": "Devotees tie threads on the sacred tree and return to untie them when a wish is granted; coconuts, fruit, garlands and incense are offered. Daily bhog is laid between 11:00 and 11:15; the temple keeps long hours, roughly 05:00-22:00 in summer and 04:00-21:00 in winter.",
+  "related": [
+    {
+      "siteSlug": "haridwar",
+      "relation": "part-of",
+      "note": "Temple within the Haridwar town record."
+    }
+  ],
+  "variants": "The construction claim is the record's key open issue: the 1811-1815 Gopal Singh of Manimajra attribution appears solely in Incredible India's page, the lead article names no builder, and the identical patronage and dates belong to the Mansa Devi temple at Panchkula - so it is recorded as disputed rather than fact. The 2006 Hindu article calls the state Uttaranchal, the period name. Spellings vary: Bilwa Parvat/Bilwa Parwat; Udan Khatola/Udankhatola; Siddh/Siddha Peeth. The trail is given as roughly two kilometres in the opened press account against ~1.5 km in earlier leads. The trio is complete in the atlas, with separate maya-devi-haridwar and chandi-devi-haridwar records; the Sati body-part tradition belongs to Maya Devi in the district listing."
+}

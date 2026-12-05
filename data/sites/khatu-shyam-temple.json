@@ -1,0 +1,169 @@
+{
+  "id": "khatu-shyam-temple",
+  "slug": "khatu-shyam-temple",
+  "name": "Khatu Shyam Temple",
+  "altNames": [
+    "Khatushyamji",
+    "Shri Shyam Mandir Khatu",
+    "Khatu Dham",
+    "Khatu Shyam Ji Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Shyam Baba (Barbarika)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 6831437951 (amenity=place_of_worship, 'Khatushyam Temple'): 27.364452, 75.4032617",
+      "English Wikipedia infobox 27.3645, 75.4033 - about 7 m away",
+      "Hindi Wikipedia infobox 27.36464, 75.40331 - about 22 m away"
+    ],
+    "state": "Rajasthan",
+    "city": "Khatu",
+    "district": "Sikar",
+    "lat": 27.36445,
+    "lng": 75.40326,
+    "note": "The pin is the mapped temple feature, with both Wikipedia infobox points within 22 m; the Wikidata coordinate (27.3667, 75.4) is coarse to about a kilometre but consistent. The previous Wikipedia-derived pin was already on the temple (about 7 m movement); the accuracy is upgraded from approximate to exact on the identified OSM feature."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Shri Shyam Mandir at Khatu Shyamji town (Danta Ramgarh tehsil, Sikar district, Rajasthan) is one of India's most-visited Hindu shrines. Its deity, Khatu Shyam or Shyam Baba, is venerated as the severed head of Barbarika, a Mahabharata-era warrior blessed by Krishna to be worshipped under his own name, Shyam, in the Kali Yuga. The state Devasthan department records the temple under the Vaishnava sect, and press reporting on the Rajasthan Economic Review counts the shrine the state's most-visited religious site, with 2.58 crore domestic visits in 2025.",
+  "legend": [
+    {
+      "text": "Barbarika, grandson of Bhima through Ghatotkacha, had vowed to fight for the losing side; Krishna, disguised as a Brahmin, asked his head in charity to keep him from deciding the Kurukshetra war. Barbarika gave it on condition of witnessing the war, and Krishna blessed him to be worshipped as Shyam in the Kali Yuga.",
+      "attributedTo": "Mahabharata-linked regional tradition, as recorded in the Devasthan Department's temple profile"
+    },
+    {
+      "text": "The buried head surfaced at Khatu when a cow began spontaneously spilling her milk over the spot each day; excavation revealed the image, and the ruler's wife Narmada Kanwar, directed in a dream, had it installed - the pond at the spot becoming Shyam Kund.",
+      "attributedTo": "Temple tradition, per the Devasthan profile; the cow-miracle also appears in a 2024 study"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1027 CE (traditional)",
+        "text": "The original temple is attributed to Roop Singh Chauhan and Narmada Kanwar after the dream-revelation of the image at Shyam Kund; no inscription or archaeological evidence supports the date.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          6
+        ]
+      },
+      {
+        "era": "1720 CE (traditional)",
+        "text": "Diwan Abhai Singh renovated the old temple in Samvat 1777 at the behest of the Jodhpur ruler, and the temple took much of its present form then; the account is official but unevidenced by inscription.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          1
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The temple is managed by the registered Shri Shyam Mandir Committee (public trust reg. no. 3/86), and a development of about 83 crore rupees under the Swadesh Darshan scheme has been approved for the shrine.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Falgun Lakhi Mela, Phalgun Shukla tenth to twelfth (February-March) - about 35 lakh devotees expected in 2026, with 192 hours of continuous darshan, a Rath Yatra on Ekadashi, nishan foot-processions from Ringas about 17 km, and the hoisting of the Surajgarh white flag",
+    "Kartik Shukla Ekadashi (Devuthani), counted as the deity's installation day",
+    "Janmashtami, Jal Jhulni Ekadashi, Basant Panchami and Holi"
+  ],
+  "visiting": {
+    "howToReach": "About 80 km by road from Jaipur; the nearest railway station is Ringas, 16-17 km away, with buses and taxis to Khatu; the nearest airport is Jaipur, about 90 km.",
+    "officialUrl": "https://www.shrishyammandir.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Khatu Shyam Temple",
+      "url": "https://en.wikipedia.org/wiki/Khatu_Shyam_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Khatushyamji (Hindi)",
+      "url": "https://hi.wikipedia.org/wiki/खाटूश्यामजी",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (Hindi)"
+    },
+    {
+      "title": "Temple Profile: Mandir Shri Khatu Shyam Ji",
+      "url": "https://devasthan.rajasthan.gov.in/images/Sikar/khatushyamji.htm",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Devasthan, Government of Rajasthan"
+    },
+    {
+      "title": "Shri Shyam Mandir Committee (registered) website",
+      "url": "https://www.shrishyammandir.com/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Shyam Mandir Committee, Khatu (authenticity cross-checked: the committee's official Instagram links the site, and press names the same committee president)"
+    },
+    {
+      "title": "Khatu Shyamji turns Sikar into Rajasthan's surprise tourism leader",
+      "url": "http://rajasthan.economictimes.indiatimes.com/news/people/khatu-shyamji-turns-sikar-into-rajasthans-surprise-tourism-leader/134583606",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Economic Times (Rajasthan), reporting the Rajasthan Economic Review 2025-26"
+    },
+    {
+      "title": "Falgun Lakhi Fair 2026 begins at Khatu Shyamji (21 February 2026)",
+      "url": "https://www.etvbharat.com/en/state/rajasthan-falgun-lakhi-fair-2026-begins-at-khatu-shyamji-35-lakh-devotees-expected-enn26022102288",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "ETV Bharat"
+    },
+    {
+      "title": "A Study on Khatu Shyam Temple Rajasthan (IJFMR V6I1, 2024)",
+      "url": "https://www.ijfmr.com/research-paper.php?id=14111",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "International Journal for Multidisciplinary Research (peer-reviewed, low-tier)"
+    },
+    {
+      "title": "Khatu Shyam (devotional site, unofficial)",
+      "url": "https://khatu-shyam.in/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Unofficial devotional portal (not the temple's official site; used only for subsidiary-shrine detail)"
+    },
+    {
+      "title": "OpenStreetMap node 6831437951: Khatushyam Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/6831437951",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q3634500 (Khatu Shyam Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3634500.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (coordinate coarse to about a kilometre)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Rajasthan Devasthan Department's official temple profile (location and tehsil, deity identity, the head-of-Barbarika doctrine, the Vaishnava sect registration, the 1027 and 1720 traditional dates, the silver-sheeted sanctum and jagmohan dimensions, Shyam Kund, the mela tithis, the trust registration) and the Shri Shyam Mandir Committee's own site (official, authenticity cross-checked via the committee's verified Instagram and press naming the same president); press layers from ET Rajasthan (Economic Review footfall figures) and ETV Bharat (2026 Falgun mela scale and arrangements), a 2024 peer-reviewed study, the unofficial devotional portal clearly labelled, and both Wikipedia leads. The seed's vaishnava tradition is validated by the official profile. All dating stays traditional; the 1779 battle and other lead-only items are excluded. Coordinates: the OSM temple node with both Wikipedia infobox points within 22 m - exact; the old pin was already on the temple, moving about 7 m. Failed fetches recorded: the Ministry of Culture's utsav.gov.in page (transport error), a Rajasthan tourism temple page (404) and the Sikar district portal (JS shell).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Built of lime mortar, marble and tiles in traditional Rajasthani style, with white Makrana marble specified in the lead account. The sanctum's shutters are silver-sheeted; outside it lie the painted jagmohan prayer hall (about 40 by 15 feet) and an open chowk, with marble entrance and exit gates. The Gopinathji temple stands to the south-east, the Gaurishankar temple and Shyam Bagicha garden are nearby, and Shyam Kund - the pond where the head is said to have been found - adjoins the complex.",
+  "significance": "The deity's popular epithet Hare ka sahara, support of the defeated, expresses his role; pilgrims bathe in Shyam Kund for healing and bring children for mundan, and the shrine anchors the wider Shekhawati pilgrimage circuit with Jeen Mata and Salasar Balaji.",
+  "ritualsNote": "Five daily aartis (mangala, shringar, bhog, sandhya, shayan) are held with Vaishnava customs; offerings include triangular nishan flags, and raw milk is a signature offering.",
+  "variants": "The founding dates - 1027 CE for Roop Singh Chauhan's temple and Samvat 1777 (1720 CE) for Abhai Singh's renovation - rest on the official Devasthan profile and repeat in the 2024 study, with no inscription behind them; a Vikram Samvat 1027 (971 CE) variant circulates on social media only and is not adopted. The dream is attributed to the ruler's wife Narmada Kanwar in the official profile but to Roop Singh himself in the English lead; the official version is followed. Abhai Singh's title is confused across sources (Diwan versus Jodhpur ruler). A battle at Khatu in 1779 appears only in the lead article citing an unopened history and is not asserted. khatu-shyam.in, the site linked from the Wikipedia infobox, is an unofficial devotional portal and is never cited as official; the committee's own site is shrishyammandir.com."
+}

@@ -1,0 +1,145 @@
+{
+  "id": "ballaleshwar-pali",
+  "slug": "ballaleshwar-pali",
+  "name": "Ballaleshwar Temple, Pali",
+  "altNames": [
+    "Shree Ballaleshwar Ganpati, Pali",
+    "Ballal Vinayak",
+    "Ballaleshwar Ashtavinayak Temple, Pali"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Ballaleshwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap named temple building way914730472, https://mapcarta.com/W914730472 :18.53522,73.22386.",
+      "Pradeep717's own-work photograph and retained EXIF, https://commons.wikimedia.org/wiki/File:Ballaleshwar_Temple_Pali_Raigad.jpg :18d32m08.96sN,73d13m23.46sE=18.535822,73.223183; about98m northwest of the mapped building reference."
+    ],
+    "state": "Maharashtra",
+    "city": "Pali",
+    "district": "Raigad",
+    "lat": 18.53522,
+    "lng": 73.22386,
+    "note": "Identified Pali temple-complex reference, corroborated by an independent geotagged photograph nearby. Exact means the temple site, not a surveyed sanctum or entrance. Replaces the former town-centre coordinates; nearby lakes and the prasadalay are separate features."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Ballaleshwar at Pali in Sudhagad taluka, Raigad, is an Ashtavinayak shrine of Ganesha named for his devotee Ballal. Its temple tradition connects the deity with the boy's steadfast worship, while the Devasthan's history describes successive eighteenth- and twentieth-century building campaigns.",
+  "legend": [
+    {
+      "text": "In the Devasthan's account, the boy Ballal worships Ganesha with other children despite his father's anger. After the worship is disrupted and Ballal is bound and injured, Ganesha appears, releases him and agrees to remain under a name honouring his devotee. The account also connects the earlier worshipped stone with Dhundi Vinayak. These are the temple's sacred narratives rather than dated records of construction.",
+      "attributedTo": "Shree Ballaleshwar Devasthan's Marathi narrative, referring to Ganesha Purana and Mudgala Purana"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Earlier shrine: dates differ",
+        "text": "Raigad district attributes a temple to Moreshwar Vitthal Sindkar in 1640, while Maharashtra Tourism describes an eleventh-century wooden predecessor. Neither opened summary supplies the evidence needed to settle the earliest construction, so these are retained as differing published attributions.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "1751–1770 rebuilding, as described by the Devasthan",
+        "text": "The temple's detailed Marathi history says Nana Saheb Peshwa entrusted rebuilding to Baburao Phadnis around or before 1751. It names Baburao and his son Moroba as carrying the work forward and suggests completion by 1770. This is more specific than tourism summaries that compress the stone rebuilding to 1760 under Shri Fadnis; the latter name should not automatically be expanded to Nana Phadnavis.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "1902–1908 and 1929–1932",
+        "text": "The Devasthan records construction of the assembly hall under Krishnaji Narayan, known as Bhau Ringe, beginning in 1902–1903 and finishing in 1908. It describes fire damage around 1910–1911 and a later repair campaign initiated by Ganesh Bhaskar Sane in 1929, completed in 1932.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "The Devasthan provides an institutional history, not an independently examined archaeological dossier. Its rebuilding phases do not establish an original foundation in a mythological era."
+  },
+  "festivals": [
+    "Ganesh Chaturthi and Bhadrapada observances",
+    "Maghi Ganeshotsav",
+    "Sankashti and Angarki Chaturthi observances"
+  ],
+  "visiting": {
+    "bestSeason": "Plan around the current temple programme and local weather. Heavy-rain access can be disrupted.",
+    "howToReach": "Pali is in Sudhagad taluka of Raigad district and is approached by road. Use the Devasthan's address and the named temple point for the final approach. Sakal reported flooding of the hall in July 2026; that event supports checking present conditions during heavy rain, without implying that the temple is currently closed.",
+    "officialUrl": "https://shreeballaleshwarpali.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ballaleshwar temple history: rebuilding phases",
+      "url": "https://shreeballaleshwarpali.org/mr/our-history",
+      "type": "official",
+      "publisher": "Shree Ballaleshwar Devasthan, Pali",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Ballaleshwar and Dhundi Vinayak: sacred narrative",
+      "url": "https://shreeballaleshwarpali.org/mr/mythical-story",
+      "type": "official",
+      "publisher": "Shree Ballaleshwar Devasthan, Pali",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Religious Places in Raigad District: Ballaleshwar, Pali",
+      "url": "https://raigad.gov.in/en/tourist-place/religious-places-in-raigad/",
+      "type": "official",
+      "publisher": "Raigad District Administration, Government of Maharashtra",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Pali: Ballaleshwar Ashtavinayak temple",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/pali/",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Maharashtra",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Flooding at Pali's Ballaleshwar temple, 5 July 2026",
+      "url": "https://www.esakal.com/kokan/heavy-rain-causes-flooding-at-palis-ashtavinayak-ballaleshwar-temple-devotees-affected-sdj87",
+      "type": "secondary",
+      "publisher": "Sakal, Amit Gawale",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Shri Ballaleshwar Ashtavinayak Temple: mapped building",
+      "url": "https://mapcarta.com/W914730472",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap contributors",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Ballaleshwar Temple Pali Raigad: own-work geotagged photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Ballaleshwar_Temple_Pali_Raigad.jpg",
+      "type": "primary",
+      "publisher": "Pradeep 717, Wikimedia Commons, CC BY-SA 4.0",
+      "accessed": "2026-11-07"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Devasthan Marathi history/narrative and institutional identity pages, district/state tourism and independent local reporting. Corrected automatic Nana Phadnavis attribution: detailed Devasthan account names Baburao and Moroba,1751–1770; district/state1760 variant preserved. Earlier1640/eleventh-century attributions unresolved and qualified. Added attributed1902–1908 hall and1929–1932 repairs; no historical date derived from Purana era. Removed unverified exact dimensions/solar event. Shrine OSM building18.53522,73.22386 and Pradeep717 photo EXIF18.535822,73.223183 agree within98m for identified complex; metadata and displayed camera point agree, photo date17March2024. Exact site reference, not surveyed entrance. Multiple photographs by same author at same coordinates are one witness. Rejected generic-town pin, Panvel's Shiva shrine, Madhya Pradesh namesake and grossly misplaced photo/map entries. Evidence: research/five-sites-thirukkurungudi-to-velankanni-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The surviving temple is a stone building with sanctum spaces and an assembly hall. Maharashtra Tourism describes an east-facing arrangement and a plan associated with the sacred Shri form. The district highlights a bell traditionally linked to Chimaji Appa's Vasai campaign. Detailed measurements, an exact annual solar alignment and an independently verified bell provenance are not established here.",
+  "significance": "The Ashtavinayak association is affirmed by the Devasthan, district and state tourism. The shrine is particularly known for retaining Ballal's name in that of Ganesha. Pali's setting near Sarasgad and the Amba River belongs to the Raigad sacred landscape; it should not be confused with Pali in Rajasthan or unrelated Ballaleshwar Shiva temples.",
+  "variants": "Earliest wooden-shrine dates differ between official summaries. The detailed Devasthan history describes 1751–1770 work under Baburao and Moroba Phadnis, while district and state summaries give 1760 and Shri Fadnis. The original sacred presence, medieval-date claims and later physical rebuilding should remain distinct. The Devasthan's Purana references are attributed through its own account; a critical edition was not independently examined.",
+  "rebuilding": "The building has experienced repeated intervention rather than a single transformation in 1760. The Devasthan's account of hall construction, fire damage and twentieth-century repairs explains why the age of the shrine and that of each surviving part should be distinguished.",
+  "ritualsNote": "The Devasthan describes the custom of visiting Dhundi Vinayak before Ballaleshwar. State tourism records Bhadrapada and Magh festival periods. Confirm current worship arrangements with the Devasthan; older guide hours and crowd estimates are not a current timetable."
+}

@@ -1,0 +1,142 @@
+{
+  "id": "pandharpur-vithoba",
+  "slug": "pandharpur-vithoba",
+  "name": "Vitthal Rukmini Temple, Pandharpur",
+  "altNames": [
+    "Vithoba Temple",
+    "Pandharinath",
+    "Shri Vitthal-Rukmini Mandir",
+    "Vitthal Temple, Pandharpur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vithoba (Vitthal, Pandurang; Vishnu-Krishna standing on the brick, arms akimbo)",
+    "Rukmini (Rakhumai; separate shrine in the complex)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 439837898 (Shri Vitthal Rukmini Mandir)",
+      "Wikipedia infobox (coarse agreement within about 1 km)"
+    ],
+    "state": "Maharashtra",
+    "city": "Pandharpur",
+    "district": "Solapur",
+    "lat": 17.67737,
+    "lng": 75.33552,
+    "note": "The temple stands on the Chandrabhaga (Bhima) bend in Pandharpur; the mapped temple feature replaces the earlier town-centre pin, which lay about 500 m away."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Shri Vitthal-Rukmini Mandir at Pandharpur in Solapur district is the focal temple of the Warkari tradition of Maharashtra, where Vithoba stands on his brick beside the Chandrabhaga and the palkhis of the saints arrive each Ashadha and Kartika.",
+  "legend": [
+    {
+      "text": "Pundalik, busy serving his parents, gave the visiting Krishna a brick to stand on and asked him to wait; the god stood upon it, hands on hips, and remains standing there as Vithoba. The eastern step of the temple is honoured as the place where the saint Namdev's remains are believed to lie buried at his own desire.",
+      "attributedTo": "Warkari tradition as given by Maharashtra Tourism and the Solapur district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1195-1208 (early records)",
+        "text": "The Solapur district page records the ancient temple as renovated in 1195 CE, and a stone-slab inscription of 1208 CE stands near the Solakhamb; encyclopedic accounts give a variant sequence (a first shrine in 1189, a gateway in 1237 and a larger temple of 1273-77) resting on studies not opened here.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "2014 (priesthood change)",
+        "text": "After the Supreme Court's verdict of 15 January 2014 ended the hereditary priestly rights, the temple trust appointed ten priests including two women, who performed the first puja on 1 August 2014, a change some Warkari groups opposed; the trust has since run a temple rehabilitation project.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ashadhi Ekadashi and the Wari, when the palkhis of Dnyaneshwar from Alandi and Tukaram from Dehu converge on Pandharpur",
+    "Kartiki Ekadashi, with its own great yatra",
+    "The Magh and Chaitra Ekadashis"
+  ],
+  "visiting": {
+    "bestSeason": "The Wari seasons of Ashadha (June-July) and Kartika (October-November) are the temple's great times, and the most crowded.",
+    "howToReach": "Pandharpur is on the Miraj-Kurduwadi railway; Solapur lies 72 km away by road, and Pune and Kolhapur have the nearer airports."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Pandharpur (temple page)",
+      "url": "https://www.maharashtratourism.gov.in/temple/pandharpur/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Directorate of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Ashadhi Ekadashi (festival page)",
+      "url": "https://www.maharashtratourism.gov.in/festivals/ashadhi-ekadashi/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Directorate of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Pandharpur (tourist place page)",
+      "url": "https://solapur.gov.in/en/tourist-place/pandharpur/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Solapur District Administration"
+    },
+    {
+      "title": "Shri Vitthal Rukmini Mandir Samiti (temple trust site)",
+      "url": "https://vitthalrukminimandir.org/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Shri Vitthal Rukmini Mandir Samiti"
+    },
+    {
+      "title": "Women priests perform puja at Pandharpur temple",
+      "url": "https://www.thehindu.com/news/national/other-states/ten-priests-including-two-women-perform-puja-at-pandharpur-temple/article6274956.ece",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "The Hindu (2 August 2014)"
+    },
+    {
+      "title": "The Wari tradition of Maharashtra (explainer)",
+      "url": "https://www.deccanherald.com/india/maharashtra/walk-of-faith-what-makes-wari-a-unique-pilgrimage-4068720",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Deccan Herald (10 July 2026)"
+    },
+    {
+      "title": "OpenStreetMap way 439837898 (Shri Vitthal Rukmini Mandir)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/439837898",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vithoba Temple, Pandharpur",
+      "url": "https://en.wikipedia.org/wiki/Vithoba_Temple,_Pandharpur",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from Maharashtra Tourism's temple and Ashadhi Ekadashi pages (both updated 24 June 2026), the Solapur district page (the 1195/1208 records and the Wari statistics), the temple trust's own site (opened this time, replacing the earlier certificate-error failure), The Hindu of 2 August 2014 and Deccan Herald of 10 July 2026. THE WARI IS CARRIED FROM DATED OPENED SOURCES ONLY, as required. TRADITIONS CORRECTION: the seed's unsupported 'dattatreya' tag is removed - two Dattatreya shrines exist inside the complex per the district page, but the temple's own tradition is Vaishnava-Warkari; the shrines are recorded in the architecture instead (flagged for the owner in the batch report). Coordinates: the mapped OSM temple way with only coarse Wikipedia corroboration - approximate, disclosed; the town-centre pin is replaced. The 1189/1237/1273-77 encyclopedic chronology is kept as a named variant against the official 1195/1208 records. The 2014 priesthood note is re-verified with its Supreme Court context. Honest negatives: the trust's English subpage and utsav.gov.in failed; the fish-conch-lotus emblems and 'Tukobaraya' found no opened source and are omitted.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "The walled complex opens through eight entrances, the eastern Mahadwar honoured as the Namdev Payari, and leads through the Mukti Mandap, the Sabha Mandap (about 120 by 60 feet on wooden pillars) and the sixteen-pillared Solakhamb - whose Garud Khamb is plated in gold and silver and beside which the 1208 slab stands - to the four-pillared Chowkhamb and the small gabhara with its silver canopy. About twenty-four shrines stand inside, including Rukmini's, Ganesh, Hanuman, Garud, Narasimha, Kashi-Vishwanath, Satyabhama, Kanhopatra, Khandoba, and two shrines of Dattatreya.",
+  "rebuilding": "The standing structure is later Deccan building on the early core; the 2014 priesthood change and the trust's current rehabilitation project are the documented modern events.",
+  "significance": "The goal of the Wari: Maharashtra Tourism and the district administration record the palkhis of Dnyaneshwar from Alandi and Tukaram from Dehu setting out each year with lakhs of warkaris, converging at Wakhari five kilometres away, with seven to eight lakh devotees at Pandharpur on Ashadhi Ekadashi and three to four lakh at Kartiki. Padsparshdarshan, the touching of the deity's feet open to all devotees, marks the temple's ethos; a 2014 report estimated some two crore visits a year.",
+  "ritualsNote": "The daily round runs from the Kakad Aarti before dawn (4:00-5:30 am) through Mahanaivedya at 10:45, Poshakh at 16:40 and Dhoop Aarti at 18:45 to the midnight Shej Aarti, on the temple trust's own schedule. The four great Ekadashis of Ashadha, Kartika, Magha and Chaitra are the year's stations.",
+  "variants": "The building chronology varies between the district page's 1195 renovation and 1208 slab and the encyclopedic sequence of 1189, 1237 and 1273-77; the present structure is mainly later Deccan work. The seed's 'dattatreya' tradition tag is removed: the two Dattatreya shrines within the complex are recorded, but no opened source makes the temple itself a seat of the Dattatreya tradition - it is squarely the Warkari-Vaishnava centre."
+}

@@ -1,0 +1,145 @@
+{
+  "id": "manibandh-gayatri-pushkar",
+  "slug": "manibandh-gayatri-pushkar",
+  "name": "Manibandh Gayatri Shakti Peetha, Pushkar",
+  "altNames": [
+    "Gayatri Shakti Peeth",
+    "Manivedika",
+    "Manivedaka Shakti Peetha",
+    "Gayatri Temple, Pushkar",
+    "Chamunda Mata Mandir, Pushkar",
+    "Shri Raj Rajeshwari Puruhoota Manivedic Shaktipeeth"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Gayatri",
+    "Sarvananda (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia / Wikidata Q130971214 infobox: 26.473558, 74.551362 (the sanatanshala aggregator reuses this value and is not independent)",
+      "visitpushkar.com Google-Maps directions destination 26.4867, 74.5458 - conflicting, about 1.56 km north-west",
+      "OpenStreetMap/photon negative witness: no Gayatri, Chamunda or Manibandh feature is mapped anywhere in Pushkar"
+    ],
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "lat": 26.47356,
+    "lng": 74.55136,
+    "district": "Ajmer",
+    "note": "Approximate: the two temple-level pins conflict by about 1.56 km, and the shrine is absent from OpenStreetMap entirely, so no feature-level identification exists. The preferred pin follows the Wikipedia value because it fits the opened prose accounts ('at the base of Puruhoota hill, about 2 km south of Pushkar Lake, between Nag Hill and Savitri hill'), while the visitpushkar pin sits at the town's south-west edge beside an OSM-tagged Savitri Temple and is recorded as an unresolved conflict. The previous pin was the Pushkar town centre about 1.8 km north-east. Distinctness: about 1.5 km north of the Brahma temple and Pushkar Lake records, about 1.1 km east of the Savitri hilltop temple, and not to be confused with the small Pap Mochini / Gayatri Mata temple on the low hill north of town behind the bus stand."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Manibandha (Manivedika) Shakti Peetha at Pushkar, Ajmer district, Rajasthan, is the pitha-list seat where Sati's wrists - manibandha - are said to have fallen, with the goddess Gayatri and the Bhairava Sarvananda. Modern pilgrims know it as the Chamunda Mata temple at the base of Puruhoota (Gayatri) hill, about two kilometres south of Pushkar Lake. Within the Tantric pitha corpus the entry is ancient, but Sircar's critical study denies it an early localisation - 'Manibandha', he shows, cannot be regarded as the name of a place - so the linkage to this Pushkar shrine is a later devotional synthesis, and the temple's rise belongs to recent decades.",
+  "legend": [
+    {
+      "text": "When Vishnu's discus divided Sati's body, her two wrists fell on the Puruhoota hill by Pushkar, and the ground shook; the goddess of the seat is Gayatri and its Bhairava Sarvananda. The name Manivedika - the wrist-land - records the fallen part.",
+      "attributedTo": "Pithanirnaya / Shakti Peetha Stotram tradition as retold in modern pitha-list editions and the temple's own accounts; the Sivacarita recension splits the motif into left- and right-wrist entries - Vama-manibandha with Gayatri, Dakshina-manibandha with Savitri and Sthanu"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Textual tradition",
+        "text": "The Pithanirnaya's 51-pitha table names Maniveda / Manivedika with the wrists, Gayatri and Sarvananda. Sircar's critical study showed that 'Manibandha' arose from textual confusion and cannot be regarded as the name of a place, suggested Maniveda may be the same as Manipura, and found no early localisation at Pushkar; Pushkar itself appears in other lists under the deity Puruhuta - the name now attached to the hill and to the temple's formal title.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Physical shrine (date unestablished)",
+        "text": "The worshipped spot was originally high on the rocky Puruhoota hill, and the present Chamunda Mata temple at the hill's base was established for pilgrim access; the shrine stayed little-known until improved roads and promotion brought growing pilgrim numbers in the early twenty-first century. No foundation date is documented.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sharadiya Navratri",
+    "Chaitra Navratri",
+    "Kartik Purnima and the Pushkar fair season"
+  ],
+  "visiting": {
+    "howToReach": "From Pushkar Lake, about 2 km: a 20-30 minute walk or an auto-rickshaw ride south past the bus-stand road; from Ajmer (14 km, the nearest major railhead) by bus or taxi, with Kishangarh and Jaipur the nearest airports. Ask for 'Manibandh Shaktipeeth' or 'Chamunda Mata Mandir' - not the Gayatri (Pap Mochini) temple north of town, nor the Savitri hill temple.",
+    "officialUrl": "https://manibandh.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Pithanirnaya row 26, the Sivacarita wrist variants, the 'not a place-name' finding, and the Puskara-Puruhuta entry)"
+    },
+    {
+      "title": "Manibandh Shaktipeeth",
+      "url": "https://en.wikipedia.org/wiki/Manibandh_Shaktipeeth",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Chamunda Mata identity, 'base of Gayatri Mountain (Puruhuta Hill)', and the coordinate)"
+    },
+    {
+      "title": "Manibandh Shaktipeeth temple site",
+      "url": "https://manibandh.com/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Temple-affiliated site (maintained for the temple; names the priest Digamber Omendrapuri Ji of the Akhada Mahanirvani, the '27th Shaktipeeth' count, the Nala/Badi Basti address and the Chamunda Mata identity)"
+    },
+    {
+      "title": "Chamunda Mata Temple (Pushkar guide)",
+      "url": "https://visitpushkar.com/chamunda-mata-temple",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Visit Pushkar (independent guide: the foothill-relocation history, the sculptures, timings, and the 2 km distance)"
+    },
+    {
+      "title": "Manibandh Shakti Peetha",
+      "url": "https://sanatanshala.com/en/temples/manibandh-shakti-peetha-pushkar",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Sanatanshala (aggregator; source comparison and the disentangling of the two Gayatri temples; reuses the Wikipedia coordinate)"
+    },
+    {
+      "title": "Pushkar (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Pushkar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikivoyage (documents the separate Pap Mochini hill temple 'dedicated to Gayatri' north of Pushkar - the persistent confusion source)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Pushkar (negative geowitness)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/437529661",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; no Gayatri, Chamunda or Manibandh feature is mapped in Pushkar)"
+    },
+    {
+      "title": "Wikidata search: Manibandh (item Q130971214)",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Manibandh",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (the item backing the Wikipedia coordinate)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Sircar's critical edition in full text (primary: the Manivedika row - wrists, Gayatri, Sarvananda - the Sivacarita's left/right-wrist variants with Savitri and Sthanu, the finding that 'Manibandha' is not a place-name, the possible Manipura equation, and the Puskara-Puruhuta entry that explains the hill's name), the temple-affiliated manibandh.com (the shrine's own voice: Chamunda Mata identity, the formal Raj Rajeshwari Puruhoota Manivedic title, the Nala/Badi Basti address), an independent Pushkar guide (the foothill-relocation history, sculptures and the 2 km geography), an aggregator page that disentangles the two Gayatri temples, and Wikivoyage documenting the north-town confusion source. The shrine's identity is materially corrected from the seed: a living foothill temple known as Chamunda Mata about 2 km south of the lake, not the generic Gayatri hilltop of guidebook lore, and distinct from the Savitri and Pap Mochini temples and the Brahma temple records. Coordinates: the two available pins conflict by 1.56 km and the shrine is absent from OpenStreetMap, so the class is honestly approximate - the preferred pin follows the Wikipedia/Wikidata value on text-coherence with the conflict disclosed; the old town-centre pin was 1.8 km north-east. Failed fetches recorded: greenmesg (bot wall), two Rajasthan Tourism URLs and their Wayback snapshot (not found), and three aggregator pages seen only as search snippets.",
+    "lastChecked": "2026-11-14"
+  },
+  "variants": "Two content tracks are kept separate: the ancient textual entry (Sircar-verified, with no early Pushkar link) and the modern Chamunda Mata shrine (temple-affiliated and guide sources, no documented foundation date). Variants recorded: body part wrists or bracelets (Pithanirnaya) against 'middle of the palms' (devotional, unverified); goddess Gayatri against Savitri (the Sivacarita's Dakshina-manibandha row); Bhairava Sarvananda against Sankara and Sthanu (recensional); local name Chamunda Mata against Gayatri Mandir; pitha counts 51, '27th of 51' (temple site) and '10th of 52'; hill name Gayatri against Puruhoota and Puruhuta, the last echoing Sircar's Puskara-Puruhuta entry. The distance claims of some listings (5-7 km or 15 km from Pushkar landmarks) are mutually inconsistent, contradict the map pins and the guide's 2 km, and are discarded. The seed's Green Message edition is robot-blocked (disclosed); its row is confirmed from Sircar directly. Not to be confused with the Pap Mochini / Gayatri Mata temple north of Pushkar, the Savitri hill temple, or the Brahma temple records.",
+  "architecture": "A modest stone temple at the hill foot. Its sanctum holds old images of Shiva and Parvati, a Kali figure on the left and Gauri-Ganesh on the right, and a rarely-shown carving of Shiva and Parvati in embrace, from which devotees call the seat Priya Peeth; a side sculpture shows Sarasvati and Lakshmi together on a bull.",
+  "significance": "Devotees count the shrine among the 51 Shakti Peethas (locally numbered the 27th) and hold it auspicious for Gayatri-mantra sadhana; it adds a Shakta seat to Pushkar's otherwise Brahma-centric tirtha, and its recent growth is itself a study in how pitha traditions attach to ground.",
+  "ritualsNote": "Daily morning and evening aarti is held, with special yagnas and continuous chanting through Chaitra and Sharad Navratri; the embracing image is generally veiled and shown on request. The temple keeps roughly 06:00-19:00 hours."
+}

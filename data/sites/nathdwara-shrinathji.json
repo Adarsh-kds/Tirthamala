@@ -1,0 +1,152 @@
+{
+  "id": "nathdwara-shrinathji",
+  "slug": "nathdwara-shrinathji",
+  "name": "Shrinathji Temple, Nathdwara",
+  "altNames": [
+    "Nathdwara"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Shrinathji"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 14094123101 'Shrinathji Temple' (amenity=place_of_worship, religion=hindu, check_date 2026-08-14): 24.9282619, 73.8159968 - the adopted pin; the node's own tags carry the temple's website (nathdwaratemple.org) and phone (02953-233484), authenticating the feature's identity beyond doubt",
+      "The Wikipedia temple-article coordinate 24.9289935, 73.8150981 - about 120 m north-north-west, temple-level agreement inside the large walled complex (the Dakor pattern: complex-scale agreement)",
+      "The Wikipedia town value 24.93, 73.82 - about 600 m north-east, town-scale weak corroboration, disclosed as such"
+    ],
+    "state": "Rajasthan",
+    "city": "Nathdwara",
+    "district": "Rajsamand",
+    "lat": 24.92826,
+    "lng": 73.816,
+    "note": "Exact: the mapped named temple of authenticated identity (the website-and-phone tags) with an independent encyclopaedic temple-level witness 120 m away inside the same complex - agreement at complex scale for a walled haveli of many courtyards. Photon resolves the name uniquely to this node. The pin moves about 565 m south from the seed's town point onto the mapped temple - an improvement onto the feature, not a relocation. Separations a validation script asserts: about 66.2 km from sanwaliya-seth-temple (24.66118, 74.40164 - verified this same week), 324 km from salasar-balaji, 251 km from dakor-ranchhodraiji and 314 km from khatu-shyam-temple - the Rajasthan Krishna shrines never conflated - and >100 m from every other record. THE NEARBY SHRINES ARE NEVER CONFLATED with this record: Kankroli Dwarikadheesh on the Rajsamand lake (the state page's other shrine, the 'third seat' of Pushtimarg), the Vitthal Nath temple of the town, the Ghasiyar temple, and the 2022 Statue of Belief are all distinct."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Shrinathji temple at Nathdwara, in Rajasthan's Rajsamand district, stands in the Aravalli hills on the Banas river, 48 km north-east of Udaipur. It is the chief shrine of the Pushtimarg, the Vallabha sampradaya of Krishna devotion, housing a black stone svarupa of Krishna as Govardhan's lifter - the left arm raised - worshipped not as a temple icon but as a child lord of a household, in a haveli run as his home. The town itself grew around the shrine after the image's arrival in 1672; its name means 'the gateway of the Lord'.",
+  "legend": [
+    {
+      "text": "The svarupa is held to be self-manifested from Govardhan hill: first the raised arm, seen in 1466, then in 1535 the face revealed where the cow Dhoomar of Anyor village poured her milk into the stone - around which Vallabhacharya received the deity's service. Shrinathji is also said to have played chaupar with the Mewari princess Ajab Kunvari, promising one day to dwell in her land.",
+      "attributedTo": "Pushtimarg hagiography as summarised in the scholar-citing lead account"
+    },
+    {
+      "text": "The cart carrying the image from Govardhan sank axle-deep in the mud of village Sihad - read as the Lord's own choice of home, the strand on which all opened sources agree.",
+      "attributedTo": "The Pushtimarg telling, carried by the state tourism page and both lead accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1672: the arrival",
+        "text": "The image was moved from Govardhan near Mathura down the Yamuna, held about six months at Agra, and brought to Mewar under Maharana Raj Singh's protection - the state telling dates Aurangzeb's threat to 1665 and the whole journey to thirty-two months - and in 1672 was placed in a new temple at Sihad, now Nathdwara, the town growing around it.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "1802: the Holkar flight",
+        "text": "Fleeing Jaswant Rao Holkar's raid, the image was escorted to Udaipur on 29 January 1802 and housed at Ghasiyar before returning to Nathdwara.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1876: the Tilkayat succession",
+        "text": "After a confrontation with the Mewar darbar, Tilkayat Giridhar was deposed on 8 May 1876 and his minor son Govardhanlal (in the seat 1876-1934) installed - a documented succession of the priestly house.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1959: the Temple Act",
+        "text": "The Nathdwara Temple Act vested the shrine and its endowments in a statutory board with the Tilkayat as ex-officio president; the Supreme Court upheld the Act in 1963.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Janmashtami",
+    "Holi",
+    "Diwali"
+  ],
+  "visiting": {
+    "howToReach": "48 km north-east of Udaipur by road in Rajsamand district; the town lies on the Banas river.",
+    "bestSeason": "Year-round; Janmashtami, Holi and Diwali are the crowded peaks."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Rajsamand destination page (Shrinath Ji Nathdwara section)",
+      "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/rajsamand.html",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Rajasthan (opened live: the full founding telling with the 1665 Aurangzeb threat, the 32-month journey, the 1672 placement at Sihad, Maharana Raj Singh's refuge, the form of the shrine)"
+    },
+    {
+      "title": "Shrinathji Temple",
+      "url": "https://en.wikipedia.org/wiki/Shrinathji_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the 1672 arrival, the Agra halt, the Sihad cart, the haveli seva pattern with the storerooms, the 1802 Holkar flight with its date, the 1876 succession, the 1959 Temple Act and 1963 Supreme Court ruling - a scholar-citing article whose Saha 2007, Jain 2007 and India Code references remain unopened pointers, disclosed)"
+    },
+    {
+      "title": "Nathdwara",
+      "url": "https://en.wikipedia.org/wiki/Nathdwara",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the name's meaning, the darshan sequence naming seven, the Vitthalnath-Tilkayat institutional layer, the pichwai artists of the Mewar school, the town-scale coordinate)"
+    },
+    {
+      "title": "Dyed in the colour of Krishna (The Hindu, archived)",
+      "url": "https://web.archive.org/web/20040825023301/http://www.hindu.com/mag/2004/06/20/stories/2004062000110200.htm",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu, June 2004, via the Internet Archive (the review of Tryna Lyons's 'The Artists of Nathadwara' - the pichwai tradition's scholarly anchor as press)"
+    },
+    {
+      "title": "OpenStreetMap node 14094123101: Shrinathji Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/14094123101",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple whose tags carry the temple's own website and phone - the identity authentication of the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Shrinathji Temple Nathdwara",
+      "url": "https://photon.komoot.io/api/?q=Shrinathji%20Temple%20Nathdwara&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (resolving the name uniquely to the mapped node - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Shrinathji Temple Nathdwara (the temple board's site)",
+      "url": "https://www.nathdwaratemple.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shrinathji Temple Board (retained from the seed, NOT re-opened this pass - three attempts returned empty, disclosed; the domain's authenticity is nonetheless double-attested: the OSM node's website tag and both lead articles' official links carry it. Not cited as an opened officialUrl; a future pass with a browser may open it)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated gaps close: the official layer is now the state tourism destination page opened live with the full founding telling; the second coordinate source arrives as the mapped temple node of authenticated identity (website and phone in its tags) with the temple-article witness 120 m away - upgrading the class to exact; and the history carries its dated spine (1672, 1802, 1876, 1959/1963) from the scholar-citing accounts. The temple board's own site remains unfetchable (recorded; the seed-era official retained with the disclosure). Both circuit memberships carried per their own editorial wording. The sanwaliya separation re-asserted at ~66.2 km with the pin's refinement.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A haveli rather than a conventional temple - Nanda Bhavan, modelled on Krishna's foster-father's house at Gokul - with the deity's household rooms (the doodhghar, paanghar, mishrighar, rasoighar and gahnaghar of the offering economy), a shikhara crowned by the kalasha, seven flags and the Sudarshana chakra; subsidiary shrines to Madan Mohan and Navneet Priya stand in the complex.",
+  "significance": "The living seat of the Tilkayat gaddi of Vallabhacharya's line - Vitthalnath institutionalised the worship, and his descendants in the seat bear the Tilkayat title - and the mother-house of the pichwai painting tradition of the Mewar school, the painted cloth backdrops of the darshans. A standard member of this atlas's Krishna Sites Beyond Braj grouping (an editorial collection, a convenience of this atlas, not a traditional list) and of the Swaminarayan and Vallabh Sampradaya Sites grouping (likewise editorial, of the centres of the two traditions).",
+  "ritualsNote": "The daily round is a household's, not a temple liturgy's: seva (service) is offered rather than worship, with the darshan glimpses following each parda. The town source lists the darshan sequence - Mangala, Shringar, Gwala, Rajbhog, Uthapan, Aarti and Shayan - naming seven where the tradition counts eight; the variance is carried, not adjudicated. Phones, socks and shoes are deposited at the gate.",
+  "variants": "THE DATED SPINE IS THE 1672 ARRIVAL - unanimous across the opened sources - with the state telling's variants carried: the 1665 threat date and the 32-month journey. The builder varies (Maharana Raj Singh against a 'Goswami Damodar Das Bairagi' figure carried only through the lead's press citations - not adopted). A pre-Govardhan worship variant ('originally at Jatpura') and the 1466/1535 self-manifestation datings are the hagiography's own chronology, attributed as such. The darshan count varies (the tradition's eight against the town source's seven names - carried, not adjudicated); Annakut appears in the opened material only at image-caption level and is not asserted in the record's body. NOT CARRIED (in no opened source): patotsav, Hindola, the Sanwariyo fair, the 'Ghasi' school name, and the mithai economy beyond the named storerooms. The nearby shrines are never conflated: Kankroli Dwarikadheesh (the state page's other shrine), the Vitthal Nath temple, Ghasiyar, the 2022 Statue of Belief. The temple's own site was unfetchable this pass (three empty returns) - the seed-era official retained with its never-re-opened status disclosed and the domain's authenticity double-attested through the map tags."
+}

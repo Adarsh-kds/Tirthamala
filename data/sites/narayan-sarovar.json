@@ -1,0 +1,162 @@
+{
+  "id": "narayan-sarovar",
+  "slug": "narayan-sarovar",
+  "name": "Narayan Sarovar",
+  "altNames": [
+    "Narayan Sarovara",
+    "Narayansar"
+  ],
+  "kind": "lake",
+  "traditions": [
+    "other",
+    "vaishnava"
+  ],
+  "deities": [
+    "Vishnu (Trikamray)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 138606825 ('Narayan Sarovar', water=pond, wikidata-linked): the mapped lake, extent 23.67190-23.67532 N, 68.53799-68.54121 E - the pin sits at the north-west (ghat) edge",
+      "OpenStreetMap node 1421848743 (the village, wikidata-linked): 23.67499, 68.53710 - about 90 m west of the pin",
+      "District Kachchh's page embeds a direction-link point at 23.67678, 68.53834 - about 200 m north-east, the same temple-and-ghat core"
+    ],
+    "state": "Gujarat",
+    "city": "Narayan Sarovar",
+    "district": "Kutch",
+    "lat": 23.675,
+    "lng": 68.538,
+    "note": "Lake-record convention: the pin marks the temple-complex and ghat core on the lake's west shore, between the village node and the lake's north-west corner; no dedicated Trikamray feature exists in OpenStreetMap, so the class is honestly approximate (the previous two-decimal pin needed no movement - all witnesses agree within about half a kilometre). The Koteshwar Mahadev temple, the companion pilgrimage site about 4 km north-west, has no record in this atlas and is stated here only for distinctness. The Narayan Sarovar wildlife sanctuary (a 444 sq km protected area mapped far to the east) shares only the name."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "One of Hinduism's five Pancha-Sarovar lakes, Narayan Sarovar lies near the Kori Creek mouth on Kutch's western coast, in Lakhpat taluka, Gujarat. Its fortified ghat courtyard holds seven stone Vaishnava temples - chiefly the Trikamray temple with its black marble Vishnu - raised in the eighteenth century by the Kutch royal family to rival Dwarka, whose priests had displeased the Rao's queen. Pilgrims bathe in the lake and perform funeral rites on its bank, and the site is sacred also to the Pushtimarg followers of Vallabhacharya.",
+  "legend": [
+    {
+      "text": "The holy Sarasvati river is said to have reached the sea near this lake, filling it with the river's sacred waters - the basis of its place among the five holy sarovars, a membership the district page links to the Bhagavata Purana. Every opened source gives the five as Manasarovar, Bindu (Siddhpur), Narayan, Pampa and Pushkar.",
+      "attributedTo": "Hindu tradition as stated by the Kachchh district administration (with the Bhagavata Purana link) and the standard accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Ancient",
+        "text": "A great lake here from very ancient times was noted by Alexander's companions and lasted until the Indus changed course around the year 1000; the earthquake of 1819 in part renewed it.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "About 1550",
+        "text": "The sanyasi Narangar of Junagadh wrested the old Adinarayan temple from the Kanphata priests and embanked the pool into a stepped bathing tank.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1733-1740",
+        "text": "Vagheli Mahakunvar, wife of Rao Deshalji I and displeased with the priests of Dwarka, built six Dwarka-style temples - Lakshminarayan and Trikamray first, then Adinarayan, Govardhannath, Dwarkanath and Lakshmiji - as a rival sanctity; the gazetteer's translated inscriptions date Lakshminarayan to Samvat 1790 (1733 CE) and four shrines to Samvat 1797 (1740 CE).",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "1828",
+        "text": "Rao Deshalji II added the seventh temple, Kalyanray; the 1819 earthquake had earlier felled Trikamray's central dome, which was rebuilt.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "1863",
+        "text": "The Bombay Bhatia merchant Gokaldas Liladhar Padsha built the yellow-stone causeway, about three thousand feet long, joining the site to the mainland.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Chaitra fair (April-May)",
+    "The Kartik fair, from the tenth to the fifteenth (November-December)"
+  ],
+  "visiting": {
+    "howToReach": "Bhuj, about 150 km by road, is the main airport and railhead (the station about 169 km); Naliya is the nearest small station and airfield. The site stands near the Kori Creek coast of Lakhpat taluka.",
+    "bestSeason": "The cooler months; the two fairs are the busiest times.",
+    "officialUrl": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Gazetteer of the Bombay Presidency Vol. V: Cutch, Palanpur, Mahi Kantha (1880), the Narayansar account",
+      "url": "https://archive.org/download/in.ernet.dli.2015.68310/2015.68310.Gazetteer-Of-The-Bombay-Presidency--Vol-5_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government Central Press, Bombay (via Internet Archive, full text read: the temple patronage with the translated Samvat 1790 and 1797 inscriptions, the 1828 Kalyanray, the lake dimensions and steps, the 1863 causeway, the 1819 earthquake damage, the caves, the fairs and funeral rites, the Koteshwar comparison)"
+    },
+    {
+      "title": "Narayan Sarovar",
+      "url": "https://kachchh.nic.in/?p=27362",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Kachchh District Administration, Government of Gujarat (re-opened live: the gazetteer-derived temple account, the Pancha-Sarovar list with the Bhagavata link, the Sarasvati-outlet tradition, the fairs and funeral ceremonies, the Vallabhacharya visit, the embedded direction-link coordinate)"
+    },
+    {
+      "title": "Narayan Sarovar Kutch",
+      "url": "https://gujarattourism.com/kutch-zone/kutch/narayan-sarovar.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Gujarat Tourism (Tourism Corporation of Gujarat; re-opened live - the current page is rewritten around the wildlife sanctuary and no longer names Trikamray or the Pancha-Sarovar framing; retained for distances and as the official visiting link, the staleness disclosed)"
+    },
+    {
+      "title": "Narayan Sarovar",
+      "url": "https://en.wikipedia.org/wiki/Narayan_Sarovar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (a survey citing the 1880 gazetteer; its 1734 start-year is superseded by the gazetteer's inscription dates)"
+    },
+    {
+      "title": "OpenStreetMap way 138606825: Narayan Sarovar (lake)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/138606825",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped lake feature)"
+    },
+    {
+      "title": "OpenStreetMap node 1421848743: Narayan Sarovar (village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1421848743",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Photon geocoder: Narayan Sarovar",
+      "url": "https://photon.komoot.io/api/?q=Narayan%20Sarovar&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot / OpenStreetMap (the village and lake matches)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's standing gap - the 1880 Bombay Presidency gazetteer it knew only through the lead article - is closed by the gazetteer itself, opened in full text: the translated inscriptions settle the temple chronology (1733/1740 for the queen's six temples, 1828 for the seventh), and the lake dimensions, steps, causeway, earthquake damage, caves and funeral-fair customs are all its measurements. The official layer is the Kachchh district page re-opened live (the Pancha-Sarovar list, the Sarasvati tradition, Vallabhacharya) with Gujarat Tourism re-opened and its sanctuary-focused rewrite disclosed. Coordinates: the two-decimal pin is confirmed and formalized at the ghat core between the mapped lake's north-west corner and the village node, with the district's embedded point 200 m away; approximate honestly kept (no dedicated temple feature in OSM). Koteshwar recorded as distinct with no atlas record. The temple count is corrected from seven-by-the-queen to six-plus-1828. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "A Pancha-Sarovar member and, with Koteshwar, in the gazetteer's judgment one of the only two places in Cutch visited by pilgrims from beyond the region; the district notes Vallabhacharya's own visit in his lifetime, making the lake sacred to Pushtimarg followers.",
+  "architecture": "The oblong lake - 1,056 by 990 feet as the gazetteer measured it - is divided by perforated stone walls into bathing places, with flights of stone steps on every side but the east and rest-houses around. A paved courtyard of 164 by 62.5 feet holds the seven temples: Trikamray, 72 by 68.5 feet and 61 feet high on a platform, with domed porches, silver-plated doors and the black marble image of Vishnu on a silver throne with kneeling Garuda beneath some forty devotee-offered parasols, beside a row of six domes on fourteen pillars and forty-eight pilasters. The soft sandstone nearby holds the Ramgupha, Lakshmangupha and Sheshgupha caves.",
+  "ritualsNote": "Thousands of pilgrims from western India come to the two annual fairs, many to perform funeral ceremonies on the lake bank.",
+  "variants": "The patronage record is corrected against the gazetteer primary: Vagheli Mahakunvar built SIX temples (the seed's 'seven' and the seed-era note counted Kalyanray among hers), the seventh being Rao Deshalji II's Kalyanray of 1828; and she was the wife of Rao Deshalji I, moved to build a rival sanctity by displeasure with the Dwarka priests. The inscription dates (1733 and 1740) are preferred to the lead article's 1734. The sacred-lake framing is PANCHA-Sarovar (five) in every opened source - no sapta-sarovar list was found and none is asserted; the current Gujarat Tourism page no longer carries the temple account at all (sanctuary-focused; staleness disclosed), the framing surviving in the district page. Name variants: Narayansar (the gazetteer spelling, and the historical forms Náráyansar), Narayan Sarovara, Gujarati નારાયણ સરોવર. No 'dhuni' shrines appear in any opened source and none are described. The Koteshwar temple 4 km north-west and the 444 sq km Narayan Sarovar sanctuary are distinct, the latter sharing only the name. Failed fetches: one archive.org fulltext endpoint (transport error) and one commercial baithak-ji page (HTTP 500)."
+}

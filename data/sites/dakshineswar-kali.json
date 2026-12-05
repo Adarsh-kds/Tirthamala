@@ -1,0 +1,114 @@
+{
+  "id": "dakshineswar-kali",
+  "slug": "dakshineswar-kali",
+  "name": "Dakshineswar Kali Temple",
+  "altNames": [
+    "Dakshineshwar",
+    "Dakshineswar Kalibari",
+    "Dakshineswar Kali Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Bhavatarini Kali"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named temple complex, Wikidata Q1157765 as displayed by Commons: 22d39m18sN,88d21m28sE = 22.655000,88.35777778, retaining 22.65500,88.35778: https://commons.wikimedia.org/wiki/Category:Dakshineswar_Kali_Temple . This repeats the earlier encyclopedia point, not an independent survey.",
+      "Yogabrata Chakraborty's original photograph of the complex's twelve Shiva temples, 5 November 2022, camera EXIF 22d39m19.27sN,88d21m25.84sE = 22.65535278,88.35717778, about 73m northwest of the reference: https://commons.wikimedia.org/wiki/File:The_twelve_Shiva_temples_at_the_Dakshineswar_Kali_temple_complex,_in_West_Bengal,_India,_photographed_by_Yogabrata_Chakraborty,_on_November_5,_2022.jpg . Photographer position, not the Kali sanctum."
+    ],
+    "state": "West Bengal",
+    "city": "Dakshineswar",
+    "lat": 22.655,
+    "lng": 88.35778,
+    "district": "North 24 Parganas",
+    "note": "Approximate reference for the temple complex, corroborated by an original geotagged photograph within its riverfront shrine area. The photographer's position does not survey the Kali sanctum or public entrance. The former village point east of the complex is not used as temple evidence."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Dakshineswar Kali Temple stands on the eastern bank of the Hooghly in North 24 Parganas, near Kolkata. Founded by Rani Rashmoni in 1855, the Bhavatarini shrine is closely associated with Sri Ramakrishna's priesthood and spiritual life.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "1855 consecration",
+        "text": "The temple administration dates the installation ceremony to 31 May 1855, on Snana Yatra. North 24 Parganas district independently identifies Rani Rashmoni as the patron and 1855 as the founding year.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Sri Ramakrishna's association",
+        "text": "Belur Math's institutional biography records that Ramkumar first became chief priest, followed by his brother Ramakrishna. Ramakrishna's life and teaching made Dakshineswar a major place of pilgrimage for his followers.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Dipanwita Kali Puja",
+    "Phalaharini Kali Puja",
+    "Ratanti Kali Puja",
+    "Snana Yatra and the temple foundation observance"
+  ],
+  "visiting": {
+    "howToReach": "Approach Dakshineswar from Kolkata by road or rail, then continue to the riverside temple complex. The named local station and the temple are different destinations for the final approach. Check current transport and temple access information before travelling.",
+    "officialUrl": "https://www.dakshineswarkalitemple.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Dakshineswar Kali Temple and Debottar Estate: history, precinct and festivals",
+      "url": "https://www.dakshineswarkalitemple.org/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Dakshineswar Kali Temple administration"
+    },
+    {
+      "title": "Tourism: Dakshineswar Kali Temple",
+      "url": "https://north24parganas.gov.in/tourism/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "North 24 Parganas District Administration"
+    },
+    {
+      "title": "Sri Ramakrishna: priesthood at Dakshineswar",
+      "url": "https://belurmath.org/sri-ramakrishna/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Ramakrishna Math and Ramakrishna Mission, Belur Math"
+    },
+    {
+      "title": "Named temple complex category and coordinate, Q1157765",
+      "url": "https://commons.wikimedia.org/wiki/Category:Dakshineswar_Kali_Temple",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wikimedia Commons, Wikidata-derived object position"
+    },
+    {
+      "title": "Twelve Shiva temples: original photograph with EXIF location, 5 November 2022",
+      "url": "https://commons.wikimedia.org/wiki/File:The_twelve_Shiva_temples_at_the_Dakshineswar_Kali_temple_complex,_in_West_Bengal,_India,_photographed_by_Yogabrata_Chakraborty,_on_November_5,_2022.jpg",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Yogabrata Chakraborty, Billjones94, Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Temple administration now directly readable, independently corroborated by district and Belur Math. Retain 1855 foundation and attribute exact ceremony date to temple account; no original deed examined. Correct main versus subsidiary shrine distinction; omit unconfirmed dimensions. National tourism spiritual-trail search lead contains contradictory twelve-Kali statement; not adopted or counted as opened evidence. Map retains named complex point with original 2022 camera EXIF about 73m away; independent temple-area observation, not precise sanctum/entrance survey, approximate under D15. Remove unrelated village coordinate corroboration. Do not transfer Belur/Cossipore festival claims to this shrine without site evidence. Existing identifiers, tier, tradition, images and circuits preserved. Evidence: research/five-sites-dagdusheth-to-dehu-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The principal Kali shrine follows Bengal's nine-spired navaratna form. Its black-stone image represents the goddess standing on reclining Shiva. The precinct also contains twelve Shiva temples, a Radha-Krishna shrine, a natmandir and riverfront ritual spaces; these are distinct parts of the same complex.",
+  "significance": "Dakshineswar is both a living Kali shrine and a place of remembrance for Ramakrishna and Sarada Devi. It is distinct from nearby Adyapith, Kolkata's Kalighat temple and the Ramakrishna Order's headquarters across the river at Belur Math.",
+  "ritualsNote": "The temple administration publishes worship and visitor arrangements and notes that its trustees may change access times. Consult its current notices for major Kali festivals rather than assuming an ordinary daily timetable.",
+  "variants": "The names Bhavatarini and Jagadiswari Kalimata refer to the temple's goddess. The twelve subsidiary riverfront shrines are dedicated to Shiva; they should not be described as twelve additional Kali temples. Unsupported exact building dimensions have been omitted."
+}

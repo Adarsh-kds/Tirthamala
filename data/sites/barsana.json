@@ -1,0 +1,92 @@
+{
+  "id": "barsana",
+  "slug": "barsana",
+  "name": "Barsana",
+  "altNames": [
+    "Varsana",
+    "Barsana Dham"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Radha",
+    "Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia town infobox (town centre)",
+      "GeoNames populated-place record"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Barsana",
+    "district": "Mathura",
+    "lat": 27.6485,
+    "lng": 77.3771,
+    "altitudeM": 182,
+    "note": "Coordinates are the town centre, not a single shrine."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Barsana is a hill town in the Braj region of Mathura district, revered in local tradition as the birthplace of Radha and known for its Radha Rani temple and the Lathmar Holi celebrations.",
+  "legend": [
+    {
+      "text": "Local Braj tradition holds that Barsana is the birthplace and childhood home of Radha, the beloved of Krishna, and that the town's hills are part of the landscape of their story.",
+      "attributedTo": "Local Braj tradition, as reported by the Government of India tourism portal"
+    }
+  ],
+  "history": {
+    "periods": []
+  },
+  "festivals": [
+    "Lathmar Holi, a two-day spring festival shared with neighbouring Nandgaon",
+    "Radhashtami, the birthday of Radha, in the late-summer months"
+  ],
+  "visiting": {
+    "bestSeason": "February to March for Lathmar Holi, and the Radhashtami season; the cooler months from October to March are generally more comfortable.",
+    "howToReach": "Barsana lies roughly 40 km from Mathura, which has the nearest major railway junction; Agra and Delhi have the nearest airports, and the town is reached by road from Mathura."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Barsana, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/mathura/barsana",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Shri Radha Rani Mandir, Barsana",
+      "url": "https://mathura.nic.in/tourist-place/shri-radha-rani-mandir-barsana/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "District Mathura, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Barsana",
+      "url": "https://en.wikipedia.org/wiki/Barsana",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "GeoNames: Barsana",
+      "url": "https://www.geonames.org/search.html?q=Barsana&country=IN",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, district and festivals checked against Incredible India and the Mathura district site (both official); district page gave only location and access, not history. Coordinates: Wikipedia 27.6489,77.3789 and GeoNames 27.6480,77.3764 agree within 0.3 km (town centre, hence approximate). No dated history was found in the opened sources, so none is given. Seed circuit membership (Braj Bhoomi) not contradicted. Audit 2026-09-30: re-opened both official pages and Wikipedia; 40 km, hills, Radha Rani and Ladliji temples, Lathmar Holi, Radhashtami (July/August per Incredible India) and coordinates confirmed. Removed the 'Bhadrapada' month label (not in the sources opened). Gokul mention in significance could not be re-checked. | Owner-feedback exact-data pass 2026-10-04: Identity pass: unchanged.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The town sits between two hills, which local usage names after Brahma and Vishnu. The Radha Rani temple, described by official sources as a historical shrine, is the main focus of the town, and the Ladliji shrine is also named as a place of worship.",
+  "significance": "Barsana is one of the principal stops on the Braj pilgrimage landscape around Mathura, which official tourism sources describe together with Vrindavan, Govardhan and Gokul. It is the centre of devotion to Radha within that landscape, and is also associated with the Ladliji shrine.",
+  "ritualsNote": "Worship centres on Radha as the beloved of Krishna. Lathmar Holi is a playful seasonal tradition in which women of Barsana chase men of neighbouring Nandgaon with bamboo staves."
+}

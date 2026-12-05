@@ -1,0 +1,145 @@
+{
+  "id": "janakpur-janaki-mandir",
+  "slug": "janakpur-janaki-mandir",
+  "name": "Janaki Mandir, Janakpur",
+  "altNames": [
+    "Janakpurdham",
+    "Nau Lakha Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sita",
+    "Rama"
+  ],
+  "location": {
+    "country": "Nepal",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3595105449 (Janaki Mandir, place_of_worship, linked to Wikidata Q3161830): 26.73041, 85.92566",
+      "UNESCO Tentative List submission coordinates N26 43 49 E85 55 32 (26.73028, 85.92556), about 18 m southwest of the OSM feature"
+    ],
+    "state": "Madhesh Province",
+    "city": "Janakpur",
+    "district": "Dhanusha",
+    "lat": 26.73041,
+    "lng": 85.92566,
+    "note": "The pin is an identified temple reference; the two witnesses are the mapped OSM feature and the coordinates of Nepal's own UNESCO Tentative List submission."
+  },
+  "outsideIndia": true,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The principal temple of Janakpurdham in Nepal's Madhesh Province, a white three-storey palace-temple of Sita and Rama completed in 1910 for Queen Vrisha Bhanu of Tikamgarh and popularly called the Nau Lakha Mandir.",
+  "legend": [
+    {
+      "text": "The Ramayana tradition remembers Janakpur as the seat of King Janaka of Mithila, father of Sita, where Rama broke the bow of Shiva and married her; the wedding pavilion (Vivah Mandap) beside the temple is regarded by local tradition as the site of the wedding of Rama and Sita.",
+      "attributedTo": "Ramayana tradition as held at Janakpurdham"
+    },
+    {
+      "text": "Local tradition holds that the ascetic poet Shurkishordas, regarded as the founder of modern Janakpur, rested in the 17th century beneath a neem tree at this spot, dreamt of Sita, and found an image of the goddess there, around which worship began; the year 1657 is commonly cited for the finding.",
+      "attributedTo": "Local tradition of Janakpurdham, as recorded in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1896-1911",
+        "text": "The present temple was commissioned by Queen Vrisha Bhanu (Vrishabhanu Kunwari) of Tikamgarh in the Orchha state, in fulfilment of a vow remembered as nine lakh coins. Nepali historical accounts place the foundation in 1896 and the inauguration on 11 February 1911, with about twelve years of work; the Nepal Tourism Board dates completion to 1910, while its older listing gives 1874. The queen did not live to see the consecration, at which the second Tikamgarh queen took part.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "era": "2008-present",
+        "text": "Nepal's Department of Archaeology placed the complex on the UNESCO Tentative List as Ram Janaki Temple in 2008, and the temple precinct is a protected monument zone under the Ancient Monuments Preservation Act, 1956. The earthquake of 25 April 2015 damaged some of its turrets and domes.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vivaha Panchami (November-December)",
+    "Rama Navami",
+    "Janaki Navami",
+    "Dashain",
+    "Tihar"
+  ],
+  "visiting": {
+    "bestSeason": "Winter, especially around Vivah Panchami",
+    "howToReach": "Janakpurdham lies on the Madhesh plains close to the Indian border, reached by road across the Terai, with the temple at the centre of the town beside its sacred ponds such as Ganga Sagar and Dhanush Sagar.",
+    "officialUrl": "https://ntb.gov.np/en/janakpur-and-vivah-panchami"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Janakpur and Vivah Panchami: A Timeless Journey into Nepal's Sacred Heritage",
+      "url": "https://ntb.gov.np/en/janakpur-and-vivah-panchami",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nepal Tourism Board"
+    },
+    {
+      "title": "Janaki Mandir, Janakpur, Dhanusha (older NTB listing)",
+      "url": "https://ntb.gov.np/janaki-mandir--janakpur--dhanusha",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nepal Tourism Board"
+    },
+    {
+      "title": "Ram Janaki Temple, Tentative List ref. 5261",
+      "url": "https://whc.unesco.org/en/tentativelists/5261/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "UNESCO World Heritage Centre (submission by Nepal's Department of Archaeology, 30 January 2008)"
+    },
+    {
+      "title": "Tabassum Siddiqui, Incorporation of Islamic Architectural Features in Nepalese Architecture, International Transaction Journal of Engineering, Management, & Applied Sciences & Technologies 11(9), 2020",
+      "url": "https://tuengr.com/V11A/11A9O.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "ITJEMAST (PDF downloaded and read; copy at research/janaki-mandir-islamic-features-nepal-2026-11-14.pdf)"
+    },
+    {
+      "title": "Vastukalako Apurv Sangam (An Exquisite Confluence of Architecture)",
+      "url": "https://gorkhapatraonline.com/news/181628",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Gorkhapatra Online, 13 Mangsir 2082 (Nepali article, read in full)"
+    },
+    {
+      "title": "OpenStreetMap node 3595105449: Janaki Mandir",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3595105449",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Janaki Mandir",
+      "url": "https://en.wikipedia.org/wiki/Janaki_Mandir",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Date conflict resolved under D25: the current NTB feature page (1910, Queen Vrisha Bhanu of Tikamgarh), the architectural study by Tabassum Siddiqui (2020), Nepali historical accounts relayed by Gorkhapatra (foundation 1896 per Shyam Sundar Shashi's book, inauguration 11 February 1911 per historian Shivendra Lal Karna) and Wikipedia all support a 1910-11 completion; the 1874 date survives only in NTB's older listing and is retained in variants. The 2015 earthquake damage to turrets and domes is confirmed by the Gorkhapatra article. The 1657 finding of Sita's image by Shurkishordas is attributed tradition (Wikipedia and published accounts), not documented history. The separate Mithila Shakti Peetha record (location unsettled) remains distinct; no source places the peetha within this temple. Coordinates: the mapped OSM node (Q3161830) and the UNESCO Tentative List submission coordinates agree within about 18 m, supporting an exact identified-temple reference; the old single-source Wikipedia pin moved about 25 m. The UNESCO listing is a tentative submission, not World Heritage inscription.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A three-storey structure of stone and marble with about sixty rooms, raised in a blend of Koiri Hindu, Mughal and Rajput palace styles with domes, corner turrets, lattice windows and coloured glass, its walls carrying Mithila (Madhubani) painting. The complex is divided into the outer Sis Mahal and the inner Tahakhana courtyard containing the shrine, with its main gate on the east and the lion gate on the north.",
+  "rebuilding": "The 2015 earthquake cracked turrets and domes, and a UNESCO-backed management framework for the Ram and Janaki temple complexes was prepared with Nepal's Department of Archaeology in 2025-26 to balance conservation with the growing pilgrimage.",
+  "significance": "Janakpurdham is among the principal Ramayana pilgrimage towns, drawing devotees from Nepal and India to the city of ponds and shrines at the heart of Mithila; its grandest monument stands over the traditional birthplace and home of Sita.",
+  "variants": "Construction date: completed 1910 per the current Nepal Tourism Board page, the 2020 architectural study and Nepali historical accounts (foundation 1896, inauguration 11 February 1911); the Nepal Tourism Board's older listing gives 1874.",
+  "ritualsNote": "Vivah Panchami re-enacts the divine wedding each winter with processions and royal-style ceremonies at the Vivah Mandap, and the temple is a living centre of Maithili devotional song and Mithila art."
+}

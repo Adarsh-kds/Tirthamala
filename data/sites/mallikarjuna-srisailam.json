@@ -1,0 +1,187 @@
+{
+  "id": "mallikarjuna-srisailam",
+  "slug": "mallikarjuna-srisailam",
+  "name": "Mallikarjuna Swamy Temple, Srisailam",
+  "altNames": [
+    "Srisailam Jyotirlinga",
+    "Sri Bhramaramba Mallikarjuna Swamy Temple",
+    "Srisaila Mallikarjuna",
+    "Srisailam Temple",
+    "Srisailam Mallikarjuna",
+    "Mallikarjuna Jyotirlinga",
+    "Sri Sailam",
+    "Srisailam Mallikarjuna Swamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Mallikarjuna)",
+    "Parvati (Bhramaramba)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for Mallikarjuna Temple, Srisailam (16°04′27″N 78°52′05″E)",
+      "Mapcarta entry for Srisailam town (16.0750, 78.8726), about 0.5 km from the temple point"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Srisailam",
+    "district": "Nandyal",
+    "lat": 16.0743,
+    "lng": 78.8681
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Mallikarjuna Swamy Temple stands on the Nallamala hills at Srisailam, in Nandyal district of Andhra Pradesh, above the Krishna river. It is regarded both as one of the twelve Jyotirlingas and as one of the eighteen Maha Shakti Peethas, with Mallikarjuna and the goddess Bhramaramba worshipped in adjoining shrines.",
+  "legend": [
+    {
+      "text": "In the account given by the temple's own history, Parvata, described as a son of the sage Silada, performed penance and Shiva agreed to dwell on the hill that bears his name. The lord took the name Mallikarjuna because a princess named Chandravati offered him garlands of jasmine, called mallika in Telugu, before a self-manifested lingam. The prefix Sri, in the same tradition, is a name granted to the hill by Brahma.",
+      "attributedTo": "Sri Bhramaramba Mallikarjuna Swamy Devasthanam, temple history page (Government of Andhra Pradesh)"
+    },
+    {
+      "text": "According to a family story told at the shrine, the son Kartikeya sought solitude, and the place where Shiva and Parvati stayed near him became Srisailam.",
+      "attributedTo": "Purana-based tradition as summarised in published temple accounts"
+    },
+    {
+      "text": "The goddess takes her name from an episode in which a demon named Arunasura was destroyed when the goddess took the form of a bee, bhramara, after which she settled at Srisailam as Bhramaramba beside Mallikarjuna.",
+      "attributedTo": "Local tradition of the Bhramaramba shrine, as given by the devasthanam and published guides"
+    },
+    {
+      "text": "Srisailam is also counted as the place where Sati's neck fell, according to the tradition of the Shakta pithas. A different account, on the national tourism website, links the hill with Shiva's cosmic dance to humble the demon Tarakasura and with the devotion of the sage Markandeya, while the Andhra Pradesh tourism site cites the Skanda Purana for Rama and Sita consecrating a thousand lingas here.",
+      "attributedTo": "Shakta pitha tradition; Incredible India (Ministry of Tourism) and Andhra Pradesh Tourism summaries of Puranic accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early historic period (Satavahana era, from about the 2nd century CE)",
+        "text": "The temple's own history cites the Nasik inscription of the Satavahana king Pulumavi as the earliest historical mention of the hill and notes that a Satavahana ruler, Malla Satakarani, bore a name linked to the deity Mallanna. The Ikshvakus are noted as rulers of nearby Vijayapuri, and the Vishnukundins are described as devotees of the deity of Sriparvata.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5
+        ]
+      },
+      {
+        "era": "Medieval dynasties (8th to 13th centuries)",
+        "text": "Published summaries of the temple's history name the Rashtrakutas and the Chalukyas among those who began temple works. Sources differ on details, and the specific building works of these centuries are not clearly documented in the accounts consulted.",
+        "confidence": "traditional",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Reddy period (14th and 15th centuries)",
+        "text": "The temple history calls the Reddy period, from about 1325 to 1448, a golden age. Prolaya Vema Reddy is credited with a stepped path up the hill and with the Pathalaganga approach to the Krishna river, and Anavema Reddy with the Veerasiro Mandapa. A published summary dates the Veerasiromandapa to 1378 and the Mukhamandapa to 1405.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "Vijayanagara period (from the 14th century)",
+        "text": "According to the temple history, the Vijayanagara king Harihara II built the Mukhamandapa and the southern gateway, and Krishnadevaraya, who visited in 1516, commissioned the Rajagopuram. One summary names Harihara I instead. The northern gateway is attributed in published accounts to the Maratha ruler Shivaji.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "20th century",
+        "text": "The temple history records that a management committee was set up under British administration in 1929, that the state Endowments Department took over in 1949, and that a motor road opened in 1956, after which pilgrim numbers grew.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, the principal annual festival",
+    "Utsavam celebrations through the year, according to the state tourism site"
+  ],
+  "visiting": {
+    "bestSeason": "October to February, when temperatures are lower than in the hot summer.",
+    "closedSeason": "The temple is open through the year, with the greatest crowds at Maha Shivaratri and on festival days.",
+    "howToReach": "Srisailam is reached by road through the Nallamala forest, roughly 200 km from Hyderabad. Sources name Hyderabad airport, Markapur, Tarlupadu or Kurnool City as the nearest major rail or air points, so onward travel should be planned by road."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History, Temple Info, Sri Brahmaramba Mallikarjuna Swamy Vari Devasthanam",
+      "url": "https://tms.ap.gov.in/SSLBMS/cnt/History",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Government of Andhra Pradesh, Endowments Department"
+    },
+    {
+      "title": "Srisailam",
+      "url": "https://aptourism.gov.in/destinations/50/srisailam",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Andhra Pradesh Tourism"
+    },
+    {
+      "title": "Srisailam Temple",
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/kurnool/srisailam-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)"
+    },
+    {
+      "title": "Sri Bhramaramba Mallikarjuna Temple, Srisailam",
+      "url": "https://sakalam.org/temples/sri-bhramaramba-mallikarjuna-temple-srisailam/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Sakalam"
+    },
+    {
+      "title": "Brhamaramba Mallikarjuna Swamy Temple, Srisailam, Andhra Pradesh",
+      "url": "https://hindupost.in/dharma-religion/brhamaramba-mallikarjuna-swamy-temple-srisailam-andhra-pradesh/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Hindu Post"
+    },
+    {
+      "title": "Mallikarjuna Temple, Srisailam",
+      "url": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Srisailam map entry",
+      "url": "https://mapcarta.com/MALLIKARJUNA_SADAN_3301618",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Temple history page on the Andhra Pradesh government portal, Andhra Pradesh Tourism and Incredible India opened and cross-checked with two lead sources and Wikipedia (lead). Dates for the medieval works differ between sources and are given as reported, with a variants note. Coordinates set to approximate: Wikipedia gives 16.0743, 78.8681 for the temple and Mapcarta gives the town at 16.0750, 78.8726; no second independent temple coordinate was found. Seed name, state and circuit membership were correct; the district is now Nandyal (formerly Kurnool). Shivaji's northern gateway comes from one secondary source only and is stated as attribution. Audit 2026-09-30: re-opened the devasthanam history page, AP Tourism, Incredible India, Wikipedia, Hindu Post and Sakalam. Corrected Parvata (a person in the temple history, not simply the mountain), removed Prataparudra and the Kartikeya anger detail, Ikshvaku patronage (source says they ruled nearby Vijayapuri), Krishnadevaraya pillared halls, the 210 km and 180 km figures (source says about 200 km from Hyderabad) and the Nandi dimensions, none of which the opened sources gave. Could not re-check: Nandi size, eight-armed Bhramaramba image, hall of a thousand lingas, east-west alignment, Sati's neck tradition and the two-or-four-feet boon. NAMES/IDENTITY 2026-10-04: Name: kept as the Jyotirlinga shrine, since the Andhra Pradesh devasthanam page describes the two deities as parts of one sacred complex; the Bhramaramba (Shakti Peetha) shrine has its own record because the peetha and jyotirlinga traditions differ. Kept separate, not a duplicate; a possible future combined 'complex' page is an editorial choice. 4A-1 EXACT-DATA PASS 2026-10-04: removed altName Sriparvata (the hill/region, not the shrine). Stotra: Srishaile Mallikarjunam; membership as second Jyotirlinga confirmed by stotra.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "श्रीशैलम मल्लिकार्जुन मंदिर",
+  "architecture": "The complex occupies about two hectares within a rectangular stone enclosure measuring roughly 183 by 152 metres, with four gateway towers, according to published summaries. The main shrine of Mallikarjuna and the shrine of Bhramaramba face east and are arranged along an east to west line. The Andhra Pradesh tourism site describes the sanctum's nine-tiered vimana as pyramidal, in the Chalukyan manner. The Mukhamandapa, a pillared hall of the Vijayanagara period, has richly carved pillars, and the complex includes a large Nandi. The image of Bhramaramba is described as a standing eight-armed form of the goddess as slayer of Mahishasura. Other features named in guides include a hall of a thousand lingas and a hall with images of Nataraja.",
+  "rebuilding": "Since 1949 the temple has been managed by the Andhra Pradesh Endowments Department through a devasthanam, and the road link opened in 1956 changed a remote forest shrine into a major pilgrimage centre.",
+  "significance": "Srisailam is one of the few places recognised both as a Jyotirlinga and as a Shakti Peetha, so that Shiva and the Goddess are honoured on the same hill. In the Jyotirlinga lists it is commonly given as the site of Mallikarjuna, and its position on the Nallamala hills has linked it with the tribal Chenchu community, whose hero Chenchu Mallayya appears in the temple's legends. The Andhra Pradesh tourism site says that Adi Shankara, Nagarjuna and the Kannada poet Akka Mahadevi are remembered here.",
+  "ritualsNote": "The shrine of Mallikarjuna and the shrine of Bhramaramba are visited together, and the goddess is worshipped here as a Shakti Peetha. Timings and the booking of special worship are set by the devasthanam and change over time, so pilgrims should consult its official notices.",
+  "variants": "Published accounts differ on several points: the earliest patron dynasties, whether the Vijayanagara additions were made by Harihara I or Harihara II, the dating of the Reddy-period halls (1378 and 1405 in one summary, against a broader Reddy period of 1325 to 1448 in the temple history), and whether the Reddy works belong to the 12th to 13th or the 14th to 15th century. The national tourism site gives a different legend (Shiva's dance and Tarakasura, and Markandeya) from the devasthanam's story of Kartikeya, Chandravati and Bhramaramba. The nearest railway station is named differently in different sources.",
+  "nameNative": "శ్రీశైల మల్లికార్జున స్వామి ఆలయం",
+  "related": [
+    {
+      "siteSlug": "bhramaramba-srisailam",
+      "relation": "same-complex",
+      "note": "Bhramaramba Devi shrine in the same Srisailam temple complex, run by one devasthanam."
+    }
+  ]
+}

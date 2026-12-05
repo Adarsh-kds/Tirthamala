@@ -1,0 +1,168 @@
+{
+  "id": "thiruvanpurushothamam-purushottama",
+  "slug": "thiruvanpurushothamam-purushottama",
+  "name": "Purushottama Perumal Temple, Thiruvanpurushothamam",
+  "altNames": [
+    "Thiruvanpurushothaman",
+    "Van Purushothaman Temple",
+    "Thiruvan Purushothamam",
+    "Purushotama Perumal Temple, Thirunangur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Purushottama Perumal (Vanpurushottaman, Vishnu, standing, east-facing, with Sridevi and Bhoodevi)",
+    "Purushottama Nayaki Thayar (variant: Purushottama Valli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3759849399 'Thiru Van Purushottaman' (the mapped temple, place_of_worship, vaishnavism-tagged): 11.1786931, 79.7769070 - the adopted pin",
+      "The Veludharan field account's embedded Google-Maps POI 'Divyadesam 30 Van Purushotaman Temple' at 11.1787597, 79.7767174 - about 22 m away",
+      "TN Temples Project field pin 11.178707, 79.777125 - about 24 m away, agreeing closely"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thiruvanpurushothamam)",
+    "district": "Mayiladuthurai",
+    "note": "Exact: the mapped temple node with two shrine-level witnesses 22-24 m away. This supersedes the seed's honest caution - its two values (the TNTP pin and the Wikipedia coordinate) were judged non-independent because Wikipedia's value is shared with the Thirumanimadam article; that shared value is discarded here in favour of the mapped feature with two genuinely shrine-level witnesses. The record's previous pin (the TNTP value) moves about 23 m south-west onto the mapped node, within the same compound. Separations a validation script asserts: about 288 m from the verified thirusemponsaikoil-perarulalan pin (11.17843, 79.77953) and about 526 m from the verified thirumanimadakoil-narayana pin (11.17396, 79.77687) - the Thirunangur cluster's shrines are near neighbours with distinct pins, both bands held. District: Mayiladuthurai, Sirkazhi taluk (the Nagapattinam of the field accounts is the pre-2020 arrangement).",
+    "lat": 11.17869,
+    "lng": 79.77691
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Purushottama Perumal temple at Thiruvanpurushothamam (Van Purushottaman), Thirunangur, near Sirkazhi in Mayiladuthurai district, Tamil Nadu, is the 30th of the 108 Divya Desams and one of the eleven Thirunangur Tirupathis. Vishnu is worshipped standing, east-facing, with Sridevi and Bhoodevi as Purushottama Perumal, with Purushottama Nayaki in her own shrine. Thirumangai Alvar sang it alone, in ten verses (Periya Thirumozhi 4.2), every one closing 'Nangur Van-Purushottaman' - the 'Van' of the village's own name standing in the hymn's refrain.",
+  "legend": [
+    {
+      "text": "Vyaghrapada, gathering flowers, left his hungry son Upamanyu at the shrine; Lakshmi bade Purushottaman bring milk from Vaikuntha's ocean, and the Tiruparkadal springing here fed the child - hence the temple's Tiruparkadal Teertham.",
+      "attributedTo": "The sthala purana, per the TN Temples Project and Dinamalar accounts"
+    },
+    {
+      "text": "The Perumal here is held to have come from Ayodhya - Rama himself; Dinamalar reads Thirumangai's decad (whose first verse opens with Rama felling Ravana's ten crowned heads) as describing the Lord as Rama of Ayodhya.",
+      "attributedTo": "Temple tradition, per the TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "The eleven Rudras born of Shiva's furious dance, and Indra with them, are said to have worshipped Vishnu here - one of the eleven forms of the cluster's origin tradition.",
+      "attributedTo": "The Thirunangur cluster tradition (Ayyar 1982 via the lead article) - stated as membership in the framing the verified cluster siblings already carry"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (about the 7th-9th century)",
+        "text": "Thirumangai Alvar's decad Periya Thirumozhi 4.2 (running nos. 1258-1267), the refrain 'Nangur Van-Purushottaman' in all ten verses, the tenth verse bearing his signature. Thirumangai alone: the complete part 2 of the work carries no Nangur or Purushottaman reference. The e-text's old orthography spells the refrain without the modern sibilant - so modern-form searches fail - and the reading required the hymn's own spelling.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Pre-Chola origin; Chola to Vijayanagara",
+        "text": "The field accounts hold the shrine older than the Cholas, with Chola-period and Vijayanagara-period inscriptions reported in situ and recent brickwork additions over an old core.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          4
+        ]
+      },
+      {
+        "era": "15th century",
+        "text": "Manavala Mamunigal is said to have stayed and served the Lord here for two years.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "18th-19th century",
+        "text": "The shrine is named in Pillai Perumal Aiyangar's 108 Tirupati Antati, the later devotional catalogue.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Thai Garuda Sevai - the Mangalasasana utsavam the day after the Amavasya: this utsavar joins the eleven on Garuda vahanas assembling at Manimada Koil, a three-day utsavam opening with the Manjal Kuliyal",
+    "The ten-day Panguni Uthiram Brahmmotsavam (March-April)",
+    "Pavithra Utsavam on Aavani Poornima (August-September)"
+  ],
+  "visiting": {
+    "howToReach": "About 10-12 km from Sirkazhi (the nearest railhead) on the Sirkazhi-Nagapattinam road - alight at Annan Koil (the temple about 2 km east) or Mangaimadam on the Sirkazhi-Poompuhar route (about 3 km); buses are infrequent and autos practical, with lodging at Mayiladuthurai or Sirkazhi rather than Nangur.",
+    "bestSeason": "Thai (January-February) for the Garuda Sevai; October-March generally."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; the decad 4.2 read in the Tamil - ten verses, running nos. 1258-1267, the 'Nangur Van-Purushottaman' refrain in every verse and the signature in the tenth; the old orthography of the refrain recorded - it defeats modern-form searches)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar, verses 1448-2031)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative control: no Nangur or Purushottaman reference through the rest of the work - Thirumangai's ten verses alone)"
+    },
+    {
+      "title": "Purushottama Perumal, Tirunangur",
+      "url": "https://tntemplesproject.in/2019/12/19/purushottama-perumal-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (promoted from the seed's lead type: a substantive field account - the deity and Thayar names, the Upamanyu legend, the Ayodhya tradition, the Garuda Sevai membership, the field pin)"
+    },
+    {
+      "title": "Sri Purushothamar temple (Dinamalar page 514)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=514",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the standing east-facing deity, the milk-ocean telling, the Rama-of-Ayodhya reading, the two-Purushottama-temples claim, the Manavala Mamunigal stay, the festivals)"
+    },
+    {
+      "title": "Thiruvanpurushothamam Temple (field visit, 15 September 2019)",
+      "url": "https://veludharan.blogspot.com/2019/10/thiruvanpurushothamam-temple.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Veludharan Temples Visit (the architecture, the inscription reports, the three-day Garuda Sevai, the 30th-Divya-Desam ordering, the embedded Google-Maps POI)"
+    },
+    {
+      "title": "Thiruvanpurushothamam",
+      "url": "https://en.wikipedia.org/wiki/Thiruvanpurushothamam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Ekadasa Rudra and Indra worship traditions after Ayyar 1982, the vimana description, the Antati reference; its coordinate is DISCARDED as village-level - the value is shared with the Thirumanimadam article, the non-independence the seed had flagged)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Thirunangur cluster",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.7700,11.1700,79.7900,11.1850",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped cluster nodes - this temple and its neighbours)"
+    },
+    {
+      "title": "OpenStreetMap node 3759849399: Thiru Van Purushottaman",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3759849399",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple feature - the adopted pin)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The four-lead stub is grounded in the opened corpus - the decad 4.2 read in the Tamil with its refrain in all ten verses (running numbers cross-checked against the sibling's 4.3 opening at 1268) and the complete part 2 as the negative control establishing Thirumangai's ten verses as the whole of the shrine's corpus - with the TNTP account promoted to secondary on its substance, two further field-level secondaries (Dinamalar, the Veludharan visit) and the lead used only where flagged. The cluster framing is carried as membership consistent with the two verified siblings. Coordinates: the class rises to exact - the mapped temple node with two shrine-level witnesses 22-24 m away, superseding the seed's non-independent pair; the cluster bands asserted and held (288 m to semponsaikoil, 526 m to manimadakoil); a 23 m move onto the feature. The Uthamarkoil namesake is explicitly distinct (this batch verifies it separately).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A small east-facing complex of sanctum, antarala, ardha and mukha mandapams on an upanam and pada-bandha adhistanam, beneath the Sanjeevi Vigraha Vimana, with no koshta images; Senai Mudaliar stands in the ardha mandapam. Shrines of Rama with Sita and Lakshmana (Chakravarthy Thirumagan), Anjaneya, Andal, Nammazhwar and Ramanuja ring the prakaram, with the seated Nayaki shrine south-west; the Tiruparkadal Teertham and the jack-and-plantain sthala vriksham complete the temple. The field account records a five-tier rajagopuram and the lead article a three-tier vimana - different structures, both reported.",
+  "significance": "The 30th of the 108 Divya Desams (an ordering the field account corroborates) and one of the eleven Thirunangur Tirupathis; by Dinamalar's count one of only two Purushottama Divya Desams - the other being Uthamarkoil at Tiruchirappalli, this atlas's separate record. Devotees pray here for marriages delayed, for children and for learning.",
+  "ritualsNote": "Four daily rituals are kept; darshan hours conflict across the accounts and are given as ranges - roughly 07:00-12:00 and 17:00-20:00.",
+  "variants": "The Thayar's name varies - Purushottama Nayaki (the field accounts) against 'Purushottama Valli' - and the lead article's 'Pusushottama Nayagi' is a typo, declined. The gopuram and vimana tier counts conflict across accounts (a five-tier rajagopuram in the field visit against a three-tier vimana in the lead - different structures, both reported rather than reconciled). Darshan timings conflict three ways and are given as ranges. District: the field accounts print Nagapattinam (the pre-2020 arrangement); the record's Mayiladuthurai (Sirkazhi taluk) stands. The e-text orthography note is itself a finding: the refrain வண்புருடோத்தமம் carries no modern sibilant, so searches for the modern spelling find nothing - the corpus read required the hymn's own spelling (a pattern now recorded for the whole cluster). The Nangur and Takshaka etymologies circulating in the listings are legend-level. The seed's coordinate caution (the Wikipedia value shared with Thirumanimadam) is closed by discarding that value and grounding the pin on the mapped node with two shrine-level witnesses. No failed fetches this pass."
+}

@@ -1,0 +1,193 @@
+{
+  "id": "st-thomas-mount-chennai",
+  "slug": "st-thomas-mount-chennai",
+  "name": "St. Thomas Mount National Shrine Basilica",
+  "altNames": [
+    "St. Thomas Mount National Shrine",
+    "Parangi Malai",
+    "Parangimalai",
+    "Periya Malai",
+    "Monte Grande",
+    "Our Lady of Expectation Church"
+  ],
+  "kind": "church",
+  "traditions": [
+    "christian"
+  ],
+  "deities": [
+    "Saint Thomas the Apostle",
+    "Our Lady of Expectation"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 353687583 (surveyed church footprint; centroid 13.005115, 80.193495)",
+      "Wikipedia landmark coordinates for the basilica church (13.005127, 80.1932298), about 30 m from the footprint centroid"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "district": "Chennai",
+    "lat": 13.0051,
+    "lng": 80.1934,
+    "note": "The pin was moved from the former neighbourhood centroid (13.0078, 80.1925), about 315 m north-northwest of the church, to the church on the summit; the two close witnesses are not provably independent (the OSM way carries a Wikidata link), so accuracy stays approximate despite tight agreement."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "St. Thomas Mount (Parangimalai, traditionally Periya Malai) is a low charnockite hillock in southwest Chennai crowned by the Catholic church of Our Lady of Expectation, associated by Christian tradition with the martyrdom of the Apostle Thomas by a spear in 72 AD. The Portuguese oratory raised in 1523 was enlarged into the present church in 1547; a granite stairway of 134 steps donated by the Armenian merchant Coja Petrus Uscan in 1726 climbs to the summit. Declared a national shrine in 2011 and a minor basilica on 3 July 2025, it forms one of the three principal St. Thomas sites of Chennai with Little Mount and San Thome Basilica, Mylapore.",
+  "legend": [
+    {
+      "text": "Local Christian tradition holds that the Apostle Thomas, having preached on the Malabar coast from 52 AD and then in the Mylapore region, was pierced by a spear here while praying before a stone cross he had carved, and died on the hill in 72 AD, commemorated liturgically on 18 December; his body is said to have been later removed to Mylapore. The earliest textual layer, the apocryphal Acts of Thomas (3rd century), is regarded by scholars as largely novelistic.",
+      "attributedTo": "St Thomas Christian and local ecclesiastical tradition; the apocryphal Acts of Thomas as assessed in modern scholarship"
+    },
+    {
+      "text": "The 'Bleeding Cross', a granite cross bearing a Pahlavi (Middle Persian) inscription, is said to have been discovered when foundations for the 1547 extension were dug, and to have sweated blood during Mass on 18 December 1558, repeating at intervals until the last recorded occasion in 1704; the inscription, deciphered in 1908, is read as 'Through the Cross, the Messiah brought salvation to the world'.",
+      "attributedTo": "Shrine tradition and 16th-century diocesan accounts (Fr Gaspar Coelho's record, as given by the shrine)"
+    },
+    {
+      "text": "An oil painting of the Madonna kept in the church is said to have been painted by St Luke and carried to India by St Thomas; a first written account traces it to 1559, when the King of Bisnaga took it to Chandragiri and returned it.",
+      "attributedTo": "Shrine tradition, recorded in 19th-century government publications"
+    },
+    {
+      "text": "A local Hindu tradition names the hill after the sage Bhringi, said to have meditated here in quest of Shiva; colonial-era scholarship instead glossed 'Parangimalai' as the mountain of the Franks (Europeans).",
+      "attributedTo": "Local Hindu tradition and colonial-era scholarship as reported in press accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1st century (traditional)",
+        "text": "Tradition places Thomas's arrival on the Malabar coast in 52 AD, his Coromandel mission from Little Mount and his martyrdom on this hill in 72 AD; a shrine chronology also claims a stone altar on the spot from 151 AD. These dates belong to the tradition layer; texts vary (one circa-1900 caption says 68 AD) and historicity is contested.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "era": "16th century",
+        "text": "In 1523 the Portuguese Diego Fernandes built a small oratory over earlier foundations, a record attributed to Fr Gaspar Coelho writing in 1545; on 23 March 1547 Coelho laid the foundation of a larger church, completed within about a year and dedicated to Our Lady of the Mount (later Expectation), during whose digging the inscribed stone cross was reportedly found. The hill church served Portuguese and Armenian sailors as a seamark.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "17th to 18th century",
+        "text": "British residents named the 'Big Hill' St. Thomas Mount in the 17th century. In 1707 one Zacharias extended the church entrance and donated its great wooden doors; in 1726 the Armenian merchant Coja Petrus Uscan built the grand arch at the foot of the hill and the granite stairway, endowing its upkeep.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "era": "19th to 20th century",
+        "text": "William Lambton began the Great Trigonometrical Survey from the mount's plateau in 1802; the St. Thomas Garrison Church rose at the base in 1830. The cross's inscription was deciphered in 1908. Italian-made metallic Stations of the Cross were installed along the steps in 1952; Archbishop Louis Mathias had a motor road built to the summit in 1962 and the landmark Calvary monument followed by 1963. Pope John Paul II prayed at the shrine on 5 February 1986.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "21st century",
+        "text": "The shrine passed to the new Diocese of Chingleput (2002), became a diocesan shrine (2003), regional shrine (2010) and national shrine (January 2011 per the shrine's chronology; its homepage says 2010). The 500th anniversary of 1523 was kept as a year-long quincentenary; a museum, relic chapel and viewing point were added in 2024, and on 3 July 2025 — the feast of St Thomas — the Holy See elevated it to a minor basilica, reopening the renovated church the same day.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Our Lady of Expectation annual feast (the Mount Festival), 18 December, also the traditionally commemorated martyrdom date",
+    "Feast of St Thomas the Apostle, 3 July (the 2025 basilica elevation was timed to it)",
+    "Diocesan Way of the Cross on Palm Sunday"
+  ],
+  "visiting": {
+    "howToReach": "On St. Thomas Mount (Parangimalai), Hill Top, Chennai, close to Chennai International Airport; served by St. Thomas Mount metro and suburban railway stations, with access on foot by the steps or by the motor road to the summit.",
+    "bestSeason": "Lent and Holy Week for the penitential climb; December for the Mount Festival."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "St. Thomas Mount",
+      "url": "https://en.wikipedia.org/wiki/St._Thomas_Mount",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "History of the Basilica (St. Thomas Mount)",
+      "url": "https://stthomasmountbasilica.com/history-of-the-shrine/",
+      "type": "official",
+      "publisher": "St. Thomas Mount National Shrine",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Chronology (St. Thomas Mount)",
+      "url": "https://stthomasmountbasilica.com/chronology/",
+      "type": "official",
+      "publisher": "St. Thomas Mount National Shrine",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Shrine Liturgical Events (St. Thomas Mount)",
+      "url": "https://stthomasmountbasilica.com/shrine-liturgical-events/",
+      "type": "official",
+      "publisher": "St. Thomas Mount National Shrine",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Address of John Paul II, Visit to Saint Thomas Mount, Madras, 5 February 1986",
+      "url": "http://www.vatican.va/content/john-paul-ii/en/speeches/1986/february/documents/hf_jp-ii_spe_19860205_monte-s-tommaso.html",
+      "type": "primary",
+      "publisher": "Holy See (Libreria Editrice Vaticana)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Historic St. Thomas Shrine in South India Elevated to Minor Basilica",
+      "url": "https://www.rvasia.org/asian-news/historic-st-thomas-shrine-south-india-elevated-minor-basilica",
+      "type": "secondary",
+      "publisher": "Radio Veritas Asia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "St. Thomas Mount National Shrine Basilica",
+      "url": "https://en.wikipedia.org/wiki/St._Thomas_Mount_National_Shrine_Basilica",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 353687583 (church footprint, St. Thomas Mount)",
+      "url": "https://api.openstreetmap.org/api/0.6/way/353687583/full.json",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "History and Fiction in the Acts of Thomas: The State of the Question (repository page)",
+      "url": "https://digitalcommons.butler.edu/facsch_papers/6/",
+      "type": "secondary",
+      "publisher": "Butler University (J. F. McGrath)",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). Officials opened: the shrine's own site stthomasmountbasilica.com (history, chronology, liturgical pages; domain authenticity checked — footer, phone and diocesan convergence; the FORMER domain stthomasmountnationalshrine.org now serves unrelated commercial spam and must never be cited), plus a Holy See primary document (John Paul II's 1986 address, itself framing the martyrdom as tradition) and independent Catholic press for the 3 July 2025 minor-basilica elevation. Tradition kept separate from history throughout: the 52/72 AD dates, the spear and the Bleeding Cross are tradition-layer; the 1523/1547/1726 building chronology is the documented layer. Name updated to the current official designation (basilica since July 2025; former name kept in altNames). Tier C raised to B (national shrine 2011, minor basilica 2025, one of three principal St. Thomas sites). Pin moved from the neighbourhood centroid to the summit church (OSM footprint + Wikipedia landmark agree within about 30 m); approximate retained because the two witnesses are not provably independent. Known conflicts carried, not resolved: step count 134 (shrine official and most reporting) vs 160 (some accounts); national-shrine date January 2011 (chronology) vs 2010 (homepage); '1893 restoration' unsupported and dropped (the 1896 renovation belongs to San Thome). The Bhringi Hindu-tradition entry is lead-layer only (press-cited), disclosed. The scholarly-framing citation (McGrath) was opened at its repository page; the PDF itself would not fetch — flagged. Diocese corrected: Chingleput/Chengalpattu since 2002 (not Madras-Mylapore).",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A compact hilltop church within a walled summit compound, reached on foot by the Uscan stairway — counted as 134 granite steps by the shrine and most reporting, though some accounts say 160 — lined with metal Stations of the Cross. The facade bears the Portuguese coat of arms; an inner arch reads 'Senhora da Expectacao' with the year 1523; the shell-vaulted roof, the 1707 wooden doors and a Uscan-donated wooden ambo survive. The high altar stands over the spot venerated as the martyrdom site, with the Pahlavi-inscribed 'Bleeding Cross' built into the sanctuary, a relic of the apostle, the traditional Madonna painting and a depiction of Thomas pierced by a lance. A 1963 Calvary with obelisk, a bell tower, an Eucharistic adoration chapel and a panoramic viewpoint over Chennai and the airport complete the complex.",
+  "significance": "A national shrine (declared 8 January 2011 by the shrine's chronology; its homepage states 2010) and, since 3 July 2025, a minor basilica of the Catholic Church, under the Diocese of Chingleput (Chengalpattu). For India's St. Thomas Christians it belongs to the traditional apostolic landscape of the Coromandel coast. The hill also carries secular heritage: the Great Trigonometrical Survey of India was begun from its plateau by William Lambton in 1802, the British cantonment and Garrison Church (1830) grew at its foot, and the rock outcrop — the type charnockite of South India's granulite terrain — is recognised by the Geological Survey of India as a national geological monument. On the tradition's historicity, scholarship ranges from treating the Acts of Thomas as novelistic fiction to defending a genuine historical kernel of Thomas's activity in India; the 52 AD arrival and the hill-martyrdom geography rest on ecclesiastical tradition, not contemporary evidence.",
+  "rebuilding": "Foundation 1523; enlargement 1547; entrance extension and doors 1707; stairway 1726; Stations of the Cross 1952; motor road 1962; Calvary 1962-63; and quincentenary restoration concluding with the renovated church blessed and reopened at the basilica elevation on 3 July 2025. (An '1893 restoration' sometimes mentioned in popular accounts could not be verified for this shrine in opened sources; an 1896 renovation belongs to San Thome Basilica, Mylapore.)",
+  "ritualsNote": "Pilgrims climb the steps as a penitential act, especially in Lent, making the Stations of the Cross; the Palm Sunday evening Mass celebrated by the Bishop of Chingleput is the culmination of the Lenten pilgrimage. The 18th of each month is kept with special masses for Our Lady of Expectation, and a monthly devotion includes a car procession. Daily masses in Tamil and English, with monthly services in other languages, reflect the shrine's regional draw; the adoration chapel is open daily."
+}

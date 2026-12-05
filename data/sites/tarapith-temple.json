@@ -1,0 +1,162 @@
+{
+  "id": "tarapith-temple",
+  "slug": "tarapith-temple",
+  "name": "Tarapith Temple",
+  "altNames": [
+    "Tara Pith",
+    "Chandipur Tarapith",
+    "Ma Tara Temple",
+    "Tarapeeth",
+    "Tara Peeth",
+    "Tarapith Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Tara",
+    "Shiva (as the infant nursed by Tara)",
+    "Chandrachuda (Bhairava, in popular lists)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames populated-place record for Tarapith (24 deg 6 min 43 sec N, 87 deg 47 min 49 sec E)",
+      "Wikipedia infobox for Tarapith (24 deg 07 min N, 87 deg 48 min E, rounded to the minute)"
+    ],
+    "state": "West Bengal",
+    "city": "Tarapith (near Rampurhat)",
+    "district": "Birbhum",
+    "lat": 24.1119,
+    "lng": 87.7969,
+    "note": "Coordinates are the town centre; the temple itself was not independently pinned."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "Tarapith is a tantric temple town on the Dwarka river near Rampurhat in Birbhum, West Bengal, where the goddess Tara is worshipped and which is counted among the Shakta peethas as the place of Sati's eye.",
+  "legend": [
+    {
+      "text": "In the Shakta peetha tradition as given in popular lists, Sati's third eye, or eyeball, fell here when her body was divided, with the goddess Tara and the Bhairava Chandrachuda. The word tara is linked in popular accounts with the eye, and the village is said to have been earlier known as Chandipur. This peetha is not named in the Peetha Nirnaya Tantra stotra edition read for this atlas, so its place in the 51 rests on later and popular lists.",
+      "attributedTo": "Shakta peetha tradition in popular lists, as retold in pilgrim accounts; compare Peetha Nirnaya Tantra (Shakti Peetha Stotram), as given in the Green Message online edition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Dated 1225 in published accounts",
+        "text": "The present brick temple is credited to Jagannath Ray of Mallarpur village and is dated 1225 in an official rural-tourism listing and in a temple guide. The sources opened do not say which calendar that year belongs to, so the Gregorian date is not given here.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "19th to early 20th century",
+        "text": "The tantric saint Bamakhepa is closely associated with Tarapith. He is said to have lived and practised near the cremation ground, and his ashram stands beside the temple by the Dwarka.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kaushiki Amavasya",
+    "Phalaharini Amavasya",
+    "Ambubachi",
+    "Durga Puja",
+    "Kali Puja"
+  ],
+  "visiting": {
+    "bestSeason": "Winter, roughly October to March, is the most comfortable; monsoon rains make travel harder.",
+    "howToReach": "Rampurhat is the nearest main railway station, a short road trip from the temple; Kolkata has the nearest international airport, several hours away by road or rail."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tarapith, Rural Tourism",
+      "url": "https://rural.tourism.gov.in/Tarapith-attraction.html",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Tarapith Temple, West Bengal, Temple Purohit",
+      "url": "https://www.templepurohit.com/hindu-temple/tarapith-temple-west-bengal/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Temple Purohit"
+    },
+    {
+      "title": "Tarapith, Birbhum District website",
+      "url": "https://birbhum.gov.in/gallery/tarapith/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Birbhum district administration"
+    },
+    {
+      "title": "Tarapith Temple, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tarapith_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Tarapith, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tarapith",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Tarapith, Beyond Yatra",
+      "url": "https://www.beyondyatra.com/destination/tarapith",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Beyond Yatra"
+    },
+    {
+      "title": "Shakta pithas, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Tarapith (travel guide)",
+      "url": "https://en.wikivoyage.org/wiki/Tarapith",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikivoyage"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: full list (Green Message edition)",
+      "url": "https://www.greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram)"
+    },
+    {
+      "title": "GeoNames record: Tarapith (Birbhum)",
+      "url": "https://www.geonames.org/search.html?q=tarapith&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "Two official pages (Rural Tourism; Birbhum district) confirm location, the 1225 date and the tantric temple character, but are thin. Missing: a primary source for the legend and rebuilding (the calendar era of 1225 is not stated anywhere opened; likely a Bengali year but unconfirmed); an independent temple-level coordinate (Wikivoyage's town point matches Wikipedia and may be copied; Mapcarta search found no Tarapith feature); West Bengal Tourism page not opened. Wikivoyage, a lead, also describes an eight-roofed temple with carved door reliefs; not added to text. Reader-facing prose no longer names Wikipedia (fixed in significance). Tier A text is under the 600-word minimum. | Exact-data pass 2026-10-04: Membership check: the Peetha Nirnaya Tantra stotra list in the Green Message edition (51 verses) contains no Tarapith or Tara entry; popular and modern tables list it with the third eye, Tara and Bhairava Chandrachuda. Set to disputed (membership) with both views in variants. Coordinates: GeoNames Tarapith populated place 24.1119 N 87.7969 E and the Wikipedia infobox agree within about 500 m; seed 24.11/87.8 refined. Circuit note: keep in shakti-peethas as a variant/popular-list member rather than a text-based standard member.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The shrine is a compact brick building with a curved roof of the Bengali dochala type, with a spire over the sanctum in one account. Inside there are two images: an older stone image showing Tara nursing Shiva, usually covered by a larger metal image of the four-armed goddess with a garland of skulls and a protruding tongue. The temple stands in a rural setting with a sacred tank, and a cremation ground lies next to it.",
+  "rebuilding": "Published accounts credit the existing structure to Jagannath Ray, with the date given as 1225. Earlier structures are not documented in the sources opened.",
+  "significance": "Tarapith is one of the best-known Shakta tantric centres of Bengal. It is counted among the peethas in the 51-site list, where the goddess is Tara and some published lists name the Bhairava as Chandrachuda. It also ranks with Kalighat as a centre of goddess worship in the state.",
+  "ritualsNote": "Worship follows tantric Shakta custom, including animal offering, which some accounts say is daily, and bathing in the temple tank. Sanctum rules, hours and photography limits vary and are set by the temple management.",
+  "variants": "Membership is not uniform. The Peetha Nirnaya Tantra stotra edition read (51 entries) has no Tarapith entry; a modern table of the 51 gives Tarapith with the third eye, goddess Tara and Bhairava Chandrachuda. Pilgrim accounts speak of the eye or eyeball; the village is said to have once been called Chandipur."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "panch-badri",
+  "slug": "panch-badri",
+  "name": "Panch Badri",
+  "altNames": [
+    "Five Badris of Garhwal"
+  ],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Five sacred Vishnu sanctuaries across Chamoli district in Uttarakhand's Garhwal Himalaya, centred on Badrinath (Vishal Badri) along with Yogdhyan, Bhavishya, Vriddha and Adi Badri.",
+  "members": [
+    {
+      "siteSlug": "badrinath-temple",
+      "role": "standard",
+      "note": "Vishal Badri — principal Himalayan abode of Badari Narayana on the Alaknanda."
+    },
+    {
+      "siteSlug": "panch-badri-yogdhyan",
+      "role": "standard",
+      "note": "Yogdhyan Badri at Pandukeshwar; also hosts winter worship associated with Badrinath."
+    },
+    {
+      "siteSlug": "bhavishya-badri",
+      "role": "standard",
+      "note": "Bhavishya ('Future') Badri in the forested heights near Subhain above Tapovan."
+    },
+    {
+      "siteSlug": "vriddha-badri",
+      "role": "standard",
+      "note": "Vriddha ('Old') Badri at Animath below Joshimath; open throughout the year."
+    },
+    {
+      "siteSlug": "adi-badri",
+      "role": "standard",
+      "note": "Adi Badri near Karnaprayag — ASI-protected medieval stone temple group."
+    }
+  ],
+  "countInTradition": 5,
+  "sources": [
+    {
+      "title": "Badrinath",
+      "url": "https://chamoli.gov.in/tourist-place/badrinath/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chamoli District, Government of Uttarakhand"
+    },
+    {
+      "title": "Bhavishya Badri",
+      "url": "https://chamoli.gov.in/tourist-place/bhavishya-badri/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chamoli District, Government of Uttarakhand"
+    },
+    {
+      "title": "Adbadri (Adi Badri)",
+      "url": "https://chamoli.gov.in/tourist-place/adbadri/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chamoli District, Government of Uttarakhand"
+    },
+    {
+      "title": "Chamoli Monuments (Remains of Sixteen Temples, Adibadri; Two Temples, Pandukeshwar)",
+      "url": "https://asidehraduncircle.in/chamoli.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Archaeological Survey of India, Dehradun Circle"
+    },
+    {
+      "title": "Virdha Badri (Shri Badrinath-Shri Kedarnath Temple Committee, archived page)",
+      "url": "https://web.archive.org/web/20110909223355/http://www.badarikedar.org/content-badari.aspx?id=27",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shri Badarinath-Kedarnath Temple Committee (via Internet Archive)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened Chamoli District official pages (Badrinath, Bhavishya Badri, Adi Badri), ASI Dehradun Circle's Chamoli monument register (Adi Badri and Pandukeshwar), and the archived Shri Badarinath-Kedarnath Temple Committee page for Vriddha Badri at Animath, together with all five verified member records. Documented the Sapta Badri expansion and occasional Dhyan/Narsingh Badri swaps in variantsNote.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Around the high Alaknanda and Pindar valleys of Chamoli district, Vaishnava pilgrimage tradition links the paramount Himalayan dham of Badrinath (Vishal Badri) with four satellite Narayana shrines preserving medieval Katyuri-to-Garhwal stone architecture and interlocking legends of Adi Shankaracharya. At Adi Badri near Karnaprayag, an ASI-protected cluster of eighth-to-twelfth-century Nagara stone shrines centres on a black-stone Vishnu sanctum; along the Alaknanda road stand Vriddha Badri at Animath (open year-round and revered in temple tradition as Vishnu's abode prior to Badrinath) and Yogdhyan Badri at Pandukeshwar (associated with King Pandu and serving as a winter ritual seat when Badrinath closes); while high above Tapovan in the Dhauliganga valley stands Bhavishya Badri at Subhain, tied to prophecies of Badrinath's future manifestation.",
+  "significance": "Administered largely under the Shri Badarinath-Kedarnath Temple Committee framework (with ASI monument protection at Adi Badri and Pandukeshwar), the five shrines map past, meditative, principal and future aspects of Badari Narayana across the Garhwal valleys.",
+  "variantsNote": "The standard Panch Badri list comprises Badrinath (Vishal Badri), Yogdhyan Badri, Bhavishya Badri, Vriddha Badri and Adi Badri. Expanded regional enumerations speak of Sapta Badri ('Seven Badris') by adding Ardha Badri and Dhyan Badri (at Urgam) or Narsingh Badri (at Joshimath), and occasional secondary lists swap Dhyan Badri or Narsingh Badri into a five-temple count."
+}

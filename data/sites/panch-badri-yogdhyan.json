@@ -1,0 +1,121 @@
+{
+  "id": "panch-badri-yogdhyan",
+  "slug": "panch-badri-yogdhyan",
+  "name": "Yogdhyan Badri Temple",
+  "altNames": [
+    "Yogadhyan Badri",
+    "Yogabadri"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vishnu (Yogdhyan Badri, seated in padmasana meditation)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia Sapta Badri article (temple point)",
+      "OpenStreetMap node 342105645 (Pandukeshwar village, about 90 m)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Pandukeshwar",
+    "district": "Chamoli",
+    "lat": 30.6339,
+    "lng": 79.5475,
+    "altitudeM": 1829,
+    "note": "Pandukeshwar village on the Rishikesh-Badrinath highway, 24 km from Joshimath. No OSM feature exists for the temple itself; the pin rests on the temple point with the mapped village node corroborating."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Yogdhyan Badri at Pandukeshwar in Chamoli district is the Panch Badri shrine where Vishnu sits in meditation, where tradition holds King Pandu's penance, and where Badrinath's festival image is worshipped through the winter.",
+  "legend": [
+    {
+      "text": "King Pandu, father of the Pandavas, spent his last days in penance here, meditating on Vishnu to be freed of the sin of killing two mating deer; the Pandavas in turn are said to have retired here after handing the kingdom to Parikshit.",
+      "attributedTo": "Local tradition as recorded by the Chamoli district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "853-854 CE (Katyuri copper plates)",
+        "text": "Copper plates found at Pandukeshwar record the early Katyuri rulers; the plates are published in Epigraphia Indica volume 31, where D. C. Sircar's study dates them to 853 and 854 CE, grants connected with a Narayana temple at Garudagrama linked to Badarikashrama.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "c. 850-1000 CE (temple dating)",
+        "text": "A modern scholar dates the Yogabadri temple to about 850-1000 CE and calls it the only temple of the central Himalaya built in a south Indian (Dravida) style, with ASI protection reported from 1942; the study itself could not be opened and the dating is carried as reported.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Pandukeshwar lies on the Rishikesh-Badrinath national highway, 24 km from Joshimath, with buses from Rishikesh, Dehradun and Delhi.",
+    "bestSeason": "Open through the year; snow and landslides can interrupt the road in winter and the monsoon."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Yogdhyan Badri (tourist place page)",
+      "url": "https://chamoli.gov.in/tourist-place/yogdhyan-badri/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "District Administration, Chamoli"
+    },
+    {
+      "title": "Panch Badri Circuit",
+      "url": "https://uttarakhandtourism.gov.in/tourism-circuit-details/panch-badri-circuit",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Uttarakhand Tourism Development Board"
+    },
+    {
+      "title": "Epigraphia Indica vol. 31 (Three Plates from Pandukesvar, pp. 277-298)",
+      "url": "https://archive.org/details/epigraphiaindicavol31_891_S",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Archaeological Survey of India (D. C. Sircar)"
+    },
+    {
+      "title": "Sapta Badri",
+      "url": "https://en.wikipedia.org/wiki/Sapta_Badri",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Pandukeshwar",
+      "url": "https://en.wikipedia.org/wiki/Pandukeshwar",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "OpenStreetMap node 342105645 (Pandukeshwar village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/342105645",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Chamoli district page, the Uttarakhand Tourism Panch Badri circuit page, and - the decisive addition - Epigraphia Indica volume 31 opened at archive.org, putting the 853/854 CE Katyuri copper plates on a published ASI edition rather than encyclopedic report (certain). The temple's 850-1000 CE Dravida-style dating, the ASI-1942 protection, the paired Vasudeva temple and the post-2011 rebuilding all rest on a scholarly study reachable only as leads and are carried as reported, attributed in text. WINTER-SEAT RESOLUTION: the utsava image's descent to Yogabadri is well sourced (including a scholarly account via lead), with the Joshimath-Narsingh 'notional transfer' variant recorded; no opened source assigns Badrinath's Rawal to Ukhimath (that is Kedarnath's winter seat). Coordinates: no OSM temple feature exists (six query variants tried); the Wikipedia temple point stands with the mapped village node 90 m away - approximate, disclosed. Honest negatives: badarikedar.org (BKTC) failed twice; a state 'Devwar' festival page is gone; the image's material differs across accounts.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "The temple enshrines an image of Vishnu in padmasana, described as golden, its tall cylindrical dome guarded by lions at the four corners of its base; the mandapa's original stone-slab roof is now clad in copper. The early-medieval Vasudeva (Narayana) temple stands deliberately paired beside it, with Lakshmi-Narayana and Ganesha shrines completing the group (reported).",
+  "significance": "One of the Panch Badri, confirmed on the Uttarakhand Tourism Panch Badri circuit and by the Chamoli district page (its position varies by list - fifth in the circuit's order, second in another's), and within the wider Sapta Badri group. When Badrinath closes for winter, Badrinath's utsava image is carried down in palanquin procession to rest in Yogabadri's garbhagriha and be worshipped here through the cold months; a variant tradition holds the transfer to be notional, to the Narsingh temple at Joshimath, with Badrinath's Rawal wintering at Jyotirmath or travelling south - the disagreement is recorded, and the opened accounts of the utsava image's descent to Pandukeshwar are the better sourced.",
+  "rebuilding": "The Lakshmi-Narayana shrine was heavily rebuilt after 2011 and the mandapa re-clad in copper (reported); ASI protection is reported from 1942. No other rebuilding records were opened.",
+  "ritualsNote": "The autumn palanquin descent from Badrinath and the spring return are the temple's great ritual events; worship of the Badrinath utsava image continues here while the parent temple is closed.",
+  "variants": "The temple's own dating to 850-1000 CE in Dravida style, and ASI protection from 1942, rest on a scholarly study not opened here and are carried as reported. The image material differs across accounts (golden, bronze or shaligram); the golden description is kept attributed. The winter-seat claim is told both as the utsava image's physical descent to Pandukeshwar and as a notional transfer to Joshimath's Narsingh temple."
+}

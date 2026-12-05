@@ -1,0 +1,150 @@
+{
+  "id": "palani-dhandayuthapani",
+  "slug": "palani-dhandayuthapani",
+  "name": "Palani Dhandayuthapani Temple",
+  "altNames": [
+    "Pazhani",
+    "Dhandayuthapani Swamy Temple",
+    "Tiruavinankudi",
+    "Thiruvavinankudi",
+    "Palani Murugan Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "kaumara"
+  ],
+  "deities": [
+    "Murugan (Dhandayuthapani)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 14306570151 'Palani Dhandayudhapani Temple' (place_of_worship): 10.4387504, 77.5203860 - the mapped hill-temple point (the adopted pin)",
+      "OpenStreetMap way 961119590 'Thiru Dandayuthapani Swami Kovil' (wikidata-linked sanctum building, member-node centroid about 10.43871, 77.52030) and the site relation 'Palani Temple Complex' - the same mapped complex",
+      "Wikipedia's hill-temple coordinate 10.438805, 77.520261 - about 15 m away (the seed-era note that the article 'gave no coordinates' is outdated)",
+      "TN Tourism's destination-page map link 10.438989, 77.520198 - about 33 m away"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Palani",
+    "district": "Dindigul",
+    "lat": 10.43875,
+    "lng": 77.52039,
+    "note": "Exact: the mapped hill temple (node + sanctum way + site relation) with two further witnesses 15 m and 33 m away. The record's previous pin was the Palani TOWN centre (Mapcarta/GeoNames); the correction moves it about 1.47 km south-west onto the hilltop shrine itself - pinning the hill temple, not the town. The foothill winch station (a mapped locality 530 m north-east) and the foothill Tiruavinankudi temple are deliberately not the pin; the foothill shrine has no separate record in this atlas (a future one must be kept distinct)."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Arulmigu Dhandayuthapani Swamy Temple crowns the Sivagiri hill at Palani in Tamil Nadu's Dindigul district - the third of the six Arupadai Veedu, the great pilgrimage shrines of Murugan. Here the god is worshipped not as a warrior but as a renunciate boy: shorn, loincloth-clad, staff in hand - Dhandayuthapani, 'he who bears the staff'. The hill temple, its foothill Tiruavinankudi shrine and the Perianayaki amman temple form a single temple-town system administered by the HR&CE Department, and among Tamil Nadu's most visited temples it draws kavadi-bearers and head-shaving pilgrims year-round, most intensely at Thai Poosam. The murti is held by tradition to be the siddha Bogar's navapashanam work.",
+  "legend": [
+    {
+      "text": "Narada brought Shiva a gnana-palam, the fruit of knowledge, which could not be divided. When the prize went to whichever son first circled the world, Murugan sped off on his peacock - but Ganesha simply walked around his parents, judging them his whole world, and won the fruit. Cheated, Murugan renounced Kailasha, shed his ornaments, and stood on the Sivagiri hill as a young ascetic with a staff; when a consoling Avvaiyar addressed him 'Pazham Nee' - 'you yourself are the fruit' - the place took the name Pazhani.",
+      "attributedTo": "Tamil Murugan tradition, as given by TN Tourism, Dinamalar and the lead article"
+    },
+    {
+      "text": "The siddha Bogar, aided by his disciple Pulipani, compounded nine substances - navapashanam - whose mixture is held to form medicine, and sculpted the standing murti from it; his shrine in the temple's south-western corridor is said to connect by a tunnel to a cave where he still meditates.",
+      "attributedTo": "Siddha tradition, as given by the opened accounts (TN Tourism dates the idol to '550 to 300 BCE' - a traditional figure, not asserted)"
+    },
+    {
+      "text": "Idumban, bearing the Sivagiri and Sakthigiri hills on a shoulder-pole for the sage Agastya, set them down at Palani and could not lift one again - the boy on the summit was Murugan himself. His shoulder-pole is remembered as the origin of the pilgrim kavadi.",
+      "attributedTo": "Tamil tradition (the Idumban cycle), as given by the opened accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sangam corpus onward",
+        "text": "The Tirumurukarrupatai of Nakkeerar names Thiruaavinankudi, and Arunagirinathar's fifteenth-century Thirupugazh glorifies Palani; Dinamalar records the temple as sung by Nakkeerar and Arunagirinathar - attributions carried as tradition (the Palani Andadi's Nakkeerar link was not directly confirmed).",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Chera founding (traditional)",
+        "text": "Temple tradition credits a Chera king - 'Cheraman Perumal' - with building the hill temple between the second and fifth centuries CE, after Murugan revealed a neglected idol to the king in a dream; Dinamalar instead says the temple is about 1,300 years old. Neither claim is epigraphically verified here.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          0
+        ]
+      },
+      {
+        "era": "Chola to Nayak patronage",
+        "text": "Inscription-based summaries record Chola expansion from the tenth century, thirteenth-century Pandya grants (Jatavarman Sundara Pandyan I, Jatavarman Vira Pandyan II, and a village grant of about 1300 by Maravarman Kulasekara Pandyan I), Vijayanagara patronage through the fourteenth to sixteenth centuries, and Madurai Nayak works including Tirumalai Naicker's renovations - reported from secondary summaries, not verified against the epigraphs.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Thai Poosam - the full moon of Thai (January-February), the great festival",
+    "Panguni Uthiram (March-April)",
+    "Vaikasi Visakam (May-June)",
+    "Soora Samharam / Skanda Sashti (October-November)",
+    "Tirukarthikai (November-December)"
+  ],
+  "visiting": {
+    "howToReach": "Palani stands on NH83, about 100 km south-west of Coimbatore (airport about 114 km) and 56 km from Dindigul; Palani railway station (the Dindigul-Pollachi line) is about 2 km away and the bus stand 1 km. The winch and rope-car run roughly 07:00-12:30 and 13:30-17:00, from 04:00 on festival days.",
+    "bestSeason": "A year-round pilgrim destination; Thai Poosam draws the greatest crowds.",
+    "officialUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/arulmigu-dhandayuthapani-swamy-temple-palani"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Dhandayuthapani Swamy Temple, Palani",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/arulmigu-dhandayuthapani-swamy-temple-palani",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Nadu Tourism, Government of Tamil Nadu (opened live: the legend, the Bogar navapashanam tradition with its traditional dating, the Chera founding claim, the 670 steps with elephant path, winch and ropeway, Thai Poosam, the map point)"
+    },
+    {
+      "title": "HR&CE Minister inspects development works at Palani temple",
+      "url": "https://dindigul.nic.in/?p=63078",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Dindigul District Administration, Government of Tamil Nadu (re-opened live: the temple's official name 'Arulmigu Dhandayuthapani Swamy Temple' and its HR&CE management)"
+    },
+    {
+      "title": "Dhandayuthapani Swamy Temple",
+      "url": "https://en.wikipedia.org/wiki/Dhandayuthapani_Swamy_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the article now carries hill-temple coordinates - the seed-era note is outdated; the legend and architecture skeleton, the inscription-based dynastic history, the 1984/2002-2004 idol-replacement controversy, and the foothill Six-Abodes nuance)"
+    },
+    {
+      "title": "Sri Dandayuthapani (Kuzhandhai Valayuthar) temple (Dinamalar page 18)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=18",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the Avvaiyar naming, the navapashanam nine-substances account with Pulipani, the third-abode standing, the festivals, the 690-steps figure and the temple-history narrative)"
+    },
+    {
+      "title": "OpenStreetMap node 14306570151: Palani Dhandayudhapani Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/14306570151",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped hill-temple point)"
+    },
+    {
+      "title": "OpenStreetMap way 961119590: Thiru Dandayuthapani Swami Kovil",
+      "url": "https://www.openstreetmap.org/api/0.6/way/961119590",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped sanctum building and the 'Palani Temple Complex' site relation)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's official source re-opens and confirms (the Dindigul press release naming the temple under HR&CE), and the lead article now carries coordinates - closing the seed-era 'no coordinates' gap. The official layer is rounded out by TN Tourism's destination page opened live (legend, Bogar tradition, Chera claim, ascent services, Thai Poosam, map point); Dinamalar supplies the field-level secondary. The three legend strands (fruit-contest renunciation with the Pazham-naming, the Bogar navapashanam, the Idumban kavadi origin) are all carried as attributed tradition; the dynastic history stays probable with its single-source basis disclosed; the idol-controversy is kept lead-level. The Arupadai Veedu membership is stated in the circuit file's own wording (member order 3, never edited); the foothill nuance recorded without creating a record. Coordinates: exact at last - the mapped OSM node, sanctum way and site relation with Wikipedia 15 m and the TN Tourism map link 33 m away; the pin corrects 1.47 km from the town centre onto the hill temple. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The sanctum atop Sivagiri - the higher of Palani's two hills - is early Dravidian in form, ringed by a covered ambulatory with Pandyan traces and walls carrying old Tamil inscriptions, and the gold-plated vimanam rises above the garbhagriha. The inner precincts hold shrines to Shiva, Parvati, Ganesha and Bogar. The ascent is by the stepped hill path, the winding elephant track, or the winch and rope-car services.",
+  "significance": "The third abode of the six Arupadai Veedu - with Thiruparankundram, Thiruchendur, Swamimalai, Thiruthani and Pazhamudircholai, in this atlas's circuit listing - and among the most visited temples in Tamil Nadu. The navapashanam murti and Palani Panchamritam (a Geographical-Indication-tagged prasadam) are its emblems. One nuance the lead article records: the foothill Thiruavinankudi temple is itself held by some to be the abode counted among the six - the hill-foothill system here is treated as one shrine-complex, and no separate foothill record exists in this atlas.",
+  "ritualsNote": "Abhishekam - oil, sandalwood paste, milk - is the principal rite, and the overnight sandalwood paste becomes the distributed rakala chandanam. Tonsuring in imitation of the god's renunciation is central to the pilgrimage; devotees carry kavadis, and many walk barefoot from distant places after a forty-eight-day vow. Priests of the hereditary community alone approach the sanctum.",
+  "variants": "The step count conflicts (670 per TN Tourism, 690 per Dinamalar) and the opening hours differ slightly across the accounts; both recorded. The founding datings conflict gently - '2nd to 5th century CE by the Cheraman Perumal' (Wikipedia, TN Tourism) against 'about 1,300 years ago' (Dinamalar) - and both are traditional, none epigraphically verified here; TN Tourism's Bogar figure of '550 to 300 BCE' is likewise traditional. The inscription-based dynastic history (Pandya grants, Vijayanagara patronage, Tirumalai Naicker) and the winch/rope-car service dates rest on the lead article's summaries - probable, never asserted as opened epigraphs. The 1984 and 2002-2004 idol-replacement controversy (a panchaloha substitute consecrated in January 2004 and removed after opposition, with later police and IIT-Madras examinations) is lead-level and carried as such. The Palani Andadi's attribution to Nakkeerar rests only on Dinamalar's general 'sung by Nakkeerar' - kept traditional. Name variants: Pazhani/Palani, Dhandayuthapani/Dandayuthapani, Tiruavinankudi/Thiruaavinankudi (the Sangam form). Failed fetches: the HR&CE portal palanimurugan.hrce.tn.gov.in (root returned no content, /en/ 404) and one photon query form (found only the foothill 'Dhandayuthapani Station' locality)."
+}

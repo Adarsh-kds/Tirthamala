@@ -1,0 +1,146 @@
+{
+  "id": "kamakhya-temple",
+  "slug": "kamakhya-temple",
+  "name": "Kamakhya Temple",
+  "altNames": [
+    "Kamarupa Kamakhya",
+    "Kamrup Kamakhya",
+    "Kameswari",
+    "Maa Kamakhya Devalaya"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kamakhya",
+    "Kameswari",
+    "Umananda (Bhairava, per the Peetha Nirnaya list)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (26°09'59\"N 91°42'20\"E)",
+      "Mapcarta (OpenStreetMap-based) listing for Maa Kamakhya Mandir, 26.16679 N 91.70538 E"
+    ],
+    "state": "Assam",
+    "city": "Guwahati",
+    "district": "Kamrup Metropolitan",
+    "lat": 26.1667,
+    "lng": 91.7054
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Kamakhya Temple crowns Nilachal Hill in western Guwahati and is one of the most prominent Shakta shrines of eastern India, where the goddess is worshipped as a natural yoni-shaped cleft in the rock, fed by a spring. It is associated with the Shakti Peetha tradition and with the annual Ambubachi observance.",
+  "legend": [
+    {
+      "text": "In the widespread Shakti Peetha narrative, the body of Sati was dispersed across the land after her self-immolation, and the sites where parts fell became sacred to the goddess. The Government of Assam's district tourism page states the tradition that Sati's reproductive organ settled on the earth at this place, and notes a second strand of tradition that links the shrine with the goddess Kali. Lists of Peethas differ from text to text; this account follows the tradition as given in the cited tourism source rather than any one Sanskrit list.",
+      "attributedTo": "Peetha tradition as reported by the Kamrup Metropolitan district tourism page"
+    },
+    {
+      "text": "The Kalika Purana, a Sanskrit text usually placed around the 10th century, praises Kamakhya as the granter of desires and the young consort of Shiva. The Yogini Tantra, another text of the Kamarupa tradition, links the goddess with Kali and stresses the creative meaning of the yoni. Both are cited here as literary tradition, not as evidence of the temple's date.",
+      "attributedTo": "Kalika Purana and Yogini Tantra, as summarised in secondary literature"
+    },
+    {
+      "text": "A popular story holds that the older temple was destroyed by Kala Pahar, a military commander of the 16th-century Bengal sultanate, and rebuilt afterwards. The district tourism page repeats this account. Some modern historians regard the attribution to Kala Pahar as doubtful and suggest an earlier destruction during the Bengal sultan's campaign of 1498; the sources opened for this record do not settle the question.",
+      "attributedTo": "Local and popular tradition; scholarly reassessment noted in secondary literature"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th century onward",
+        "text": "Copper-plate inscriptions of the Mlechchha dynasty of Kamarupa, including a 9th-century Tezpur grant, are reported to contain the earliest epigraphic references to the goddess of this hill, and rulers of that line are credited with building or rebuilding a shrine here. The inscriptions themselves were not opened for this record.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "16th century",
+        "text": "Both the Assam government page and secondary accounts agree that the present superstructure dates from a Koch-period rebuilding in 1565, carried out under King Nara Narayan with his brother and general Chilarai. Worship was reportedly revived under the earlier Koch ruler Vishwasingha.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "17th and 18th centuries",
+        "text": "After the Ahom kings took control of the region, they are recorded as renovating and adding to the temple, notably Rudra Singha (reigned 1696-1714) and Siba Singha (reigned 1714-1744).",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ambubachi Mela, the annual observance in mid-June marking the goddess's yearly menstruation, when the temple is closed for a period and then reopens",
+    "Durga Puja during Navaratri",
+    "Manasa Puja",
+    "Vasanti Puja",
+    "Pohan Biya"
+  ],
+  "visiting": {
+    "howToReach": "The temple stands on Nilachal Hill about 7 km from central Guwahati, and Kamakhya Junction railway station lies roughly 1.5 km away. Guwahati has an airport and is the main rail and road hub of Assam. Expect very heavy crowds during Ambubachi and Navaratri.",
+    "officialUrl": "https://www.maakamakhya.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kamakhya Temple",
+      "url": "https://kamrupmetro.assam.gov.in/tourist-place-detail/218",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kamrup Metropolitan District, Government of Assam"
+    },
+    {
+      "title": "Kamakhya Temple (Maa Kamakhya Devalaya)",
+      "url": "https://www.maakamakhya.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kamakhya Temple (Bardeuri Samaj)"
+    },
+    {
+      "title": "Kamakhya Temple",
+      "url": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Maa Kamakhya Mandir Map",
+      "url": "https://mapcarta.com/W157586070",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Location, Nilachal Hill setting, yoni-like cleft with spring, 1565 Koch rebuilding under Chilarai, festivals and Bardeuri management checked across the Assam government page and the temple's own site. Coordinates from two sources agree within about 30 m. Mlechchha-period inscriptions, Ahom-period renovations, Nilachal style details and the Kala Pahar reassessment rest on a lead source only and are marked probable or attributed; primary inscriptions and the Kalika Purana were not opened. No Bhairava name is given because no opened source states one. Tier A word count checked against the 600 minimum. Audit 2026-09-30: re-opened Assam government page, temple site and Wikipedia; Kala Pahar account, 1565 Chilarai rebuild, three chambers, six forms, Shiva/Vishnu shrines, Bardeuri Samaj, Ambubachi, Mlechchha/Tezpur grant, Vishwasingha, Ahom reigns, 1498 reassessment and coordinates confirmed. Could not re-check: Sati/Kali wording on the Assam page, Durga/Manasa/Vasanti Puja and Pohan Biya on the temple site, 1.5 km railway distance. | Exact-data pass 2026-10-04: stotra 'Hari kshetre Kamarupi' and Peetha Nirnaya entry (Kamagiri, yoni, Kamakhya, Umananda) agree on place and goddess; Guwahati, Kamrup Metropolitan, Assam confirmed by the district government page and temple site. Bhairava Umananda added from the Peetha Nirnaya list (secondary transcription).",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The complex is the type example of what art historians call the Nilachal style: a hemispherical brick dome rising over a cruciform base, with a shikhara that carries curved Bengal-type roof forms on its projecting faces. The Assam government page describes three main chambers. The western chamber is rectangular; the middle chamber is square and holds inscriptions and images of Naranarayana; and the eastern chamber, set in a cave-like space, contains the yoni-like cleft in the bedrock with a natural spring, which is the focus of worship and is not an idol carved by hand. The same page notes further shrines on the hill, including five Shiva temples and three Vishnu temples such as Kedara, Gadadhara and Pandunath, and it lists six forms of the goddess honoured in the complex: Sundari, Tripura, Tara, Bhuvaneshvari, Bagalamukhi and Chinnamasta.",
+  "rebuilding": "The visible temple is the product of rebuilding after earlier losses. The 1565 Koch reconstruction gave the sanctuary its present dome and plan, and Ahom-period patrons later repaired and extended it. Day-to-day management is customary rather than by a state body: the temple's own website says the Bardeuri Samaj, made up of four families of Bardeuris, holds the customary right to run religious and secular affairs through elected representatives called Doloi.",
+  "significance": "Kamakhya is regarded as a foremost centre of Shakta and Tantric worship in India, and pilgrims come from across the country. The Assam government page describes it as a place where Aryan and non-Aryan communities meet, a reminder of the layered local cults that were absorbed into the goddess's worship over many centuries. Because the goddess is worshipped in aniconic form, the site has long been a reference point in discussions of the sacredness of the female principle in Hindu tradition.",
+  "ritualsNote": "The temple's official site states that during Ambubachi the shrine closes to devotees for prescribed ritual days and then reopens with modified arrangements because of heavy attendance. Specific darshan times and online booking are published by the temple and change often, so check them directly before travelling.",
+  "variants": "Lists of Shakti Peethas differ between texts. The stotra reads 'Hari-kshetre Kamarupa'. The Peetha Nirnaya list names Kamagiri (Kamarupa) with the yoni, the goddess Kamakhya and the Bhairava Umananda; the sources opened here attribute Kamakhya to the tradition of Sati's reproductive organ, and also mention a Kali-linked strand. The destruction of the earlier temple is attributed by popular tradition to Kala Pahar, while some modern scholarship suggests a different account."
+}

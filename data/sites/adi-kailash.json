@@ -1,0 +1,116 @@
+{
+  "id": "adi-kailash",
+  "slug": "adi-kailash",
+  "name": "Adi Kailash (Chhota Kailash)",
+  "altNames": [
+    "Chhota Kailash",
+    "Chota Kailash",
+    "Little Kailash",
+    "Shiva Kailash",
+    "Baba Kailash"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva",
+    "Parvati"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "PeakVisor peak point30.31899,80.63272; https://peakvisor.com/peak/adi-kailash.html, checked2026-10-31. This supplies a regional map marker, not a corroborated summit survey.",
+      "Martin Moran, Himalayan Journal63 (2007), Central Adi Kailash sector:30 degrees 19'N,80 degrees 39'E, https://www.himalayanclub.org/hj/63/7/three-weeks-in-paradise-exploring-the-adi-kailash-range/, checked2026-10-31. Independent expedition account locates the same Jolingkong mountain; its rounded coordinate is about1.7km east of PeakVisor."
+    ],
+    "state": "Uttarakhand",
+    "city": "Near Gunji, Dharchula tehsil (Byans valley)",
+    "district": "Pithoragarh",
+    "lat": 30.31899,
+    "lng": 80.63272,
+    "note": "Mountain-area marker, not a temple entrance or an exact summit coordinate. Expedition and mapping references corroborate the Adi Kailash/Jolingkong mountain sector but differ at summit-point scale. No precise elevation is asserted."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Adi Kailash, or Chhota Kailash, is a sacred mountain above Jolingkong in Pithoragarh district, Uttarakhand. Its resemblance to Mount Kailash and its association with Shiva and Parvati make the mountain and nearby lakes a pilgrimage destination in the Kumaon Himalaya. [1, 2]",
+  "legend": [
+    {
+      "text": "The district administration describes Adi Kailash as a counterpart of Mount Kailash, associated with Shiva and Parvati. It identifies Parvati Sarovar and Gauri Kund as sacred waters at the mountain's foot. These place associations belong to the living pilgrimage tradition, rather than a dated account of the mountain's religious beginnings. [1]",
+      "attributedTo": "Local Shaiva tradition recorded by Pithoragarh District Administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1973 temple, recorded retrospectively",
+        "text": "Expedition leader Martin Moran's published account dates the erection of a temple at Parvati Tal to 1973 and describes the development of a pilgrimage path from Kuthi to Jolingkong. This is an attributed retrospective account, not a foundation inscription or proof that devotion began in that year. [2]",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "8 October 2004",
+        "text": "The Indian Mountaineering Foundation records a successful ascent by an international team led by Andy Perkins and Martin Welch, using the southwest ridge. The climbers deliberately stopped a few metres below the highest point in respect for the mountain's sanctity. The account distinguishes a mountaineering ascent from physically standing on the sacred summit. [3]",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "The approach runs through Dharchula and Gunji towards Kuthi and Jolingkong. Before arranging travel, consult Pithoragarh district authorities about current access, permissions and road conditions. Historical expedition permits and old walking itineraries should not be used as current travel instructions. [1, 2]",
+    "officialUrl": "https://pithoragarh.nic.in/tourist-place/adi-kailash/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Adi Kailash: sacred mountain, temple and lakes",
+      "url": "https://pithoragarh.nic.in/tourist-place/adi-kailash/",
+      "type": "official",
+      "publisher": "Pithoragarh District Administration",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Three Weeks in Paradise: Exploring the Adi Kailash Range, Himalayan Journal63,2007",
+      "url": "https://www.himalayanclub.org/hj/63/7/three-weeks-in-paradise-exploring-the-adi-kailash-range/",
+      "type": "primary",
+      "publisher": "Martin Moran / The Himalayan Club",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Adi Kailash2004: expedition report",
+      "url": "https://www.indmount.org/IMF/adikailash2004",
+      "type": "primary",
+      "publisher": "Indian Mountaineering Foundation",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Eastern Kumaun, Adi Kailash Range, Ishan Parbat, first ascent, AAJ2007",
+      "url": "https://publications.americanalpineclub.org/articles/12200737002/Asia-India-Himachal-Pradesh-Kumaun-Eastern-Kumaun-Adi-Kailash-Range-Ishan-Parbat-First-Ascent",
+      "type": "primary",
+      "publisher": "Martin Moran / American Alpine Club",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Adi Kailash: mapped peak location",
+      "url": "https://peakvisor.com/peak/adi-kailash.html",
+      "type": "lead",
+      "publisher": "PeakVisor",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Site identity, district, Shiva/Parvati association and Jolingkong pilgrimage landscape checked against official district description, independent expedition literature and IMF2004report. HJ and AAJ accounts are by the same author, not independent witnesses; IMF corroborates the dated ascent. Retained area accuracy: primary expedition coordinate30 degrees 19'N80 degrees 39'E differs by about1.7km from PeakVisor marker30.31899,80.63272. Both confirm the same mountain sector; neither supports a confidently exact common summit point. Heights5925(IMF),approximately5975(HJ),approximately5950(AAJ),5945(PeakVisor) and6191(old district page) are not silently harmonised; removed numerical altitude. Omitted ranked Panch Kailash list, uncorroborated Jonglingkong Peak alias and merged lake aliases. Om Parvat remains separate.1973temple date explicitly attributed to Moran. No current permit availability, fixed opening season or guaranteed road access asserted. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The pilgrimage landscape combines a natural mountain with lakeside worship. Pithoragarh district describes a Shiva temple and sacred waters, while expedition accounts describe the distinctive mountain profile seen from Jolingkong. The mountain, lakes and built shrine are related features, rather than a single temple building or interchangeable map points. [1, 2]",
+  "significance": "The mountain's sacred identity is documented both by local tourism authorities and by climbers who respected restrictions on touching its highest point. Adi Kailash should be distinguished from Ishan Parbat, also called Adi Kailash II, the higher neighbouring mountain identified in expedition literature. [2-4]",
+  "ritualsNote": "Pilgrimage focuses on darshan of the mountain and worship in the lakeside landscape. A pilgrimage visit does not imply an ascent of the peak; the historical climbing account describes a technical mountain route. [1, 3]",
+  "variants": "This record identifies the sacred mountain above Jolingkong. Om Parvat is a separate destination and is not used as an alias. Published summit heights vary; the expedition literature places Adi Kailash at roughly 6,000 metres, so no survey-grade altitude is assigned. [2-5]"
+}

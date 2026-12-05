@@ -1,0 +1,140 @@
+{
+  "id": "kaliyar-sharif",
+  "slug": "kaliyar-sharif",
+  "name": "Kaliyar Sharif Dargah",
+  "altNames": [
+    "Piran Kaliyar Sharif",
+    "Sabir Pak Dargah",
+    "Piran Kaliyar",
+    "Dargah Sabir Pak",
+    "Kaliyar Shareef"
+  ],
+  "kind": "dargah",
+  "traditions": [
+    "islamic"
+  ],
+  "deities": [
+    "Alauddin Ali Ahmed Sabir Kaliyari"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Pilgrim Map atlas entry for Dargah Hazrat Sabir-e-Pak, Piran Kaliyar Sharif: 29.9234, 77.9342",
+      "Corroborating compilation cluster within about 150 m (Google Maps-derived 'Khadim's House' and 'Thana Kaliyar' targets); the mapped OSM village node 508 m east is the village centroid, not the shrine"
+    ],
+    "state": "Uttarakhand",
+    "city": "Piran Kaliyar, Roorkee",
+    "district": "Haridwar",
+    "lat": 29.9234,
+    "lng": 77.9342,
+    "note": "First reliable coordinate for this record: a curated atlas point for the shrine complex, corroborated only by map-compilation targets, so the position is approximate. OpenStreetMap has no dargah feature and Wikipedia carries no coordinates."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Kaliyar Sharif (Piran Kaliyar Sharif) beside the Upper Ganga Canal near Roorkee in Haridwar district, Uttarakhand, enshrines the Chishti saint Alauddin Ali Ahmed Sabir Kaliyari (Sabir Pak, died 1291), eponym of the Sabiriyya branch of the order, and draws devotees of many faiths to one of north India's largest Urs gatherings.",
+  "legend": [
+    {
+      "text": "Chishti tradition holds that Sabir, placed in charge of Baba Farid's community kitchen at Pakpattan, ate nothing from it for years, sustaining himself on wild plants; impressed, Farid named him 'the patient one' (Sabir) and later sent him to Kaliyar, where he meditated beneath a gular tree until his death.",
+      "attributedTo": "Chishti hagiographic tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "13th century",
+        "text": "Tradition places Sabir at Kaliyar from about 1253 as its spiritual guardian; he died there on 13 Rabi al-awwal 690 AH (1291 by the usual reckoning) and was buried at his meditation site. The waqf board's account gives his birth at Kohtwaal in Multan district in 592 AH, while other accounts say Herat.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          4
+        ]
+      },
+      {
+        "era": "15th-16th century",
+        "text": "The present tomb is believed to date from the fifteenth and sixteenth centuries, with Sufi accounts attributing its construction to Sultan Ibrahim Lodi.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "19th-20th century",
+        "text": "By the time of the 1909 Saharanpur District Gazetteer the annual Urs already drew thousands of Hindus and Muslims, and a pilgrim town grew around the shrine.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Urs, from the first sighting of Rabi al-awwal to the Qul Sharif on the 13th and Gusal Sharif on the 14th"
+  ],
+  "visiting": {
+    "howToReach": "About 9-10 km from Roorkee railway station by road, 17 km from Haridwar, with Jolly Grant airport at Dehradun the nearest; the shrine stands beside the Upper Ganga Canal at Piran Kaliyar village.",
+    "officialUrl": "https://kaliyarshrifsabirpiya.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sabiri branch and devotional practices (Routledge Handbook on Sufism, Chishtiyya chapter)",
+      "url": "https://ebrary.net/261568/education/sabiri_branch_devotional_practices",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Routledge (via ebrary)"
+    },
+    {
+      "title": "Piran Kaliyar: Uttarakhand's Sufi Heart",
+      "url": "https://www.livehistoryindia.com/story/monuments/piran-kaliyar-uttarakhands-sufi-heart",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Live History India, 2019"
+    },
+    {
+      "title": "Piran Kaliyar (Tourist Places)",
+      "url": "https://haridwar.nic.in/tourist-place/piran-kalier/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Haridwar, Government of Uttarakhand"
+    },
+    {
+      "title": "Peeran Kaliyar, Roorkee (Places and Centres)",
+      "url": "https://uttarakhandwaqfboard.uk.gov.in/places-centres/peeran-kaliyar-roorkee/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Uttarakhand Waqf Board"
+    },
+    {
+      "title": "Dargah Sabir Pak - Kaliyar Sharif (shrine site)",
+      "url": "https://kaliyarshrifsabirpiya.com/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Dargah Sabir Pak site (describes itself as powered by the sajjada-nashin; institutional account)"
+    },
+    {
+      "title": "Dargah Hazrat Sabir-e-Pak - Piran Kaliyar Shareef",
+      "url": "https://www.pilgrimmap.com/site/dargah-hazrat-sabir-e-pak-piran-kaliyar-shareef-uttarakhand-0ddae831",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Pilgrim Map (curated atlas)"
+    },
+    {
+      "title": "Kaliyar Sharif",
+      "url": "https://en.wikipedia.org/wiki/Kaliyar_Sharif",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened a Routledge Handbook chapter on the Sabiriyya (scholarly), Live History India's sourced feature, the Haridwar district page and the Uttarakhand Waqf Board page (both official), the shrine's own site (primary institutional, self-described as backed by the sajjada-nashin), a curated atlas entry and Wikipedia as lead. The thirteenth-century dates are traditional (hijri date primary; Gregorian equivalents vary), and the Lodi attribution of the present tomb is traditional. Failed fetches recorded: uttarakhandtourism.gov.in renders an empty JS shell, dargahkaliyarsharif.in returned HTTP 403, a scholarly PDF on Sabir's life could not be fetched. Coordinates: OpenStreetMap has no dargah feature and Wikipedia carries none, so the first coordinate is the curated atlas point, corroborated only by map-compilation targets within about 150 m; classified approximate under D15 with the limitation disclosed. Urs crowd scale is the shrine's own figure, attributed. Birthplace conflict (Kohtwaal/Multan versus Herat) recorded in the history text.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "The shrine is the foundational seat of the Sabiri Chishti lineage, whose silent tradition resurfaced with Abd al-Quddus Gangohi (died 1537), and a celebrated emblem of shared Hindu-Muslim devotion in north India.",
+  "architecture": "A domed tomb with medieval jali screens, a white-marble inner chamber and courtyard, four gateways and an adjoining mosque, with the venerated gular tree of the saint's meditation standing in the complex.",
+  "ritualsNote": "Pilgrims offer chadar and perform ziyarat; Thursday Khatam Sharif with qawwali and daily langar are held, and once a year the tomb is washed with rose water in the Gusal Sharif ceremony. The shrine's own site describes about four to five lakh devotees at the annual Qul Sharif."
+}

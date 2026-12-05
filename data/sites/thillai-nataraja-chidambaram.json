@@ -1,0 +1,140 @@
+{
+  "id": "thillai-nataraja-chidambaram",
+  "slug": "thillai-nataraja-chidambaram",
+  "name": "Thillai Nataraja Temple, Chidambaram",
+  "altNames": [
+    "Chidambaram Nataraja Temple",
+    "Thillai Nataraja",
+    "Thillai Nataraja Temple",
+    "Kovil",
+    "Puliyur",
+    "Pundarikapuram",
+    "Vyagrapuram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Nataraja)",
+    "Govindaraja (Vishnu, in a shrine within the complex)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (11.39944, 79.69333)",
+      "Mapcarta / OpenStreetMap way (11.39978, 79.69363)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Chidambaram",
+    "district": "Cuddalore",
+    "lat": 11.3997,
+    "lng": 79.6935
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Thillai Nataraja Temple at Chidambaram in Cuddalore district is the great Tamil shrine of Shiva as Nataraja, the Lord of the Dance, and the site of the golden-roofed Kanaka Sabha (Ponnambalam). It holds a double place in Shaiva tradition, as the ether (akasha) temple among the Panch Bhoota Sthalams and the Kanaka Sabhai of the Pancha Sabhai.",
+  "legend": [
+    {
+      "text": "According to the temple tradition set out in the Sanskrit Chidambara Mahatmya and the Tamil Koyil Puranam, the sages Patanjali and Vyaghrapada practised austerities in the forest of Thillai. Pleased, Shiva is said to have shown them his dance of bliss (ananda tandava) there, and the two sages are remembered as the founders of the shrine's worship.",
+      "attributedTo": "Chidambara Mahatmya and Koyil Puranam, as summarised in published scholarship on the temple"
+    },
+    {
+      "text": "A second story tells of a dance contest between Shiva and the goddess, who became Kali at the nearby Thillai Kali shrine. Shiva is said to have won by raising his foot to the level of his head, a pose (urdhva tandava) the goddess would not match.",
+      "attributedTo": "Local Shaiva tradition, recorded in accounts of the temple's mythology"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th century onward",
+        "text": "The Nayanar saints Appar and Sambandar sing of the dancing Lord of Chidambaram in the Tevaram hymns, and Sundarar and later Manikkavacakar are also linked to the shrine, so a Shiva temple of importance existed at Thillai by the early medieval period. The town later became a centre of Chola devotion to Nataraja.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "10th to 13th century (Chola period)",
+        "text": "The Chola kings treated Nataraja as a family deity, and the Chola period is when much of the present temple took shape. Published accounts disagree on details: one credits Aditya I with gilding the golden hall, while another names Parantaka I as the builder of the golden roof and its associated halls. Later Chola kings, notably Kulottunga I, are recorded as carrying out extensive renovations in the late 11th and early 12th centuries.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "13th to 17th century",
+        "text": "Pandya and Vijayanagara patrons added and repaired the great gateways. Published sources agree that the north gopura is associated with Krishnadevaraya in the 16th century, but give differing dates for it, and Nayaka rulers repainted and extended halls in the 17th century.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Aani Tirumanjanam (June to July)",
+    "Margazhi Tiruvadirai / Arudra Darisanam (December to January)",
+    "Maha Shivaratri dance festival (Natyanjali)"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from November to February are the most comfortable, and coincide with the Margazhi Tiruvadirai festival.",
+    "closedSeason": "Open throughout the year.",
+    "howToReach": "Chidambaram lies on the Chennai to Thanjavur railway line and on the national highway, roughly 200 to 250 km south of Chennai; Chennai is the nearest major airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nataraja Temple, Chidambaram (Cuddalore District, Government of Tamil Nadu)",
+      "url": "https://cuddalore.nic.in/tourist-place/chidamabaram/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Cuddalore District Administration"
+    },
+    {
+      "title": "The Chidambara Rahasyam",
+      "url": "https://www.brhat.in/dhiti/chidambararahasyam",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Brhat"
+    },
+    {
+      "title": "Thillai Nataraja Temple, Chidambaram",
+      "url": "https://en.wikipedia.org/wiki/Nataraja_Temple,_Chidambaram",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Pancha Sabhai",
+      "url": "https://en.wikipedia.org/wiki/Pancha_Sabhai",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Nataraja Temple Map (OpenStreetMap-based)",
+      "url": "https://mapcarta.com/W128522917",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: district page confirms the five sabhas, 21,600 gold sheets, 72,000 nails, the two festivals; Brhat confirms Chola epigraphic patronage, about 250 Dikshitar families, priest-and-trustee role; Wikipedia confirms Aditya I and Parantaka I, Kulottunga I, gopura dates incl. Krishnadevaraya north gopura, Nayaka 17th-century repair, Tevaram saints, Rajaraja recovery, Kali contest, Natyanjali; Pancha Sabhai page confirms Kanaka Sabha; both coordinate sources agree. Removed the claim that the Nataraja bronze was moved to safety in the 18th century, which no opened source supports. Could not re-check from the cited pages: the Chidambara Mahatmya and Koyil Puranam attribution for the Patanjali and Vyaghrapada legend, the Panch Bhoota listing, the five-steps symbolism. No inscription or scripture was opened directly. | Exact-data pass 2026-10-04: altNames cleaned: 'Kanaka Sabhai', 'Ponnambalam' and 'Koyil (the temple)' removed because the first two name halls inside the temple and the third is a descriptive word, not a name; Wikipedia-listed names for the town and temple (Puliyur, Pundarikapuram, Vyagrapuram, Kovil) added. Panch Bhoota (ether) and Pancha Sabhai (Kanaka Sabha) membership confirmed by Wikipedia's Pancha Sabhai table and the Cuddalore district page. Coordinates re-checked: GeoNames Chidambaram town 11.39933, 79.691443 agrees with the stored 11.3997, 79.6935 within about 0.2 km. No change to verified status.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The complex is laid out in concentric enclosures around the innermost sanctum, with four tall gopurams on the cardinal sides covered in stone and stucco figures. The eastern and western gateways are known for panels showing dance postures from the Natya Shastra, which link the temple to the Bharatanatyam tradition. At the centre stands the Chit Sabha, reached by five steps which tradition equates with the five syllables of the Panchakshara mantra, and beside it the Kanaka Sabha (Ponnambalam), whose roof is covered with gold plates. Local tradition, repeated on the district's official page, reads the roof's 21,600 gold sheets as the number of breaths in a day and its 72,000 nails as the body's channels, and treats the whole temple as a model of the human body. The sanctum contains the famous Rahasyam: a curtained space in which worship is offered to the formless (akasha) aspect of Shiva rather than to an image. Other notable structures include the Nritya Sabha, a hall of richly carved pillars, and a large pillared hall (Raja Sabha) used as a pilgrim resting place.",
+  "rebuilding": "The temple suffered in the turmoil of the 14th century and again in the wars of the 18th century, which affected the town. Ongoing upkeep is carried out in the temple's own tradition, and the sanctum remains under the management of its hereditary priests.",
+  "significance": "Chidambaram is the Shaiva temple most closely tied to Shiva's cosmic dance, and Shaiva writers call it simply the Koyil, 'the temple'. It is the ether (akasha) temple among the five elemental Panch Bhoota Sthalams and the golden hall (Kanaka Sabhai) among the five dance halls of the Pancha Sabhai, a distinction shared with no other Shiva temple. Its Rahasyam, an empty space treated as the formless form of God, is one of the most distinctive ideas in Tamil Shaivism. The temple also stands behind the Tamil Shaiva canon: tradition holds that the hymns of the Nayanars were recovered here under Rajaraja Chola I.",
+  "ritualsNote": "Worship is carried out by the Dikshitars, a hereditary community of Brahmin priests who, as published studies describe, act both as priests and as trustees of the temple and number roughly two hundred and fifty families. The major annual celebrations centre on Nataraja's ritual bath and procession, the two most important being Aani Tirumanjanam and the Margazhi Tiruvadirai.",
+  "variants": "Published accounts differ on which Chola king gilded the golden hall (Aditya I or Parantaka I) and on the date of the north gopura (16th century, with differing years). Both are stated as differing accounts in the history section."
+}

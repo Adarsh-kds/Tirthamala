@@ -1,0 +1,103 @@
+{
+  "id": "madurai-koodal-azhagar",
+  "slug": "madurai-koodal-azhagar",
+  "name": "Koodal Azhagar Temple, Madurai",
+  "altNames": [
+    "Thirukkoodal",
+    "Koodal Azhagar Perumal"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Koodal Azhagar",
+    "Mathuravalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project (9.914304, 78.113498)",
+      "Wikipedia infobox (9.9144, 78.1141)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Madurai",
+    "district": "Madurai",
+    "lat": 9.9143,
+    "lng": 78.1138
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Koodal Azhagar Temple in central Madurai is a Pandya-era Vishnu temple and Divya Desam, noted for a multi-level sanctum in which Vishnu is worshipped standing, seated and reclining.",
+  "legend": [
+    {
+      "text": "One account, recorded by Tamil Nadu Tourism, tells of Vishnuchitta (Periyalvar), one of the twelve Alvars, who appeared before a Pandya king; the temple is associated with that episode.",
+      "attributedTo": "Temple tradition as recorded by Tamil Nadu Tourism"
+    },
+    {
+      "text": "Another account links the shrine to the sage Sanat Kumara's penance in the Satya Yuga.",
+      "attributedTo": "Brahmanda Purana tradition as reported by TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pandya period and later",
+        "text": "Tamil Nadu Tourism states that the temple's history goes back to the Pandyas, with enhancements by the Vijayanagara rulers and Madurai Nayaks. Early Tamil works such as the Silappatikaram and Paripatal are said to refer to the shrine.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Brahmotsavam (Vaikasi, May-June), according to published accounts"
+  ],
+  "visiting": {
+    "bestSeason": "December to February",
+    "howToReach": "The temple stands in the old city, about 1 km from Madurai Junction station and the main bus stand, with Madurai airport about 14 km away."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Koodal Azhagar Temple",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/koodal-azhagar-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Koodal Azhagar, Madurai",
+      "url": "https://tntemplesproject.in/2019/04/28/koodal-azhagar-madurai-madurai/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Koodal Azhagar Temple",
+      "url": "https://en.wikipedia.org/wiki/Koodal_Azhagar_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sri Koodal Azhagar Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/madurai/tirukoodal-temple.shtml",
+      "type": "secondary",
+      "publisher": "Divyadesam.com",
+      "accessed": "2026-10-05"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official source: Tamil Nadu Tourism. Independent support from TN Temples Project; Wikipedia as lead. Coordinates from TN Temples Project and Wikipedia agree within about 40 m. Date given only as Pandya origin with later additions; no inscription read. Ashtanga vimana and 2024 consecration from Wikipedia were left out as single-sourced. Audit 2026-09-30: Tamil Nadu Tourism and TN Temples Project re-opened; legend softened to what they state (the 'guarding Madurai' and 'proving supremacy' details were not in either and rest on the Wikipedia lead); Brahmotsavam timing and the three-posture and Tirumalisai/Thirumangai hymn details rest on the Wikipedia lead only. | Exact-data pass 2026-10-05 (agent 4B-2): Accuracy check on alvars only: the earlier significance line asserted three Alvars from Wikipedia alone; it now states the disagreement. Thayar Madhuravalli (Mathuravalli) confirmed by all sources. Status kept verified for identity, location and coordinates.",
+    "lastChecked": "2026-10-05"
+  },
+  "architecture": "A five-tiered gateway tower stands within granite walls. The sanctum tower has tiers housing Vishnu in different postures, and there are shrines for Madhuravalli, Rama, Krishna and others.",
+  "significance": "One of the 108 Divya Desams. Published lists differ on which Alvars sang here: Wikipedia names Periyalvar, Thirumalisai Alvar and Thirumangai Alvar, while Divyadesam.com credits Thirumangai Alvar and Andal with one verse each.",
+  "variants": "Alvars: Periyalvar, Thirumalisai Alvar and Thirumangai Alvar (Wikipedia) versus Thirumangai Alvar and Andal (Divyadesam.com). The Wikipedia list notes mention Periyalvar. Not reconciled against the Prabandham text."
+}

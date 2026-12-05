@@ -1,0 +1,134 @@
+{
+  "id": "thirukkurungudi-azhagiya-nambi",
+  "slug": "thirukkurungudi-azhagiya-nambi",
+  "name": "Azhagiya Nambi Temple, Thirukkurungudi",
+  "altNames": [
+    "Thirukkurungudi",
+    "Tirukurungudi",
+    "Vaishnava Nambi Temple",
+    "Kurungudi Nambi",
+    "Nindra Nambi",
+    "Azhagiya Nambirayar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Azhagiya Nambi / Nindra Nambi (Vishnu)",
+    "Kurungudivalli Nachiyar (Lakshmi)",
+    "Irundha Nambi and Kidantha Nambi, the seated and reclining Vishnu forms"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project's named main-temple Google Maps embed: https://tntemplesproject.in/2016/12/22/azhagiya-nambirayar-tirukurungudi-tirunelveli/ ; q=8.436083,77.5656.",
+      "Independently mapped temple building, OpenStreetMap way 365631597 at https://mapcarta.com/W365631597 : 8.43604,77.5653, about 33 m from the selected point."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukkurungudi",
+    "district": "Tirunelveli",
+    "lat": 8.436083,
+    "lng": 77.5656,
+    "note": "Identified main town temple reference, corroborated by a separate mapped building. Exact denotes the temple site, not a surveyed sanctum or entrance. This point does not locate Thiruparkadal Nambi or the separate Malaimel hill shrine."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Azhagiya Nambi Temple at Thirukkurungudi in Tirunelveli district is a Divya Desam dedicated to Vishnu. Standing, seated and reclining forms are worshipped within the main temple, while Thiruparkadal Nambi and Malaimel Nambi belong to its wider sacred landscape at separate sites.",
+  "legend": [
+    {
+      "text": "The Kaisika tradition tells of Nampaduvan, a devoted singer, promising to return to a Brahmarakshasa after singing to Nambi. He keeps his promise despite an opportunity to escape, and his devotion brings release to the spirit. The story is remembered through the Kaisika observance; it is presented as religious tradition rather than a dated historical event.",
+      "attributedTo": "Kaisika narrative as discussed by historian Chithra Madhavan and the Sri Vaishnava account at Koyil.org"
+    },
+    {
+      "text": "In another local account, Vishnu receives instruction from Ramanuja in the role of a disciple, explaining the name Vaishnava Nambi. The district description also records Varaha and Vamana associations with the place. These narratives explain sacred names and relationships without identifying a historical founder.",
+      "attributedTo": "Tirunelveli district's temple account and Sri Vaishnava devotional tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Literary and inscriptional record",
+        "text": "Chithra Madhavan identifies this as a temple praised by Nammalvar, Periyalvar, Thirumazhisai Alvar and Tirumangai Alvar, and notes inscriptions recording donations. The reviewed account does not supply a complete dated building sequence, so no exact foundation year or inscription-based dynasty chronology is assigned here.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "notes": "The temple's literary importance and surviving additions should be distinguished from the date of its original foundation. A local belief linking Nammalvar with Nambi is not a claim that his physical birthplace was this town; the district account places his manifestation at Alwarthirunagari."
+  },
+  "festivals": [
+    "Kaisika Ekadashi in Karthigai, with the Nampaduvan narrative observance",
+    "Panguni Brahmotsavam"
+  ],
+  "visiting": {
+    "howToReach": "The main temple is in Thirukkurungudi, approached by road from Tirunelveli, Vallioor or Nagercoil. Plan separate travel for Thiruparkadal Nambi and Malaimel Nambi; the main temple map point does not supply a route or permission for the hill destination.",
+    "officialUrl": "https://tirunelveli.nic.in/arulmighu-azhagianambi-rayar-thirukovil-thirukkurungudi/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmighu Azhagianambi Rayar Thirukovil, Thirukkurungudi",
+      "url": "https://tirunelveli.nic.in/arulmighu-azhagianambi-rayar-thirukovil-thirukkurungudi/",
+      "type": "official",
+      "publisher": "Tirunelveli District Administration, Government of Tamil Nadu",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Gopuram with a unique sculptures, April 2020",
+      "url": "https://www.newindianexpress.com/opinion/2020/Apr/09/gopuram-with-a-unique-sculptures-2127581.html",
+      "type": "secondary",
+      "publisher": "The New Indian Express, historian Chithra Madhavan",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Thirukkurungudi: five Nambi forms and Kaisika tradition",
+      "url": "https://koyil.org/index.php/thirukkurungudi/",
+      "type": "secondary",
+      "publisher": "Koyil.org, Sri Vaishnava devotional account",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Thirukkurungudi temple image-conservation project",
+      "url": "https://chitrasopanam.com/thirukkurungudi-temple",
+      "type": "primary",
+      "publisher": "Chitrasopanam Art Foundation",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Azhagiya Nambirayar: main-temple map embed",
+      "url": "https://tntemplesproject.in/2016/12/22/azhagiya-nambirayar-tirukurungudi-tirunelveli/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Sri Vaishnava Nambi Temple: OSM temple-building way 365631597",
+      "url": "https://mapcarta.com/W365631597",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap contributors",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Tirupathi Anthathi verse 57, with attributed devotional commentary",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876068.html",
+      "type": "secondary",
+      "publisher": "Wisdom Library; named devotional commentaries",
+      "accessed": "2026-11-07"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official district, independent historian, devotional accounts and conservation practitioner's own project record reviewed. Corrected conflation of satellite temples with main complex and erroneous Nammalvar birthplace implication. No exact foundation, unsupported Chola chronology, hymn total, height or hill-access guarantee. Preserved Varaha/Vamana and image-material guide variants. Identified main-site Google map target from TN Temples Project (8.436083,77.5656) agrees with independently mapped OSM building way365631597 (8.43604,77.5653) within about33m; exact refers to temple site, no surveyed entrance/sanctum. OSM is a distinct mapping witness, not the former Wikipedia-derived GeoNames entry. Kerala journal PDF timed out twice; not cited as read. Evidence: research/five-sites-thirukkurungudi-to-velankanni-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "nameNative": "திருக்குறுங்குடி",
+  "significance": "The shrine's Divya Desam identity combines Alvar devotion, Ramanuja traditions and the Kaisika story. Koyil.org explicitly distinguishes the three forms within the principal temple from the two outside shrines. The local Thiruparkadal shrine is a physical temple near Thirukkurungudi and should not be confused with the celestial abode of the same name in Divya Desam lists.",
+  "architecture": "The historian describes an unfinished entrance gopuram followed by the Chittirai gopuram, whose stone base and internal woodwork carry elaborate carvings. A pillared hall contains sculpted monolithic columns. The standing principal image is described as painted stucco, while the seated and reclining Vishnu images occupy other sanctums in the main temple. The district names the goddess Kurungudi Valli and the vimana Panchakethaga.",
+  "rebuilding": "Chitrasopanam Art Foundation documents its collaboration with the TVS Group on painting the sacred image using natural colours. This is first-hand evidence for a specific conservation activity, without establishing dates for every part of the wider restoration or the original temple.",
+  "ritualsNote": "The district lists regular daily worship and the two major festival periods. The Kaisika narrative is recited and enacted in Sri Vaishnava observance. Confirm the current temple programme and any separate hill-shrine access arrangements before travelling.",
+  "variants": "Different devotional guides explain Kurungudi through Varaha or Vamana and use related Nambi names. The historian's description of the main image as painted stucco differs from one devotional guide's stone-image wording; the practitioner confirms painting on the image but does not settle its internal material. No exact antiquity, hymn total or universal five-shrine visit requirement is asserted."
+}

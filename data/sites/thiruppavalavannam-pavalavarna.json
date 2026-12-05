@@ -1,0 +1,139 @@
+{
+  "id": "thiruppavalavannam-pavalavarna",
+  "slug": "thiruppavalavannam-pavalavarna",
+  "name": "Thiruppavalavannam Temple, Kanchipuram",
+  "altNames": [
+    "Thiruppavalavannam",
+    "Tiruppavalavannam",
+    "Tirupavalavannam",
+    "Thiru Pavala Vannam",
+    "Pavala Vannam Perumal Temple",
+    "Pavalavannam",
+    "Pavalavanam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Pavalavannar (Pavalavarna) Perumal",
+    "Pavalavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 114251681 (Pavalavanna Perumal shrine building)",
+      "Tamil Wikipedia infobox (within 10 m)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.84365,
+    "lng": 79.70779,
+    "note": "Standalone shrine near Kanchipuram railway station in Periya Kanchi, about 370 m from the twin Pachaivanna Perumal shrine; the seed's pin marked the Pachaivanna shrine and has been corrected. The shrine is NOT within the Ekambareswarar complex, which lies about 900 m away."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Pavalavannam in Kanchipuram is the Divya Desam where Vishnu is honoured as the coral-hued Pavalavannar, sung in a single verse of Thirumangai Alvar and customarily worshipped together with the neighbouring green-hued Pachaivanna shrine.",
+  "legend": [
+    {
+      "text": "When Saraswati sent demons against Brahma's yajna, Vishnu destroyed them and stood here coral-red in hue; another account makes the colour his Treta-yuga form, and a third has Bhrigu, repenting of his kick, granted darshan at the twin green shrine.",
+      "attributedTo": "Kanchi sthala purana as recorded in devotional directories"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola-period inscriptions (reported)",
+        "text": "Inscriptions of Rajadhiraja I and two of Kulottunga I are reported on the temple stones; the epigraphic reports behind the encyclopedia account were not opened, and the attribution remains reported rather than verified.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          5
+        ]
+      },
+      {
+        "era": "Modern rebuilding",
+        "text": "The present structure is described as a rebuilding on the ancient site, with a two-acre enclosure, a single prakaram and a five-tier rajagopuram; administration passed from hereditary trustees to HR&CE after High Court litigation in 2014.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Brahmotsavam (ten days)",
+    "Panguni Pavitrotsavam",
+    "Margali Vaikuntha Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "Near Kanchipuram railway station in Periya Kanchi; the twin Pachaivanna shrine is a short walk away and the Ekambareswarar temple about 900 m beyond it."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham e-texts (Thirunedunthandakam, pmuni0007; negatives across parts I-V)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Pavalavanna Perumal temple (Divya Desam listing)",
+      "url": "https://www.kamakoti.org/tamil/2divya152.htm",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Sri Kanchi Kamakoti Peetham"
+    },
+    {
+      "title": "Pavalavanna Perumal Temple, Kanchipuram",
+      "url": "https://templenet.com/Tamilnadu/df055.html",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Templenet"
+    },
+    {
+      "title": "Pavalavannam Perumal Temple",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=241",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "OpenStreetMap way 114251681 (Pavalavanna Perumal)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/114251681",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Pavalavannam Temple",
+      "url": "https://en.wikipedia.org/wiki/Pavalavannam_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Divya Prabandham e-text (Thirunedunthandakam 9 read in full, with the identification caveat recorded by the Kamakoti Peetham listing itself), the Kamakoti and Templenet directory pages and Dinamalar. LOCATION RESOLVED: the shrine is NOT inside the Ekambareswarar complex (that complex holds only the Nilathingal Thundam sannidhi among our records) but a standalone temple about 900 m south-east of it; the seed's Wikipedia pin marked the twin PACHAIVANNA shrine about 370 m away and has been replaced by the mapped Pavalavanna building (OSM way 114251681, Tamil Wikipedia concurring within 10 m); with only Wikipedia-family agreement the accuracy stays approximate, disclosed. Corpus: Peyalvar and Thirumalisai credits are corpus-absent (negative-checked); Thirumangai alone stands. Inscription attributions remain reported (no epigraphic source opened). The seed's greenmesg source is robot-blocked and dropped; 'Pavala Vambanar' appears in no opened source and is treated as a corruption, the true twin being Pachaivannar.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Dravidian temple of one prakaram with a five-tier rajagopuram and a mirror-decked hall; the vimana is called Pravala (coral) vimana in most sources, with 'Vedasara' in one. The round tank beside the temple is the Chakra Theertham.",
+  "significance": "One of the 108 Divya Desams, paired in worship with the Pachaivanna shrine nearby, the two honoured as one kshetram though only Pavalavannam was sung. Thirumangai Alvar's Thirunedunthandakam 9 names 'the coral-hued one of rampart Kanchi', which tradition assigns to this shrine; the Kanchi Kamakoti Peetham's own listing notes that opinion differs, since the verse names the colour and the city rather than the shrine.",
+  "related": [
+    {
+      "siteSlug": "kanchipuram",
+      "relation": "part-of",
+      "note": "Separate Divya Desam temple within the Kanchipuram town record."
+    }
+  ],
+  "nameNative": "திருப்பவளவண்ணம்",
+  "variants": "The corpus credits only Thirumangai Alvar (Thirunedunthandakam 9); encyclopedia attributions to Peyalvar and Thirumalisai Alvar found no verses in the opened text. The vimana is Pravala in most sources against one 'Vedasara', and the moolavar is standing in most accounts against a seated-on-Ananta reading in one.",
+  "rebuilding": "The ancient site was rebuilt in modern times on a two-acre plot, and worship continues under HR&CE after the 2014 litigation.",
+  "ritualsNote": "The temple observes the Vaikhanasa system by one account and the Pancharatra by another; the disagreement is recorded rather than resolved."
+}

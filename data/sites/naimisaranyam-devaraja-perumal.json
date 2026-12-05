@@ -1,0 +1,126 @@
+{
+  "id": "naimisaranyam-devaraja-perumal",
+  "slug": "naimisaranyam-devaraja-perumal",
+  "name": "Devaraja Perumal Temple, Naimisharanya",
+  "altNames": [
+    "Naimisaranyam",
+    "Thiru Naimisaranyam",
+    "Thirunaimisaranyam",
+    "Naimishnath Temple",
+    "Shri Naimishnath Vishnu Temple",
+    "Naimishnath Devaraja Temple",
+    "Naimisharanya Devaraja Perumal",
+    "Neemsar",
+    "Nimsar",
+    "Nimkhar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Devaraja Perumal (Naimishnath)",
+    "Harilakshmi (Pundarikavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Trip.com named Shri Naimishnath Vishnu Temple address: 8FXM+RCQ, Misrikh-cum-Neemsar; https://www.trip.com/travel-guide/attraction/misrikh-cum-neemsar/shri-naimishnath-vishnu-temple-142700113/; short Open Location Code recovered in Naimisharanya as 7MV28FXM+RCQ, cell centre 27.3495875,80.483609375",
+      "Wikipedia Shri Naimishnath Vishnu Temple: 27°20′54.90″N 80°29′11.21″E = 27.34858333,80.48644722, approximately 302m east-southeast; not a second independent surveyed point"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Naimisharanya (Neemsar)",
+    "district": "Sitapur",
+    "lat": 27.34959,
+    "lng": 80.48361,
+    "note": "Approximate reference from the named Naimishnath temple's mapped address within Naimisharanya. A published encyclopedia pin is about 300m east; the points were not averaged. Confirm the final approach locally. This is a temple reference, distinct from the wider sacred forest, Chakra Tirtha and Misrikh town."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Devaraja Perumal, also called Sri Hari, is the Vishnu worshipped at the Naimisaranyam Divya Desam in Naimisharanya, Uttar Pradesh. Contemporary accounts identify the local Vishnu shrine as Naimishnath Devaraja, within a sacred landscape whose significance extends beyond one building.",
+  "legend": [
+    {
+      "text": "Sri Vaishnava tradition reveres Vishnu here in the form of the forest itself. A local origin story says Brahma sent a wheel to show sages where to perform their sacrifice; the place where it stopped became Naimisharanya.",
+      "attributedTo": "Naimisaranyam sthala tradition as retold in Divyadesam.com's devotional guide; Brahma-wheel tradition also recorded by Sitapur district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar hymn tradition",
+        "text": "Thirumangai Alvar's Periya Thirumozhi 1.6, pasurams 998-1007, repeatedly names Naimisaranyam in verses of repentance and surrender to Vishnu. The hymn supports the sacred place's literary identity, but does not date the existing Naimishnath temple building.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Naimisharanya, also called Nimsar or Neemsar, is reached by road from Sitapur and Lucknow. Within the pilgrimage town, ask specifically for the Naimishnath or Devaraja Vishnu shrine; Chakra Tirtha, Lalita Devi and the Misrikh Dadhichi site are separate destinations.",
+    "officialUrl": "https://sitapur.nic.in/religious-places/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thirumangai Alvar, Periya Thirumozhi 1.6: pasurams 998-1007, PDF pages 16-19",
+      "url": "https://projectmadurai.org/pm_etexts/pdf/pm0622_eng.pdf",
+      "type": "primary",
+      "publisher": "Project Madurai; English translation by Kausalya Hart",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Thiru Naimisaranyam: Sri Devaraja Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/uttar-pradesh/naimisaranyam-temple.shtml",
+      "type": "secondary",
+      "publisher": "Divyadesam.com, Sri Vaishnava devotional guide",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Religious Places: Naimisharanya and separate pilgrimage sites",
+      "url": "https://sitapur.nic.in/religious-places/",
+      "type": "official",
+      "publisher": "Sitapur District Administration, Government of Uttar Pradesh",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "The Supreme Abode: Naimisharanya Temple, April 2023, Volume II, printed pages 272-278",
+      "url": "https://vedasamskritaacademy.org/wp-content/uploads/2023/06/MAHAMAHOPADHYAYA-D%F4%80%81%95.-Vid%F4%80%81%99an-N.-Rangana%F4%80%81%97ha-Sha%F4%80%81%95ma.pdf",
+      "type": "secondary",
+      "publisher": "Srikanta Parida and Antra Mohini, Journal of Veda Samskrita Academy",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shri Naimishnath Vishnu Temple: named map address",
+      "url": "https://www.trip.com/travel-guide/attraction/misrikh-cum-neemsar/shri-naimishnath-vishnu-temple-142700113/",
+      "type": "lead",
+      "publisher": "Trip.com",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shri Naimishnath Vishnu Temple: names and conflicting coordinate",
+      "url": "https://en.wikipedia.org/wiki/Shri_Naimishnath_Vishnu_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Primary Periya Thirumozhi 1.6 directly read in Kausalya Hart's translation; independent devotional guide establishes Devaraja/Sri Hari, Harilakshmi/Pundarikavalli and forest-form tradition. Sitapur district confirms the broader setting and separate destinations. Parida/Mohini 2023 review explicitly uses Naimishnath Devaraja; treated cautiously as secondary, not independent archaeology, since it mixes regional sites and contains geographical errors. Adopt the contemporary shrine identification without claiming the hymn dates today's building. Delete encyclopedia-only architectural details; no foundation date, patron or shrine-specific festival calendar established. Named Trip.com plus-code address replaces old point, D15 approximate; encyclopedia pin differs about 300m, while Commons/Wikidata position in Misrikh is rejected. Ministry tourism PDFs remained inaccessible after technical download attempts and are not counted as read. Wider town record unchanged; existing part-of relation clarified. Slug, tier, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "significance": "Devotional guides name the goddess Harilakshmi or Pundarikavalli and count Naimisaranyam among Vishnu's self-manifested sacred places. This belief concerns the kshetra as a whole. The temple article is therefore kept distinct from the broader Naimisharanya town and forest record.",
+  "related": [
+    {
+      "siteSlug": "naimisharanya",
+      "relation": "part-of",
+      "note": "The Naimishnath/Devaraja Vishnu shrine lies within the wider Naimisharanya pilgrimage landscape; the forest Divya Desam identity is not confined to one modern building."
+    }
+  ],
+  "nameNative": "திருநைமிசாரண்யம்",
+  "ritualsNote": "Ask locally about the temple's current worship arrangements. Bathing observances at Chakra Tirtha belong to the wider pilgrimage landscape and should not be treated as this shrine's complete ritual calendar."
+}

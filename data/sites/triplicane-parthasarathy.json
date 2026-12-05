@@ -1,0 +1,153 @@
+{
+  "id": "triplicane-parthasarathy",
+  "slug": "triplicane-parthasarathy",
+  "name": "Parthasarathy Temple, Triplicane",
+  "altNames": [
+    "Thiruvallikeni",
+    "Thiruvallikkeni",
+    "Tiruvallikeni",
+    "Triplicane Parthasarathy Temple",
+    "Venkatakrishna Perumal Temple",
+    "Vrindaranyam Kshetram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Parthasarathy (Venkatakrishna) Perumal",
+    "Rukmini (in the sanctum, with Balarama, Satyaki, Pradyumna and Aniruddha)",
+    "Varaha (in the sanctum)",
+    "Ranganatha and Rama (front mandapam shrines)",
+    "Gajendra Varada and Yoga Narasimha (prakaram shrines)",
+    "Vedavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 1080608337 'Sri Parthasarathy Koil' (the mapped temple, wikidata-linked, vaishnavism-tagged): centroid 13.05398, 80.27645 of the mapped footprint - the adopted pin",
+      "TN Temples Project field coordinate 13.053873, 80.276996 - about 60 m east, at the footprint's edge",
+      "The seed's Wikipedia infobox value 13.05389, 80.2767 - about 29 m away, inside the mapped footprint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Triplicane, Chennai",
+    "district": "Chennai",
+    "lat": 13.05398,
+    "lng": 80.27645,
+    "note": "Exact: the mapped temple footprint with two independent witnesses 29-60 m away, both falling inside it; the mapped 'Parthasarathy Temple Pond' way (the Kairavani tank) 158 m east confirms the complex. The record's previous pin already lay within the footprint - the move of about 30 m north-west onto the centroid is a confirmation, and the class rises from approximate to exact. The st-thomas-mount-chennai sibling (a different tradition, needs-review) stands about 10 km away - unrelated, no absorption. Central Chennai; the HR&CE portal confirms the official identity (Divya Desam TM000005)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Parthasarathy temple at Thiruvallikeni (Triplicane), Chennai, is one of the oldest of the city's Divya Desams, where Krishna is worshipped as Parthasarathy - Arjuna's charioteer of the Bhagavad Gita. It is a Pancha Murti sthala: five Vishnu forms share the one complex, and the Tamil name, 'the sacred lily tank' (alli-keni), preserves the memory of the Kairavani pushkarini beside the sanctum. Three Alvars sang the shrine, its mangalasasanam verified in the opened corpus at twelve verses.",
+  "legend": [
+    {
+      "text": "Sage Bhrigu's daughter Vedavalli, found in a lotus and regarded as Lakshmi, was married by Vishnu at this place - she is the temple's Thayar, in her own shrine.",
+      "attributedTo": "Temple sthala puranam, via the TN Temples Project account"
+    },
+    {
+      "text": "The king Sumati, yearning to worship Vishnu as Krishna the charioteer, was directed by a voice of Srinivasa of Tirupati to Brindaranyam, where a Parthasarathy shrine established by the sage Atreya already stood. The deities are said to have been worshipped by seven sages - Bhrigu, Atri, Marichi, Markandeya, Sumathi, Jabali and Saptharoma.",
+      "attributedTo": "Temple tradition (the Saptarishi list per the Brahmanda Purana as cited on the HR&CE portal; the king is Sumati - no opened source makes him a Chola)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age",
+        "text": "Three Alvars sang Thiruvallikkeni, each verified in the opened e-texts: Thirumangai Alvar's Periya Thirumozhi 2.3 - ten verses, each closing 'I am at sacred Thiruvallikkeni', the first naming the deity as 'he who stood before Partha's chariot'; Peyalvar's Third Thiruvandhadhi verse 16; and Thirumazhisai Alvar's Nanmugan Thiruvandhadhi verse 35. Twelve verses in all - the corpus search finding only the 'vallik-keni' forms, the other keni compounds occurring nowhere.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Pallava period",
+        "text": "Tradition attributes an early structure to Pallava patronage - the field account says the 8th century - and the HR&CE's own text hedges as 'said to have been renovated by a King of Pallava dynasty'; temple inscriptions are reported to cite the Pallava king Nandivarman.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "Chola to Vijayanagara and later",
+        "text": "Chola-period inscriptions and a 15th-century Vijayanagara expansion are reported in the field account; the compound wall is mid-16th century and a 32-pillar mandapam mid-19th. Reported datings, not read against the stones.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The annual Brahmotsavam's car festival runs twice - once for Parthasarathy and once for Yoga Narasimha"
+  ],
+  "visiting": {
+    "howToReach": "Central Chennai at Triplicane: 2, Peyalwar Koil Street, Chennai 600005, near the Thiruvallikeni MRTS station and served by city buses; darshan about 06:00-12:00 and 16:00-21:00.",
+    "officialUrl": "https://parthasarathy.hrce.tn.gov.in/hrcehome/index_temple.php?tid=5"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Parthasarathy Perumal, Triplicane, Chennai",
+      "url": "https://tntemplesproject.in/2021/07/25/parthasarathy-perumal-triplicane-chennai/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (a substantive field-visit account: the Pancha Murti arrangement, the sanctum family group, the iconography traditions, the reported datings, the field coordinate)"
+    },
+    {
+      "title": "Sri Parthasarathy Temple, Triplicane",
+      "url": "https://www.divyadesam.com/hindu/temples/chennai/triplicane-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divyadesam.com (the sannadhi list, the mangalasasanam counts totalling twelve, the alli-keni etymology, the Vedavalli Thayar identity)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (the Thiruvandhadis)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; Peyalvar's Third Thiruvandhadhi verse 16 and Thirumazhisai Alvar's Nanmugan Thiruvandhadhi verse 35 read in the Tamil - both naming Thiruvallikkeni)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the decad 2.3 read in the Tamil - ten verses with the Thiruvallikkeni refrain, verse 2.3.1 naming 'he who stood before Partha's chariot'; the corpus check finding only the vallik-keni forms)"
+    },
+    {
+      "title": "Arulmigu Parthasarathy Swamy Temple (HR&CE portal)",
+      "url": "https://parthasarathy.hrce.tn.gov.in/hrcehome/index_temple.php?tid=5",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu (opened live: the official name, the Divya Desam listing, the hedged Pallava note, the Saptarishi list after the Brahmanda Purana, the timings)"
+    },
+    {
+      "title": "Parthasarathy Temple, Triplicane",
+      "url": "https://en.wikipedia.org/wiki/Parthasarathy_Temple,_Triplicane",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (retained from the seed; its two-Alvar variant is superseded by the opened corpus, and its Satyabhama claim appears in no opened source)"
+    },
+    {
+      "title": "OpenStreetMap way 1080608337: Sri Parthasarathy Koil",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1080608337",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple footprint)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated needs - a primary/official source and a second independent coordinate source - are met and exceeded: the HR&CE temple portal opened live (the official identity, Divya Desam listing, hedged Pallava note), two opened Project Madurai e-text files settle the three-Alvar question with verse-level citations (and the negative finding on the keni compounds), and the field layer (TNTP, Divyadesam.com) supplies the Pancha Murti arrangement and the iconography traditions. The seed's Alvar conflict and goddess confusion are resolved; the unverified festival months are dropped rather than carried. Coordinates: the class rises from approximate to exact - the mapped OSM temple way with two witnesses 29-60 m away inside the footprint, the old pin already within it (a 30 m confirmation); the Kairavani tank's own mapped feature corroborates the complex. The st-thomas-mount sibling stays unrelated.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Pancha Murti complex - shrines for Vishnu in five forms. The east-facing sanctum holds Venkatakrishna as Parthasarathy with his consort Rukmini and the family group of Balarama, Satyaki, Pradyumna and Aniruddha - three generations around the god - with Varaha also present; Ranganatha and Rama stand in the front mandapam; Gajendra Varada and the west-facing Yoga Narasimha shrine (with its own flagstaff) sit in the prakaram; Vedavalli Thayar and Andal have their sannadhis. A five-tiered vimanam rises over the sanctum and the Kairavani tank lies beside the complex. The iconography traditions are the temple's own: the deity bears no chakram (the charioteer's vow of non-combat), a moustache, and a face pock-marked where Bhishma's arrows struck - and the utsavar holds a charioteer's whip.",
+  "significance": "One of the 108 Divya Desams, with its mangalasasanam verified from the corpus: twelve verses by Peyalvar, Thirumazhisai Alvar and Thirumangai Alvar - the last addressing the Lord as 'he who stood before Partha's chariot'. The HR&CE portal carries the official Divya Desam listing.",
+  "nameNative": "திருவல்லிக்கேணி",
+  "variants": "The Alvar question the seed carried as an open conflict is settled from the opened corpus: THREE Alvars - Thirumangai (PT 2.3, ten verses), Peyalvar (Third Thiruvandhadhi 16) and Thirumazhisai (Nanmugan Thiruvandhadhi 35) - twelve verses, with the lead article's two-Alvar variant superseded and the devotional lists corroborated; the corpus search also shows only 'vallik-keni' forms occur - the other keni compounds appear nowhere (Periyalvar and Andal's files were not opened and no claim is made for them either way). Satyabhama appears in NO opened source and is declined - the sanctum consort is Rukmini alone with the family group; the Thayar roles are clarified (Rukmini in the sanctum, Vedavalli in her own shrine). The king of the founding legend is Sumati - no opened source makes him a Chola, correcting the seed-era telling. The '6th century' founding claim appears only in unopened snippets - the opened accounts support an 8th-century Pallava attribution at most, kept traditional. The Bharati elephant episode and the Thenkalai-Vadakalai disputes are recorded in the field account and stay lead-level. The seed's Brahmotsavam months (Chittirai) and the Masi float festival were not verified this pass and are not carried. Name variants: Thiruvallikeni/Thiruvallikkeni/Tiruvallikeni; Vrindaranyam Kshetram.",
+  "ritualsNote": "Worship follows the Vaikhanasa agama; darshan hours about 06:00-12:00 and 16:00-21:00 per the HR&CE portal. Offerings carry the traditions: a ghee-rich sweet pongal is made to Parthasarathy - soothing, in the devotees' telling, the wounds of the battle - and salt-and-pepper offerings to the yoga-seated Narasimha."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "panj-takht",
+  "slug": "panj-takht",
+  "name": "Panj Takht",
+  "altNames": [
+    "Five Takhts",
+    "Panj Takht Sahib"
+  ],
+  "traditions": [
+    "sikh"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "The five seats (takhts, literally 'thrones') of temporal and panthic authority in Sikhism: Sri Akal Takht Sahib at Amritsar, Takht Sri Kesgarh Sahib at Anandpur Sahib, Takht Sri Damdama Sahib at Talwandi Sabo, Takht Sri Patna Sahib at Patna, and Takht Sachkhand Sri Hazur Sahib at Nanded.",
+  "members": [
+    {
+      "siteSlug": "akal-takht-amritsar",
+      "role": "standard",
+      "note": "Supreme seat of Sikh temporal authority, facing Sri Harmandir Sahib in Amritsar, Punjab."
+    },
+    {
+      "siteSlug": "takht-kesgarh-sahib",
+      "role": "standard",
+      "note": "Birthplace of the Khalsa (1699) at Sri Anandpur Sahib, Rupnagar district, Punjab."
+    },
+    {
+      "siteSlug": "takht-damdama-sahib",
+      "role": "standard",
+      "note": "Guru Ki Kashi at Talwandi Sabo, Bathinda district, Punjab."
+    },
+    {
+      "siteSlug": "takht-patna-sahib",
+      "role": "standard",
+      "note": "Takht Sri Harmandir Ji Patna Sahib — birthplace of Guru Gobind Singh in Patna, Bihar."
+    },
+    {
+      "siteSlug": "takht-hazur-sahib-nanded",
+      "role": "standard",
+      "note": "Takht Sachkhand Sri Hazur Abchalnagar Sahib on the Godavari at Nanded, Maharashtra."
+    }
+  ],
+  "countInTradition": 5,
+  "sources": [
+    {
+      "title": "Five Takht Sahibs",
+      "url": "https://sgpc.net/five-takht-sahibs/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee (SGPC)"
+    },
+    {
+      "title": "Takhat Sri Damdama Sahib",
+      "url": "https://bathinda.nic.in/tourist-place/takhat-sri-damdama-sahib/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Bathinda District, Government of Punjab"
+    },
+    {
+      "title": "Takhat Sri Harimandir Ji Patna Sahib",
+      "url": "https://tourism.bihar.gov.in/en/destinations/patna/takht-shri-harmandir-sahib",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Bihar"
+    },
+    {
+      "title": "History — Takhat Sachkhand Sri Hazur Abchalnagar Sahib",
+      "url": "https://hazursahib.com/web/history",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Gurdwara Sachkhand Sri Hazur Abchalnagar Sahib Board, Nanded"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the SGPC's official Five Takht Sahibs portal (naming all five: Sri Akal Takht Sahib Amritsar, Takht Sri Kesgarh Sahib Anandpur Sahib, Takht Sri Harmandar Ji Patna Sahib, Takht Sri Hazur Sahib Abichal Nagar Nanded, and Takht Sri Damdama Sahib Talwandi Sabo), Bathinda District, Bihar Tourism, and the Hazur Sahib Board history page, alongside all five verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "The institution of the Takht embodies the Sikh principle of miri-piri (the union of temporal sovereignty and spiritual devotion). Guru Hargobind established the premier seat, Akal Takht ('Throne of the Timeless'), directly opposite Sri Harmandir Sahib in Amritsar in the early seventeenth century (dated to 1606 or 1609 across Sikh chronicles). Four further seats trace their sanctity to Guru Gobind Singh, the tenth Guru: Patna Sahib in Bihar (his birthplace in 1666), Kesgarh Sahib at Anandpur Sahib in Rupnagar district (where the Khalsa was inaugurated on Vaisakhi in 1699), Damdama Sahib at Talwandi Sabo in Bathinda district (where Guru Gobind Singh stayed in 1706 and prepared the Damdami Bir recension of Guru Granth Sahib), and Hazur Sahib at Nanded on the Godavari in Maharashtra (where Guru Gobind Singh conferred eternal Guruship on Guru Granth Sahib before his passing in 1708). Damdama Sahib was formally recognized as the fifth Takht by the Shiromani Gurdwara Parbandhak Committee in the twentieth century and incorporated into the Sikh Rehat Maryada.",
+  "significance": "Guided by their respective Jathedars, the Five Takhts serve as centres for panthic deliberations, hukamnamas (edicts) and Amrit Sanchar (Khalsa initiation), while drawing vast congregations during Vaisakhi, Hola Mohalla, Bandi Chhor Divas and Gurpurabs.",
+  "variantsNote": "All five Takhts are universally recognized across Sikh institutional law and the Sikh Rehat Maryada. Three stand in Punjab (administered under the SGPC), while Takht Sri Patna Sahib in Bihar and Takht Sachkhand Sri Hazur Sahib in Maharashtra are governed by their own statutory management boards and preserve distinctive historical maryada traditions."
+}

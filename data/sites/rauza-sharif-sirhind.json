@@ -1,0 +1,164 @@
+{
+  "id": "rauza-sharif-sirhind",
+  "slug": "rauza-sharif-sirhind",
+  "name": "Rauza Sharif, Sirhind",
+  "altNames": [
+    "Sirhind Sharif",
+    "Shri Rauza Sharif",
+    "Dargah of Shaikh Ahmad Sirhindi"
+  ],
+  "kind": "dargah",
+  "traditions": [
+    "islamic"
+  ],
+  "deities": [
+    "Shaikh Ahmad Sirhindi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 1864683425 'Shrine of Imam Rabbani Shaykh Ahmad al-Faruqi al-Sirhindi' (place_of_worship, muslim, linked to the Rauza Sharif article): 30.6560421, 76.3915527 - the adopted pin, the mapped shrine itself",
+      "The Wikipedia article's infobox coordinate 30.6549916, 76.391905 - about 120 m south-south-east, the only other opened witness, and possibly of shared lineage with the mapped node (the node carries the article link), so not counted as fully independent - disclosed"
+    ],
+    "state": "Punjab",
+    "city": "Sirhind",
+    "district": "Fatehgarh Sahib",
+    "lat": 30.65604,
+    "lng": 76.39155,
+    "note": "Approximate, honestly: the pin sits on the mapped, named shrine feature with the infobox witness 120 m away - but the two may share lineage (the OSM node is tagged to the same article), so the exact bar's independent-witness rule is not met. The search for a second witness was exhaustive and failed (photon three queries, Nominatim two - all empty or irrelevant; GeoNames carries no entry; Overpass refused; both official pages expose only JS map widgets with no readable coordinates) - the failures disclosed. The pin moves about 120 m north-north-west from the seed's rounded infobox value onto the mapped shrine. The adjacent mapped Gurdwara Fatehgarh Sahib about 200 m west matches every textual source's 'just north of the gurdwara', corroborating the location. No sibling records exist in this atlas's area."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Rauza Sharif, 'the noble shrine', at Sirhind in Fatehgarh Sahib district, Punjab, is the dargah of Shaikh Ahmad al-Faruqi al-Sirhindi (1564-1624), the Naqshbandi master revered as Mujaddid Alf-i Sani, 'reviver of the second Islamic millennium'. Initiated at Delhi by Khwaja Baqi Billah in 1599-1600, he built the Mujaddidi line of the Naqshbandi order from his native Sirhind; his Persian Maktubat, 534 letters to nearly two hundred recipients, became a landmark of Indian Muslim religious thought. Pilgrims from across India and abroad - Pakistani and Bangladeshi delegations among them - gather at his tomb each year for a three-day Urs; Punjab's tourism department records the shrine's devotional standing in the community's own idiom, 'a second Mecca'.",
+  "legend": [
+    {
+      "text": "Devotees hold that whoever visits Rauza Sharif receives special blessings - a belief voiced by the shrine's Sajjada Nashin at the Urs.",
+      "attributedTo": "The Sajjada Nashin's Urs address, as reported in The Tribune, 2024"
+    },
+    {
+      "text": "Naqshbandi hagiography holds that the shaikh's imprisonment was engineered by jealous Shi'ite nobles at Jahangir's court - while the emperor's own memoir instead calls him an arrogant impostor whose Maktubat misled people. Both accounts are carried as their sides' tellings.",
+      "attributedTo": "Naqshbandi hagiography versus Jahangir's Tuzuk, as set out side by side in the Encyclopaedia Iranica article"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1564-1599",
+        "text": "Born at Sirhind (971 AH / 1563-64), educated by his father Shaikh Abd al-Ahad and at Sialkot, and drawn to Akbar's court at Agra where he debated with Abu'l-Fazl; in 1008 AH / 1599-1600 he was initiated into the Naqshbandi order at Delhi by Khwaja Muhammad Baqi Billah.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "1619-1624",
+        "text": "Summoned to Jahangir's court in 1028 AH / 1619, he was imprisoned for about a year - the Gwalior fort of tradition (a lead-only detail) - then honoured, released and taken into the emperor's entourage. He died at Sirhind on 10 December 1624 (1034 AH) and was buried in his home town, succeeded as head of the line by his son Khwaja Muhammad Masum.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          6,
+          4
+        ]
+      },
+      {
+        "era": "17th century onward",
+        "text": "A tomb was raised over his grave and the family compound grew - the rauzas of his sons Khwaja Muhammad Sadiq and Khwaja Muhammad Masum (the mosaic-worked 'Rauza Chini'), an ancestor's tomb, and graves of the Kabul ruling family - while the Indian Naqshbandis conferred on him the resounding title Mujaddid-e Alf-e Sani (the compound detail is lead-level).",
+        "confidence": "probable",
+        "sources": [
+          5,
+          0,
+          4
+        ]
+      },
+      {
+        "era": "Present day",
+        "text": "The three-day Urs draws thousands of Naqshbandi Muslims with an annual Pakistani jatha (an 83-member delegation in 2024); the shrine is administered by its hereditary Sajjada Nashin with a Dargah Committee, and the district administration arranges security and facilities for the fair.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          2,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Urs of Shaikh Ahmad Sirhindi - three days at the death anniversary, the Gregorian date advancing about ten days earlier each year (2024: from 1 September; 2023: 13-15 September)"
+  ],
+  "visiting": {
+    "howToReach": "On the Sirhind-Bassi Pathana road near Gurdwara Fatehgarh Sahib: Sirhind Junction on the Delhi-Amritsar line (many expresses halt) is the railhead, the old NH-1 passes through Sirhind about 250 km from Delhi, and Mohali/Chandigarh airport is roughly 50 km away.",
+    "bestSeason": "October to March generally; the Urs window (late August to September, shifting yearly) for the fair.",
+    "officialUrl": "https://punjabtourism.punjab.gov.in/en/iconic-attractions/fatehgarh-sahib-rauza-sharif-dargah/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "AHMAD SERHENDI (Encyclopaedia Iranica)",
+      "url": "https://iranicaonline.org/articles/ahmad-serhendi",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Encyclopaedia Iranica (the scholarly spine: the documented life - the 971/1563-64 birth at Sirhind, the Akbar-court years, the 1008/1599-1600 initiation by Baqi Billah, the 1028/1619 imprisonment of about a year with both cause-accounts set side by side, the 1034/1624 death, the Maktubat's 534 letters, the conferring of the Mujaddid title)"
+    },
+    {
+      "title": "Rauza Sharif Dargah, Fatehgarh Sahib (iconic attraction)",
+      "url": "https://punjabtourism.punjab.gov.in/en/iconic-attractions/fatehgarh-sahib-rauza-sharif-dargah/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Directorate of Tourism and Cultural Affairs, Government of Punjab (opened live: the location, the world-wide pilgrimage, the 'regarded as a second Mecca' devotional standing)"
+    },
+    {
+      "title": "Sri Rauza Sharif, Fatehgarh Sahib (tourist place)",
+      "url": "https://fatehgarhsahib.nic.in/tourist-place/rauza-sharif",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Fatehgarh Sahib, Government of Punjab (opened live: the 1563-1624 life in the times of Akbar and Jahangir, the Urs's ten-day yearly advance, the access)"
+    },
+    {
+      "title": "3-day annual Urs begins at Rauza Sharif",
+      "url": "https://tribuneindia.com/news/punjab/3-day-annual-urs-begins-at-rauza-sharif",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Tribune, 2 September 2024 (the Urs report: the thousands of Naqshbandi pilgrims, the 83-member Pakistani jatha, the Sajjada Nashin and Dargah Committee, the langar, the blessings belief)"
+    },
+    {
+      "title": "3-day annual Urs begins at Sirhind shrine",
+      "url": "https://hindustantimes.com/punjab/3-day-annual-urs-begins-at-sirhind-shrine/story-cdHt9hglyY53U90nnkWO9K.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Hindustan Times, 21 December 2014 (the Baqi Billah link, the born-and-died-at-Sirhind framing, the Samjhauta Express pilgrimage halt; its Guru Hargobind imprisonment claim is declined as a conflation - see variants)"
+    },
+    {
+      "title": "Rauza Sharif",
+      "url": "https://en.wikipedia.org/wiki/Rauza_Sharif",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the compound architecture, the 2023 Urs dates, the infobox coordinate witness)"
+    },
+    {
+      "title": "Ahmad Sirhindi",
+      "url": "https://en.wikipedia.org/wiki/Ahmad_Sirhindi",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Gwalior detail, the 10 December 1624 death date, the successor Khwaja Muhammad Masum)"
+    },
+    {
+      "title": "OpenStreetMap node 1864683425: Shrine of Imam Rabbani Shaykh Ahmad al-Faruqi al-Sirhindi",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=76.3860,30.6510,76.3980,30.6600",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped shrine node in its map-extract context, with the adjacent gurdwara corroborating)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt on the Nizamuddin framing pattern, the karamat/history discipline held: the documented life (birth, initiation, imprisonment, death, succession, the Maktubat) rests on the scholarly Iranica article with two government officials opened live beside it (Punjab Tourism and the district page), two press Urs reports for the living tradition, and the leads used only where flagged. The blessings belief is attributed to the Sajjada Nashin's address; the imprisonment's two cause-accounts are set side by side, neither endorsed; the Guru-Hargobind press conflation is excluded and recorded. Coordinates: approximate honestly - the pin on the mapped, named shrine node, with the infobox witness 120 m away of possible shared lineage and the exhaustive failed search for a second independent witness disclosed; the adjacent mapped gurdwara corroborates the position. The seed's stated needs (a primary or official source, a second independent source, a second coordinate source) are met in substance, with the coordinate caveat disclosed.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Mughal-style complex: the saint's domed mausoleum of brick partly overlaid with stone and marble, ringed by the family rauzas - among them the mosaic-worked Rauza Chini of Khwaja Muhammad Masum and an ancestor's tomb - graves of the Kabul ruling house, a grand mosque with a basement and an ablution tank, and, beside the Rauza, the tombs of the Afghan ruler Shah Zaman and his queen.",
+  "significance": "The mother shrine of the Naqshbandi-Mujaddidi line and among Punjab's great living dargahs - a standard member of this atlas's Major Dargahs and Mosques grouping, an editorial collection that is illustrative rather than a traditional list - drawing pilgrims from India, Pakistan, Bangladesh and beyond into shared Urs hospitality beside the Fatehgarh Sahib gurdwaras.",
+  "ritualsNote": "At the Urs devotees offer namaz at the tomb on the first day and hear the tilawat-e-Quran on the next; the Dargah Committee provides lodging and langar through the three days.",
+  "variants": "The saint's title varies across the carriers - Mujaddid Alf-i Sani (this record's standard, per the seed and the scholarly article), 'Mujaddid, Alf-Isfani' (the district site's spelling), 'Mujaddid Alif Sani' (the press) - and the variants are recorded, not flattened. The birth year varies by a year across the carriers (971 AH / 1563-64 in the scholarly article; 1563 on the district page; 26 May 1564 in the lead) - all the same reckoning, carried as 1563-64/1564. The 'second Mecca' and 'second to the Prophet' formulations are the official pages' own reporting of the community's devotional regard, carried attributed and never in the atlas's voice. The Hindustan Times claim that Sirhindi was 'jailed along with Guru Hargobind Rai' appears in no scholarly or other opened source (the scholarly dating of 1619 for the shaikh and the Guru's separately dated Gwalior detention make the conflation) and is EXCLUDED, recorded here as a press conflation. 'The Urs has been held for more than 300 years' is lead-only and excluded from the periods; the Urs's Hijri anniversary date is inferable but stated nowhere opened, so only the observed Gregorian drift is carried. The Urs date advances about ten days earlier each year (the district's own note). No authoritative dargah-run website surfaced and none is cited. Failed fetches (honest list): photon x3 and nominatim x2 (empty or irrelevant), GeoNames (no entry), overpass x3 (HTTP 406), a Wayback CDX call (timeout), two guessed district/Wayback URLs (404), and the punjabtourism destinations index (a JS shell)."
+}

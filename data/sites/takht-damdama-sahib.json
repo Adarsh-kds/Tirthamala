@@ -1,0 +1,161 @@
+{
+  "id": "takht-damdama-sahib",
+  "slug": "takht-damdama-sahib",
+  "name": "Takht Sri Damdama Sahib, Talwandi Sabo",
+  "altNames": [
+    "Damdama Sahib"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Granth Sahib"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 11971191271 'Takht Sri Damdama Sahib Talwandi Sabo' (29.9869854, 75.0786061)",
+      "Wikipedia infobox (29.9869, 75.0786), about 12 m apart"
+    ],
+    "state": "Punjab",
+    "city": "Talwandi Sabo",
+    "district": "Bathinda",
+    "lat": 29.987,
+    "lng": 75.0786,
+    "note": "The Encyclopaedia of Sikhism's town-level gazetteer value (29°59′N, 75°5′E) concurs."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Takht Sri Damdama Sahib at Talwandi Sabo in Bathinda district, Punjab, about 28 km southeast of Bathinda, is one of the five takhts (seats of religious authority) of Sikhism and the latest of them to be recognised, by an SGPC resolution of 18 November 1966. Guru Gobind Singh stayed here for over nine months in 1706 after the siege of Anandpur and the battles of Chamkaur and Muktsar, and Sikh tradition holds that here he had a fresh recension of the Guru Granth Sahib prepared — the 'Damdami Bir' — with Bhai Mani Singh as scribe, before leaving for the Deccan. The place is honoured as Guru ki Kashi, 'the Guru's Kashi', for the learning that gathered around it under Baba Deep Singh.",
+  "legend": [
+    {
+      "text": "Sikh tradition records that at Talwandi Sabo Guru Gobind Singh would have reed pens cut for his writers at the pool of Likhansar and then fling them into the water. When the local chief Bhai Dalla asked why so many pens were wasted, the Guru answered that thousands of Sikhs would one day study the holy texts here: this is our Kashi; those who study here will cast off their ignorance and rise to be authors, poets and commentators. Gurdwara Likhansar Sahib marks the spot.",
+      "attributedTo": "Sikh tradition, recorded in the Sakhi Pothi and Bhai Kuir Singh's Gurbilas Patshahi X, as summarised in the Encyclopaedia of Sikhism"
+    },
+    {
+      "text": "When Guru Tegh Bahadur first halted at Talwandi Sabo in the 1670s, he is said to have saluted the base of a great anthill as he alighted, telling his puzzled Sikhs that a grand temple would rise on that spot at the hands of the one who came after him — let his own shrine stand at the foot of that temple.",
+      "attributedTo": "Sakhi Pothi, cited in the Encyclopaedia of Sikhism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "c. 1670s",
+        "text": "Guru Tegh Bahadur travelled through the Malwa and halted at Talwandi Sabo, where tradition credits the beginning of the Gurusar tank; an earlier visit by Guru Nanak is placed in local tradition around 1510.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1705 to 1706",
+        "text": "After the siege of Anandpur and the battle of Chamkaur (December 1705), Guru Gobind Singh wrote his Persian epistle to Aurangzeb — the Zafarnama — from Kangar or Dina in this district, not at Damdama; after the action at Muktsar he reached Talwandi Sabo, where tradition counts his stay at nine months and nine days. He baptised the local chief Chaudhary Dalla, was joined by Mata Sundari and Mata Sahib Devan under Bhai Mani Singh's escort, and, per Sikh tradition, had Bhai Mani Singh prepare a fresh recension of the Guru Granth Sahib incorporating the hymns of Guru Tegh Bahadur; a copy believed to be by Baba Deep Singh's own hand, of 707 leaves plus a 29-leaf index, is preserved here. Scholarly accounts differ on the textual history of the 'Damdami Bir', and one historian dates the founding of Damdama to 1705; the tradition is affirmed by the SGPC and the Encyclopaedia of Sikhism.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "18th century",
+        "text": "The place served the Sikhs as both cantonment and seat of learning under Baba Deep Singh (killed at Amritsar in 1757), who stayed behind to care for the shrines, built the burj that bears his name and sank the well that waters the complex.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1960 to 1966",
+        "text": "The SGPC assumed administration of the shrine — its own page dates this to 1960, the Encyclopaedia of Sikhism to 1963, from the family of the custodian Captain Ranjit Singh of Shahzadpur — and after a sub-committee appointed by resolution 789 of 30 July 1960 reported, approved Damdama Sahib as the fifth takht by resolution 32 of 18 November 1966, directing the Khalsa to remember it in the ardas. A Government of India declaration of April 1999, during the Khalsa tricentenary, is reported in encyclopaedic accounts (lead-layer).",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Baisakhi fair (a two-to-three-day gathering, confirmed by the district administration)",
+    "Hola Mahalla at Tibbi Sahib"
+  ],
+  "visiting": {
+    "howToReach": "Talwandi Sabo lies 28-30 km southeast of Bathinda by road. The nearest railhead is Bathinda Junction, about 30 km away; Talwandi Sabo itself has no railway, though a 42-km line from the national network with a station at Talwandi Sabo was approved in 2026. The nearest airport is Bathinda's, given by the district site at roughly 55 km.",
+    "bestSeason": "October to March; Baisakhi (April) for the fair."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Takht Sri Damdama Sahib",
+      "url": "https://en.wikipedia.org/wiki/Takht_Sri_Damdama_Sahib",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Five Takht Sahibs",
+      "url": "https://sgpc.net/five-takht-sahibs/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Takhat Sri Damdama Sahib, Guru Kanshi, Sabo ki Talwandi",
+      "url": "https://sgpc.net/takhat-sri-damdama-sahib-guru-kanshi-sabo-ki-talwandi/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Damdama Sahib (Encyclopaedia of Sikhism entry)",
+      "url": "https://www.thesikhencyclopedia.com/damdama-sahib/",
+      "type": "secondary",
+      "publisher": "The Sikh Encyclopedia (Encyclopaedia of Sikhism, Punjabi University, Patiala — web reproduction)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Takhat Sri Damdama Sahib (district tourist-place page)",
+      "url": "https://bathinda.nic.in/tourist-place/takhat-sri-damdama-sahib/",
+      "type": "official",
+      "publisher": "District Administration Bathinda (NIC, Government of India)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Zafarnama (letter)",
+      "url": "https://en.wikipedia.org/wiki/Zafarnama_(letter)",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Rs 1,118 crore rail line to connect Takht Damdama Sahib to national network",
+      "url": "https://swarajyamag.com/news-brief/rs-1118-crore-rail-line-to-connect-sikh-pilgrimage-site-takht-damdama-sahib-to-national-network",
+      "type": "secondary",
+      "publisher": "Swarajya (citing Hindustan Times)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 11971191271 (Takht Sri Damdama Sahib)",
+      "url": "https://openstreetmap.org/api/0.6/node/11971191271",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). SGPC/institutional layer opened Damdama-specific: the SGPC's own page for the takht plus the Bathinda district administration page, with the Encyclopaedia of Sikhism entry (Punjabi University text via a self-declared web reproduction — mirror status disclosed) as the scholarly spine. NEGATIVE CHECK recorded: the Zafarnama was written at Kangar or dispatched from Dina, NOT at Damdama — the record says so to prevent conflation. Corrections: the seed's Vaisakhi note is now CONFIRMED by the district administration ('colourful Baisakhi fair') and joined by Hola Mahalla; Jor Mela DROPPED (unconfirmed for this site; it belongs to Fatehgarh Sahib). Carried variances, stated not silently resolved: SGPC takeover 1960 (SGPC page) vs 1963 (Encyclopaedia); Takht construction 1970s (Encyclopaedia, preferred) vs 1965-66 (one travel account); the 18 Nov 1966 recognition date traces to a single scholarly origin (the Encyclopaedia entry that later accounts cite); the April 1999 Government of India declaration is lead-layer only. The Damdami Bir tradition is presented as tradition with the scholarly debate flagged (G. S. Mann's dating reaches the record only at second hand — his PDF would not fetch). No authentic takht-run website exists (searched; domain authenticity unverifiable) — SGPC remains the institutional layer. Coordinates: exact — OSM node and Wikipedia agree within 12 m, with the encyclopaedia's town-level value concurring.",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "Honoured as Guru Ki Kashi for its association with Sikh learning: the seat of the recension of the Guru Granth Sahib that tradition associates with Bhai Mani Singh's pen, the home of the Damdami Taksal school, and the base of Baba Deep Singh, installed as the shrine's chief ministrant. It is also a headquarters of Nihang Sikhs, and the Budha Dal faction's assertion of the fifth-takht role for itself is recorded as a live disagreement. The Persian epistle Zafarnama, sometimes loosely attached to this period, was written from Kangar or Dina — not here — a distinction the record keeps deliberately.",
+  "architecture": "The complex holds about ten gurdwaras and three tanks — Nanksar, Akalsar and Gurusar. The Darbar Sahib or Manji Sahib of Guru Tegh Bahadur is a flat-roofed rectangular hall preserving relics: two swords (one believed to be Guru Gobind Singh's, a heavy double-edged one Baba Deep Singh's), a muzzle-loading gun, a seal, an old Guru Granth Sahib copy and a mirror said to have been gifted by the Delhi sangat. The multistoreyed octagonal Nivas Asthan tower marks the Guru's apartments. The Takht building itself, adjoining the Darbar Sahib on the east, was constructed during the 1970s under Sant Seva Singh of Sri Kesgarh: a spacious high-ceilinged hall with pavilions at either end, a two-metre square white-marble throne platform as sanctum, interiors inlaid with coloured glass, and domes finished in glazed tiles of white, pale yellow and pale blue beneath a gold-plated pinnacle crowned by a khanda. Elsewhere stand Gurdwara Likhansar (the reed-pen pool), Gurdwara Jand Sahib, Tibbi Sahib (the mock-battle ground), Nanaksar, the Mata Sundari-Mata Sahib Devan shrine, the Burj Baba Deep Singh and the samadh of Bhai Dalla.",
+  "rebuilding": "The Takht edifice is modern: the present hall dates from the 1970s in the Encyclopaedia of Sikhism (one travel account instead credits 1965-66 — the discrepancy is retained in favour of the encyclopaedia); the Manji Sahib Patshahi IX-X shrine was rebuilt with a marble floor and corner pavilions, and the Gurusar sarovar relined and marble-paved in recent decades.",
+  "ritualsNote": "After the evening service the Guru Granth Sahib is carried in a singing procession from the Takht to the old Manji Sahib. Since 1966 the takht has been named in the ardas. Pilgrims bathe at the three sarovars; water from Akalsar is traditionally believed to ward off illness."
+}

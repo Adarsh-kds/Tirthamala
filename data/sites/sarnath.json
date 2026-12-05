@@ -1,0 +1,187 @@
+{
+  "id": "sarnath",
+  "slug": "sarnath",
+  "name": "Sarnath (Isipatana, the Deer Park)",
+  "altNames": [
+    "Isipatana",
+    "Rishipatana",
+    "Mrigadava",
+    "Deer Park, Sarnath",
+    "Dhamek Stupa"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames entry for Sarnath as a religious site (25 22 51 N, 83 01 28 E)",
+      "latitude.to satellite map entry for Dhamek Stupa (25.3808 N, 83.0245 E)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Sarnath",
+    "district": "Varanasi",
+    "lat": 25.3808,
+    "lng": 83.0245,
+    "note": "The point marks the Dhamek Stupa area within the larger ruin field; a Wikipedia town-centre figure lies about 300 m away."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Sarnath, about 8 km from Varanasi in Uttar Pradesh, is the Buddhist site where the Buddha is traditionally said to have given his first teaching. Its ruined stupas, monastery foundations and museum, along with the Ashokan lion capital found here, make it one of the most important Buddhist places in India.",
+  "legend": [
+    {
+      "text": "Buddhist tradition holds that after his enlightenment at Bodh Gaya the Buddha walked to the Deer Park at Isipatana and taught the five ascetics who had earlier been his companions. This first discourse is remembered as the turning of the wheel of the Dharma, and the tradition adds that the first community of monks took shape here and that the Buddha then sent a band of sixty disciples out to spread the teaching.",
+      "attributedTo": "Buddhist tradition, as summarised in Archaeological Survey of India material"
+    },
+    {
+      "text": "The site is known in Buddhist texts as Mrigadava, the deer park, a name that recalls the animals said to have lived in the grove. Jain tradition also honours Sarnath, and a modern Jain temple stands nearby.",
+      "attributedTo": "Buddhist texts and Jain tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Time of the Buddha (traditionally about the 5th century BCE)",
+        "text": "The association of this place with the first teaching is a matter of tradition. The monuments that mark it were raised centuries later, so the archaeology shows how later generations remembered the event, not direct evidence of the sermon itself.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "3rd century BCE (Mauryan period)",
+        "text": "The Archaeological Survey of India attributes major works at Sarnath to Ashoka, including the Dharmarajika stupa, given as 30.4 m in diameter in its material, and the pillar crowned with the four-lion capital. That capital, excavated here, is the source of the lion device of the Indian state emblem and is now kept in the site museum. The Survey adds that the inscribed pillar stood west of the main shrine, in front of an apsidal monastery building, and that its edict concerns discipline in the monastic community; by the time of the Chinese pilgrim Xuanzang in the 7th century the inscription had been covered by later flooring.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          7,
+          8
+        ]
+      },
+      {
+        "era": "1st century CE (Kushan period)",
+        "text": "A large red sandstone Bodhisattva image from Sarnath carries a date in the third year of the Kushan ruler Kanishka, showing that the monastery was active and supported in this period.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "4th to 6th centuries CE (Gupta period)",
+        "text": "The Gupta age is described as the golden age of Sarnath's art. The Dhamekh stupa received stone carving in this period and the main shrine was enlarged, and the Buddha images of Sarnath are counted among the classic works of Indian sculpture.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "2026, World Heritage inscription",
+        "text": "The World Heritage Committee's decision page names the property the Ancient Buddhist Site of Sarnath, and describes it as one of the four principal Buddhist pilgrimage places and as the setting of the first sermon.",
+        "confidence": "certain",
+        "sources": [
+          6
+        ]
+      }
+    ],
+    "notes": "Dates from Ashoka onward rest on excavated remains and sculptures. The sermon itself is known only through Buddhist texts and tradition."
+  },
+  "festivals": [
+    "Buddha Purnima, marked by Buddhist visitors and monks",
+    "Dharma Chakra Day, recalling the first sermon"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from October to March are the most comfortable, and Buddha Purnima in spring brings the largest gatherings.",
+    "howToReach": "Sarnath is about 8 to 13 km north-east of Varanasi (sources vary), reachable by road from the city, with Varanasi's railway stations and airport as the main gateways."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sarnath, Turning the Wheel of Law",
+      "url": "https://artsandculture.google.com/story/sarnath-turning-the-wheel-of-law-archaeological-survey-of-india/kQWR2ftWElFKKQ?hl=en",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Archaeological Survey of India, via Google Arts & Culture"
+    },
+    {
+      "title": "Sarnath",
+      "url": "https://www.britannica.com/place/Sarnath",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Sarnath: India's 45th UNESCO World Heritage Site",
+      "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/sarnath-indias-45th-unesco-world-heritage-site",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Drishti IAS"
+    },
+    {
+      "title": "Sarnath",
+      "url": "https://en.wikipedia.org/wiki/Sarnath",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Dhamek Stupa",
+      "url": "https://en.wikipedia.org/wiki/Dhamek_Stupa",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Satellite map of Dhamek Stupa",
+      "url": "https://latitude.to/satellite-map/in/india/19382/dhamek-stupa",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "latitude.to"
+    },
+    {
+      "title": "Ancient Buddhist Site of Sarnath, Decision of the 48th session of the World Heritage Committee",
+      "url": "https://whc.unesco.org/en/decisions/9171",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Dhamek Stupa",
+      "url": "https://www.asisarnathcircle.org/dhamek-stupa.php",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Archaeological Survey of India, Sarnath Circle"
+    },
+    {
+      "title": "The Asokan Pillar and Lion Capital",
+      "url": "https://www.asisarnathcircle.org/ashokan.php",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Archaeological Survey of India, Sarnath Circle"
+    },
+    {
+      "title": "GeoNames, Sarnath (religious site, Varanasi)",
+      "url": "https://www.geonames.org/search.html?q=Sarnath&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked: ASI Sarnath Circle pages (official; Ashokan pillar discovery dates 1904-05 and 1906-07, finds from 3rd century BCE to 12th century CE), ASI material via Google Arts and Culture (official), UNESCO decision page for the 2026 inscription (official; read directly), Britannica. Coordinates: GeoNames religious-site record and latitude.to Dhamek Stupa entry agree to within a few tens of metres; accuracy kept approximate because the site is a field of ruins, not a single shrine. Dhamek dimensions and the Xuanzang account beyond the ASI Ashokan page are not asserted. Name kept in the common form with Isipatana noted in altNames.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The surviving remains are foundations and brick structures rather than standing temples. The Dhamekh stupa is the tallest monument and is traditionally taken to mark the place of the first teaching. Nearby are the ruins of the Dharmarajika stupa, the foundations of the main shrine, known as the Mulagandhakuti, the stump of the Ashokan pillar, monastery courts, and the separate Chaukhandi stupa, a brick mound a short distance away. Sculpture recovered here, including the Buddha images of the Gupta period, is kept in the site museum.",
+  "rebuilding": "Alexander Cunningham excavated at Sarnath in the 1830s, and the Archaeological Survey of India records further work under Daya Ram Sahni in 1921 to 1922. The Ashokan lion capital came to light during early 20th-century excavation, and an archaeological museum was opened on the site in 1904 to house the finds. The Archaeological Survey of India records that the Ashokan pillar was first uncovered in 1904-05 under F. O. Oertel, who found the lion capital near the western wall of the main shrine, and that Marshall and Konow recovered more of the shaft and the base in 1906-07. In 2026 the 48th session of the World Heritage Committee decided to inscribe the Ancient Buddhist Site of Sarnath on the World Heritage List under criteria (iii) and (vi), according to the UNESCO decision page.",
+  "significance": "Sarnath is counted among the four great Buddhist pilgrimage places, along with Lumbini, Bodh Gaya and Kushinagar, because it is where the teaching is believed to have first been spoken. The lion capital links the site to the modern Indian state, and the Dharmachakra on the national flag draws on the same Ashokan imagery. The place also matters for art history because of its Gupta-period Buddha images.",
+  "ritualsNote": "Buddhist pilgrims usually circumambulate the Dhamekh stupa and offer flowers, lamps and prayers. Several monasteries and temples built by Buddhist communities from different countries stand around the ruins."
+}

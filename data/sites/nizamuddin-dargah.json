@@ -1,0 +1,174 @@
+{
+  "id": "nizamuddin-dargah",
+  "slug": "nizamuddin-dargah",
+  "name": "Nizamuddin Dargah",
+  "altNames": [
+    "Hazrat Nizamuddin Dargah"
+  ],
+  "kind": "dargah",
+  "traditions": [
+    "islamic"
+  ],
+  "deities": [
+    "Nizamuddin Auliya"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 103505909 'Nizamuddin Dargah' (place_of_worship, wikidata-linked): centroid 28.59138, 77.24198, with a second mapped complex way 9 m away",
+      "Wikipedia article coordinates 28.59140, 77.24197 - about 3 m from the OSM centroid",
+      "The National Mission on Monuments and Antiquities government record for the tomb (after Zafar Hasan's survey): 28 deg 35 min 28 sec N, 77 deg 14 min 31 sec E - about 30 m away, survey precision"
+    ],
+    "state": "Delhi",
+    "city": "Delhi",
+    "district": "South East Delhi",
+    "lat": 28.59138,
+    "lng": 77.24198,
+    "note": "Exact: the mapped dargah feature with two further witnesses 3 m and 30 m away. The record's previous pin (28.5933, 77.2506) was the UNESCO Humayun's Tomb property CENTRE - about 870 m east-south-east of the dargah - and its weakness is what the seed's 'area' class honestly recorded; the correction moves the pin 870 m west-north-west onto the shrine itself. Humayun's Tomb (the World Heritage property) stands that 870 m away; Sunder Nursery adjoins the basti."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The dargah of Khwaja Nizamuddin Auliya (1238-1325), the great Chishti master of Delhi, stands beside his own Jamaat Khana Masjid in the settlement once called Ghiyaspur and now Nizamuddin Basti, South East Delhi. For seven centuries it has been Delhi's principal Sufi shrine, surrounded by the tombs of his disciple the poet Amir Khusrau, the Mughal princess Jahanara Begum and a host of notables, and famous above all for its Thursday qawwali.",
+  "legend": [
+    {
+      "text": "Sultan Ghiyasuddin Tughlaq, building Tughlaqabad, forbade workmen from labouring on the saint's baoli; they worked on it by night. The enraged sultan cut off the oil supply, and the lamps were lit with the water of the baoli - a miracle of blessing attributed in one telling to Nizamuddin himself and in another to Nasiruddin Chirag-e-Delhi. The baoli's water is believed to hold healing virtue to this day.",
+      "attributedTo": "Chishti oral tradition reported at the basti (the water-lamps tale attaching to the baoli's 1321-22 construction); the two attribution variants are both carried"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "13th-14th century",
+        "text": "Nizamuddin was the disciple and successor of Baba Farid Ganjshakar, in the Chishti line descending from Moinuddin Chishti of Ajmer and Qutbuddin Bakhtiar Kaki of Delhi; his own successor was Nasiruddin Chirag-e-Delhi.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          7
+        ]
+      },
+      {
+        "era": "1312-1325",
+        "text": "The Jamaat Khana Masjid beside which the saint was buried is Khalji-era - the earliest mosque in Delhi still in continuous use (the 1312-13 completion date rests on the lead article only; the conservation trust confirms the era) - and the spring-fed baoli at the back was built in 1321-22, in the saint's lifetime. He died in 1325 and was buried under the open sky in the courtyard.",
+        "confidence": "probable",
+        "sources": [
+          8,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1351-1562",
+        "text": "Muhammad bin Tughluq raised the first tomb and Firoz Shah Tughlaq later repaired it, though nothing of his work survives; the present dome was built by Faridun Khan in 1562-3.",
+        "confidence": "probable",
+        "sources": [
+          8,
+          0
+        ]
+      },
+      {
+        "era": "1652 onward",
+        "text": "The marble-patio verandah was added in 1652-53 in Shah Jahan's reign. Since 2007 the Aga Khan Trust's urban renewal initiative has conserved the basti's heritage - the baoli de-silted to eighty feet after a 2008 collapse, the Jamaat Khana Masjid conserved in 2014-16.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4,
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Urs of Nizamuddin Auliya (17-18 Rabi' al-awwal)",
+    "Urs of Amir Khusrau, with qawwali evenings",
+    "Basant Panchami observances"
+  ],
+  "visiting": {
+    "howToReach": "Nizamuddin West, off Lodhi Road; the nearest metro stations are Jangpura (Violet Line) and Hazrat Nizamuddin, and the dargah is a short walk west of Humayun's Tomb.",
+    "bestSeason": "October to March; Thursday evenings for the grand qawwali."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "NMMA record DL09011700: Tomb of Hazrat Nizamuddin (archived)",
+      "url": "https://web.archive.org/web/2024id_/https://nmma.nic.in/nmma/builtDetail.do?dynasty=68&refId=11700",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "National Mission on Monuments and Antiquities, Ministry of Culture (via Wayback - the live page transport-errors; the record after Zafar Hasan's early-20th-century survey: the 1325/1562-3/1652-53 building phases, the Firoz Shah repair, the burial in the open courtyard, the Chishti lineage, the Urs and qawwali customs, the surveyed coordinate)"
+    },
+    {
+      "title": "Hazrat Nizamuddin Dargah (Incredible India)",
+      "url": "https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/delhi/hazrat-nizamuddin-dargah.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (the saint's dates, the Thursday qawwali, the complex's tombs)"
+    },
+    {
+      "title": "Nizamuddin Urban Renewal Initiative (project home)",
+      "url": "https://www.nizamuddinrenewal.org/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Aga Khan Trust for Culture (the basti's context and the renewal programme begun 2007)"
+    },
+    {
+      "title": "Nizamuddin Baoli (conservation page)",
+      "url": "https://www.nizamuddinrenewal.org/conservation/nizamuddin-baoli",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Aga Khan Trust for Culture (the baoli's 1321-22 dating, the 2008 collapse, the eighty-foot de-silting)"
+    },
+    {
+      "title": "Jamaat Khana Mosque Conservation",
+      "url": "https://www.nizamuddinrenewal.org/conservation/jamaat-khana",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Aga Khan Trust for Culture (the mosque as the earliest in Delhi still in use; the 2014-16 conservation)"
+    },
+    {
+      "title": "Alphabetical List of Monuments - Delhi (archived)",
+      "url": "https://web.archive.org/web/2023id_/http://asi.nic.in/alphabetical-list-of-monuments-delhi/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Archaeological Survey of India (via Wayback - the live page exceeds fetch limits; the Ghiaspur entries: N-DL-54/56/58/123/124/125/174, the protected monuments of the basti)"
+    },
+    {
+      "title": "Humayun's Tomb, Delhi (World Heritage List 232)",
+      "url": "https://whc.unesco.org/en/list/232/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "UNESCO World Heritage Centre (the property 'centred at the Shrine' - the setting description and the densest-ensemble judgment; its coordinate is the property centre, not the dargah, which the record's earlier pin mistakenly reproduced)"
+    },
+    {
+      "title": "An afternoon with the saints (heritage walk)",
+      "url": "https://www.thehindu.com/features/metroplus/a-heritage-walk-through-three-chisti-shrines-in-new-delhi/article7568849.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the baoli water-lamps tale with the Chirag-e-Delhi attribution variant, the lineage, Khusrau's death six months after the master, Jahanara's grave)"
+    },
+    {
+      "title": "Nizamuddin Dargah",
+      "url": "https://en.wikipedia.org/wiki/Nizamuddin_Dargah",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the complex's graves and buildings; its mosque date of 1312-13 and several anecdotes are lead-only and are used only where flagged)"
+    },
+    {
+      "title": "OpenStreetMap way 103505909: Nizamuddin Dargah",
+      "url": "https://www.openstreetmap.org/api/0.6/way/103505909",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped dargah feature)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The two-source seed is rebuilt into a full stack: a government primary (the NMMA survey record via Wayback, carrying the building phases 1325/1562-3/1652-53, the Firoz Shah repair and the surveyed coordinate), five officials (Incredible India; three Aga Khan Trust conservation pages for the baoli and mosque; the archived ASI Delhi list; UNESCO for the setting - with its property-centre coordinate now correctly NOT used as the pin), a secondary heritage-walk account for the living tradition, and the lead article used only where flagged. The karamat/history discipline: the water-lamps tale is tradition with both attribution variants; the unopened curse and 'Delhi dur ast' stories are excluded; the mosque's precise date stays probable. Coordinates: the class rises honestly from 'area' to 'exact' - the mapped OSM dargah way with Wikipedia 3 m and the NMMA survey record 30 m away, the old UNESCO-derived pin corrected 870 m. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A tight-knit complex: the domed tomb with its marble patio and jali screens; the three-bay red-sandstone Jamaat Khana Masjid with Quranic inscriptions, the oldest surviving structure; the spring-fed baoli behind; and more than seventy graves, among them Amir Khusrau's tomb, Jahanara's simple earth-and-grass grave per her own wish ('let no one cover my grave except with greenery'), Atgah Khan's tomb and Muhammad Shah Rangila's. Chausath Khamba, the Urs Mahal, Sabz Burj and Ghalib's mazar ring the surrounding basti, which the ASI's Delhi list protects monument by monument.",
+  "ritualsNote": "The Urs is observed on the 17th and 18th of Rabi' al-awwal with charaghan illumination and qawwali through the night; qawwali is sung every evening after Maghrib, grandest on Thursdays. Devotees tie threads on the jali screens, offer chaddars and rose petals, and the shrine keeps a daily langar; Basant Panchami is observed with yellow flowers in the Khusrau tradition. Women pray outside the inner chamber.",
+  "significance": "Nizamuddin defined the Chishti ethos of Delhi, and his shrine has made this quarter what the UNESCO nomination calls the densest ensemble of medieval Islamic buildings in India - the heart of a living seven-century basti between Humayun's Tomb and Sunder Nursery. The tomb itself stands on Waqf land outside ASI protection, while the baoli, Khusrau's tomb and the surrounding graves are ASI-listed.",
+  "variants": "The district is corrected from the seed's South Delhi to South East Delhi. The famous Tughlaqabad curse ('may the city remain uninhabited') and the 'Delhi dur ast' anecdote, though widely retold, appeared in NO opened source and are excluded; only the baoli water-lamps karamat is recorded, with its two attribution variants (the blessing of Nizamuddin against the miracle of Chirag-e-Delhi). The honorific 'Mehboob-e-Ilahi' and the Paigah marble balustrade are lead-only and excluded. The Jamaat Khana Masjid's 1312-13 completion (and its attribution to Khizr Khan) is lead-only - the conservation trust confirms only 'Khalji-era' - so the mosque period stays probable. The saint's own tomb is Waqf-held and outside ASI protection while the baoli, Khusrau's tomb and the surrounding graves are ASI-protected - a management distinction worth keeping. Dargah committee websites were seen but their authenticity was undetermined, so none is cited and no officialUrl is drawn from them; Delhi Tourism content appeared only in search snippets. Failed fetches: asi.nic.in live (payload; archived list used) and nmma.nic.in live (transport error; Wayback copy opened)."
+}

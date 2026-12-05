@@ -1,0 +1,152 @@
+{
+  "id": "thirunindravur-bhaktavatsala",
+  "slug": "thirunindravur-bhaktavatsala",
+  "name": "Bhaktavatsala Perumal Temple, Thirunindravur",
+  "altNames": [
+    "Thirunindravur",
+    "Thiruninravur",
+    "Tiruninravur",
+    "Srinivasa Kshetram",
+    "Bhakthavachala Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Bhaktavatsala Perumal",
+    "Ennai Petra Thayar (Sudhavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named temple Wikipedia coordinate: 13d6m45sN,80d1m34sE = 13.1125,80.0261111 (https://en.wikipedia.org/wiki/Bhaktavatsala_Perumal_Temple,_Thirunindravur)",
+      "BharatiBiz actual Ennai Petra Thayaar/Bhaktavatsala temple listing on Mandapam Street gives 426G+XCX; recovered full code 7M52426G+XCX near Thirunindravur has cell centre 13.1124875,80.026109375, about 1.4m away (https://www.bharatibiz.com/en/arulmigu-ennai-petra-thayaar-samedha-044-2639-0434); independent origin not established"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunindravur",
+    "district": "Tiruvallur",
+    "lat": 13.1125,
+    "lng": 80.0261111,
+    "note": "Approximate reference for the named Perumal temple on Mandapam Street. Published location leads agree, but their independence is unproven. This is distinct from the nearby Hridayaleeswarar temple and the separate lakeside Rama shrine, and from Bhaktavatsala Temple at Thirukannamangai near Tiruvarur."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Bhaktavatsala Perumal Temple at Thirunindravur in Tiruvallur district is a Vishnu shrine counted among the 108 Divya Desams. Thirumangai Alvar's poetry names Ninravur, and Lakshmi is worshipped here as Ennai Petra Thayar, also called Sudhavalli.",
+  "legend": [
+    {
+      "text": "In the local account, Lakshmi leaves Vaikuntha and remains here. Samudraraja appeals to her as his mother, explaining the name Ennai Petra Thayar. Another tradition says Vishnu followed Thirumangai Alvar to receive his songs, first at Thirukadalmallai and then at Thirukannamangai. These stories interpret divine care and the goddess's presence; they are devotional narratives.",
+      "attributedTo": "Temple tradition in Hindu Tamil Thisai, 15 August 2024, and Koyil.org"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar hymn tradition",
+        "text": "Sunder Kidambi's published text selection includes Periya Thirumozhi 2.5.2 and 7.10.5, both naming Ninravur while addressing other sacred settings. This supports the shrine's literary association without dating the surviving structure.",
+        "confidence": "certain",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Pallava and Chola inscriptions",
+        "text": "Historian Chithra Madhavan reports ninth-century inscriptions of Nripatungavarman and later Chola records. The older place-name Ninravur occurs in these records. This establishes reported medieval patronage, rather than an exact sixth- or eighth-century foundation for the present buildings.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Modern worship links",
+        "text": "TTD documented its presentation of silk cloth to this temple on 14 March 2023. Its report identifies the Tirumala Pedda Jeeyangar as religious head and permanent trustee, demonstrating a continuing institutional connection with Tirumala.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Brahmotsavam, with Thiruvonam-associated sacred bathing",
+    "Pavitrotsavam in Aani",
+    "Vaikuntha Ekadashi in Margazhi"
+  ],
+  "visiting": {
+    "howToReach": "Reach Thirunindravur by road or Chennai's western suburban railway, then travel locally to the Perumal temple. Use HR&CE temple number TM001786 when identifying the shrine. Its published hours are internally inconsistent, so confirm current access with the temple before travelling.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=1786"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Bakthavachala Perumal Temple, Thiruninravoor: TM001786 identity and address",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=1786",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Tamil Nadu Hindu Religious and Charitable Endowments Department"
+    },
+    {
+      "title": "Pattu Vastrams presented to Tiruninravur, 14 March 2023",
+      "url": "https://news.tirumala.org/%E0%B0%A4%E0%B0%BF%E0%B0%B0%E0%B1%81%E0%B0%A8%E0%B0%BF%E0%B0%A8%E0%B1%8D%E0%B0%B0%E0%B0%B5%E0%B1%82%E0%B0%B0%E0%B1%81-%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80-%E0%B0%AD%E0%B0%95%E0%B1%8D%E0%B0%A4%E0%B0%B5/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Tirumala Tirupati Devasthanams"
+    },
+    {
+      "title": "This Perumal temple has two elaborate prakarams, Chithra Madhavan, 22 June 2016",
+      "url": "https://www.newindianexpress.com/amp/story/cities/chennai/2016/Jun/22/this-perumal-temple-has-two-elaborate-prakarams-883732.html",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "The New Indian Express"
+    },
+    {
+      "title": "Thiruninravur Bhaktavatsala Perumal, 15 August 2024",
+      "url": "https://www.hindutamil.in/news/supplements/anantha-jothi/1295797-thiruninravur-bhaktavatsala-perumal.html",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Hindu Tamil Thisai"
+    },
+    {
+      "title": "Thiruninravur: Srivaishnava temple tradition and observances",
+      "url": "https://koyil.org/index.php/thiruninravur/",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Koyil.org"
+    },
+    {
+      "title": "Divya Prabandham praising Tiruninravur: text prepared by Sunder Kidambi, PDF pp. 7-8",
+      "url": "https://www.prapatti.com/slokas/english/tiruninravuurpaasurangal.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Prapatti.com"
+    },
+    {
+      "title": "Bhaktavatsala Perumal Temple, Thirunindravur: named coordinate lead",
+      "url": "https://en.wikipedia.org/wiki/Bhaktavatsala_Perumal_Temple,_Thirunindravur",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ennai Petra Thayaar samedha Bhaktavatsala Perumal: address and plus code",
+      "url": "https://www.bharatibiz.com/en/arulmigu-ennai-petra-thayaar-samedha-044-2639-0434",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "BharatiBiz"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "HRCE TM001786 and dated original TTD report establish identity and continuing worship; independent historian, Tamil devotional report and named primary hymn transcription opened. Inscriptions are historian-reported, not independently examined originals; omit contradictory Chola-century wording and unsupported precise foundation dates. Koyil identifies a separate lakeside Rama shrine. Vimana-name disagreement acknowledged. HRCE contact page opened; main page timed out and hours conflict, so no fixed timetable. Wikipedia and actual Mandapam Street directory plus-code pin agree but independence is unproven: approximate under D15, no surveyed entrance/sanctum claimed. Google destination links cache-missed. No images or circuits changed. Evidence: research/five-sites-thirunindravur-to-pushkar-brahma-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "nameNative": "திருநின்றவூர்",
+  "significance": "The temple's Divya Desam identity is recognised by TTD and the Srivaishnava tradition. Its two Alvar references connect Ninravur with Thirukadalmallai and Thirukannamangai; the poetry and the later story of Vishnu pursuing the poet are different kinds of evidence.",
+  "architecture": "The principal Vishnu image stands within a complex with two circumambulatory enclosures. Separate shrines honour Ennai Petra Thayar and Andal. Madhavan describes a Sudarsana image without the usual Yoga Narasimha on its reverse, and a wooden chariot base carved with Vishnu's incarnations and epic scenes.",
+  "rebuilding": "The surviving complex reflects successive periods of patronage. A complete dated reconstruction history has not been established from the opened evidence.",
+  "ritualsNote": "Koyil's account describes the processional deity visiting the separate lakeside Rama shrine during Brahmotsavam. Confirm the current procession route and dates locally.",
+  "variants": "Accounts use both Srinivasa and Utpala for the vimana name. The association is retained without choosing an unsupported architectural name. This temple should not be confused with Thirunindravur's separately listed Srinivasa Perumal shrine or with the similarly named Divya Desam at Thirukannamangai."
+}

@@ -1,0 +1,83 @@
+{
+  "id": "saints-and-gurus",
+  "slug": "saints-and-gurus",
+  "name": "Places of Saints and Gurus",
+  "altNames": [],
+  "traditions": [
+    "dattatreya"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of samadhi shrines, Varkari pilgrimage towns and modern ashrams associated with revered saints, poet-mystics and spiritual teachers in western and southern India.",
+  "members": [
+    {
+      "siteSlug": "shirdi-sai-baba-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "pandharpur-vithoba",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dehu-tukaram",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "alandi-dnyaneshwar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ramanasramam-tiruvannamalai",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "puttaparthi-prasanthi-nilayam",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About Sansthan / History — Shree Saibaba Sansthan Trust, Shirdi",
+      "url": "https://sai.org.in/en/node/1",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shree Saibaba Sansthan Trust, Shirdi"
+    },
+    {
+      "title": "Alandi — Spiritual Retreat near Pune",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/pune/alandi",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "PM in Pune: About the Shila Mandir at Dehu (14 June 2022)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833822",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Press Information Bureau, Government of India"
+    },
+    {
+      "title": "Sri Ramana Maharshi Timeline",
+      "url": "https://www.gururamana.org/Bhagavan/sri-ramana-maharshi-timeline",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Sri Ramanasramam, Tiruvannamalai"
+    },
+    {
+      "title": "His Life and Legacy — Sri Sathya Sai Baba",
+      "url": "https://sathyasai.org/sathya-sai/life-and-legacy",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Sri Sathya Sai International Organization"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official and primary pages from the Shree Saibaba Sansthan Trust (Shirdi), Incredible India (Alandi), Press Information Bureau (Dehu Shila Mandir / Sant Tukaram), Sri Ramanasramam (Tiruvannamalai), and the Sri Sathya Sai International Organization (Puttaparthi), alongside all six verified member records. Explicitly noted that the six entries span distinct devotional lineages rather than a single sampradaya.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Alongside Puranic temples, South Asian pilgrimage places high reverence on the samadhi shrines, birthplaces and teaching seats of historical bhakti poet-saints and modern gurus. In Maharashtra's Indrayani and Bhima valleys, Alandi (the thirteenth-century sanjeevan samadhi of Sant Dnyaneshwar) and Dehu (the seventeenth-century birthplace and Indrayani-bank shrines of Sant Tukaram) anchor the annual palkhi processions that walk hundreds of kilometres to Vitthala's temple at Pandharpur. Also in Maharashtra, Shirdi in Ahilyanagar district grew around the Samadhi Mandir and Dwarkamai mosque of Sai Baba of Shirdi (d. 15 October 1918).\n\nIn southern India, Sri Ramanasramam at the foot of Arunachala in Tiruvannamalai (Tamil Nadu) preserves the samadhi and hall of the Advaita sage Ramana Maharshi (1879–1950), while Prasanthi Nilayam at Puttaparthi in Sri Sathya Sai district (Andhra Pradesh), inaugurated in 1950, serves as the ashram and Maha Samadhi complex of Sathya Sai Baba (1926–2011).",
+  "significance": "From the Varkari Ashadhi and Kartiki Ekadashi vari processions uniting Alandi, Dehu and Pandharpur, to Guru Purnima, Ram Navami and Vijayadashami at Shirdi, Jayanti and Aradhana observances at Sri Ramanasramam, and November birthday congregations at Puttaparthi, these six centres represent major living streams of saint and guru devotion.",
+  "variantsNote": "This page is an editorial convenience of this atlas, not a single sectarian lineage or traditional circuit; the six places belong to distinct traditions (Maharashtra's Varkari bhakti movement, Shirdi Sai devotion, Advaita Vedanta self-inquiry at Tiruvannamalai, and the Sathya Sai movement). Many other saint shrines and ashrams across India — such as Belur Math near Kolkata, Pondicherry's Sri Aurobindo Ashram, Mantralayam's Raghavendra Swamy Brindavana and Kalady — lie outside the current selection."
+}

@@ -1,0 +1,164 @@
+{
+  "id": "srirangam-ranganathaswamy",
+  "slug": "srirangam-ranganathaswamy",
+  "name": "Ranganathaswamy Temple, Srirangam",
+  "altNames": [
+    "Srirangam Temple",
+    "Thiruvarangam",
+    "Sri Ranganathaswamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Ranganatha (Vishnu, reclining on Adisesha)",
+    "Ranganayaki Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre tentative list entry (N10 51 45, E78 41 23)",
+      "Mapcarta, OpenStreetMap-derived temple complex feature (10.86276, 78.68990)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Srirangam",
+    "district": "Tiruchirappalli",
+    "lat": 10.8628,
+    "lng": 78.6899
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Ranganathaswamy Temple on the island of Srirangam, between the Kaveri and Kollidam rivers near Tiruchirappalli, enshrines Vishnu as Ranganatha reclining on Adisesha. Spread over about 156 acres inside seven concentric enclosures, it is one of the largest working temple complexes in the world and is on India's tentative list for World Heritage status.",
+  "legend": [
+    {
+      "text": "According to tradition, after the defeat of Ravana, Rama gave the king Vibhishana an image of Vishnu reclining. As Vibhishana carried it south he set it down on the bank of the Kaveri and found that he could not lift it again. Vishnu is said to have chosen to remain there as Ranganatha.",
+      "attributedTo": "Local Sri Vaishnava tradition; Incredible India gives a briefer form of it, and the carrying of the image by Vibhishana is as told in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early references",
+        "text": "The nomination text submitted to UNESCO places the origin of the temple in the 1st century CE, in the Sangam period. Published accounts likewise note references to Srirangam in early Tamil literature. The sources consulted do not identify inscriptions of that age, so the earliest date is treated as a claim about the tradition, not as an established building date.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Chola, Pandya and Hoysala periods",
+        "text": "The UNESCO nomination lists successive additions by the Cholas, the Pandyas and the Hoysalas, and the Incredible India portal notes inscriptions of the Chola dynasty along with accounts of the Pandya, Hoysala and Vijayanagara periods.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "14th century",
+        "text": "Published accounts record that the temple was plundered during the southern raid of 1310 to 1311 and that the Vijayanagara empire restored it, with the image returned around 1371 under Kumara Kampana. These events are reported by a lead source only.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "16th century onwards",
+        "text": "The UNESCO entry credits the Vijayanagara period with the thousand-pillar hall, and Nayaka rulers are reported to have strengthened and embellished the enclosure walls and gateways.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikuntha Ekadashi, the winter festival that draws the largest crowds (in the month of Margazhi, December to January, per a published account)",
+    "The spring Brahmotsavam, a major annual festival",
+    "Processions of the deity on ornate wooden vahanas through the streets around the temple"
+  ],
+  "visiting": {
+    "bestSeason": "December to February is the coolest and most comfortable time; the two major festivals bring large crowds.",
+    "howToReach": "The nearest airport is Tiruchirappalli International Airport and the nearest main railway station is Tiruchirappalli Junction. Srirangam is reached by road across the Kaveri from Tiruchirappalli."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Ranganathaswamy Temple, Srirangam (UNESCO World Heritage Centre tentative list)",
+      "url": "https://whc.unesco.org/en/tentativelists/5894/",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre (nomination submitted by India)"
+    },
+    {
+      "title": "Sri Ranganathaswamy Temple, Tiruchirappalli (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/sri-ranganathaswamy-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Ranganathaswamy Temple, Srirangam",
+      "url": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ranganathaswamy Temple, Srirangam (map feature)",
+      "url": "https://mapcarta.com/W109632412",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Swayam Vyakta Sthalams (Shlokam)",
+      "url": "https://shlokam.org/shloka/swayam-vyakta-sthalam.htm",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Shlokam"
+    },
+    {
+      "title": "Swayam Vyakta Sthalams (Green Message)",
+      "url": "https://greenmesg.org/stotras/vishnu/swayam_vyakta_sthalams.php",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    },
+    {
+      "title": "GeoNames search: Srirangam",
+      "url": "https://www.geonames.org/advanced-search.html?q=Srirangam",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Divya Desams (Prapatti, devotional list with Alvar attributions)",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "lead",
+      "accessed": "2026-10-05",
+      "publisher": "Prapatti.com"
+    },
+    {
+      "title": "Divya Desam (list of 108) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "accessed": "2026-10-05",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "UNESCO tentative list entry (primary, nominated by India) and Incredible India (official) opened, plus a lead. Coordinates: UNESCO gives N10 51 45 E78 41 23 and an OSM-derived Mapcarta feature gives 10.86276, 78.68990; Wikipedia repeats the UNESCO figure so is not counted as independent. Rajagopuram height taken as 72 m from UNESCO and Incredible India. The UNESCO claim of a 1st-century origin is presented as tradition. The 1310-11 raid, 1371 restoration, 1987 completion and 2017 award rest on Wikipedia only and are worded as published accounts. Divya Desam and Swayam Vyakta membership come from the seed and were not re-verified against a list; Ikshvaku line and Vibhishana legend are attributed as tradition. Audit 2026-09-30: re-opened UNESCO, Incredible India and Wikipedia. Confirmed 156 acres, seven enclosures, 21 gopurams, 72 m (Wikipedia gives 73 m), 953 pillars, 1310-11, 1371, 1500/1987, 2017 award. Corrected Vaikuntha Ekadashi timing (Margazhi, not November-December). Could not re-check: UNESCO fresco/vahana wording, Viswaroopa Seva, Nayaka additions. | Exact-data pass 2026-10-04: Swayam Vyakta membership confirmed by two list pages (Shlokam, Green Message), both calling it the foremost of the eight. GeoNames Srirangam (10°51′26″N 78°41′49″E) agrees with the existing exact coordinate (within about 0.4 km). | Exact-data pass 2026-10-05 (batch 4B-1): Deity and thayar (Ranganatha with Ranganayaki) per the Wikipedia Divya Desam list and the Prapatti index. Alvars: Prapatti says all Alvars except Madhurakavi sang here (single devotional source, not cross-checked; Madhurakavi's hymns address Nammalvar). Divya Desam number 1. Name: 'Ranganathaswamy Temple, Srirangam' is the common English form; the Divya Prabandham name is Thiruvarangam (Koyil, 'the temple'). HR&CE/Tamil Nadu official form not opened. Coordinates and status unchanged (verified earlier). Status unchanged: only lead-type sources (Wikipedia, TN Temples Project, Prapatti, GeoNames) were available, no primary/official source opened (HR&CE/temple-trust forms of the name not checked).",
+    "lastChecked": "2026-10-05"
+  },
+  "architecture": "The complex is a temple and a town in one, laid out as the Sapta Prakaram: seven concentric rectangular enclosures formed by massive walls, covering about 156 acres. The UNESCO entry lists 21 gopurams, about 50 sub-shrines, nine sacred pools, fresco paintings made with vegetable dyes, and decorated wooden vahanas. The Rajagopuram is given as 72 metres high by UNESCO and the Incredible India portal. The hall of a thousand pillars, in fact about 953 pillars, dates to the Vijayanagara period. The Garuda Mandapa and the Sesha Mandapa are among the notable halls.",
+  "rebuilding": "A published account says the base of the Rajagopuram was built around 1500 and that the tower was completed only in 1987 under the leadership of the Ahobila Matha. The same account reports that the complex received a UNESCO Asia-Pacific award of merit for conservation in 2017. India has placed the temple on its tentative list for World Heritage status.",
+  "significance": "Srirangam is counted among the 108 Divya Desams. The UNESCO nomination calls it one of the most illustrious Vaishnava temples in India and a living testimony to the Vaishnava tradition since the early centuries CE, and it stresses the temple-town character of the settlement, which functions as both a temple and a town on an island bounded by two rivers. The nomination argues that it is a masterpiece of creative genius, shows an exchange of values across centuries, and is an outstanding example of a traditional Tamil settlement pattern; these are the nominating state's claims, not a decision of the World Heritage Committee.",
+  "ritualsNote": "Worship is offered in several sessions through the day, starting early with the Viswaroopa Seva according to the Incredible India portal; timings change and are not given here. The temple is maintained as a living place of worship."
+}

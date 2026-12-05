@@ -1,0 +1,122 @@
+{
+  "id": "thirutholaivillimangalam-aravindalochana",
+  "slug": "thirutholaivillimangalam-aravindalochana",
+  "name": "Aravindalochana Perumal Temple, Thirutholaivillimangalam",
+  "altNames": [
+    "Aravindalochanar Temple",
+    "Aravinthalochanar Temple",
+    "Thirutholaivillimangalam",
+    "Tholaivillimangalam",
+    "Tolavillimangalam",
+    "Irattai Tirupati (the twin temples together)",
+    "Senthamarai Kannan Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Aravindalochanar Perumal (Vishnu, seated main image)",
+    "Senthamarai Kannan (processional image)",
+    "Karunthadankanni Nachiyar (Lakshmi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Irattai Thiruppathy twin-temple reference, https://en.wikipedia.org/wiki/Irattai_Thiruppathy : 8.61111,77.97222; pair-level point, not an independently surveyed Aravindalochanar shrine coordinate"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirutholaivillimangalam",
+    "district": "Thoothukudi",
+    "lat": 8.61111,
+    "lng": 77.97222,
+    "note": "Approximate reference for the twin-temple area. Aravindalochanar is the northern shrine; Devapiran/Srinivasa is a separate temple to its south. This pin is not a confirmed individual sanctum or entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Aravindalochanar is the northern Vishnu shrine of the Irattai Tirupati pair at Thirutholaivillimangalam in Thoothukudi district. Together with nearby Devapiran, it forms the Divya Desam celebrated by Nammalvar; its main deity is seated, while the processional image is called Senthamarai Kannan.",
+  "legend": [
+    {
+      "text": "The HR&CE temple account tells that the sage Suprara regularly gathered lotuses to worship Devapiran. Vishnu followed him to the pond, delighted in the flowers and asked for a shrine at that place. The story explains the lotus association of Aravindalochanar; it is sacred tradition rather than a construction record.",
+      "attributedTo": "Sthalapurana published by Tamil Nadu HR&CE for temple TM038201"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "2012 consecration record",
+        "text": "The HR&CE consecration register lists a mahakumbhabhishekam dated 7 June 2012. This records a modern consecration ceremony; it does not date the shrine's original foundation or establish which parts were rebuilt.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "notes": "A secure foundation date and building-phase chronology have not been established here. Nammalvar's poetic association identifies the sacred place, but the age of a hymn should not be used to date every surviving structure."
+  },
+  "festivals": [
+    "Aippasi Brahmotsavam, as described by Chithra Madhavan",
+    "Vaikasi Garuda Sevai in the wider Nava Tirupati tradition"
+  ],
+  "visiting": {
+    "howToReach": "Reach the Thirutholaivillimangalam twin temples by local road in the Tirunelveli–Thoothukudi region. Allow time to visit both shrines separately and ask specifically for the northern Aravindalochanar temple. Use current local directions for the final approach; the atlas pin remains an approximate reference for the pair.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/history.php?tid=38201"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Aravinthalochanar Temple TM038201: history and traditional identity",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=38201",
+      "type": "official",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Arulmigu Aravinthalochanar Temple TM038201: consecration register",
+      "url": "https://hrce.tn.gov.in/hrcehome/consecrated.php?tid=38201",
+      "type": "official",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Vishnu sung in praise of by Nammazhvar, February 2020",
+      "url": "https://www.newindianexpress.com/opinions/2020/Feb/19/vishnu-sung-in-praise-of-by-nammazhvar-2105236.html",
+      "type": "secondary",
+      "publisher": "Chithra Madhavan, The New Indian Express",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Aravindalochanar, Tholaivillimangalam, Thoothukudi",
+      "url": "https://tntemplesproject.in/2016/12/23/aravindalochanar-tholaivillimangalam-thoothukudi/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Sri Aravindalochanar temple",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=920",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Irattai Thiruppathy: pair-level map reference",
+      "url": "https://en.wikipedia.org/wiki/Irattai_Thiruppathy",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Reviewed official HR&CE history/consecration pages against Chithra Madhavan's specialist account and Dinamalar. Northern shrine, seated moolavar, standing processional image, Ketu association and consort distinguished from Devapiran. No invented ancient foundation date or imported neighbouring-shrine inscriptions. HR&CE records 07/06/2012 mahakumbhabhishekam; no larger restoration scope inferred. Map remains approximate under D15: switched from guide's southern/shared 8.609436,77.973356 point to opened twin-area 8.61111,77.97222 reference, explicitly not a shrine pin. Madhavan's printed 8.36 N,77.58 E rejected as unsuitable decimal coordinates; private northern points and OSM-derived search leads not independently established in full opened evidence. Official main index/contact/location and legacy temple site were inaccessible, while history and register opened successfully. No new Devapiran record or circuit edit. Evidence: research/five-sites-abhayapradhan-to-aravindalochana-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "nameNative": "திருத்தொலைவில்லிமங்கலம்",
+  "significance": "The paired temples belong to the Divya Desam tradition and the regional Nava Tirupati group. HR&CE identifies the northern Aravindalochanar shrine with Ketu, consistent with Madhavan's account. This is a devotional planetary association, not a separate Ketu idol or a claim of guaranteed astrological relief.",
+  "architecture": "Chithra Madhavan describes an east-facing entrance without a tall gopuram and a pillared approach to the sanctuary. The seated main image appears beneath Adisesha with Sri Devi and Bhu Devi. The standing Senthamarai Kannan is the processional image, and the sanctuary superstructure is called Kumuda Vimana. Karunthadankanni is the consort name; the specialist account does not describe a separate shrine for her.",
+  "ritualsNote": "Published guides sometimes mix descriptions of the two neighbouring temples. Confirm that worship and visitor instructions refer to Aravindalochanar, rather than assuming that an arrangement at Devapiran applies here. Reconfirm festival dates and the priest's availability before travelling.",
+  "variants": "HR&CE and the specialist temple description identify Aravindalochanar with Ketu. TN Temples Project's table says Rahu while its own prose says Ketu, and it also mixes standing/seated descriptions. The seated main image is distinguished here from the standing processional image. Two temples together form the Divya Desam; this record describes Aravindalochanar individually."
+}

@@ -1,0 +1,103 @@
+{
+  "id": "thiruvenkadu-swetharanyeswarar",
+  "slug": "thiruvenkadu-swetharanyeswarar",
+  "name": "Swetharanyeswarar Temple, Thiruvenkadu",
+  "altNames": [
+    "Swetaranyeswarar Temple",
+    "Suvedaranyeswarar Temple",
+    "Thiruvengadu",
+    "Tiruvenkadu",
+    "Swetaranyam",
+    "Adi Chidambaram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha",
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Swetharanyeswarar; Aghora and Nataraja forms)",
+    "Brahmavidyambigai (Parvati)",
+    "Budha (Mercury)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project listing (11.175336, 79.809714)",
+      "Wikipedia infobox (11.17528, 79.80944)",
+      "GeoNames village Tiruvengadu (11.17542, 79.80949)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvenkadu",
+    "district": "Mayiladuthurai",
+    "lat": 11.17533,
+    "lng": 79.80971
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "Swetharanyeswarar Temple at Thiruvenkadu is a Shiva temple and the Navagraha shrine of Budha, also a Tevaram Paadal Petra Sthalam.",
+  "legend": [
+    {
+      "text": "Shiva, as Aghoramurti, slew the demon Maruthuvasuran under a tree at this site.",
+      "attributedTo": "Local Shaiva tradition as summarised in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "10th to 16th century",
+        "text": "Published accounts cite Chola inscriptions including Rajaraja I and Rajendra I, and Vijayanagar-period masonry in the 16th century; inscriptions not consulted.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Visakam",
+    "Aadi Mulaikattu",
+    "Navaratri",
+    "Aipasi Kolattam"
+  ],
+  "visiting": {},
+  "images": [],
+  "sources": [
+    {
+      "title": "Swetharanyeswarar Temple",
+      "url": "https://en.wikipedia.org/wiki/Swetharanyeswarar_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Place of interest (Vaitheeswarankoil, Keelaperumpallam, Thiruvengadu)",
+      "url": "https://mayiladuthurai.nic.in/place-of-interest/",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Mayiladuthurai District Administration"
+    },
+    {
+      "title": "Swetaranyeswarar, Tiruvenkadu, Nagapattinam",
+      "url": "https://tntemplesproject.in/2018/12/27/swetaranyeswarar-tiruvenkadu-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "GeoNames: Tiruvengadu (populated place, Mayiladuthurai)",
+      "url": "https://www.geonames.org/search.html?q=Tiruvengadu&country=IN",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Only Wikipedia (a lead) could be fetched; the web search budget was exhausted and official or primary pages were blocked (robots) or unreachable, so no primary/official source and no independent second source exist for this record. Coordinates converted from Wikipedia DMS (approximate). | Exact-data pass 2026-10-04: Membership confirmed (Budha/Mercury): Wikipedia list, TN Temples Project table and Mayiladuthurai district government page (official: 'Arulmigu Swetharanya Swami', Budhan, 8 km from Poompuhar). HR&CE title: 'Arulmigu Suvedaranyeswaraswamy Temple, Thriuvengadu 609114, Mayiladuthurai District' (consort Periyanayaki, i.e. Brahmavidyambigai). Names and consort added; 'Adi Chidambaram' is a Wikipedia epithet of this temple. Coordinates confirmed by three sources within about 60 m: Wikipedia 11.17528, 79.80944; TN Temples Project 11.175336, 79.809714; GeoNames village 11.17542, 79.80949. Upgraded to verified; contentState stays draft.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "Dravidian complex of about two acres with seven-tiered gopurams and shrines to Swetharanyeswarar, Aghora and Nataraja."
+}

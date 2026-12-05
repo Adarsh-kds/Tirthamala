@@ -1,0 +1,110 @@
+{
+  "id": "navagraha-temples",
+  "slug": "navagraha-temples",
+  "name": "Navagraha Temples of Tamil Nadu",
+  "altNames": [
+    "Kumbakonam Navagraha Circuit",
+    "Chola Nadu Navagraha Sthalams"
+  ],
+  "traditions": [
+    "navagraha"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "Nine temples across the Kaveri delta around Kumbakonam, Mayiladuthurai, Tiruvarur and Karaikal, each dedicated to or associated with one of the nine planetary deities (Navagrahas) of Hindu jyotisha.",
+  "members": [
+    {
+      "siteSlug": "suryanar-koil",
+      "order": 1,
+      "role": "standard",
+      "note": "Surya (Sun) — Thanjavur district; the only shrine of the nine where the planetary deity presides in the main sanctum."
+    },
+    {
+      "siteSlug": "thingalur-kailasanathar",
+      "order": 2,
+      "role": "standard",
+      "note": "Chandra (Moon) — Thanjavur district."
+    },
+    {
+      "siteSlug": "vaitheeswaran-koil",
+      "order": 3,
+      "role": "standard",
+      "note": "Angaraka / Chevvai (Mars) — Mayiladuthurai district."
+    },
+    {
+      "siteSlug": "thiruvenkadu-swetharanyeswarar",
+      "order": 4,
+      "role": "standard",
+      "note": "Budha (Mercury) — Mayiladuthurai district."
+    },
+    {
+      "siteSlug": "alangudi-abathsahayesvarar",
+      "order": 5,
+      "role": "standard",
+      "note": "Guru / Brihaspati (Jupiter), worshipped here in relation to Shiva as Dakshinamurthy — Tiruvarur district."
+    },
+    {
+      "siteSlug": "kanjanur-agniswarar",
+      "order": 6,
+      "role": "standard",
+      "note": "Shukra (Venus) — Thanjavur district."
+    },
+    {
+      "siteSlug": "darbaranyeswarar-tirunallar",
+      "order": 7,
+      "role": "standard",
+      "note": "Shani (Saturn) — Karaikal district, Union Territory of Puducherry; also one of the Sapta Vidanga Sthalams."
+    },
+    {
+      "siteSlug": "tirunageswaram-naganathaswamy",
+      "order": 8,
+      "role": "standard",
+      "note": "Rahu (ascending lunar node) — Thanjavur district."
+    },
+    {
+      "siteSlug": "keezhperumpallam-naganathar",
+      "order": 9,
+      "role": "standard",
+      "note": "Ketu (descending lunar node) — Mayiladuthurai district."
+    }
+  ],
+  "countInTradition": 9,
+  "sources": [
+    {
+      "title": "Navagrahas — Thanjavur District Collectorate (archived official page)",
+      "url": "https://web.archive.org/web/20131230045943/http://www.thanjavur.tn.nic.in/navagrahas.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Thanjavur District Administration (via Internet Archive)"
+    },
+    {
+      "title": "Place of Interest (Vaitheeswarankoil, Thiruvengadu, Keelaperumpallam)",
+      "url": "https://mayiladuthurai.nic.in/place-of-interest/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Mayiladuthurai District, Government of Tamil Nadu"
+    },
+    {
+      "title": "Places of Interest (Alangudi Guru Stalam)",
+      "url": "https://tiruvarur.nic.in/tourism/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tiruvarur District, Government of Tamil Nadu"
+    },
+    {
+      "title": "Places of Interest (Tirunallar Sri Saneeswara Bhagavan / Darbaranyeswarar)",
+      "url": "https://karaikal.gov.in/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Karaikal District, Government of Puducherry"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the archived Thanjavur District Collectorate Navagrahas page (explicitly naming all nine delta temples and their planetary associations: Suryanar Koil, Thingaloor, Vaitheeswaran Koil, Tiruvenkadu, Alangudi, Kanchanur, Tirunallar, Tirunageshwaram and Keezhperumpallam), alongside Mayiladuthurai, Tiruvarur and Karaikal district official pages and all nine verified member records. Annotated each member with its planetary deity and modern district (including Karaikal in Puducherry UT).",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Eight of the nine sanctuaries are ancient Kaveri-delta Shaiva temples — seven of them celebrated in the seventh-to-eighth-century Tamil Tevaram hymns of Sambandar, Appar and Sundarar — in which a subsidiary shrine or sthala tradition honours one of the planetary deities as a devotee or recipient of Shiva's grace. The sole exception is Suryanar Koil near Aduthurai, built under Kulottunga Chola I (around 1100 CE, inscribed in his regnal records as Kulottunga-chola-marttanda-alayam), where Surya presides in the central sanctum surrounded by shrines to the other eight grahas. Over the Chola, Nayak and modern periods, the nine delta temples coalesced into Tamil Nadu's foremost planetary-propitiation pilgrimage circuit.",
+  "significance": "Ordered here according to the classical nine-planet sequence — Surya (Sun), Chandra (Moon), Angaraka/Chevvai (Mars), Budha (Mercury), Guru/Brihaspati (Jupiter), Shukra (Venus), Shani (Saturn), Rahu and Ketu — the circuit draws devotees marking planetary transits (such as Guru Peyarchi at Alangudi, Sani Peyarchi at Tirunallar and Rahu-Ketu Peyarchi at Tirunageswaram and Keezhperumpallam) or seeking relief from astrological afflictions.",
+  "variantsNote": "Although grouped in popular shorthand as the 'Kumbakonam' or 'Tamil Nadu' Navagraha temples, eight lie across Thanjavur, Mayiladuthurai and Tiruvarur districts in Tamil Nadu while Tirunallar lies in the Karaikal enclave of the Union Territory of Puducherry. The 1–9 ordering reflects the traditional astrological sequence from Surya to Ketu rather than a fixed road itinerary (pilgrims driving from Kumbakonam or Mayiladuthurai typically cluster west-side and east-side temples by road). Distinct regional nine-planet circuits also exist elsewhere in Tamil Nadu, notably the Thoothukudi–Tirunelveli Nava Kailasam and Nava Tirupati groups and the Tondaimandalam Navagraha temples around Chennai."
+}

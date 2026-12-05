@@ -1,0 +1,135 @@
+{
+  "id": "nilathingal-thundam-perumal",
+  "slug": "nilathingal-thundam-perumal",
+  "name": "Nilathingal Thundam Temple, Kanchipuram",
+  "altNames": [
+    "Nilathingal Thundam",
+    "Thirunilathingal Thundam",
+    "Nilathingal Thundatha Perumal Temple",
+    "Chandrachuda Perumal Temple",
+    "Nilathingal Thundathan"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Nilathingal Thundathan (Chandrasooda Perumal, Vishnu, standing and west-facing)",
+    "Ner Oruvar Illa Valli (the formless Mother - no separate shrine or festival image)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "The OpenStreetMap map extract of the Ekambareswarar complex (the gopuram towers and mada-street ring bounding the mapped complex: roughly 12.84500-12.84899 N, 79.69786-79.70188 E) - the pin is placed inside this extent",
+      "Photon/OSM node 5471044923 (the Ekambareswarar temple point) at 12.84581, 79.70031 - about 182 m south-west, the mapped temple feature",
+      "The Dinamalar account's shrine position - 'first prakara, Easanya (north-east) corner' - and the lead article's 'first precinct' witness: the pin is offset about 28 m east-north-east of the ekambareswarar record's sanctum-area pin toward the NE-corner reading"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.8474,
+    "lng": 79.6999,
+    "note": "Approximate, honestly: the pin sits inside the mapped Ekambareswarar complex per the direction witnesses, but no independent shrine-level survey witness (a GPS photo or temple POI) was opened, and the direction witnesses conflict - Dinamalar places the shrine in the north-east (Easanya) corner, the lead article south-west of the sanctum; both readings are disclosed and the NE placement followed. The record's previous pin (12.8475, 79.7, the precinct point) moves 15 m. Constraint checks a validation script asserts: 28 m from the ekambareswarar-kanchipuram record's pin (within the complex, never identical to it) and 1,358 m from the kanchipuram hub pin (distinct) - this record is the shrine, not the Saiva temple and not the town."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Nilathingal Thundam is a Divya Desam with a difference: the Vishnu shrine does not stand in its own temple but inside the great Ekambareswarar Shiva complex at Kanchipuram - one of the very few Divya Desams housed within a Saiva temple (with Chidambaram's Govindaraja and Thirukalvanur). Vishnu is worshipped as Nilathingal Thundathan, also called Chandrasooda Perumal, standing and facing west under the Purushasuktha Vimana in the temple's first prakara. Because it sits within a Shiva temple, worship follows Saivite codes, performed by Saiva priests - a rarity for a Divya Desam. Its mangalasasanam is a single verse of Thirumangai Alvar.",
+  "legend": [
+    {
+      "text": "When Parvati's penance under the mango tree was threatened by Shiva's fire, Vishnu - in one telling as Vamana - took the crescent moon from Shiva's head and its cool rays doused the flames; another telling has the moon's rays curing Vishnu's own Koorma-form affliction, giving the name Nilathingal Thundathan, 'Lord of the crescent-moon fragment'.",
+      "attributedTo": "Temple tradition as recorded by Dinamalar and the lead article"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age to present",
+        "text": "Thirumangai Alvar's Thirunedunthandakam verse 8 addresses the Lord of Nilathingal Thundam in a single paasuram that also salutes the Kanchi shrines of Neeragam, Ooragam, Vehka, Kaaragam and Kaarvanam - the shrine's sole mangalasasanam, and the complete Periya Thirumozhi contains no Nilathingal decad. The surrounding Ekambareswarar complex grew under Pallava, Chola and Vijayanagara patronage (carried in this atlas's separate ekambareswarar-kanchipuram record).",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Poornima - every full-moon day is the deity's festival day",
+    "Purattasi Saturdays (September-October)",
+    "Vaikunta Ekadasi (Margazhi, December-January)"
+  ],
+  "visiting": {
+    "howToReach": "Inside the Ekambareswarar Temple on Ekambaranathar Sanidhi Street, Big Kanchipuram, about 1 km from the bus stand; Kanchipuram railway station and Chennai airport (about 61 km) are the usual approaches. Darshan follows the Ekambareswarar temple's hours.",
+    "bestSeason": "October to February, per Tamil Nadu Tourism."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thirukkurunthandakam and Thirunedunthandakam (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; Thirunedunthandakam verse 8 / Nalayira running no. 2059 read in the Tamil - 'nilatthingal tundagattay', the sole mangalasasanam, naming the companion Kanchi shrines)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check: no 'nilatthingal' occurrence in verses 948-1447)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check continued: no occurrence through verse 2031 - the 'one hymn' of the record's earlier note is the Thirunedunthandakam verse, not a Periya Thirumozhi decad)"
+    },
+    {
+      "title": "Nilathingal Thundam Perumal temple",
+      "url": "https://en.wikipedia.org/wiki/Nilathingal_Thundam_Perumal_temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (citing TTD's M.S. Ramesh and Vijayalakshmy of IITS: the shrine-in-Ekambareswarar account with the south-west-of-sanctum position, the three-Divya-Desams-in-Shiva-temples framing, the Saiva priesthood; its festival and ritual block partially copies Chidambaram's Govindaraja text and is not followed)"
+    },
+    {
+      "title": "Sri Nilathunda Perumal temple (Dinamalar page 229)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=229",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the first-prakara Easanya-corner position, the standing west-facing deity under the Purushasuktha Vimana, the formless Mother, the oil-anointing and the poornima festivals)"
+    },
+    {
+      "title": "Sri Ekambareswarar Temple",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/sri-ekambareswarar-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Nadu Tourism, Government of Tamil Nadu (opened live: the Ekambareswarar temple 'also houses Nilathingal Thundam Perumal Temple' - the official confirmation of the Divya Desam's presence in the complex)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Ekambareswarar complex",
+      "url": "https://www.openstreetmap.org/api/0.6/map.json?bbox=79.6975,12.8455,79.7020,12.8495",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the complex extent via the gopuram towers and mada-street ring)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The three-lead stub is grounded in three opened Project Madurai e-texts - the Thirunedunthandakam verse itself read in the Tamil (the sole mangalasasanam, with its companion Kanchi shrines named) and both Periya Thirumozhi parts as the negative check that no decad exists - plus an official confirmation (TN Tourism's live Ekambareswarar page stating the complex 'houses' this Divya Desam) and the Dinamalar field entry for the shrine-level detail. The 'only-in-a-Shiva-temple' claim is corrected to one-of-three; the Wikipedia festival block flagged as copied and declined. Coordinates: honestly approximate - the pin placed inside the mapped complex extent toward the NE-corner witness, 28 m from the ekambareswarar record's pin (inside the complex yet its own point - asserted by script) and 1,358 m from the kanchipuram hub; the NE-vs-SW direction conflict disclosed. Distinctness from both siblings is thereby enforced on disk. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A small west-facing shrine in the first prakara of the Ekambareswarar temple - in the Easanya (north-east) corner per Dinamalar, though the lead article places it south-west of the sanctum. The deity stands under the Purushasuktha Vimana; there is no utsavar and no separate Thayar shrine, the Mother being worshipped as formless, and the water tank is the Chandra Pushkarini.",
+  "significance": "A 'temple within a temple': one of three rare Divya Desams housed in a Shiva temple (with Chidambaram's Govindaraja and Thirukalvanur), served by Saivite priests and honoured by both traditions. The formless Mother, Ner Oruvar Illa Valli - 'the Mother without (separate) form' - is held to grace devotees from the lotus of the Lord's navel.",
+  "related": [
+    {
+      "siteSlug": "ekambareswarar-kanchipuram",
+      "relation": "same-complex",
+      "note": "Divya Desam shrine inside the Ekambareswarar Temple precinct (Green Message); a separate Vishnu shrine, not a separate temple building."
+    }
+  ],
+  "ritualsNote": "Pujas follow Saivite codes; perfumed oil (thailam) is applied to the deity instead of abhisheka.",
+  "variants": "The Alvar evidence is resolved from the opened corpus: the sole mangalasasanam is Thirumangai's Thirunedunthandakam verse 8 (Nalayira 2059), and the complete Periya Thirumozhi contains no Nilathingal decad - the stub's plural 'hymns' is corrected to the single verse. The nayagi's name varies across sources - Ner Oruvar Illa Valli (the listing form), Ver Oruvar Illa Valli (the lead article), Dinamalar's 'Ner Uruvilla Valli' glossed 'Ner Uru Illa Thai', the Mother without (separate) form - and there is no separate consort shrine or festival image. The shrine-position conflict is disclosed rather than reconciled: Dinamalar's Easanya (north-east) corner is followed, the lead article's south-west-of-sanctum recorded. The lead article's festival and ritual block partially copies Chidambaram's Govindaraja text (Govindarajan and Pundarikavalli) and is unreliable there - Dinamalar's festival list used instead; its 59-metre gopuram figure belongs to Ekambareswarar's raja gopuram and stays with the sibling record. The 'only Divya Desam inside a Saiva temple' framing is corrected: it is one of three (with Chidambaram and Thirukalvanur). Failed fetch: one Overpass query (HTTP 406) - the complex extent taken from the OSM map API instead."
+}

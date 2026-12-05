@@ -1,0 +1,126 @@
+{
+  "id": "thiruvazhundur-devadhirajan",
+  "slug": "thiruvazhundur-devadhirajan",
+  "name": "Devadhirajan Temple, Thiruvazhundur",
+  "altNames": [
+    "Theralundur",
+    "Therazhundur",
+    "Therezhundur",
+    "Tiruazhundur",
+    "Aamaruviappan Temple",
+    "Amaruviappan Temple",
+    "Devadhiraja Perumal Temple",
+    "Devaadi Raja Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Devadhirajan (Devadiraja Perumal, Vishnu)",
+    "Amaruviappan (processional image of Krishna)",
+    "Senkamalavalli Thayar (Lakshmi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project, temple-specific Current location link: https://www.google.com/maps?daddr=11.046465%2C79.579837&saddr=My+Location; adopted 11.04647,79.57984",
+      "Wikipedia Devaadi Raja Perumal temple: 11°02′47″N 79°34′46″E = 11.04638889,79.57944444; about 44m west of the selected point; independent provenance unestablished"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvazhundur (Therazhundur)",
+    "district": "Mayiladuthurai",
+    "note": "Reference for the Amaruviappan/Devadhirajan Vishnu temple in Therazhundur, Mayiladuthurai district, near Kuthalam. The nearby Vedapureeswarar Shiva temple is a different shrine. The pin is approximate; no independently surveyed entrance or sanctum position was established.",
+    "lat": 11.04647,
+    "lng": 79.57984
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Devadhirajan Temple at Therazhundur, also called Thiruvazhundur, is a Vishnu Divya Desam in Tamil Nadu's Mayiladuthurai district. Its processional deity Amaruviappan expresses Krishna's association with cows and calves.",
+  "legend": [
+    {
+      "text": "The local sthala-purana tells how King Uparicharavasu's flying chariot was brought down here and he learnt humility. Retellings differ about the cause, including his judgement in a dispute involving sages and his refusal to stop for worship.",
+      "attributedTo": "Therazhundur temple tradition, retold by V. Sadagopan in the Bhakti List Archives and Chithra Madhavan"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar hymn tradition",
+        "text": "Thirumangai Alvar's Periya Thirumozhi 7.5.1 names Azhundur and celebrates Krishna's abode and its Vedic worshippers. This is evidence of the sacred place's literary importance, rather than a date for the present buildings.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Undated inscriptional evidence",
+        "text": "Historian Chithra Madhavan reports an inscription recording Enaipperumal's construction of an enclosing wall at the instance of Periya Thiruvenkata Jiyar. Her account supplies no date for that work; a precise foundation year is therefore not assigned.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach Therazhundur by road from Mayiladuthurai or the Kuthalam area. Ask for the Amaruviappan or Devadhirajan Vishnu temple when arranging local transport.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/templeservices_searchlist.php?action=D&scode=1"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "HR&CE temple register: Amaruvi Perumal, Therazhundur, TM018083",
+      "url": "https://hrce.tn.gov.in/hrcehome/templeservices_searchlist.php?action=D&scode=1",
+      "type": "official",
+      "publisher": "Government of Tamil Nadu, Hindu Religious and Charitable Endowments Department",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Thirumangai Alvar, Periya Thirumozhi 7.5.1: text and translation",
+      "url": "https://divyaprabandham.koyil.org/index.php/2025/10/periya-thirumozhi-7-5-1/",
+      "type": "primary",
+      "publisher": "KOYIL, edition and commentary by Sarathy",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Image of river goddess enshrined here, 26 January 2021",
+      "url": "https://www.newindianexpress.com/opinions/2021/Jan/26/image-of-river-goddess-enshrined-here-2255040.html",
+      "type": "secondary",
+      "publisher": "Chithra Madhavan, The New Indian Express",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Therazhundhur Divya Desam: Part 2, 2 March 1999",
+      "url": "https://ramanuja.org/sri/BhaktiListArchives/Article?p=mar99/0005.html",
+      "type": "secondary",
+      "publisher": "V. Sadagopan, Ramanuja.org Bhakti List Archives",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devadiraja Perumal, Therazhundur: named map destination",
+      "url": "https://tntemplesproject.in/2017/12/30/devadirajan-perumal-therazhundur-nagapattinam/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devaadi Raja Perumal temple: coordinate comparison",
+      "url": "https://en.wikipedia.org/wiki/Devaadi_Raja_Perumal_temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked HR&CE register TM018083 (Amaruvi Perumal, Therazhundur, Mayiladuthurai), primary Periya Thirumozhi 7.5.1, independent historian Chithra Madhavan and V. Sadagopan's devotional account. Distinguish principal Devadhirajan from processional Amaruviappan. Unsupported precise foundation/dynastic chronology and copied calendar details excluded. Shrine-specific map destination selected without averaging; prior exact label reduced to approximate because the encyclopedia comparison lacks independent provenance. D15 applies; verification does not claim a surveyed entrance. Stable slug, tier, images and circuit memberships preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The standing Devadhirajan faces east, accompanied in the sanctum by Garuda, Prahlada and other devotional figures, including the river goddess Kaveri. Amaruviappan's processional group includes Rukmini, Satyabhama and cattle. Lakshmi is worshipped as Senkamalavalli Thayar.",
+  "significance": "The shrine's Divya Desam identity rests on the Alvar hymn tradition. Its Garuda Vimanam and pastoral Krishna imagery are also described in Sri Vaishnava devotional literature.",
+  "ritualsNote": "Confirm current worship and procession arrangements at the temple before travelling."
+}

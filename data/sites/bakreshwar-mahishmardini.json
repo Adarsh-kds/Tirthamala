@@ -1,0 +1,118 @@
+{
+  "id": "bakreshwar-mahishmardini",
+  "slug": "bakreshwar-mahishmardini",
+  "name": "Bakreshwar Temples, Bakreshwar",
+  "altNames": [
+    "Bakreswar",
+    "Bakreshwar Shakti Peeth",
+    "Vakreshwar",
+    "Vakreshwara"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta",
+    "shaiva"
+  ],
+  "deities": [
+    "Mahishamardini",
+    "Vakranatha (Bhairava; Shiva as Vakreshwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames populated-place record for Bakreswar (23.883205 N 87.372654 E)",
+      "Wikipedia infobox for Bakreshwar (23 deg 53 min N, 87 deg 22 min E, rounded)"
+    ],
+    "state": "West Bengal",
+    "city": "Bakreshwar",
+    "district": "Birbhum",
+    "lat": 23.8832,
+    "lng": 87.3727,
+    "altitudeM": 84,
+    "note": "Village coordinates; the temple complex was not independently pinned."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "Bakreshwar in Birbhum, West Bengal, is a temple complex with a Shiva temple of Vakreshwar, a Mahishamardini shrine counted among the Shakta peethas, and a group of hot springs.",
+  "legend": [
+    {
+      "text": "In the Shakti Peetha tradition the part of Sati that fell here is given as her mind (manas) in the Peetha Nirnaya Tantra edition read, and as the part between the eyebrows in popular lists; the goddess is Mahishamardini and the Bhairava is Vakranatha.",
+      "attributedTo": "Peetha Nirnaya Tantra (Shakti Peetha Stotram), as given in the Green Message online edition; Shakta peetha tradition in popular accounts"
+    },
+    {
+      "text": "The sage Ashtavakra, insulted at a divine wedding, is said to have been deformed in body by his own anger, and to have performed penance here until Shiva blessed him. The name Bakreshwar is explained from his crooked form.",
+      "attributedTo": "Local tradition, recorded on the Birbhum district site and in pilgrim guides"
+    }
+  ],
+  "history": {
+    "periods": []
+  },
+  "festivals": [
+    "Mahashivaratri (annual fair)"
+  ],
+  "visiting": {
+    "howToReach": "The village is in Birbhum, roughly 20 to 25 km from Suri, with Dubrajpur the nearest railway station according to one account."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Bakreswar Temple, Birbhum District website",
+      "url": "https://birbhum.gov.in/gallery/bakreswar-temple/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Birbhum district administration"
+    },
+    {
+      "title": "Shakti peeth Bakreswar, An Ancient Religious and Rural Tourism Destination in Birbhum District",
+      "url": "https://www.academia.edu/8678427/Shakti_peeth_Bakreswar_An_Ancient_Religious_and_Rural_Tourism_Destination_in_Birbhum_District_of_West_Bengal",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Academia.edu"
+    },
+    {
+      "title": "Bakreswar Temple, West Bengal, Temple Purohit",
+      "url": "https://www.templepurohit.com/hindu-temple/bakreswar-temple-west-bengal/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Temple Purohit"
+    },
+    {
+      "title": "Bakreshwar, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bakreshwar",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Shakta pithas, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: vakreshwara Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/vakreshwara_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram)"
+    },
+    {
+      "title": "GeoNames record: Bakreswar",
+      "url": "https://www.geonames.org/search.html?q=bakreshwar&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The district website confirms it is a Shakti peetha and gives the Ashtavakra story, but nothing on history, springs or coordinates. Missing: a firm date for the temples (one paper mentions an edifice erected in a year given as 176 A.D., which was not repeated here as implausible and unverified); second independent coordinate source; primary source. Sources disagree on the number of springs (eight versus ten) and on the number of deformities of Ashtavakra (six versus eight), and I wrote the count as varying. The seed name is fine but the record covers both the Shiva temple and the Shakti shrine. Below the Tier B word minimum in verified material. | Exact-data pass 2026-10-04: Identity confirmed against the Peetha Nirnaya Tantra (Vakreshwara: mind, Mahishamardini, Bhairava Vakranatha) and the Birbhum district site; membership in the 51 confirmed. Upgraded to verified: official district page, primary edition and an academic paper agree on place and deities; coordinates from GeoNames and Wikipedia agree within about 600 m (approximate). Remaining gap (not needed for identity): firm temple dates.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "Accounts describe a complex of temples of Odisha-style form, including the Shiva temple and the Mahishamardini shrine, beside a set of hot springs with names such as Agni Kunda and Paphara Ganga. Sources disagree on the number of springs, giving eight or ten.",
+  "significance": "Bakreshwar combines a Shaiva temple and a Shakta peetha in one complex, and its springs add to its standing as a pilgrimage and rural tourism site in Birbhum.",
+  "variants": "The peetha body part is given as the mind (manas) in the Peetha Nirnaya Tantra edition read, and as the part between the eyebrows or the forehead in popular lists. Accounts give eight or ten hot springs, and six or eight deformities for Ashtavakra."
+}

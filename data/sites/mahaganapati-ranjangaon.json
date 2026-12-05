@@ -1,0 +1,139 @@
+{
+  "id": "mahaganapati-ranjangaon",
+  "slug": "mahaganapati-ranjangaon",
+  "name": "Mahaganapati Temple, Ranjangaon",
+  "altNames": [
+    "Ranjangaon Ganpati",
+    "Ranjangaon Mahaganapati Temple",
+    "Shree Mahaganapati Ashtavinayak Mandir, Ranjangaon",
+    "Shri Mahaganapati, Ranjangaon"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Mahaganapati)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 3237442081 ('Mahaganpati Ashtavinayak Temple', amenity=place_of_worship): 18.7533861, 74.2406151",
+      "OpenStreetMap node 342117431 (Ranjangaon village) 18.7536353, 74.2445791, about 0.42 km east, and the Wikidata village point (about 1.7 km precision) south-west - bracketing the temple within the settlement"
+    ],
+    "state": "Maharashtra",
+    "city": "Ranjangaon",
+    "district": "Pune",
+    "lat": 18.75339,
+    "lng": 74.24062,
+    "note": "Approximate: the pin is the OpenStreetMap node explicitly named for the temple, but the only corroborating points are village-scale, so no second temple-level witness exists. The previous pin was the GeoNames village centroid about 0.38 km east of the temple node."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Mahaganapati Temple at Ranjangaon, about 50 km from Pune on the Pune-Ahmednagar highway in Shirur taluk, Pune district, Maharashtra, is the eighth and last shrine of the Ashtavinayaka circuit - the yatra closes here before the return to Morgaon. Its present stone sanctum, assembly hall and wooden sabha mandapa took shape under late-18th-century Maratha patronage, on a site whose old pillars point to a far earlier temple. The east-facing image of Mahaganapati - seated, broad-browed, trunk turned left, flanked by Riddhi and Siddhi - is arranged so the sun's rays fall upon it during the sun's southern course, and the temple is administered by the Shree Kshetra Ranjangaon Ganpati Devasthan Trust.",
+  "legend": [
+    {
+      "text": "The sage Gritsamada's sneeze gave rise to a boy who, blessed by Ganesha with three cities of gold, silver and bronze, became the demon Tripurasura. His oppression drove the gods to Shiva; on Narada's counsel Shiva first worshipped Ganesha, who manifested as the ten-faced, twenty-armed Mahaganapati, and empowered, Shiva destroyed the three cities with a single arrow and installed Ganesha here in gratitude. The town Shiva established is said to have been called Manipur before it became Ranjangaon.",
+      "attributedTo": "Ashtavinayaka sthala-purana, as recounted by Maharashtra Tourism and the Tattva Heritage Foundation's temple study"
+    },
+    {
+      "text": "The shrine is counted among the eight self-manifested (swayambhu) Ganesha images of the Ashtavinayaka.",
+      "attributedTo": "Ashtavinayaka tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th-10th century (claimed)",
+        "text": "Tourism and popular accounts assign the temple's origin to the 9th-10th centuries; no inscription or excavation supports the claim in the sources opened, though pillars of 13th-century style standing before and behind the temple point to an earlier shrine on the site.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1768",
+        "text": "A charter of Shaka 1690 (23 August 1768) from Madhavrao Peshva charged Moroba Dev, disciple of the Ganapatya ascetic Morya Gosavi, with the worship, offerings, lamp and prasadam; the Dev descendants continue the service, and Nana Fadnavis later gave an annual grant. The charter's date fits Madhavrao Peshwa I, resolving the earlier uncertainty over which Madhavrao.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Late 18th century",
+        "text": "The stone sanctum is credited to Madhavrao Peshwa, the surrounding stonework to Sardar Malharrao Holkar and Mahadji Shinde at their own expense, and the carved wooden hall to Sardar Kibe of Indore.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhadrapada Shuddha Chaturthi (Ganesh Chaturthi), a five-day festival with palanquin procession and wrestling",
+    "Ganesh Jayanti (Magha, January-February)",
+    "Monthly Sankashti Chaturthi"
+  ],
+  "visiting": {
+    "howToReach": "On the Pune-Ahmednagar highway about 50 km from Pune and 21 km before Shirur, with buses and taxis from Pune; Pune railway station and airport are the nearest rail and air heads.",
+    "officialUrl": "https://maharashtratourism.gov.in/ashtavinayak/ranjangaon/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ranjangaon (Ashtavinayak temple page)",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/ranjangaon/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Maharashtra Tourism (Department of Tourism, Government of Maharashtra)"
+    },
+    {
+      "title": "Maha Ganapati, Ranjangaon (Pune Project temple study)",
+      "url": "https://heritagetemples.org/pune-project/maha-ganapati",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Tattva Heritage Foundation (heritage study with trust-supplied images and the 1768 charter)"
+    },
+    {
+      "title": "Ranjangaon (village)",
+      "url": "https://en.wikipedia.org/wiki/Ranjangaon",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ashtavinayaka",
+      "url": "https://en.wikipedia.org/wiki/Ashtavinayaka",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (yatra-order table and the Manipur/Mahotkat tradition)"
+    },
+    {
+      "title": "OpenStreetMap node 3237442081: Mahaganpati Ashtavinayak Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3237442081",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q7293113 (Ranjangaon village)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7293113.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (village point, coarse precision, used only as a bracket)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Maharashtra Tourism Ashtavinayak temple page (official: legend, Madhavrao sanctum, Holkar-Shinde-Kibe attributions, 9th-10th-century claim, festivals, access) and the Tattva Heritage Foundation's temple study (scholarly/heritage: the 1768 Shaka-1690 charter text, the 13th-century pillar observation, the trust's management, the Mahotkat basement account) - replacing the seed's Wikipedia-only base, with the earlier caution about the Peshwa attribution now resolved by the charter's date. Ashtavinayaka position confirmed as eighth/last via the yatra-order table (lead, corroborated by the official page's 'last shrine' framing). Unsupported seed-context claims (third eye, ran etymology, ASI protection) are omitted; the Mahotkat variance is recorded as attributed. Coordinates: the pin is the OpenStreetMap node named for the temple, honestly approximate because all corroborating points are village-scale (disclosed); the old GeoNames village-centre pin was about 0.38 km east. Failed fetches recorded: the trust's own site ranjangaonmahaganpati.org on both http and https (not cited as officialUrl for that reason), and templenet.com twice (transport error).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The temple comprises a wooden hall, an assembly hall and the sanctum, entered through a grand gate with two elephants - Jay and Vijay in one account - passing two dipamala lamp-pillars and a Datta shrine. The sanctum's rear wall bears the vermilion-smeared Mahaganapati; a niche holds an 18th-century marble Ganesha, and a side shrine keeps brass idols of Ganesha with Riddhi and Siddhi, besides Vithala-Rukmini and Maruti. A north-facing Shiva shrine, open chambers displaying a Peshwa-era naubat and old sati and hero stones, and a stepped well with a fragmentary ancient Vishnu image complete the complex.",
+  "significance": "Ranjangaon is the eighth and final Ashtavinayaka shrine, where the yatra closes before the return to Morgaon, and a living centre of the Ganapatya tradition in Maharashtra.",
+  "ritualsNote": "The temple is open roughly 05:30-22:00. Monthly Sankashti Chaturthi draws fasting devotees; during the five-day Bhadrapada festival worshippers may approach the sanctum directly, and on the sixth day perform lotangana. Residents of Ranjangaon traditionally install no household Ganesha during the festival, holding the deity's power best worshipped at the temple.",
+  "variants": "The Mahotkat image - said to be ten-trunked and twenty-armed and preserved in the basement, connected with the temple's alternate name - is affirmed by the heritage study but denied by temple authorities in the lead account; it stays attributed and unasserted. The worship-charter date is documented as Shaka 1690 (23 August 1768) to Moroba Dev by the heritage study, against an unsourced '1790, Anyaba Dev' in one account; the documented version is followed, and it resolves the earlier doubt about which Madhavrao Peshwa (Madhavrao I, who died in 1772). Claims of a third eye on the image, of the town name deriving from ran (battle), and of ASI protection found no support in opened sources and are omitted. Sources differ on whether six or five of the eight Ashtavinayakas lie in Pune district."
+}

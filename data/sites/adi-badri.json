@@ -1,0 +1,108 @@
+{
+  "id": "adi-badri",
+  "slug": "adi-badri",
+  "name": "Adi Badri Temple Complex",
+  "altNames": [
+    "Adibadri",
+    "Adbadri",
+    "Helisera"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vishnu (Adi Badri, Narayana)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "National Monuments Authority heritage bye-laws, English p.24 (PDF page31), section3.1: 30 degrees 09'22.4\"N,79 degrees 13'35.4\"E =30.156222,79.2265; https://www.nma.gov.in/showfile.php?lang=1&level=2&lid=1940&ls_id=1581&nma_type=0, checked2026-10-31.",
+      "Geotagged original photograph by LongDrives,22June2018: camera30.156046,79.226520, approximately20m from NMA point; https://commons.wikimedia.org/wiki/File:Adi_Badri_temple.jpg, checked2026-10-31."
+    ],
+    "state": "Uttarakhand",
+    "city": "Adi Badri, near Karnaprayag",
+    "district": "Chamoli",
+    "lat": 30.15622,
+    "lng": 79.2265,
+    "note": "Protected temple-complex point from NMA, independently corroborated by a geotagged photograph taken at the temples. Replaces a nearby-area estimate. The ASI circle webpage longitude79 degrees 16'10\"E is inconsistent with the monument location and is not used; the unrelated Haryana Adi Badri is also excluded."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Adi Badri is a compact group of medieval stone temples near Karnaprayag in Chamoli district, Uttarakhand. Its principal sanctuary houses Narayana, a form of Vishnu, and it belongs to the Panch Badri pilgrimage tradition. [1, 3]",
+  "legend": [
+    {
+      "text": "The Chamoli district account attributes the temples to Adi Shankara in local tradition. This is the pilgrimage narrative attached to the site; the archaeological dating of the surviving buildings covers a broader medieval period and does not establish a single founder. [3]",
+      "attributedTo": "Local Shankara foundation tradition recorded by Chamoli District Administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Approximately 8th-12th centuries CE",
+        "text": "ASI dates the group by its architectural features to approximately the eighth through twelfth centuries. The National Monuments Authority repeats that dating in its heritage document. These are estimates for the standing temples, rather than a documented year of foundation. [1, 2]",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1920 protection notification",
+        "text": "ASI records the protection notification dated 27 December 1920 under the title Remains of Sixteen Temples. Its description states that fourteen of the original sixteen survive. The historical listing title therefore should not be read as a count of sixteen intact temples today. [1]",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach by road from Karnaprayag towards Adi Badri. NMA places the monument about 18 kilometres from Karnaprayag on NH-109; the district tourism account gives about 19 kilometres. Rishikesh and Jolly Grant are the rail and air approaches named in the heritage document. Check current onward connections before travelling. [2, 3]",
+    "officialUrl": "https://chamoli.gov.in/tourist-place/adbadri/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chamoli: Remains of Sixteen Temples, Adibadri",
+      "url": "https://asidehraduncircle.in/chamoli.html",
+      "type": "primary",
+      "publisher": "Archaeological Survey of India, Dehradun Circle",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Heritage Bye-Laws for Remains of Sixteen Temples, Adbadri: sections3.1-3.5",
+      "url": "https://www.nma.gov.in/showfile.php?lang=1&level=2&lid=1940&ls_id=1581&nma_type=0",
+      "type": "primary",
+      "publisher": "National Monuments Authority, Ministry of Culture",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Adbadri: district account of Narayana shrine and pilgrimage tradition",
+      "url": "https://chamoli.gov.in/tourist-place/adbadri/",
+      "type": "official",
+      "publisher": "Chamoli District Administration",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Adi Badri temple: original photograph and camera coordinates,22June2018",
+      "url": "https://commons.wikimedia.org/wiki/File:Adi_Badri_temple.jpg",
+      "type": "primary",
+      "publisher": "LongDrives, Wikimedia Commons",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, Chamoli jurisdiction, deities, archaeology, ASI protection and Panch Badri association cross-checked with ASI,NMA and district sources. Exact coordinate now comes from NMA heritage bye-laws30.156222,79.2265, independently corroborated within20m by an original geotagged2018 temple photograph. ASI circle webpage longitude79 degrees 16'10\" is anomalous and rejected in favour of NMA temple-specific coordinates; old area estimate and unrelated Haryana coordinates removed. NMA chronology depends on ASI, so is not counted as independent dating testimony. Archaeological dating preferred over unsourced Gupta claims per user approach; Shankara retained only as tradition. Removed future-Badri legend that risks conflating Bhavishya Badri and unconfirmed winter-substitution claim. NMA PDF text read; screenshot endpoint returned cache miss. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The principal Vishnu temple rises on a jagati, or platform, reached by steps. NMA describes an entrance hall, assembly hall and sanctum, with pitched roofs over the halls and a curving Nagara tower over the sanctum. Smaller stone shrines occupy the surrounding enclosure. The district account describes the principal Narayana image as approximately one metre high and carved from black stone. [2, 3]",
+  "rebuilding": "The monument is maintained and conserved by ASI. The protected group includes subsidiary sanctuaries associated with Shiva, Ganesha, Surya and other deities, alongside its Vaishnava principal shrine. [1, 2]",
+  "significance": "Chamoli district identifies Adi Badri as one of the Panch Badri. It is a distinct Vishnu pilgrimage destination in Garhwal, rather than the similarly named archaeological and religious site in Haryana. [3]",
+  "ritualsNote": "Worship centres on Narayana in the main temple. The reviewed archaeological sources establish the temple group and its deities, but do not establish a current daily service timetable. [1, 2]",
+  "variants": "Earlier Gupta-period dates circulate in tourism accounts. This record follows the architectural dating used by ASI and NMA for the surviving group, approximately the eighth-twelfth centuries CE. The Shankara association is retained as tradition. [1-3]"
+}

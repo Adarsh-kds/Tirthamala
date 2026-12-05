@@ -1,0 +1,123 @@
+{
+  "id": "chidambaram-govindaraja-perumal",
+  "slug": "chidambaram-govindaraja-perumal",
+  "name": "Govindaraja Perumal Temple, Chidambaram",
+  "altNames": [
+    "Thiruchitrakoodam",
+    "Tiruchitrakoodam",
+    "Chitrakootam",
+    "Chitrakootathaan",
+    "Govindaraja Swamy Temple, Chidambaram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Govindaraja Perumal (Chitrakootathaan, Vishnu, reclining)",
+    "Pundarikavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project actual named directions destination: 11.399117,79.693757; https://www.google.com/maps?daddr=11.399117,79.693757&saddr=My+Location"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Chidambaram",
+    "district": "Cuddalore",
+    "lat": 11.39912,
+    "lng": 79.69376,
+    "note": "Approximate Govindaraja shrine reference within the Nataraja complex. Independent evidence for an exact sanctuary or visitor entrance point was not established."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Govindaraja Perumal is the reclining Vishnu shrine within Chidambaram’s Nataraja temple complex in Cuddalore district, Tamil Nadu. Known as Thiruchitrakoodam, it is revered as a Divya Desam.",
+  "legend": [
+    {
+      "text": "Temple tradition connects Vishnu’s presence here with Shiva’s dance at Tillai. In Kulasekara Alvar’s Perumal Thirumozhi, the Lord of Tillai Chitrakutam is celebrated through the story of Rama, linking this southern sanctuary devotionally with the Ramayana.",
+      "attributedTo": "Local temple tradition; Kulasekara Alvar, Perumal Thirumozhi 10, in Madhavakkannan V’s rendering"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar hymn tradition",
+        "text": "Kulasekara’s tenth decad names Tillai Chitrakutam repeatedly. A. Mohan’s study also identifies Tirumangai Alvar’s praise of the shrine. The hymns establish a literary association; they do not supply a construction date for the present sanctuary.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1539 reconsecration",
+        "text": "Mohan’s historical chapter discusses an inscription of Achyuta Raya ordering the installation of Govindaraja according to Vaikhanasa ritual and providing income from villages for daily worship. It dates the record to 1539. This documented patronage is distinguished from later retellings of earlier removal and restoration.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Seventeenth-century repairs",
+        "text": "The same inscriptional study records Srirangaraya’s support for repairs to the shrine’s mandapa and associated structures, including Pundarikavalli’s vimana. This concerns later maintenance rather than the shrine’s original foundation.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Visit the Govindaraja shrine within the Nataraja temple complex at Chidambaram. Confirm local access and worship arrangements at the shrine; the map is a reference within the complex rather than directions to a particular gate."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Perumal Thirumozhi 10: original transliteration and Madhavakkannan V rendering (2007)",
+      "url": "https://www.ibiblio.org/sripedia/oppiliappan/archives/nov07/msg00179.html",
+      "type": "primary",
+      "publisher": "Kulasekara Alvar / Oppiliappan archive at ibiblio",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Thiru Chithrakoodam: architectural study",
+      "url": "https://www.wisdomlib.org/history/essay/temples-and-cult-of-shri-rama/d/doc1887211.html",
+      "type": "primary",
+      "publisher": "A. Mohan, Temples and Cult of Shri Rama in Tamil-Nadu (2015), reproduced by Wisdomlib",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Thillai Chithirakoodam: inscriptional history",
+      "url": "https://www.wisdomlib.org/history/essay/temples-and-cult-of-shri-rama/d/doc1887207.html",
+      "type": "primary",
+      "publisher": "A. Mohan (2015), reproduced by Wisdomlib",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Govindaraja Perumal, Chidambaram: local account and map",
+      "url": "https://tntemplesproject.in/2019/03/31/govindaraja-perumal-chidambaram-cuddalore/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-10"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Read original hymn transliteration and named modern rendering; Mohan architectural and inscriptional chapters are one scholarly witness, not two independent sources. The hymn is independent primary testimony. Prefer inscription-specific Achyuta Raya 1539 account to contradictory restoration summaries; omit unread 1849 ruling and unsupported festival list. Earlier removal remains qualified. Removed false exact status based on averaging dependent leads; D15 named shrine reference approximate. Same-complex relation and tier preserved. See dated report.",
+    "lastChecked": "2026-11-10"
+  },
+  "architecture": "The east-facing shrine has its own flagstaff and Garuda mandapa within the larger Shaiva complex. Govindaraja reclines on Adisesha; Pundarikavalli is honoured in an associated shrine. The larger complex’s towers should not all be described as buildings belonging exclusively to Govindaraja.",
+  "significance": "The shrine brings Alvar devotion to Vishnu into the same temple landscape as Nataraja worship. Its identity as Thiruchitrakoodam is distinct from the Govindaraja temple at Tirupati.",
+  "ritualsNote": "The sixteenth-century inscription discussed by Mohan specifies Vaikhanasa worship and provision for daily service.",
+  "related": [
+    {
+      "siteSlug": "thillai-nataraja-chidambaram",
+      "relation": "same-complex",
+      "note": "Divya Desam Vishnu shrine inside the Thillai Nataraja temple complex (TN Temples Project; Wikipedia)."
+    }
+  ],
+  "variants": "Accounts of the earlier image’s removal, its relationship to Tirupati and subsequent restoration differ. The 1539 inscription supports Achyuta Raya’s patronage; later Krishnappa Nayak narratives are not substituted for that record. No exact removal date or definitive fate of the old image is asserted."
+}

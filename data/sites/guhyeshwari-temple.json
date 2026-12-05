@@ -1,0 +1,92 @@
+{
+  "id": "guhyeshwari-temple",
+  "slug": "guhyeshwari-temple",
+  "name": "Guhyeshwari Temple",
+  "altNames": [
+    "Guhjeshwari",
+    "Guheshwari"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Guhyeshwari (Guhyakali)",
+    "Mahamaya (name of the goddess in the Nepala peetha text)",
+    "Kapali (Bhairava in the text); Pashupati in popular lists"
+  ],
+  "location": {
+    "country": "Nepal",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames temple record for Guhyeshwari (27 deg 42 min 41 sec N, 85 deg 21 min 11 sec E)",
+      "Wikipedia infobox for Guhyeshwari Temple (27 deg 42 min 40 sec N, 85 deg 21 min 12 sec E)"
+    ],
+    "state": "Bagmati Province",
+    "city": "Kathmandu",
+    "district": "Kathmandu",
+    "lat": 27.7114,
+    "lng": 85.3531
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "A Newar-style temple on the Bagmati riverbank near Pashupatinath in Kathmandu, Nepal, where Guhyeshwari is worshipped and which Shakta lists count as a pitha.",
+  "legend": [
+    {
+      "text": "The Peetha Nirnaya Tantra edition read names the Nepala peetha where the knee (janu) of Sati fell, with the goddess Mahamaya and the Bhairava Kapali, and identifies it with the Guhyeshwari temple. Popular and Wikipedia accounts instead say that the Guhyeshwari temple marks the fall of Sati's organs of generation or anus, with Pashupati as the consort, and give the knees to another shrine in Nepal. The goddess is worshipped as the hidden Ishwari, and the shrine is also linked in Newar Buddhist tradition with Vajrayogini.",
+      "attributedTo": "Peetha Nirnaya Tantra (Shakti Peetha Stotram), as given in the Green Message online edition; Shakta pitha tradition in popular lists; Newar Buddhist tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "17th century",
+        "text": "An inscription naming King Pratap Malla is reported to record his renovation of the temple in the 17th century.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Dashain and Navaratri"
+  ],
+  "visiting": {
+    "howToReach": "Reached by road from central Kathmandu, close to Pashupatinath. Entry rules for non-Hindus may apply."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Guhyeshwari Temple (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guhyeshwari_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: nepala Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/nepala_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram)"
+    },
+    {
+      "title": "GeoNames record: Guhyeshwari temple",
+      "url": "https://www.geonames.org/search.html?q=guhyeshwari&country=NP",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "Sources opened: lead and secondary-level pages only. Only Wikipedia was fetched successfully; a tourism page returned 404 and another was blocked. Inscription claim and protected-monument status are not checked against a primary source (Department of Archaeology, Nepal). Single coordinate source. Needs two more sources. | Exact-data pass 2026-10-04: Exact-data pass: body part genuinely differs between lists (knee vs organs/anus), set to disputed. Coordinates from GeoNames temple record and the Wikipedia infobox agree within about 50 m (note that they may share a source, so accuracy is kept approximate). Inscription and protected-monument claims not checked against a Nepal Department of Archaeology source.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "A Newar-style temple protected as an ancient monument in Nepal, standing on the southern bank of the Bagmati about a kilometre east of the Pashupati area.",
+  "significance": "A key Tantric shrine of the Kathmandu Valley, worshipped by Hindus and Newar Buddhists.",
+  "ritualsNote": "Worship follows Newar Tantric practice by hereditary priests.",
+  "variants": "Body part: the knee (janu), goddess Mahamaya and Bhairava Kapali in the Peetha Nirnaya Tantra edition read, which identifies this temple; the organs of generation or anus, goddess Guhyakali and consort Pashupati in popular lists, which give the knees to another Nepali shrine. The seed text described only the generative organs."
+}

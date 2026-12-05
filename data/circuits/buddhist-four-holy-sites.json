@@ -1,0 +1,87 @@
+{
+  "id": "buddhist-four-holy-sites",
+  "slug": "buddhist-four-holy-sites",
+  "name": "The Four Holy Sites of Buddhism",
+  "altNames": [
+    "Four Great Pilgrimage Places of Buddhism",
+    "Samvejaniya Thana"
+  ],
+  "traditions": [
+    "buddhist"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "The four canonical pilgrimage places commended in the Mahaparinibbana Sutta, marking the birth (Lumbini), supreme enlightenment (Bodh Gaya), first discourse (Sarnath) and final parinirvana (Kushinagar) of Shakyamuni Buddha.",
+  "members": [
+    {
+      "siteSlug": "lumbini",
+      "order": 1,
+      "role": "standard",
+      "note": "Birthplace of Siddhartha Gautama — Rupandehi district, Nepal."
+    },
+    {
+      "siteSlug": "mahabodhi-bodh-gaya",
+      "order": 2,
+      "role": "standard",
+      "note": "Site of Supreme Enlightenment beneath the Bodhi Tree — Gaya district, Bihar."
+    },
+    {
+      "siteSlug": "sarnath",
+      "order": 3,
+      "role": "standard",
+      "note": "Site of the First Sermon (Deer Park at Isipatana) — Varanasi district, Uttar Pradesh."
+    },
+    {
+      "siteSlug": "kushinagar",
+      "order": 4,
+      "role": "standard",
+      "note": "Site of Mahaparinirvana — Kushinagar district, Uttar Pradesh."
+    }
+  ],
+  "countInTradition": 4,
+  "sources": [
+    {
+      "title": "Maha-parinibbana Sutta: Last Days of the Buddha (Digha Nikaya 16, Chapter 5, vv. 16–22)",
+      "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Access to Insight (Sister Vajira & Francis Story translation)"
+    },
+    {
+      "title": "Lumbini Development Trust — Official Portal",
+      "url": "https://lumbinidevtrust.gov.np/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Lumbini Development Trust, Government of Nepal"
+    },
+    {
+      "title": "Mahabodhi Temple Complex at Bodh Gaya (World Heritage)",
+      "url": "https://asi.nic.in/pages/WorldHeritageMahabodhiTemple",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Sarnath",
+      "url": "https://varanasi.nic.in/tourist-place/sarnath/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Varanasi District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "History of Kushinagar",
+      "url": "https://kushinagar.nic.in/history",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kushinagar District, Government of Uttar Pradesh"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified directly against the opened Mahaparinibbana Sutta passage (Digha Nikaya 16, Ch. 5, vv. 16-22, naming all four life-event places), the Lumbini Development Trust portal, Archaeological Survey of India (Mahabodhi World Heritage), and Varanasi and Kushinagar District official pages, alongside all four verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "In the fifth chapter of the Pali Mahaparinibbana Sutta (Digha Nikaya 16), the Buddha explicitly names four places that faithful monastics and laypeople should visit and look upon with reverence (samvejaniya): where the Tathagata was born, where he attained supreme enlightenment, where he set rolling the unexcelled Wheel of the Dhamma, and where he passed into final Nibbana without remainder. In the third century BCE the Mauryan emperor Ashoka undertook his own dharmayatra to this sacred landscape — famously recorded on the Rummindei (Lumbini) pillar inscription and attested by Ashokan monuments at Bodh Gaya and Sarnath — establishing the foundational four-site pilgrimage of the Buddhist world.",
+  "significance": "Ordered chronologically along the arc of the Buddha's life from Nepal's Terai into Bihar and eastern Uttar Pradesh, these four sanctuaries unite every school of Buddhism — Theravada, Mahayana, Vajrayana and Navayana — in shared veneration.",
+  "variantsNote": "The four sites and their life-event sequence (birth, enlightenment, first sermon, parinirvana) are invariant across all Buddhist canons. Expanded eight-site traditions add Sravasti, Sankisa, Rajgir and Vaishali (see The Eight Great Places)."
+}

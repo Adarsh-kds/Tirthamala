@@ -1,0 +1,183 @@
+{
+  "id": "kamakshi-kanchipuram",
+  "slug": "kamakshi-kanchipuram",
+  "name": "Kamakshi Amman Temple, Kanchipuram",
+  "altNames": [
+    "Kanchi Kamakshi Temple",
+    "Kamakshi Amman Kovil",
+    "Sri Kanchi Kamakshi Amman Temple",
+    "Kamatchi Amman Temple",
+    "Kamakoti Nayaki Kovil",
+    "Kamakshi Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kamakshi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (12.840684 N 79.703238 E)",
+      "Inheritage Foundation heritage listing (12.8428 N 79.7023 E, about 250 m from the first)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kancheepuram",
+    "lat": 12.8407,
+    "lng": 79.7032
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "The Kamakshi Amman Temple stands in the centre of Kanchipuram, Tamil Nadu, and is the main shrine of the goddess in a city otherwise known for its Shiva and Vishnu temples. Tradition links its Sri Chakra and the gentle form of the goddess to Adi Shankara.",
+  "legend": [
+    {
+      "text": "A tradition reported by a regional news feature holds that the goddess Kamakshi defeated the demon Bhandasura and afterwards performed penance at Kanchi to win Shiva as her husband. The Devi is described there as Parashakti with Saraswati and Parvati as her two eyes, and Kanchi is ranked with Madurai and Kashi as one of three cities of special importance to the goddess.",
+      "attributedTo": "Devotional tradition as reported by The South First"
+    },
+    {
+      "text": "Tradition credits the 8th-century teacher Adi Shankara with installing the Sri Chakra in the shrine and with turning the goddess's fierce aspect into a gentle one. The Kanchi Kamakoti Peetham's own publications describe a separate shrine to Adi Shankara inside the complex and hold that he installed the image of Kamakshi.",
+      "attributedTo": "Kanchi Kamakoti Peetham tradition; The South First"
+    },
+    {
+      "text": "Kanchipuram is named as a Shakti Peetha in some lists, where one published account associates it with the navel of Sati and the name Odhyana or Nabhi Peetha. Peetha lists differ between texts and this attribution was found in only one secondary account; no primary text such as the Tantrachudamani or Pithanirnaya was opened, so the body part and Bhairava are not stated here as established.",
+      "attributedTo": "One secondary account of the Peetha tradition; not verified against a named text"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava period and earlier",
+        "text": "The Inheritage Foundation states that worship here may be older than the Pallava dynasty and gained prominence under Pallava rule from about the 6th century, when Kanchipuram was their capital. One regional feature credits a Pallava-period ruler named Thondaiman Ilandiraiyan with building the temple; this is a traditional attribution and no inscription was seen to support it.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "10th to 16th century",
+        "text": "The Inheritage Foundation describes expansion under the Cholas from the 10th century and under the Vijayanagara rulers in the 14th to 16th centuries. Published accounts differ on the exact building phases, and no dated inscriptions were opened for this record.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1686",
+        "text": "The Kanchi Kamakoti Peetham's souvenir text records that during a time of war in 1686 the head of the Peetham moved the Bangaru (golden) Kamakshi image to Thanjavur, a reminder that the processional image has at times been kept away from Kanchi.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Annual Brahmotsavam in the Tamil month of Masi (February to March)",
+    "Navaratri",
+    "Weekly Friday evening procession of the goddess on a chariot (sources differ on whether it is a silver or a golden chariot)",
+    "Masi annual festival with silver chariot on the seventh day",
+    "Aadi and Aippasi Pooram",
+    "Sankara Jayanthi",
+    "Vasanta Utsavam in Vaikasi"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months, November to February, are more comfortable; early morning is quieter.",
+    "howToReach": "The temple is in central Kanchipuram, less than a kilometre from the bus stand and the Kanchi Mutt. Kanchipuram is connected by road to Chennai and has a railway station; Chennai is the nearest major airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Southern Splendour: All you need to know about Kanchipuram's Sri Kamakshi Amman Temple",
+      "url": "https://thesouthfirst.com/featured/all-you-need-to-know-about-kanchipurams-sri-kamakshi-amman-temple/",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "The South First"
+    },
+    {
+      "title": "Kamakshi Amman Temple, Kanchipuram",
+      "url": "https://www.inheritage.foundation/heritage/kamakshi-amman-temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Inheritage Foundation"
+    },
+    {
+      "title": "Sri Sankara and Kanchipuram",
+      "url": "https://www.kamakoti.org/souv/3-9.html",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kanchi Kamakoti Peetham"
+    },
+    {
+      "title": "Visitors' Online Guide to Kanchipuram (temples in Kanchi)",
+      "url": "https://www.kamakoti.org/kamakoti/visitors/temples%20in%20Kanchi.html",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kanchi Kamakoti Peetham"
+    },
+    {
+      "title": "Kamakshi Amman Temple",
+      "url": "https://en.wikipedia.org/wiki/Kamakshi_Amman_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Places of Interest: Kancheepuram",
+      "url": "https://www.tnurbantree.tn.gov.in/kancheepuram/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Government of Tamil Nadu (TNUrbanTree)"
+    },
+    {
+      "title": "Kanchi Kamakshi Temple (shrine layout)",
+      "url": "https://kanchikamakshi.org/339-2",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "kanchikamakshi.org"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    },
+    {
+      "title": "Kanchi Shakti Peetha (Peetha Nirnaya Tantra, verse 34)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/kanchi_shakti_peetha.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The Kanchi Kamakoti Peetham pages are the only official-type sources opened and they are the Peetham's, not the temple's own (temple administration is under Tamil Nadu HR&CE, which was not opened); no ASI, epigraphical or scholarly source was seen. History sources are secondary and disagree in detail (Pallava founder attribution; a Wikipedia account of dates in the 14th and 18th centuries was not used because it could not be cross-checked). The Peetha attribution (navel, Odhyana or Nabhi) is from one secondary source and no Tantrachudamani or Pithanirnaya text was opened. Coordinates: two sources agree within about 250 m so accuracy is approximate. Seed altName 'Kamakoti Peetham area' was dropped because the Peetham is a separate institution nearby. Needs an HR&CE or ASI/epigraphic source and a named-text check for the Peetha claim. | Names/identity pass 2026-10-04: Naming: 'Kamakshi Amman Temple' kept as the common name; Kamatchi is the Tamil-English spelling, Kamakoti Nayaki Kovil a Tamil title (Wikipedia, lead). The Divya Desam shrine Thirukkalvanur (Adi Varaha) is housed inside this complex, a separate Vishnu shrine rather than a separate temple (Green Message and Wikipedia, lead; no official source opened). | 2026-10-04 pass: a Tamil Nadu government listing (official) gives size, gold-plated vimana, Sri Chakra and the festival calendar; kanchikamakshi.org (lead, not confirmed as the trust's own site) gives the shrine layout. Peetha, Pallava and rebuilding claims remain unconfirmed by a primary source. Coordinates (two sources, 250 m apart) stay approximate; left needs-review. | Place and goddess verified: stotra (primary) names Kamakshi at Kanchi; Kanchipuram district and city confirmed by the Kanchi Kamakoti Peetham pages and the Tamil Nadu urban page; two coordinate sources agree within 250 m (approximate). Body part, goddess and Bhairava differ between stotra and Peetha Nirnaya list; recorded as variants. Corrected the earlier navel claim.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The complex covers roughly five acres and follows the Dravidian pattern, with gopurams, pillared mandapams, a temple tank and a gilded vimana over the sanctum. The South First mentions a hall of about a hundred pillars and a Gayatri mandapam with 24 pillars. The Kamakoti visitor guide notes that this is the only major temple in the city with a shrine dedicated to a goddess as the principal deity, and that the complex includes several images of Vishnu. A Tamil Nadu government listing gives the complex as roughly five acres, with a gold-plated tower over the sanctum and a Sri Chakra set before the goddess. A temple-oriented page describes the goddess seated in lotus posture inside the Gayatri Mandapam, holding a sugarcane bow, with a lotus and parrot, and lists inner shrines to Varahi, Arupa Lakshmi, Ganapati and the Divya Desam shrine of Kalvar Perumal, with further shrines in the outer corridor.",
+  "rebuilding": "Accounts of building and rebuilding are not consistent and the temple's exact rebuilding history is not settled in the sources opened. What the sources support is that the present temple is a working, much-altered shrine with layers from several centuries, standing close to the Kanchi Kamakoti Peetham, the monastic institution associated with Adi Shankara in tradition.",
+  "significance": "Kamakshi is regarded as the presiding goddess of Kanchipuram and is often paired in Tamil devotional geography with Meenakshi of Madurai and Akhilandeshwari of Thiruvanaikaval. Its Sri Chakra worship connects it with the Shri Vidya tradition. The temple is also counted among the 18 Maha Shakti Peethas in the list used by this atlas, although the sources opened do not agree on which named text supports that. The state listing associates the temple with Adi Shankara's presence at Kanchipuram and with the Kanchi Kamakoti Peetham.",
+  "ritualsNote": "The visitor guide of the Kanchi Kamakoti Peetham mentions special darshan on full-moon nights and an annadanam (food offering) arranged nearby. Dress and photography rules apply in the sanctum; check current arrangements before visiting.",
+  "variants": "The stotra (Kanchikapuri) names Kamakshi at Kanchi and gives no body part. The Peetha Nirnaya list names the Kanchi peetha with the skeleton (kankala), the goddess Devagarbha and the Bhairava Ruru; the stotra table at Hindupedia gives the back. An earlier note in this record giving the navel and the name 'Nabhi Peetha' for Kanchipuram is not supported by the Peetha Nirnaya entry and has been dropped. Sources also differ on the temple's builders and on whether the Friday chariot is silver or golden.",
+  "related": [
+    {
+      "siteSlug": "kanchipuram",
+      "relation": "part-of",
+      "note": "Temple within the Kanchipuram town record."
+    }
+  ]
+}

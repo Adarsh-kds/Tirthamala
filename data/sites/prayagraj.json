@@ -1,0 +1,179 @@
+{
+  "id": "prayagraj",
+  "slug": "prayagraj",
+  "name": "Prayagraj",
+  "altNames": [
+    "Allahabad",
+    "Prayag",
+    "Tirtharaj",
+    "Prayaga",
+    "Ilahabad"
+  ],
+  "kind": "town",
+  "traditions": [
+    "other",
+    "vaishnava"
+  ],
+  "deities": [
+    "Ganga",
+    "Yamuna",
+    "Brahma"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 12116774179 'Sangam Ghat Prayagraj' (place_of_worship, the mapped ghat feature): 25.42922, 81.88502 - the adopted pin, marking the Sangam's sacred core",
+      "OpenStreetMap node 245733956 'Prayagraj' (place=city, population-tagged) at 25.43813, 81.83380 - the neutral city node, documented as the ALTERNATIVE and rejected: every opened source centres the city's identity on the Sangam (the district places it about 7 km from Civil Lines, overlooked by the fort's eastern ramparts)",
+      "Photon geocoder resolving both features"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj",
+    "district": "Prayagraj",
+    "lat": 25.42922,
+    "lng": 81.88502,
+    "note": "Approximate by design, per this atlas's town-hub convention: the pin marks the Sangam Ghat sacred core - the ritual heart every opened source treats as the city's identity - rather than a neutral city centre, with the alternative city node documented above (it would also satisfy the sibling separations but says less about what the hub is). The pin moves about 3.95 km east-south-east from the seed's infobox-lineage city-centre value onto the Sangam. Separations a validation script asserts: about 5.76 km from the lalita-devi-prayagraj pin (25.4227, 81.82819 - matching that sibling record's own 'about 6 km' note) and about 2.18 km from the madhaveshwari-alopi-prayagraj pin (25.44415, 81.87087) - both far beyond the 200 m band; the two shrine records stay part-of this hub without absorption."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Prayagraj (Allahabad until October 2018; Prayaga, 'the place of sacrifice', to the 1911 gazetteer) stands where the Ganga meets the Yamuna beside an unseen third river, the Saraswati - the Triveni Sangam, styled Tirtharaj, 'king of pilgrimage places'. The premier of the four Kumbh cities, it layers a documented past - an Asokan pillar carrying Samudragupta's fourth-century eulogy, Hiuen Tsang's account of Harsha's assembly, Akbar's imperial city, the fort that anchored relief in 1857 - over a living sacred geography of ghats, akharas and the yearly Magh Mela. The Lalita Devi and Alopi Devi shrines belong to their own records within this hub; the Rama-cycle crossing at Shringverpur likewise has its own record.",
+  "legend": [
+    {
+      "text": "Vishnu's pot of amrit was scuffled over by gods and asuras, and four drops fell at Prayag, Haridwar, Nashik and Ujjain - the four Kumbh tirthas of the rotation. Brahma is said to have performed the first yajna at the confluence, and the Saraswati is believed to flow unseen underground to join the two rivers - the Triveni, the triple confluence.",
+      "attributedTo": "Puranic Kumbh and Brahma traditions, as given by the district administration and Incredible India; the amrit narrative is tradition, while the four-city rotation is the officials' own framing"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Maurya to Gupta (3rd century BCE - 4th century CE)",
+        "text": "The district frames the tirtha's antiquity as Rig-Vedic; its earliest datable monument is the polished sandstone pillar bearing six Asokan edicts - probably erected about 232 BCE, its original location unknown to the 1911 gazetteer (possibly Kausambi, a correction to the seed's 'confirms Prayag was known') - which also carries Samudragupta's Sanskrit eulogy, the Prayaga Prashasti, 'of the greatest value as being a contemporary historical record' to the gazetteer. The Chinese pilgrims Fa-hien and Hiuen Tsang followed.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Harsha and the early medieval (7th century)",
+        "text": "In 644 Hiuen Tsang joined Harshavardhana at Prayag, where the king held his great quinquennial distribution; the Magh Mela already drew pilgrims, and devotees cast themselves from a sacred tree at Patalpuri.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Mughal (1575 onward)",
+        "text": "Akbar's founding is carried by two chronicles: Badaoni records his laying out the imperial city Ilahabas in 1575, and Nizam-ud-din Ahmad the city-and-fort order of 1584 (the district's flat figure is 1583). Raja Birbal's 1575 inscription on the pillar records a Magh Mela visit. The fort enclosed the Asoka pillar, the Saraswati Koop, Patalpuri and the Akshaya Vat.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "British and after (1857-2018)",
+        "text": "The 6 June 1857 mutiny burned the station while the fort became the relieving army's advanced base; the administration of India passed to the Crown here in 1858. In October 2018 the state cabinet restored the name Prayagraj.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Kumbh Mela every twelve years, and the Maha Kumbh (2025)",
+    "The Magh Mela, January to February, with its bathing dates",
+    "Navratri fairs at the city's goddess shrines"
+  ],
+  "visiting": {
+    "officialUrl": "https://prayagraj.nic.in/top-attractions/",
+    "howToReach": "Prayagraj Junction links the city by rail; Prayagraj Airport (IXD) at Bamrauli is about 12 km out; the Sangam lies some 7 km from Civil Lines, reached by road and boat.",
+    "bestSeason": "October to March; the Magh Mela season for the full pilgrimage."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Allahabad District Gazetteer, Vol. XXIII (Nevill, 1911), full OCR",
+      "url": "https://archive.org/download/gazetteer-allahabad-1911/Gazetteer%20Allahabad%201911_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government Press, United Provinces (via the Internet Archive; the documented spine: the pillar with its unknown original location and c. 232 BCE erection, the Prashasti's contemporary-record value, Hiuen Tsang at Harsha's 644 assembly, the Patalpuri tree, the two founding chronicles of 1575 and 1584, Birbal's 1575 inscription, the 1857 fort as the relieving army's base, the Prayaga name gloss)"
+    },
+    {
+      "title": "Places of Interest, District Prayagraj",
+      "url": "https://prayagraj.nic.in/top-attractions/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Prayagraj, Government of Uttar Pradesh (opened live with no transport error: the unseen-Saraswati Triveni framing, Tirtharaj, the four Kumbh tirthas of Prayag/Haridwar/Nasik/Ujjain, the amrit-drops tradition, the fort of 1583 with the pillar within, the 1858 handover, the Rama-Bharadwaj halt, the Rig-Vedic antiquity framing)"
+    },
+    {
+      "title": "Prayagraj (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (opened live: the Brahma first-yajna tradition; its 'Sangam Literature' aside about Tamil poets is spurious and unused)"
+    },
+    {
+      "title": "Prayagraj (UP Tourism)",
+      "url": "https://uptourism.gov.in/en/post/prayagraj",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Uttar Pradesh (opened live: the city's pilgrimage framing)"
+    },
+    {
+      "title": "U.P. Cabinet okays Prayagraj",
+      "url": "https://www.thehindu.com/news/national/other-states/up-cabinet-okays-prayagraj/article25241533.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (PTI), 16 October 2018 (the cabinet decision restoring the name Prayagraj)"
+    },
+    {
+      "title": "OpenStreetMap node 12116774179: Sangam Ghat Prayagraj",
+      "url": "https://www.openstreetmap.org/api/0.6/node/12116774179",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped Sangam Ghat feature - the pin basis)"
+    },
+    {
+      "title": "OpenStreetMap node 245733956: Prayagraj (city)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/245733956",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped city node - the documented alternative)"
+    },
+    {
+      "title": "Prayagraj",
+      "url": "https://en.wikipedia.org/wiki/Prayagraj",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened this pass - disclosed; the seed's name-history and infobox lineage)"
+    },
+    {
+      "title": "Maha Kumbh Mela 2025 (official site)",
+      "url": "https://kumbh.gov.in/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Government of Uttar Pradesh (retained from the seed, not re-opened this pass - disclosed; the Maha Kumbh 2025 framing and the UNESCO intangible-heritage note carried in the seed's significance)"
+    },
+    {
+      "title": "Prayagraj (Britannica)",
+      "url": "https://www.britannica.com/place/Prayagraj",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica (retained from the seed, not re-opened this pass - it 403s - disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated gaps are closed: the primary text (the 1911 Allahabad gazetteer opened in full - carrying the pillar, the Prashasti, Hiuen Tsang, the founding chronicles and 1857), the official layer strengthened to three live pages (the district's top-attractions page opening cleanly, Incredible India, UP Tourism) plus the dated 2018 press report, and the coordinate question resolved by a deliberate hub-pin decision: the Sangam Ghat sacred core, with the neutral city node documented as the rejected alternative and every sibling separation asserted (5.76 km and 2.18 km). Both circuit memberships are stated per their circuits' own wording (the Kumbh rotation; the Ramayana Circuit's editorial-selection framing), read-only; the Rama-cycle material is cross-referenced to Shringverpur's own record without absorption. The seed's unsupported claims (the pillar-name confirmation, the Parisishta dating) are corrected or held at probable with disclosure.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "One of the four cities where the Kumbh Mela is held in rotation - the kumbh-mela-cities circuit's own framing, shared with Haridwar, Ujjain and Nashik - and its greatest station, the Maha Kumbh of 2025, while the month-long Magh Mela fills the Sangam every year. A member of this atlas's Ramayana Circuit (an editorial selection of places associated with the story of Rama): tradition halts Rama, Sita and Lakshmana at the sage Bharadwaj's hermitage here on the exile road, before the crossing at Shringverpur - which has its own record.",
+  "architecture": "A town-scale sacred geography strung along the rivers: the Sangam ghats with their mid-river puja platforms, reached by boat from the fort ghat; Akbar's fort enclosing the Asoka pillar, the Saraswati Koop, Patalpuri and the Akshaya Vat; the reclining-Hanuman temple and Nag Vasuki at Daraganj; the twelve Madho (Vishnu) shrines and Veni Madhav near the Sangam; the goddess seats of Alopi Devi and Lalita Devi in their own records; and Bharadwaj Ashram in the old city.",
+  "ritualsNote": "The snan at the Sangam - reached by boat, priests assisting from the mid-river platforms - is the core act; Makar Sankranti, Mauni Amavasya, Basant Panchami and Maghi Purnima structure the mela calendar, the Naga sadhus entering the water first at the Kumbh.",
+  "variants": "The founding window replaces the seed's flat 1583: the chronicles give 1575 (Badaoni, the city laid out as Ilahabas) and 1584 (Nizam-ud-din Ahmad, the city-and-fort order), with the district's 1583 between them - all carried. The seed's Mauryan-period claim is corrected: the gazetteer says the pillar's ORIGINAL LOCATION is unknown (possibly Kausambi), so the pillar does not confirm the ancient name at this spot - it confirms the edicts and, later, the Prashasti. The seed's Rigveda-Parisishta attribution stays unverified (the district says only 'since the Rig-Veda era') and the antiquity framing is carried at probable. The amrit-drops narrative is tradition; the four-city rotation is the officials' framing; Incredible India's 'Sangam Literature' aside (Tamil poets at Prayagraj) is spurious and unused. The seed's 'Triveni Sangam' altName stays removed (a site within the city, not a name of it - the earlier decision upheld); 'Tirtharaj' stays an altName and the officials' epithet. The seed's traditions field ('other', 'vaishnava') is PRESERVED per this atlas's rules, with the disclosure that the vaishnava element rests weakly on the Madho-shrine layer. The officialUrl moves from the seed's kumbh.gov.in (retained as a source) to the opened district page. Failed fetches: one guessed archive.org filename (404; recovered via the metadata API - a process call)."
+}

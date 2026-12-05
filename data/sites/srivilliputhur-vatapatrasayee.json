@@ -1,0 +1,160 @@
+{
+  "id": "srivilliputhur-vatapatrasayee",
+  "slug": "srivilliputhur-vatapatrasayee",
+  "name": "Vatapatrasayee Temple, Srivilliputhur",
+  "altNames": [
+    "Thiruvilliputtur",
+    "Srivilliputtur",
+    "Thiruvilliputhur",
+    "Srivilliputhur Andal Temple",
+    "Vatapatrasayi Perumal Temple",
+    "Vadabadrasayi",
+    "Thenpuduvai"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vatapatrasayee (Rangamannar; Vishnu as the child on the banyan leaf, reclining with Sridevi and Bhudevi)",
+    "Andal (Kodhai Nachiyar) with Rangamannar and Garuda"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 1076724586 (temple complex footprint)",
+      "Wikipedia infobox (within about 10 m)",
+      "TN Temples Project (Vatapatrasayi shrine, about 150 m north-east)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Srivilliputhur",
+    "district": "Virudhunagar",
+    "lat": 9.5083,
+    "lng": 77.6304,
+    "note": "ONE administered temple (HR&CE TM035740) in two divisions: the pin marks the Andal shrine division; the Vatapatrasayi (moolavar) shrine stands about 150 m north-east inside the same great enclosure, and Periyalvar is honoured in a sannidhi, not a separate temple."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vatapatrasayee-Andal temple of Srivilliputhur in Virudhunagar district is the Divya Desam of Thiruvilliputtur, the birthplace of the Alvar Periyalvar and of Andal, whose eleven-tier gateway tower rises as the emblem of the Government of Tamil Nadu.",
+  "legend": [
+    {
+      "text": "Periyalvar found the child Andal under the tulsi of the temple garden, and she wore the garlands before they were offered, a practice divinely ordained: garlands are still first offered to Andal and then to Vishnu, and each year Andal's garland is sent to Kallazhagar of Madurai on Chitra Pournami and to Venkateswara of Tirumala on Garudostavam. Andal in time wed Ranganatha of Srirangam; the local telling has the Lord come as Rangamannar and marry her here.",
+      "attributedTo": "HR&CE temple pages, Incredible India and koyil.org tradition"
+    },
+    {
+      "text": "Vatapatrasayee is the child Vishnu floating on a banyan leaf over the deluge waters, the form in which the tradition of the temple says he appeared to Andal, Periyalvar, Markandeya and Bhrigu.",
+      "attributedTo": "Temple tradition as recorded by koyil.org"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "10th-16th century (epigraphic span)",
+        "text": "Epigraphic records from the tenth to the sixteenth century cover Chola, Pandya and Vijayanagara-Nayak patronage; Tamil Nadu Tourism attributes the original structure to Tribhuvana Chakravartin Konerinmai Kondan Kulasekaran and the Andal temple with its rajagopuram to the Vijayanagara 'Barathi Rayar'. The Vatapatrasayi shrine has been argued to an eighth-century origin on epigraphic grounds that begin only in the tenth, and a fourteenth-century date for the Andal temple remains debated.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          7
+        ]
+      },
+      {
+        "era": "17th-18th century (Nayak to Travancore)",
+        "text": "Renovations under Thirumalai Nayak (1623-59) and Rani Mangammal (1689-1706) are recorded, and the Travancore kings administered the temple until 1850, after which it passed to British control and then to the Tamil Nadu HR&CE; a samprokshanam was held on 20 January 2016.",
+        "confidence": "probable",
+        "sources": [
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Adi Pooram, the birthday brahmotsavam of Andal",
+    "Ani Periyalvar Brahmotsavam (Swathi)",
+    "Purattasi Vatapatrasayi Brahmotsavam (Sravanam)",
+    "Panguni Thirukkalyana Utsavam",
+    "Masi Theppotsavam at Thirumukkulam"
+  ],
+  "visiting": {
+    "bestSeason": "November to March is the comfortable season; Adi Pooram draws the greatest crowds.",
+    "howToReach": "Srivilliputhur is served by bus (stand about 1 km) and rail (about 2 km), with Madurai airport some 75 km away."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Nachiyar (Aandal) Temple, Srivilliputhur (HR&CE, TM035740)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=35740",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Srivilliputhur Andal Temple",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/srivilliputhur-andal-temple",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Srivilliputtur Andal Temple",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/srivilliputtur-andal-temple",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Srivillipuththur (dhivya dhEsham page)",
+      "url": "https://koyil.org/index.php/srivillipuththur/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "koyil.org"
+    },
+    {
+      "title": "Thiruppallandu 12 (pallAndu enRu)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2015/11/thiruppallandu-12-pallandu-enru/",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "divyaprabandham.koyil.org"
+    },
+    {
+      "title": "Vatapathrasayi, Srivilliputhur",
+      "url": "https://tntemplesproject.in/2015/01/25/vatapathrasayi-srivilliputhur-virudhunagar/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "OpenStreetMap way 1076724586 (Naachiyaar Andal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1076724586",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Srivilliputhur Andal Temple",
+      "url": "https://en.wikipedia.org/wiki/Srivilliputhur_Andal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Divya Prabandam by Divya Desam (desam-wise mangalasasana list)",
+      "url": "https://devamrutam.blogspot.com/p/divya-prabandam-by-divya-desam.html",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Devamrutam"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM035740 - ONE administered temple whose own About covers the whole Divya Desam; no second tid exists, so the seed's 'three temples' framing is corrected to two divisions plus Periyalvar's sannidhi), Tamil Nadu Tourism and Incredible India, koyil.org (whose Thiruppallandu 12 full text is the corpus primary) and the TN Temples Project. CORPUS: Periyalvar Thiruppallandu 12 + Thirumozhi 2.2.6 and Andal Nachiyar Thirumozhi 5.5, with Nammalvar and Thirumangai honestly negative for the town; the Project Madurai early-work files 404ed in this run (recorded), so the verse-level witnesses are the koyil full text, the opened desam-wise list and koyil's enumeration. COORDINATES: the mapped complex way with Wikipedia ~10 m and TNTP's shrine point ~150 m away - exact, with the pin marking the Andal division as disclosed. The 11-tier/height-dispute and the emblem-artist disagreement are recorded rather than settled.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "Two shrine divisions within one granite enclosure: the Andal shrine of the south-west holds Andal with Rangamannar and Garuda, with a Kalyana Mandapa of life-size sculptures, and the north-east Vatapatrasayi sanctum sits raised on a second level, the god reclining with Sridevi and Bhudevi, Bhrigu at his head, Markandeya at his feet and the banyan behind. The eleven-tier rajagopuram - 192 feet by the common figure, 194 and 196 in other accounts - is the emblem of the Government of Tamil Nadu, though the emblem's artist later claimed it depicts Madurai's west tower; the disagreement is recorded. Nayak-period murals survive, and the arayar sevai of song-and-gesture is still performed.",
+  "nameNative": "ஸ்ரீவில்லிபுத்தூர்",
+  "significance": "One of the 108 Divya Desams and the unique double birthplace of Periyalvar and Andal, the only woman among the Alvars. The corpus credit is Periyalvar's Thiruppallandu 12 ('Villiputtur's Vittuchithan'), his Thirumozhi 2.2.6, and Andal's Nachiyar Thirumozhi 5.5, with the town's name recurring through both poets' works; no verse of Nammalvar or Thirumangai names Thiruvilliputtur, an honest negative of this verification.",
+  "rebuilding": "The Thirumalai Nayak and Rani Mangammal renovations, Travancore administration to 1850, and the 2016 samprokshanam are the recorded renewals; the temple is administered by HR&CE (TM035740).",
+  "ritualsNote": "Six daily pujas follow the Thenkalai system; the garland-first rite to Andal is the temple's signature observance.",
+  "variants": "The rajagopuram's height is given as 192, 194 and 196 feet across sources, and its eleven tiers replace the older 'twelve' of some accounts; the emblem-artist's later claim about Madurai's west tower is recorded against the official association. One list assigns verse 133 to Andal rather than Periyalvar; the opened desam-wise list and koyil.org both give it to Periyalvar."
+}

@@ -1,0 +1,145 @@
+{
+  "id": "ekambareswarar-kanchipuram",
+  "slug": "ekambareswarar-kanchipuram",
+  "name": "Ekambareswarar Temple, Kanchipuram",
+  "altNames": [
+    "Ekambaranathar",
+    "Ekambareshwar",
+    "Ekambareswarar",
+    "Ekambareshwarar",
+    "Ekambaranathar Temple, Kanchipuram",
+    "Tirukkacchi Ekambam",
+    "Arulmigu Ekambaranathar Temple",
+    "Thirukachiekambam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Ekambareswarar / Ekambaranathar)",
+    "Elavarkuzhali Ammai (Parvati)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "India's Temples of Kanchipuram tentative-list submission, UNESCO Ref6528, component Ekambarnatha temple: 12d50m50sN,79d41m59sE =12.84722222,79.69972222; https://whc.unesco.org/en/tentativelists/6528/",
+      "GeoNames temple feature11442944 via https://mapcarta.com/35231566: 12.84731,79.69958, about18m northwest. Provenance may overlap the government inventory, so agreement is not treated as independent survey evidence.",
+      "OpenStreetMap named temple node5471044923 via https://mapcarta.com/N5471044923: 12.84581,79.70031, about170m south near the southern tower on Ekambaranathar Sanidhi Street. This references another part of the same complex, not the same measured shrine point."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.84722,
+    "lng": 79.69972,
+    "note": "Approximate reference within the Ekambareswarar temple complex, from India's temple-specific heritage inventory. Community mapping also identifies its southern approach. This is not a surveyed sanctum or entrance and does not refer to the separate Kamakshi Amman temple."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Ekambareswarar, also called Ekambaranathar, is a Shiva temple in Kanchipuram revered as the earth shrine among the Pancha Bhoota Sthalams. Its sacred mango tree, extensive courts and southern gateway connect an ancient devotional centre with major later architectural additions.",
+  "legend": [
+    {
+      "text": "Temple tradition associates the sacred mango tree with the marriage of Ekambaranathar and Parvati, worshipped as Elavarkuzhali. The sand linga and the tree are central to the shrine's sacred identity, and the divine wedding is celebrated during the Panguni Uthiram festival.",
+      "attributedTo": "Temple tradition recorded by the Tamil Nadu Hindu Religious and Charitable Endowments Department"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava period and later expansion",
+        "text": "India's heritage submission records a Pallava-Grantha inscription assigned to Mahendravarman I's period, dated 610 CE. It distinguishes the earlier shrine from the much larger complex developed under Chola and Vijayanagara patronage. This inscription reference does not date every part of the surviving building.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Early sixteenth-century gateway",
+        "text": "HR&CE and India's heritage submission attribute the great southern gateway to Krishnadevaraya and give 1509 CE. The tall entrance and the Vijayanagara-period pillared hall belong to a later phase than the temple's early devotional and epigraphic references.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Uthiram Brahmotsavam, including the divine wedding (March-April)"
+  ],
+  "visiting": {
+    "howToReach": "The temple is on Ekambaranathar Sannathi Street in Kanchipuram. Kanchipuram railway station and Chennai International Airport provide regional approaches, followed by local road travel. Consult the temple's HR&CE page for current worship and visitor arrangements.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1816"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ekambaranathar Temple TM001816: history and sacred features",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=1816",
+      "type": "official",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ekambareswarar Temple, Kanchipuram",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/ekambareswarar-temple",
+      "type": "official",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Temples of Kanchipuram, tentative-list submission13April2021, Ref6528: coordinates and component7",
+      "url": "https://whc.unesco.org/en/tentativelists/6528/",
+      "type": "primary",
+      "publisher": "Permanent Delegation of India to UNESCO; published by UNESCO World Heritage Centre",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ekambareswarar temple feature, GeoNames11442944",
+      "url": "https://mapcarta.com/35231566",
+      "type": "secondary",
+      "publisher": "Mapcarta, GeoNames contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ekambareswarar Temple on Sanidhi Street, OSM node5471044923",
+      "url": "https://mapcarta.com/N5471044923",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ekambaranathar Temple TM001816: official temple page",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1816",
+      "type": "official",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ekambaranathar Temple: Sannathi Street address",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=1816",
+      "type": "official",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Full HR&CE Tamil history and English home/contact bodies read; Ministry article and India's UNESCO tentative-list submission component7 independently reviewed. This is a State Party tentative-list submission, not World Heritage inscription. Broad history follows the official epigraphic inventory; original610CE and1509 inscription surfaces were not directly examined, so confidence probable. Unread1532 Achyutaraya narrative omitted. HR&CE explicitly distinguishes Elavarkuzhali utsava image from absence of an Amman mulavar sanctum; removed stale separate-shrine assertion. Nilathingal Thundam confirmed inside precinct, not a claim that the main Shiva shrine itself is a Vishnu Divya Desam. Hymn association supported by HR&CE and heritage submission; Shaivam search found Appar4.99.1 but actual page returned cache miss, not counted as primary text read. Height/storey claims unresolved even within Ministry page and omitted; no botanical age asserted. Government temple-specific DMS point replaces old rounded Wikipedia reference; GeoNames near-identical point may share provenance and OSM node marks southern portion of complex. D15 approximate, no survey or independent exact entrance claim. Stable slug, kind, tier, images, related town link and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "Five enclosing courts contain numerous shrines and pillared spaces. The main Shiva sanctum faces east, while the principal monumental entrance is on the south. A Somaskanda panel accompanies the linga in the sanctum. The temple also contains the Vishnu shrine of Nilathingal Thundam, a Divya Desam within the larger Shaiva precinct.",
+  "significance": "The temple belongs to the Tamil Shaiva hymn tradition celebrated by Appar, Sambandar and Sundarar. Its identification with earth gives it a distinct place in the five-element pilgrimage. Nilathingal Thundam's presence adds a separate Vaishnava sacred identity within the same temple complex.",
+  "related": [
+    {
+      "siteSlug": "kanchipuram",
+      "relation": "part-of",
+      "note": "Temple within the Kanchipuram town record."
+    }
+  ],
+  "ritualsNote": "Elavarkuzhali is represented by a processional image; HR&CE states that there is no separate fixed main goddess sanctum. This should be distinguished from the independent Kamakshi Amman temple elsewhere in Kanchipuram.",
+  "variants": "Official descriptions disagree on the southern gateway's number of storeys: India's heritage submission says nine, while the Ministry of Tourism page gives both eleven and nine in different sections. No precise storey count or height is adopted. The sacred tree's traditional antiquity is not a verified botanical age."
+}

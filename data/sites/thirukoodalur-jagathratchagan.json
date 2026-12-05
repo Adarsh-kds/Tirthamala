@@ -1,0 +1,138 @@
+{
+  "id": "thirukoodalur-jagathratchagan",
+  "slug": "thirukoodalur-jagathratchagan",
+  "name": "Jagathratchagan Perumal Temple, Thirukoodalur",
+  "altNames": [
+    "Thirukkoodalur",
+    "Thirukoodalur",
+    "Aduthurai Perumal Temple",
+    "Vaiyam Katha Perumal Temple",
+    "Jagad Rakshaka Perumal Temple",
+    "Ambarisha Varadar",
+    "Sangama Kshetram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Jagathratchagan (Jagad Rakshaka Perumal, also Vaiyam Katha Perumal, Vishnu)",
+    "Padmasani Nachiyar (Pushpavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "National Sanskrit University, M31 108 Divya Desam, PDF page32: Thirukoodalur Temple at Aduthurai, Thanjavur, 10.925152,79.203532; https://nsktu.ac.in/wp-content/uploads/2022/01/M31-108-Divya-Desam-Prof-Korada-subrahmanyam.pdf (coordinate compilation, no survey provenance)",
+      "TN Temples Project temple directions: 10.925083,79.203472; https://tntemplesproject.in/2021/12/24/vaiyam-katha-perumal-tirukudalur-thanjavur/ (Google directions target, not a separate survey)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukoodalur (Aduthurai)",
+    "district": "Thanjavur",
+    "note": "Approximate reference to the identified temple near Vadakurangaduthurai, on the Kumbakonam–Thiruvaiyaru route. This is not the other Aduthurai near Thiruvidaimarudur. Agreement between published map references does not establish a surveyed entrance.",
+    "lat": 10.92515,
+    "lng": 79.20353
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Jagathratchagan Perumal Temple at Thirukoodalur, also called Aduthurai Perumal Temple, is a Divya Desam near Thiruvaiyaru in Thanjavur district. Vishnu is worshipped as Vaiyam Katha Perumal, with Padmasani or Pushpavalli Thayar. The place is praised in Thirumangai Alvar's Periya Tirumozhi.",
+  "legend": [
+    {
+      "text": "The traditional explanation of Koodalur recalls the gods gathering with sage Nandaka to worship Vishnu. A related local account associates the Lord's protection of the world with Varaha's rescue of the earth. These are the shrine's sacred narratives rather than archaeological events.",
+      "attributedTo": "Kamakoti's Divya Desam account and TN Temples Project"
+    },
+    {
+      "text": "A further local account tells of Vishnu protecting King Ambarisha from Durvasa's anger, giving rise to the name Ambarisha Varadar.",
+      "attributedTo": "Thirukoodalur tradition recorded by TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar literary testimony",
+        "text": "Periya Tirumozhi 5.2 contains ten verses on Koodalur, conventionally numbered 1358–1367. The original Tamil text establishes this literary association; it does not date the present structural fabric.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Remembered rebuilding",
+        "text": "The temple's received account credits Rani Mangammal with rebuilding after a Kaveri flood. Her dream of the deity forms part of that tradition. This attribution is retained as traditional history, without assigning an unsupported construction year.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      }
+    ],
+    "notes": "No specific Chola foundation date or inscription-based patronage is claimed from the available guide material."
+  },
+  "festivals": [
+    "Vaikasi Visakam Brahmotsavam"
+  ],
+  "visiting": {
+    "howToReach": "Reach the temple by the Kumbakonam–Thiruvaiyaru road, near Vadakurangaduthurai; Ayyampet is another approach. Specify Thirukoodalur or Aduthurai Perumal Temple when arranging local transport, since the larger Aduthurai near Thiruvidaimarudur is a different destination. Confirm priest availability before travelling."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Tirumozhi: Thandham, Thirukoodalur, verses 1358–1367",
+      "url": "https://www.kamakoti.org/tamil/divya140.htm",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Thirumangai Alvar; Tamil text hosted by Shri Kanchi Kamakoti Peetham"
+    },
+    {
+      "title": "Periya Tirumozhi 5.2: decad introduction and ten verse links",
+      "url": "https://divyaprabandham.koyil.org/index.php/2023/07/periya-thirumozhi-5-2/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "KOYIL, Sarathy Ramanuja Dasan"
+    },
+    {
+      "title": "Thirukoodalur: Sri Vaishnava Divya Desam account",
+      "url": "https://kamakoti.org/tamil/2divya112.htm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Kanchi Kamakoti Peetham; devotional temple guide"
+    },
+    {
+      "title": "M31: 108 Divya Desam, page 32 — Thirukoodalur Temple",
+      "url": "https://nsktu.ac.in/wp-content/uploads/2022/01/M31-108-Divya-Desam-Prof-Korada-subrahmanyam.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Prof Korada Subrahmanyam, National Sanskrit University teaching module; coordinate compilation"
+    },
+    {
+      "title": "Vaiyam Katha Perumal, Tirukudalur: temple account and directions",
+      "url": "https://tntemplesproject.in/2021/12/24/vaiyam-katha-perumal-tirukudalur-thanjavur/",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Periya Tirumozhi 5.2.3: Pillai uruvay, original verse and translation",
+      "url": "https://divyaprabandham.koyil.org/index.php/2023/07/periya-thirumozhi-5-2-3/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Thirumangai Alvar; KOYIL devotional text and commentary"
+    },
+    {
+      "title": "Sri Vaiyam Katha Perumal temple, Tirukudalur",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=383",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar temple guide"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Original Tamil ten-verse decad opened, with independent KOYIL translation and university teaching module for identity/location. Original text distinct from later legend: 5.2.3 describes entry into the devotee's heart, not an explicit Varaha descent. Corrected old one-hymn note to ten verses in 5.2. Mangammal rebuilding qualified as tradition, no unsupported Chola date. Kamakoti guide corroborates Padmasani/Pushpavalli, standing east-facing deity and priest-availability guidance. Two map references agree closely but provenance does not establish independent surveys: approximate under D15. Prapatti PDF was blocked/failed and Daily Thanthi 2022 report did not open, so neither treated as read evidence. Evidence: research/five-sites-hinglaj-to-jageshwar-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The principal deity stands facing east. The traditional temple description names the sanctum roof Suddhasattva Vimanam and associates the site with Chakra Tirtham and the Kaveri. TN Temples Project also describes the jackfruit tree behind the sanctum and the standing deity's ready discus.",
+  "significance": "Thirukoodalur's place in the Divya Desam tradition rests on a complete ten-verse decad, not a solitary verse. In 5.2.3, the image of entering refers to Krishna entering the devotee's heart in KOYIL's translation. The separate local Varaha story should not be presented as that verse's literal meaning.",
+  "ritualsNote": "Dinamalar describes a Vaikasi Visakam Brahmotsavam and devotees' offerings of butter and sugar candy. The traditional guide advises checking when the priest will be present for darshan. Confirm present arrangements locally; no fixed daily ritual count or current annual timetable is asserted here."
+}

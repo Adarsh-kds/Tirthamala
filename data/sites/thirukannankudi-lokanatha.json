@@ -1,0 +1,137 @@
+{
+  "id": "thirukannankudi-lokanatha",
+  "slug": "thirukannankudi-lokanatha",
+  "name": "Lokanatha Perumal Temple, Thirukannankudi",
+  "altNames": [
+    "Thirukkannankudi",
+    "Tirukkannankudi",
+    "Thirukkannangudi",
+    "Tirukannangudi",
+    "Loganatha Perumal Temple",
+    "Damodara Narayana Perumal",
+    "Syamalameni Perumal Temple",
+    "Krishnaranyam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Lokanatha Perumal (moolavar, also Syamalameni Perumal)",
+    "Damodara Narayana (utsavar)",
+    "Lokanayaki Thayar",
+    "Aravindanayaki (utsava thayar, Aravindavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia/Wikidata landmark point 10.756583, 79.763528",
+      "OpenStreetMap node 11160853904 (place=village, 'Thirukannakudi', county Kilvelur) 10.7567038, 79.7635581 - about 14 m north",
+      "TN Temples Project 10.756651, 79.763187 - about 38 m west"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukannankudi",
+    "district": "Nagapattinam",
+    "lat": 10.75658,
+    "lng": 79.76353,
+    "note": "Approximate: three independent pins agree within about 45 m, but the temple has no mapped feature of its own in OpenStreetMap (English and Tamil-script searches and the map extract all fail), so no building-level identification is claimed. The pin moves about 40 m east of the previous single-source point."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Lokanatha Perumal Temple at Thirukannankudi, a village in Kilvelur taluk of Nagapattinam district, Tamil Nadu, is one of the 108 Divya Desams. Vishnu is worshipped as Lokanatha Perumal, also called Syamalameni Perumal, beneath an Utpala vimana; the processional image is Damodara Narayana, flanked by Sridevi and Bhoodevi and standing with hand on hip like Krishna. The consort is Lokanayaki Thayar, whose processional form is Aravindanayaki. Thirumangai Alvar hymned the shrine in the ten verses of Periya Tirumozhi 9.1, each closing with the Lord who stands within Tirukkannankudi.",
+  "legend": [
+    {
+      "text": "Sage Vasishtha, greatest of Krishna's devotees, worshipped a Krishna he had fashioned from butter, which his devotion kept from melting. Krishna came as a child, ate the image and fled; the chase ended in this Krishna-aranya, where meditating sages bound the runaway boy with a rope of pure devotion, and bound by bhakti he promised to remain. Vasishtha then tried to tie him to the magizha tree, but his rope always fell short, whereupon the child revealed his cosmic form and instructed the sage - hence the utsavar's name Damodara, bound by the rope.",
+      "attributedTo": "Sthala purana, as retold by the TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "The village keeps four marvels that local tradition ties to Thirumangai Alvar resting here with Srirangam's gold: a magizha tree that never stops blooming, a tamarind that never sleeps, a lawsuit that is never settled, and a well that stays dry.",
+      "attributedTo": "Local tradition, recorded by the TN Temples Project and Dinamalar"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Medieval Chola (attributed)",
+        "text": "The core shrine is attributed to the medieval Cholas of the late 9th century in standard accounts; no inscriptions are cited in the opened sources, so the dating stays attributed.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          0
+        ]
+      },
+      {
+        "era": "Later additions (attributed)",
+        "text": "Vijayanagara-period and Madurai Nayak additions to the complex are likewise attributed in the standard accounts without published epigraphy.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Brahmotsavam (March-April), the principal annual festival",
+    "Vaikunta Ekadasi",
+    "Thiruneerani vibhuti utsavam, when the Lord is smeared with vibhuti for under an hour in honour of King Uparicharavasu - a noted gesture of Saiva-Vaishnava harmony"
+  ],
+  "visiting": {
+    "howToReach": "From Nagapattinam, 8-11 km away on the Tiruvarur road, alighting at Azhiyur; the temple lies about 1.5 km south and about 2 km from Sikkal, with Kilvelur the nearest railhead and lodging at Nagapattinam or Vailankanni."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Loganatha Perumal, Tirukannangudi",
+      "url": "https://tntemplesproject.in/2019/12/20/loganatha-perumal-tirukannangudi-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Periya Tirumozhi (Tamil e-text, part 2)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 9.1 read in the original: verses 9.1.1-9.1.10, each ending 'He who stands within Tirukkannankudi', with the Kaliyan signature)"
+    },
+    {
+      "title": "Loganatha Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Loganatha_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (its Tirumalisai Alvar attribution is contradicted by the opened texts and is not used)"
+    },
+    {
+      "title": "Lokanathaperumal Temple (Dinamalar page 250, Tamil)",
+      "url": "https://temple.dinamalar.com/new.php?id=250",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (Tamil page, quoting verse 9.1.1 verbatim and naming the Pancha Krishna five)"
+    },
+    {
+      "title": "Sri Loganathaperumal Temple (Dinamalar page 250, English)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=250",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "OpenStreetMap node 11160853904: Thirukannakudi (village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/11160853904",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Project Madurai e-text of Periya Tirumozhi decad 9.1 in the original (primary: all ten verses with the Tirukkannankudi refrain and the Kaliyan signature read directly), Dinamalar's Tamil and English pages (the Tamil page quotes verse 9.1.1 verbatim, cross-confirming the decad), the TN Temples Project page, and the Wikipedia article as lead. The seed's open questions are resolved: Thirumangai's authorship is text-verified (and the false Nammalvar implication and Wikipedia's Tirumalisai claim are refuted by exhaustive e-text search), Damodara Narayana is established as the utsavar rather than a moolavar name, and the Pancha Krishna membership is confirmed with its correct five members. Coordinates: three independent pins agree within about 45 m but the temple has no OSM feature of its own, so the pin stays approximate, moving about 40 m east to the landmark point. District Nagapattinam (Kilvelur taluk) confirmed. No HR&CE page could be opened (empty response), recorded honestly; a Ramanuja association and the 2016 renovation report rest on unopened citations and are not asserted. Failed fetches recorded: wisdomlib and hindupedia pages (404), the Dinamalar search form, and photon in Tamil script.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple with a five-tiered rajagopuram, a granite enclosing wall, flagstaff and mukha and ardha mandapas leading to the sanctum, with shrines of the Thayar and of Rama in the precincts and the Sravana Pushkarini tank outside. The sthala vriksham is the magizha tree; Garuda here uniquely holds both hands folded as before Vaikuntha's Lord, and the moolavar and utsavar images are nearly identical.",
+  "significance": "Counted eighteenth in common Divya Desam orderings, and one of the five Pancha Krishna (Krishnaranya) Kshetrams with Thirukannamangai, Thirukkannapuram, Kapisthalam and Thirukkovilur; the deity's star Tiruvonam gives the Sravana tank its name, and childless couples pray here with paal payasam offerings.",
+  "ritualsNote": "Six daily rituals are held, with the temple open 08:00-12:00 and 17:00-21:00.",
+  "variants": "The Alvar question is settled textually: Thirumangai alone, in Periya Tirumozhi 9.1 - the name Kannankudi appears nowhere in the Tiruvaymoli, Periyalvar's or Tirumalisai's works (all searched in the opened e-texts), and Dinamalar additionally credits Manavala Mamunigal with mangalasasanam. The Pancha Krishna membership is confirmed by three sources as Thirukannamangai, Thirukkannapuram, Kabisthalam, Thirukkovilur and this shrine - not the grouping sometimes given in leads. The Thayar appears as Lokanayaki, Aravindavalli, Aravindanayaki and (in one caption) Amirthavalli. Rejected as unsupported: a Ramanuja Sri Bhashyakara association and a 'Pancha Narayana Kshetram' membership (single-witness tag). Thirukannankudi is distinct from Thirukkannapuram, confirmed by the immediately preceding Kannapuram decads in the e-text. Name spellings: Loganatha/Lokanatha; Thirukannankudi/Thirukkannangudi/Thirukannakudi (the OSM village spelling)."
+}

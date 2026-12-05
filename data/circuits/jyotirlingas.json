@@ -1,0 +1,142 @@
+{
+  "id": "jyotirlingas",
+  "slug": "jyotirlingas",
+  "name": "The Twelve Jyotirlingas",
+  "altNames": [
+    "Dwadasha Jyotirlinga",
+    "12 Jyotirlingas"
+  ],
+  "traditions": [
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "The twelve pre-eminent Shiva sanctuaries revered across India as Jyotirlingas ('lingas of radiant light'), ordered 1 to 12 after the sequence of the Dvadasha Jyotirlinga Stotra.",
+  "members": [
+    {
+      "siteSlug": "somnath-temple",
+      "order": 1,
+      "role": "standard",
+      "note": "1. Somanatha in Saurashtra — Prabhas Patan, Gir Somnath district, Gujarat."
+    },
+    {
+      "siteSlug": "mallikarjuna-srisailam",
+      "order": 2,
+      "role": "standard",
+      "note": "2. Mallikarjuna on Srisaila — Nandyal district, Andhra Pradesh."
+    },
+    {
+      "siteSlug": "mahakaleshwar-ujjain",
+      "order": 3,
+      "role": "standard",
+      "note": "3. Mahakala in Ujjayini — Ujjain, Madhya Pradesh (celebrated for its dakshinamukhi linga)."
+    },
+    {
+      "siteSlug": "omkareshwar-temple",
+      "order": 4,
+      "role": "standard",
+      "note": "4. Omkareshwar / Amareshwar on Mandhata island in the Narmada — Khandwa district, Madhya Pradesh."
+    },
+    {
+      "siteSlug": "baidyanath-deoghar",
+      "order": 5,
+      "role": "standard",
+      "note": "5. Vaidyanatha — Baba Baidyanath Dham at Deoghar, Jharkhand; Parli Vaijnath (Maharashtra) and Baijnath (Himachal Pradesh) also carry longstanding Vaidyanatha traditions."
+    },
+    {
+      "siteSlug": "bhimashankar-temple",
+      "order": 6,
+      "role": "standard",
+      "note": "6. Bhimashankara — Sahyadri crest in Pune district, Maharashtra (rival Dakini-toponym traditions exist near Guwahati in Assam and Kashipur in Uttarakhand)."
+    },
+    {
+      "siteSlug": "rameshwaram-ramanathaswamy",
+      "order": 7,
+      "role": "standard",
+      "note": "7. Rameshwara at Setubandha — Rameswaram, Ramanathapuram district, Tamil Nadu; also one of the four Char Dham."
+    },
+    {
+      "siteSlug": "nageshwar-dwarka",
+      "order": 8,
+      "role": "standard",
+      "note": "8. Nageshvara ('Darukavane') — near Dwarka, Gujarat; Aundha Nagnath (Maharashtra) and Jageshwar (Uttarakhand) also carry longstanding Nageshvara traditions."
+    },
+    {
+      "siteSlug": "kashi-vishwanath-temple",
+      "order": 9,
+      "role": "standard",
+      "note": "9. Vishweshwara / Vishwanatha in Varanasi — Uttar Pradesh."
+    },
+    {
+      "siteSlug": "trimbakeshwar-temple",
+      "order": 10,
+      "role": "standard",
+      "note": "10. Tryambakeshwar on the banks of the Gautami (Godavari) — Nashik district, Maharashtra."
+    },
+    {
+      "siteSlug": "kedarnath-temple",
+      "order": 11,
+      "role": "standard",
+      "note": "11. Kedara in the Himalaya — Rudraprayag district, Uttarakhand; also head of the Panch Kedar and part of the Chota Char Dham."
+    },
+    {
+      "siteSlug": "grishneshwar-temple",
+      "order": 12,
+      "role": "standard",
+      "note": "12. Ghushmeshwar / Grishneshwar at Verul (Ellora) — Chhatrapati Sambhajinagar district, Maharashtra (a modern secondary claim also exists at Shiwar in Rajasthan)."
+    }
+  ],
+  "countInTradition": 12,
+  "variantsNote": "The 1–12 ordering here follows the popular Dvadasha Jyotirlinga Stotra (not a travel route; Shiva Purana Satarudra-samhita 42.2–4 lists the same twelve in a slightly different verse order). Because the Sanskrit verses identify three shrines by archaic epithets rather than modern district names, parallel regional claimants have long been venerated: (1) for Vaidyanatha ('Paralyam' in the stotra; 'citabhumau' in Shiva Purana 42.3), Baba Baidyanath Dham at Deoghar (Jharkhand), Parli Vaijnath in Beed (Maharashtra) and Baijnath in Kangra (Himachal Pradesh) all maintain living traditions; (2) for Nageshvara ('Darukavane'), Nageshwar near Dwarka (Gujarat), Aundha Nagnath in Hingoli (Maharashtra) and Jageshwar in Almora (Uttarakhand) each claim the forest toponym; and (3) for Bhimashankara ('Dakinyam'), the Sahyadri shrine in Pune district is accompanied by rival Dakini claims near Guwahati (Assam) and Moteshwar at Kashipur (Uttarakhand). In this atlas, one widely attested shrine occupies each of the twelve slots here while the alternative shrines are documented on their own pages and under Notable Shiva Temples.",
+  "sources": [
+    {
+      "title": "Shiva Purana, Satarudra-samhita Chapter 42: The Twelve Jyotirlinga Incarnations (J. L. Shastri translation)",
+      "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226438.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Wisdom Library"
+    },
+    {
+      "title": "Shree Somnath Trust — Official Website",
+      "url": "https://somnath.org/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shree Somnath Trust"
+    },
+    {
+      "title": "Shri Mahakaleshwar Temple, Ujjain",
+      "url": "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Ujjain District, Government of Madhya Pradesh"
+    },
+    {
+      "title": "History — Baidyanath Dham, Deoghar",
+      "url": "https://deoghar.nic.in/history/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Deoghar District, Government of Jharkhand"
+    },
+    {
+      "title": "Nageshwar Jyotirling",
+      "url": "https://devbhumidwarka.nic.in/tourist-place/nageshwar-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Devbhumi Dwarka District, Government of Gujarat"
+    },
+    {
+      "title": "Shri Kashi Vishwanath",
+      "url": "https://kashi.gov.in/listing-details/shri-kashi-vishwanath",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kashi Official Web Portal, Government of Uttar Pradesh"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the opened Shiva Purana Chapter 42 translation (enumerating all twelve Jyotirlinga incarnations), Shree Somnath Trust, Ujjain District, Deoghar District, Devbhumi Dwarka District, and the Kashi official portal, alongside all twelve verified member records. Preserved `route: false` (stotra order, not a geographic itinerary) and documented the Vaidyanatha, Nageshvara and Bhimashankara claimant traditions neutrally per DECISIONS.md D25.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "In the Shiva Purana (Koti-rudra-samhita and Satarudra-samhita Chapter 42), Shiva manifested as an infinite pillar of fiery light (jyotirlinga) before Brahma and Vishnu, and is celebrated in twelve earthly sanctuaries where devotees behold that same uncreated radiance. The widely recited Sanskrit Dvadasha Jyotirlinga Stotra ('Saurashtre Somanatham cha Srishaile Mallikarjunam...') fixes the popular devotional sequence from coastal Somnath in Gujarat and mountain Srisailam in Andhra Pradesh, through Mahakaleshwar and island Omkareshwar in Madhya Pradesh, Vaidyanatha, Bhimashankar, Rameswaram, Nageshvara, Kashi Vishwanath, Trimbakeshwar and Himalayan Kedarnath, to Grishneshwar beside Ellora.\n\nArchitecturally and epigraphically, these twelve sanctuaries span medieval Deccan, Kalinga-influenced, Maratha-rebuilt (under Peshwa nobles and Ahilyabai Holkar at Kashi, Somnath precincts, Grishneshwar and Trimbakeshwar), Nayak-corridor (Rameswaram) and post-independence reconstruction phases (most notably Somnath's Chaulukya-style rebuilding inaugurated in 1951).",
+  "significance": "Revered in Shaiva and Smarta worship alike — especially on Maha Shivaratri, Mondays of the lunar month of Shravana and Kartika Purnima — the Twelve Jyotirlingas map the subcontinent from the Garhwal snows to Pamban Island and from the Saurashtra coast to the Jharkhand plateau."
+}

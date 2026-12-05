@@ -1,0 +1,189 @@
+{
+  "id": "shravanabelagola",
+  "slug": "shravanabelagola",
+  "name": "Shravanabelagola",
+  "altNames": [
+    "Sravanabelagola",
+    "Shravanbelagola",
+    "Shravana Belagola",
+    "Sravana Belgola",
+    "Belgola"
+  ],
+  "kind": "site",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Bahubali (Gommateshwara)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 671796085 'Bahubali Statue' (alt_name Gommateshwara Statue, religion=jain, wikidata-linked): 12.8540461, 76.4846146 - the adopted pin, the mapped statue itself on the Vindhyagiri summit",
+      "The Wikipedia infobox value for the statue 12.854026, 76.484677 - about 7 m away, agreeing closely (the record's existing source)"
+    ],
+    "state": "Karnataka",
+    "city": "Shravanabelagola",
+    "district": "Hassan",
+    "lat": 12.85405,
+    "lng": 76.48461,
+    "note": "Exact: the pin is the mapped statue node with the infobox witness 7 m away - the same mapped-node-plus-close-witness pattern this atlas's exacts rest on. A further agreement, the ASI monument-list coordinate about 11 m away, was seen only in a search result whose page was not opened - disclosed here but NOT counted as a witness. The pin marks the STATUE, chosen as the anchor because it is the site's famous, cleanly mapped heart; the record's scope keeps both hills and the town (the town node is about 0.6 km north-east, the Chandragiri basadis about 0.9 km north - all inside the one site record, per the two-hill framing). The pin moves about 11 m from the seed's infobox value onto the mapped feature - a confirmation, and the earlier pass's worry that the seed pin was 'a town value' is resolved: it was the statue's infobox coordinate all along. Separations: dilwara-temples about 1,565 km and ranakpur about 1,400 km - trivially beyond the guard; no other atlas record within 100 m."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Shravanabelagola, in Hassan district, Karnataka, is the great Digambara tirtha of the south: a small temple town between two granite hills, Vindhyagiri and Chandragiri, crowned by the colossal monolithic statue of Bahubali - Gommateshwara - consecrated in 981 CE by Chavundaraya, minister and commander of the Western Ganga king Rachamalla. Standing nude in the kayotsarga pose of motionless meditation, roughly 57 to 58.8 feet (17-18 m) high by the varying accounts, it is often called the largest free-standing monolithic statue in the world. Hundreds of inscriptions in Kannada and Sanskrit, dated from the 7th to the 19th century, make the site one of India's great epigraphic archives.",
+  "legend": [
+    {
+      "text": "Chavundaraya's mother Kalala Devi dreamt of Bahubali, and the minister, shooting an arrow from Chandragiri, saw the statue standing where it landed on Vindhyagiri - the founding telling of the colossus.",
+      "attributedTo": "Jain tradition at the site, as told to The Hindu's history pages"
+    },
+    {
+      "text": "Bahubali, son of the first Tirthankara Rishabhanatha, defeated his brother Bharata in single combat and then, renouncing everything, stood a year in motionless meditation; vines grew over his legs and serpents coiled at his feet as he became the first soul of this age to attain kevala-jnana - the image shows him so.",
+      "attributedTo": "Jinasena's Adi Purana, as retold by The Hindu"
+    },
+    {
+      "text": "At the statue's first anointing, a poor old woman, Gullakayajji, was allowed to offer milk - a humility the site still remembers at every Mahamastakabhisheka.",
+      "attributedTo": "Local tradition, reported by The Hindu"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "3rd to 5th century BCE (traditional)",
+        "text": "Chandragiri remembers the Maurya emperor Chandragupta's migration south with the elder Bhadrabahu during a northern famine, the tradition behind Digambara claims of the faith's southern arrival; a Chandragiri inscription recording the migration is cited in The Hindu's account to the epigraphists Fleet and Narasimhachar. Carried as tradition with its epigraphic citation stated.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "981 CE",
+        "text": "The consecration of the colossus by Chavundaraya, commander under Rachamalla of the Ganga dynasty - two independent opened sources agree on the year (the c. 983 variant is Wikipedia-only and unopened).",
+        "confidence": "certain",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "7th to 19th century: the epigraphic archive",
+        "text": "Several hundred inscriptions in Kannada, Sanskrit and other languages - over 600 by the tourism count, the 500-odd transcribed by B. L. Rice - run from the 7th to the 19th century and are protected by the Archaeological Survey as monuments in their own right, alongside the Akkana, Chandragupta, Chavundaraya and Parsvanatha basadis and the statue itself.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "era": "20th-21st century",
+        "text": "Steps were cut up Vindhyagiri in 1910 and renewed in 1966, 1983 and 2017 as the climb grew; the Archaeological Survey conserves the monuments; and the 88th Mahamastakabhisheka ran in 2018, its anointing from 17 to 25 February, closing 14 September - with the next set for 2030.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Mahamastakabhisheka - the head-anointing held once in twelve years: the 88th in 2018 (opening 7 February, anointing 17-25 February, closing 14 September, inaugurated by the President of India), the next in 2030",
+    "The Panchakalyana rituals that open each cycle"
+  ],
+  "visiting": {
+    "howToReach": "About 145 km from Bengaluru and some 85 km from Mysuru, whose airport is the nearest; the town has a railway station, with buses and taxis from Hassan and Mysuru. The climb to the statue is long and stepped.",
+    "officialUrl": "https://karnatakatourism.org/en/attractions/shravanabelagola/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shravanabelagola (Karnataka Tourism)",
+      "url": "https://karnatakatourism.org/en/attractions/shravanabelagola/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Karnataka (re-opened live, the page updated 11 November 2026: the 58-foot figure, the 981 AD consecration by Chavundaraya, the 600+ inscriptions of the 7th-19th centuries, the basadis, the Chandragupta tradition as belief, the access)"
+    },
+    {
+      "title": "Centrally Protected Monuments, ASI Bengaluru Circle (archived)",
+      "url": "https://web.archive.org/web/20210501074016/http:/asibengalurucircle.in/centrally-protected-monuments",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Archaeological Survey of India, Bengaluru Circle (the archived list showing SIX separately protected Shravanabelagola monuments: the Akkana, Chandragupta, Chavundaraya and Parsvanatha basadis, the Gommatesvara statue, and the inscriptions protected as a monument in their own right - the ASI layer the earlier pass lacked)"
+    },
+    {
+      "title": "ASI begins work on alternative steps to Shravanabelagola",
+      "url": "https://www.thehindu.com/news/national/karnataka/ASI-begins-work-on-alternative-steps-to-Shravanabelagola/article17279433.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu, 2017 (the 58.8-foot figure, the 88th Mahamastakabhisheka of February 2018, the step history of 1910/1966/1983/2017)"
+    },
+    {
+      "title": "Mahamastakabhisheka comes to an end",
+      "url": "https://www.thehindu.com/news/national/karnataka/mahamastakabhisheka-comes-to-an-end/article24950570.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu, 2018 (the 88th ceremony's dates, the next in 2030 - the verification the record's seed lacked - and the Gullakayajji tradition)"
+    },
+    {
+      "title": "On the eve of Mastakabhisheka",
+      "url": "https://www.thehindu.com/society/history-and-culture/on-the-eve-of-mastakabhisheka-at-shravanabelagola/article22761177.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu, M. Raghuram, 2018 (the history piece: the 981 CE consecration, Chavundaraya commander under Rachamalla, the founding legends, the Chandragiri inscription of the Bhadrabahu-Chandragupta migration cited to the epigraphists Fleet and Narasimhachar, B. L. Rice's transcripts)"
+    },
+    {
+      "title": "OpenStreetMap node 671796085: Bahubali Statue",
+      "url": "https://www.openstreetmap.org/api/0.6/node/671796085",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped statue - the pin basis)"
+    },
+    {
+      "title": "Shravanabelagola (Britannica)",
+      "url": "https://www.britannica.com/place/Shravanabelagola",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica (retained from the seed; the re-open 403'd this pass - disclosed; the about-57-feet figure and the thousand-years framing)"
+    },
+    {
+      "title": "Shravanbelagola (Encyclopedia of Jainism)",
+      "url": "https://encyclopediaofjainism.com/shravanbelagola/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopedia of Jainism (retained from the seed, not re-opened - disclosed; the Mauryan-tradition summary)"
+    },
+    {
+      "title": "Gommateshwara statue",
+      "url": "https://en.wikipedia.org/wiki/Gommateshwara_statue",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened - disclosed; the infobox coordinate lineage and the c. 983 variant, which the opened sources' 981 supersedes)"
+    },
+    {
+      "title": "Shravanabelagola",
+      "url": "https://en.wikipedia.org/wiki/Shravanabelagola",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened - disclosed; the 800+ inscription count variant, unopened)"
+    },
+    {
+      "title": "GeoNames search: Sravanabelgola",
+      "url": "https://www.geonames.org/search.html?q=Sravanabelgola&country=IN",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (retained from the seed - the recorded negative: no native record, the lookup falling back to Wikipedia text, which is why it never counted as a second coordinate source)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The earlier pass's three stated gaps all close: the ASI layer (the Bengaluru Circle's archived list showing six separately protected monuments, the inscriptions among them); the second coordinate source (the mapped statue node with the infobox witness 7 m away - exact, and the resolution of the seed's 'is it a town value?' worry: it never was); and the 2018/2030 Mahamastakabhisheka cycle (now from two dated Hindu pieces rather than Wikipedia). The 981 consecration rises to certain on two independent opened sources; the Mauryan tradition keeps its traditional class with the epigraphic citation carried. Heights and counts stay disclosed ranges.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "Two hills face each other across the white pond that names the town. Vindhyagiri, climbed by over six hundred rock-cut steps, holds the statue within a walled enclosure on its summit; Chandragiri holds the older basadis - Akkana, Chandragupta, Chavundaraya and Parsvanatha, each separately ASI-protected - with the Bhandari Basadi and the cave associated with Bhadrabahu. The colossus itself is carved from a single living granite block, smiling faintly, the anthill-and-vine motifs at its feet telling the meditation; an ASI museum of Jain art stands below.",
+  "significance": "The foremost Digambara tirtha of southern India and one of Jainism's most visited sites; its inscription corpus is a primary source for the Gangas, Hoysalas and later Karnataka history. A standard member of this atlas's Major Jain Tirthas grouping - an editorial collection that is a convenience of this atlas, not a traditional list.",
+  "ritualsNote": "Jain customs apply, with photography restricted inside some temples; between festival years the daily abhisheka of the statue's feet continues.",
+  "variants": "THE HEIGHTS ARE NEVER FLATTENED: 57 feet (The Hindu 2018), 58 feet (Karnataka Tourism), 58.8 feet (The Hindu 2017), with the OSM node's height=17 m - carried as the range they are. The inscription counts likewise: 600+ (tourism) against the 500-odd transcribed by B. L. Rice (via The Hindu) against 800+ (Wikipedia, unopened). The consecration year: 981 CE (two independent opened sources) against c. 983 (Wikipedia-only, unopened) - 981 carried with certainty. The '88th' ordinal of the Mahamastakabhisheka implies pre-modern ceremonies were irregular rather than a strict twelve-year series; the cycle is stated as 'once in 12 years' per the sources. The Chandragupta-Bhadrabahu migration stays traditional WITH its epigraphic citation stated (the Chandragiri inscription per Fleet and Narasimhachar, as The Hindu reports them) - neither flattened into fact nor stripped of its documentation. Britannica's re-open failed (403) and its seed-era contents stand as recorded - disclosed. Failed fetches (honest list): Britannica only."
+}

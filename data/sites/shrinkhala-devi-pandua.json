@@ -1,0 +1,148 @@
+{
+  "id": "shrinkhala-devi-pandua",
+  "slug": "shrinkhala-devi-pandua",
+  "name": "Shrinkhala Devi Peetha (Pradyumna), Pandua",
+  "altNames": [
+    "Srinkhala Devi",
+    "Shrinkhala Devi Peetha",
+    "Pradyumna Shrinkhala Devi"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Shrinkhala"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikivoyage entry for Pandua (Hooghly), town centre",
+      "Wikipedia infobox for Pandua, Hooghly (23.083 N 88.283 E, town centre)"
+    ],
+    "state": "West Bengal",
+    "city": "Pandua",
+    "district": "Hooghly",
+    "lat": 23.0888,
+    "lng": 88.28,
+    "note": "Town-centre coordinates only; the site of any Shrinkhala shrine is not established."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "Shrinkhala Devi is the goddess named at 'Pradyumna' in the Ashtadasha Shakti Peetha stotra. Modern tradition places this Peetha at Pandua in Hooghly district, West Bengal, but the identification is not settled and no standing shrine survives there.",
+  "legend": [
+    {
+      "text": "The Ashtadasha Shakti Peetha Stotra, traditionally ascribed to Adi Shankara, names the goddess Shrinkhala at a place called Pradyumna. The transcription we read glosses Pradyumna as being in Gujarat, while many modern writers place it at Pandua in Bengal, so the stotra alone does not settle the location.",
+      "attributedTo": "Ashtadasha Shakti Peetha Stotra (traditional attribution to Adi Shankara); Hindupedia transcription"
+    },
+    {
+      "text": "Modern devotional guides say that Sati's stomach fell at this Peetha. The attribution is given in later lists and is not made in the stotra; we have not seen it in a named scriptural verse.",
+      "attributedTo": "Modern devotional summaries (Behind Every Temple; Wikipedia's overview of the Peethas)"
+    },
+    {
+      "text": "Another tradition says the sage Rishyashringa carried the goddess to Sringeri in Karnataka at her own wish, and some devotees place the Peetha at Ganga Sagar instead.",
+      "attributedTo": "Traditions retold by Behind Every Temple (a lead source; not verified)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Medieval Pandua",
+        "text": "Encyclopedic and travel accounts say Islamic rule reached the Pandua area in the early 14th century, and that a large minaret and mosque complex stand there. They differ on who built the minaret: one account credits Shamsuddin Yusuf Shah in 1477, another credits Shah Sufiuddin in the 14th century. Some accounts add that the mosque replaced a temple of Shrinkhala Devi, but we found no inscription, excavation or Archaeological Survey text that documents this, so it is recorded here only as a claim in secondary and devotional writing.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Pandua is a town on the Grand Trunk Road in Hooghly district, with a railway station."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Pandua, Hooghly",
+      "url": "https://en.wikipedia.org/wiki/Pandua,_Hooghly",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Pandua (Hooghly)",
+      "url": "https://en.wikivoyage.org/wiki/Pandua_(Hooghly)",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikivoyage"
+    },
+    {
+      "title": "Shrinkhala Devi Temple of West Bengal",
+      "url": "https://behindeverytemple.org/hindu-temples/shakti/shrinkhala-temple/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Behind Every Temple"
+    },
+    {
+      "title": "Shrinkala Devi Temple, Pandua, West Bengal",
+      "url": "https://hindutemples-india.blogspot.com/2020/01/shrinkala-devi-temple-pandua-west-bengal.html?m=1",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Hindu Temples of India (blog)"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Hindupedia"
+    },
+    {
+      "title": "Shakta pithas",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Medieval ruins of Pandua in Hooghly",
+      "url": "https://www.ghumakkar.com/medieval-ruins-of-pandua-in-hooghly/",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Ghumakkar (travel blog)"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "Searches this pass (ASI/Hooghly/Britannica for Pandua; NGA GEOnet) found no official, primary or scholarly source for the Shrinkhala Devi identification at Pandua; the Britannica Pandua page returned 404 and no NGA record for the Pandua town was located. Evidence is still limited to Wikipedia, Wikivoyage, devotional sites and a travel blog (added), plus the stotra transcription. The identification is genuinely contested (Pradyumna versus Pandua versus Sringeri, Ganga Sagar and Haneshwari) but only lead sources were available, so it is not marked disputed. Coordinates are town-centre only (approximate). Under 600 words, so draft. | Exact-data finding: Pradyumna/Shrinkhala is a genuine entry of the 18 (stotra verse 1), so membership is confirmed; its location is not. Marked disputed with variants; coordinates are Pandua town centre only (approximate), not a shrine. Renamed to show the stotra place name and to avoid presenting West Bengal as settled; the Pandua mosque/temple statements remain traditional and unverified.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "No temple structure is described as surviving at Pandua. Travel and devotional accounts describe the well-known minaret and mosque of Pandua, and say that remains of a temple can be seen nearby and that access to the spot is restricted, with the minaret under Archaeological Survey of India care according to a travel account. One travel account describes the minaret as about 125 feet high, of brick in five storeys, with a stone doorway carved with Hindu figures, and a large 13th-century brick mosque nearby, but these statements were not checked against an ASI text. We could not verify the temple claims from an official source.",
+  "rebuilding": "No documented rebuilding of a Shrinkhala Devi shrine at Pandua was found. One account names the nearby Haneshwari Devi temple as a place that some regard as holding the Peetha's tradition, which we could not check.",
+  "significance": "Shrinkhala is one of the eighteen goddesses of the Ashtadasha list. Because the stotra names Pradyumna and later traditions locate it in more than one place, the site is a good example of how the geography of the Peethas varies between texts and communities.",
+  "variants": "The stotra names 'Pradyumne Shrinkhala Devi' and gives no region. Identifications reported in secondary and lead sources: Pandua in Hooghly district, West Bengal (the pin used here); Gujarat (as glossed in one stotra transcription's table, with the stomach as body part); Sringeri in Karnataka; Ganga Sagar; and the Haneshwari temple. The goddess Shrinkhala does not appear in the Peetha Nirnaya list of 51 as transcribed at Green Message. No official, archaeological or scholarly source was found for a Shrinkhala shrine at Pandua.",
+  "related": [
+    {
+      "siteSlug": "sringeri-sharada-peetham",
+      "relation": "claimant",
+      "note": "One tradition carries the Shrinkhala goddess to Sringeri; recorded only as a reported variant."
+    }
+  ]
+}

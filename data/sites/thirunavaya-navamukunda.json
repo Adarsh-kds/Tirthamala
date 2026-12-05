@@ -1,0 +1,158 @@
+{
+  "id": "thirunavaya-navamukunda",
+  "slug": "thirunavaya-navamukunda",
+  "name": "Navamukunda Perumal Temple, Thirunavaya",
+  "altNames": [
+    "Thirunavai",
+    "Tirunavaya",
+    "Thiru Naavaay",
+    "Navayogisthala",
+    "Navamukunda Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Navamukunda Perumal (Narayana)",
+    "Malarmangai Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 799031232 'Thirunnavaya Navamukuntha Temple' (hindu place_of_worship): centroid 10.86383, 75.98169 - the mapped temple (the adopted pin), extent 10.86353-10.86410 N, 75.98137-75.98199 E",
+      "Kerala Tourism's temple-page coordinate 10.863728, 75.981760 - about 14 m from the centroid, inside the mapped footprint",
+      "The seed's Wikipedia infobox value 10.863719, 75.981761 - about 15 m away, near-identical to Kerala Tourism's and so not a fully independent witness (disclosed)"
+    ],
+    "state": "Kerala",
+    "city": "Thirunavaya",
+    "district": "Malappuram",
+    "lat": 10.86383,
+    "lng": 75.98169,
+    "note": "Exact: the mapped temple feature with two published coordinates falling inside its footprint (with the Wikipedia-Kerala Tourism kinship disclosed). The record's previous pin moves a negligible 16 m onto the way centroid - effectively a confirmation. The Bharatapuzha is immediately south of the temple per the standard accounts (the opened officials say only 'banks of the Bharatapuzha' - the precise bank detail and the sandbanks' position come from the seed's unopened lead and are disclosed). The GeoNames town point 1.2 km away is the village centre and was already known to be off. Tirur taluk, Malappuram district, confirmed by the officials and the map data."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Navamukunda Perumal temple at Thirunavaya, on the Bharatapuzha in Tirur taluk of Malappuram district, Kerala, is one of Kerala's oldest Vishnu shrines and a Divya Desam sung by Nammalvar - the eleven verses of Tiruvaymoli 9.8, the corpus search finding no Thirumangai verses here at all. Its riverbank is among Kerala's foremost centres for ancestral bali-tharpan rites, and its sands staged the twelve-yearly Mamankam, medieval Kerala's grandest assembly - the fair over which the Valluvanad Rajas and the Zamorin of Calicut fought, and for which the chaver suicide squads marched.",
+  "legend": [
+    {
+      "text": "Nine (nava) yogis are said to have installed the deity here, and the six-foot east-facing stone image rests knee-deep in the earth - only the portion above the knee visible, sheathed in panchaloha.",
+      "attributedTo": "Local tradition; the yogi construction stated by the Malappuram district administration and the knee-deep image by the district tourism promotion council's account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (about the 8th-9th century)",
+        "text": "Nammalvar addresses Thirunavaya through the eleven verses of Tiruvaymoli 9.8 - each verse naming the place, and the closing verse bearing his own signature ('Kurugur Sadagopan') - fixing the shrine in the Divya Prabandham corpus.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Medieval Mamankam era",
+        "text": "The Mamankam was a 28-day fair and assembly held every twelve years on the river sands, with traders arriving via Ponnani. The right to conduct it divided the Valluvakonathiri and the Zamorin of Calicut; the Valluvanad kings sent chaver suicide squads against the Zamorin's soldiers, the Zamorin standing on the Nilapadu Thara, and the dead warriors' bodies thrown into the Manikkinar well. Kerala Tourism places the last Mamankam in 1766, when the Zamorin is said to have narrowly escaped a sixteen-year-old chaver.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          7
+        ]
+      },
+      {
+        "era": "18th-20th century",
+        "text": "The temple was attacked by Tipu Sultan's troops in the 18th century and again by rebels during the 1921 Mappila rebellion; the present structure is attributed to a renovation by the Vettath Raja of Tanur, and the Pazhukka mandapam stands at the temple's south-east corner.",
+        "confidence": "probable",
+        "sources": [
+          7,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mamankam (historical - every twelve years, twenty-eight days)",
+    "The annual ten-day festival in April"
+  ],
+  "visiting": {
+    "howToReach": "Calicut International Airport is about 43 km away; Tirur is the railhead and bus hub about 11 km, with Thirunavaya's own station about 1.5 km and the Kundukulam bus stop 3 km. The temple keeps hours of roughly 05:00-11:00 and 17:00-19:30."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tiruvaymoli part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; decad 9.8 read in the Tamil - eleven verses each addressing Thirunavaya, the closing verse bearing Nammalvar's signature)"
+    },
+    {
+      "title": "Tiruvaymoli part 1 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the control: the word 'navai' in TVM 5.1.9 means 'ship', not this place)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus search: zero Thirunavaya hits - the basis for refuting the seed's Thirumangai claim)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus search continued: zero hits through the whole work)"
+    },
+    {
+      "title": "Thirunavaya (Malabar)",
+      "url": "https://www.keralatourism.org/malabar/thirunavaya/64",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Kerala (opened live: the Mamankam account - the twelve-year twenty-eight-day fair, the chaver squads, the Nilapadu Thara and Manikkinar, the last Mamankam of 1766 with the sixteen-year-old chaver story, the 6,000-year traditional age)"
+    },
+    {
+      "title": "Thirunavaya Navamukunda (temple page)",
+      "url": "https://www.keralatourism.org/temples/malappuram/thirunavaya-navamukunda",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Kerala (opened live: the temple's coordinate, the Vettath Raja renovation, the Pazhukka mandapam)"
+    },
+    {
+      "title": "Thirunavaya (tourist place)",
+      "url": "https://malappuram.nic.in/en/tourist-place/thirunavaya/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Malappuram District Administration (opened live - no transport error this pass: the nava-yogi construction tradition, the bali-tarpana standing, the Trimurti-banks framing)"
+    },
+    {
+      "title": "Thirunavaya Navamukunda Temple (destination page)",
+      "url": "https://www.dtpcmalappuram.com/destination/thirunavaya-navamukunda-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Tourism Promotion Council, Malappuram (the architecture account, the Tipu Sultan and 1921 Mappila-rebellion attacks, the April festival, the knee-deep image)"
+    },
+    {
+      "title": "OpenStreetMap way 799031232: Thirunnavaya Navamukuntha Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/799031232",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple feature)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The three-lead seed is grounded in four opened Project Madurai corpus files - the Tiruvaymoli 9.8 decad itself (Nammalvar's eleven verses, his signature in the closing one) with both Periya Thirumozhi parts and the Tiruvaymoli control as the negative checks that refute the Thirumangai claim - plus FOUR officials opened live: two Kerala Tourism pages (the Mamankam account with the chaver and 1766 material; the temple page with its coordinate), the Malappuram district page (the nava-yogi tradition, the bali standing), and the DTPC page (the architecture, the Tipu and 1921 attacks now corroborated by an opened source, the April festival). The seed's unchecked Tipu/1921 notes are thereby closed. The unopened strands (the eight-sunken-images legend, Gajendra, the 1755 dating, the Vavu Bali name) are dropped or left unasserted. Coordinates: exact - the mapped OSM temple way with two published points inside its footprint (the Wikipedia-Kerala Tourism kinship disclosed); a 16 m confirmation of the previous pin. No fetch failures. This was the batch's one rate-limit relaunch, completed cleanly on the paced brief.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Classic Kerala style: a rectangular walled precinct with gateways, the chuttambalam outer pavilion, and the centrally placed sreekovil; the roof and walls carry wood carvings from the Ramayana and Mahabharata, and dashavatara sculptures ring the sanctum. The six-foot east-facing stone image, sheathed in panchaloha, shows only above the knee.",
+  "significance": "A Kerala Divya Desam - Nammalvar's Tiruvaymoli 9.8 - and a leading ancestral-rite centre; with Brahma and Shiva temples across the river it forms a Trimurti confluence on the Bharatapuzha. The Nilapadu Thara survives as a protected stone slab under the State Archaeology Department.",
+  "nameNative": "திருநாவாய்",
+  "ritualsNote": "The riverbank is held holy; bali tarpana and sraddha offerings for forefathers are made here, with thousands performing the ancestral rites.",
+  "variants": "The Alvar attribution is corrected from the opened corpus: NAMMALVAR alone - Tiruvaymoli 9.8, eleven verses with his signature - while the devotional-list claim of Thirumangai verses finds zero occurrences in the complete Periya Thirumozhi (and TVM 5.1.9's 'navai' is the word for ship, not the place). The last Mamankam's dating varies: Kerala Tourism's opened page says 1766 ('it is said'); the 1755 figure seen in unopened lead material is unresolved and not asserted. The seed-era strands that no opened source carries are dropped: the first-eight-images-sank telling of the legend (the district's nava-yogi construction and the DTPC's knee-deep image are carried instead), the Lakshmi-and-Gajendra lotus account, the copper-roofed sreekovil detail and a separate Lakshmi shrine. The Karkidaka Vavu Bali name is supported only by unopened snippets - the opened pages confirm the bali rites without that name, so it is not asserted. The temple's own site (thirunavayatemple.org, cited by Kerala Tourism) was not opened and is excluded from the officialUrl until checked. Name variants: Thirunnavaya (the OSM form), Tirunavaya, Thirunavai, Thiru Naavaay, Navayogisthala; Navamukunda/Navamukundan/Nava Mukunda; the Malayalam forms. No fetch failures this session."
+}

@@ -1,0 +1,141 @@
+{
+  "id": "gaya-vishnupad",
+  "slug": "gaya-vishnupad",
+  "name": "Vishnupad Temple, Gaya",
+  "altNames": [
+    "Vishnupada",
+    "Vishnupad Temple",
+    "Viṣṇupada Mandira"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "deities": [
+    "Vishnu"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 313423568 (Shri Vishnupad Temple)",
+      "Wikivoyage Gaya point of interest (within about 5 m)"
+    ],
+    "state": "Bihar",
+    "city": "Gaya",
+    "district": "Gaya",
+    "lat": 24.77736,
+    "lng": 85.00934,
+    "note": "On the Phalgu in the old town. The Wikipedia infobox coordinate (24.6103 N, 85.0092 E) lies about 18.6 km south-south-west and matches no mapped Vishnupad shrine; it is a stale erroneous value and has been rejected, as has the earlier town-centre placeholder."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vishnupad temple at Gaya in Bihar, on the bank of the Phalgu, enshrines a rock-hewn footprint of Vishnu and is the focal shrine of the Gaya shraddha and pind daan rites for ancestors.",
+  "legend": [
+    {
+      "text": "Bihar Tourism records the temple's mention in the Ramayana, where Rama came to Gaya to perform the rites for his father Dasharatha, and in the Mahabharata. Pilgrim tradition adds that the footprint marks Vishnu pressing the demon Gayasura beneath his foot, from whom the city takes its name.",
+      "attributedTo": "Ramayana and Mahabharata tradition as given by Bihar Tourism; the Gayasura story from pilgrim tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1787",
+        "text": "The present structure was raised in 1787 by Ahilyabai Holkar, the Holkar ruler of Indore, as Bihar Tourism, Incredible India and the Times of India agree; the date of the earlier shrine on the site is unknown.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "Epic and puranic mention",
+        "text": "Gaya's sanctity is tied to the Ramayana's pind daan narrative and to the Buddha's enlightenment nearby at Bodh Gaya, as the district and state tourism pages record.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Pitrapaksha, the fortnight of ancestor rites in autumn"
+  ],
+  "visiting": {
+    "bestSeason": "September to April per Bihar Tourism; Pitrapaksha brings very large crowds.",
+    "howToReach": "Gaya is on the main railway lines of eastern India and has an airport; the temple stands in the old town on the river, reached by auto or cycle rickshaw."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vishnupad Temple, Gaya (destination page)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/gaya/vishnupad-temple",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Department of Tourism, Government of Bihar"
+    },
+    {
+      "title": "Gaya Ji (destination page)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/gaya",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Department of Tourism, Government of Bihar"
+    },
+    {
+      "title": "A spiritual travel guide to Gaya",
+      "url": "https://www.incredibleindia.gov.in/en/bihar/gaya/a-spiritual-travel-guide-to-gaya",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Gaya district (history and tourism pages)",
+      "url": "https://gaya.nic.in/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Gaya District Administration"
+    },
+    {
+      "title": "Vishnupad Temple (travel guide)",
+      "url": "https://timesofindia.indiatimes.com/travel/destinations/Vishnupad-Temple/gs53193616.cms",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Times of India Travel"
+    },
+    {
+      "title": "Gaya (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Gaya",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikivoyage"
+    },
+    {
+      "title": "OpenStreetMap way 313423568 (Shri Vishnupad Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/313423568",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vishnupad Temple",
+      "url": "https://en.wikipedia.org/wiki/Vishnupad_Temple",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from Bihar Tourism's temple and district pages, Incredible India's Gaya guide, the Gaya district website and the Times of India travel page, with Wikivoyage and OpenStreetMap for position. COORDINATE RESOLUTION: the shrine is now pinned to the mapped OSM building (way 313423568) with the Wikivoyage point within about 5 m - exact, replacing the GeoNames town-centre placeholder. Wikipedia's infobox value 24.6103/85.0092 was investigated and found to lie ~18.6 km away with no second Vishnupad shrine near it (bias-searched); it is judged a stale erroneous pin and rejected, as the earlier exact-data pass suspected. The 1787 Ahilyabai Holkar rebuilding is confirmed by three independent opened sources. The Gayawal priesthood and the Akshayavata's place in the round are carried by encyclopedic accounts only and are not asserted here; the architecture figures (30 m, octagon, silver frame) are marked reported where they rest on those accounts, while the ~40 cm Dharmasila footprint is confirmed by the opened travel guide. No dispute commentary is included.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "The temple is a tall octagonal building of grey granite, reported at about 30 m, with rows of pillars around the sanctum. The footprint itself, about 40 cm long, is set in basalt and framed in silver and is called the Dharmasila. Stone for the rebuilding is reported to have been cut at Patharkatti and carved by Rajasthani craftsmen, a detail carried by encyclopedic accounts.",
+  "rebuilding": "The 1787 rebuilding under Ahilyabai Holkar is the one documented event; no earlier rebuilding records were opened.",
+  "significance": "Gaya is the most important place in Hindu custom for pind daan, the offering of rice-balls for departed ancestors, and the Vishnupad is the focal shrine of the round, combined with dips in the Phalgu. The city is ringed by the hills and shrines of the wider pilgrimage, including Mangla-Gauri about 750 m west (a separate Shakta shrine), Ram-Shila and Brahmayoni, and the Brahmajuni hill above the river gives the classic view of the town.",
+  "ritualsNote": "Pilgrims perform shraddha and pind daan for their ancestors at the temple and the river through the year; the fortnight of Pitrapaksha in autumn brings the greatest gathering."
+}

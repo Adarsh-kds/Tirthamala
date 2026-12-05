@@ -1,0 +1,156 @@
+{
+  "id": "thiksey-monastery",
+  "slug": "thiksey-monastery",
+  "name": "Thiksey Monastery",
+  "altNames": [
+    "Thikse"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Maitreya",
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 186122436 'Thiksey Gompa' (surveyed building, source=survey; centroid 34.0565625, 77.6667387)",
+      "District Leh official page embedded point (34.0570341, 77.6673441), about 78 m away",
+      "Commons photograph EXIF at the monastery entrance (34.055669, 77.666461), about 110 m away — a photographer GPS witness close to Wikipedia's figure and likely its origin, counted only as location corroboration"
+    ],
+    "state": "Ladakh",
+    "city": "Thiksey",
+    "district": "Leh",
+    "lat": 34.0566,
+    "lng": 77.6667,
+    "note": "First-ever pin for this record (previously unverified). Approximate, complex-level: the three witnesses reference different parts of a sprawling tiered complex (main temple, official point, entrance)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiksay (Thiksey) Monastery stands on a hilltop in the Indus valley about 18-19 km east of Leh, Ladakh — a Gelug monastery of the mid-fifteenth century whose tiered red-and-ochre buildings, rising from dwelling cells at the foot to temples and the incarnate lama's residence at the crown, invite the standing comparison with the Potala. It is central Ladakh's largest monastery complex: a twelve-storeyed main block of ten temples, an assembly hall with its Wheel of Life murals, and the two-storey Maitreya temple raised in the 1980s around a 15 m gilded statue of the future Buddha, commemorating the Dalai Lama's 1970 visit. The monastery is a protected monument under the Archaeological Survey of India.",
+  "legend": [
+    {
+      "text": "Tradition tells that the site was augured by signs as the founders sought a place for the new monastery of the Gelug reform in the Indus valley — the story of the compassionate expansion, in which a shrine begun small kept growing at the direction of its teacher until it covered the hill. The founding is credited to Sherab Zangpo and his disciple (in some accounts nephew) Palden Zangpo, with blessings traced to Tsongkhapa's line.",
+      "attributedTo": "Monastic founding tradition as told by the monastery's own site and district accounts; both spellings and both stated relationships of the two founders are carried, as sources disagree"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Mid-15th century (traditionally 1433)",
+        "text": "Founded by Sherab Zangpo and Palden Zangpo — the District Leh page and the monastery's own history give 1433; other accounts place the founding broadly mid-century or at the nearby earlier settlement of Stagmo before the move to the present spur. The 1433 date is traditional, carried as the official figure.",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1959 onward",
+        "text": "The present ninth Thiksay Rinpoche returned from Tibet in 1959 to find the buildings in disrepair and rebuilt in stages: the Dukhang (assembly hall) first, then monks' accommodation, an enlarged debate courtyard, a new main temple with a school below, a common kitchen and dining hall, and a museum; the monastery also modernised its farming — it claims the first tractor in Ladakh — to fund its community.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          5
+        ]
+      },
+      {
+        "era": "1970 to 1980s",
+        "text": "The Dalai Lama's 1970 visit is commemorated by the Maitreya temple, constructed in the 1980s (District Leh), housing the two-storey 15 m statue — the tallest Maitreya image in the region (variant figures of 48 and 40 ft appear in secondary pages and are carried as variance).",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "1990s to 2000s",
+        "text": "After the 1995 Sakyadhita conference in Leh, Thiksay's rinpoche and geshe emerged as advocates for Ladakhi nuns; the monastery donated land at Nyerma for its first nunnery, documented at the time of a 2003 ground-breaking by the scholar Jan Willis, with 26 nuns then aged 43 to 87.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Thiksey Gustor — annually on the 17th-19th days of the ninth Tibetan month (October-November; listed as November in the district festival calendar), with masked cham dances by the monks",
+    "Annual sand-mandala rites of Guhyasamaja, Chakrasamvara and Vajrabhairava in the fourth, sixth and eighth Tibetan months"
+  ],
+  "visiting": {
+    "howToReach": "By road from Leh down the Indus valley on the Leh-Manali highway, roughly 18-19 km (30-40 minutes); signposted at Thiksey village, with a motorable access road past the main building and steps up through the courtyard. Commonly combined with Shey, Stok and Matho on the same valley circuit; monastery-run accommodation (the Chamba Hotel) and a vegetarian kitchen exist, with hotels at the hill's base.",
+    "bestSeason": "May to September for open roads (the J&K TDC page notes routes close after November with heavy snowfall); the Gustor itself falls in November for those prepared for winter."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thiksey Monastery",
+      "url": "https://en.wikipedia.org/wiki/Thiksey_Monastery",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Photon geocoder — Thiksey Monastery / Thiksay Gompa",
+      "url": "https://photon.komoot.io/api?q=Thiksey%20Monastery",
+      "type": "secondary",
+      "publisher": "Komoot (OpenStreetMap data)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 186122436 (Thiksey Gompa)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/186122436",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiksey Monastery (destination page)",
+      "url": "https://tourism.ladakh.gov.in/places/thiksey-monastery",
+      "type": "official",
+      "publisher": "Directorate of Tourism, UT of Ladakh",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiksey Monastery (tourist place)",
+      "url": "https://leh.nic.in/tourist-place/thiksey-monastery",
+      "type": "official",
+      "publisher": "District Administration Leh (NIC)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiksey Monastery (J&K Tourism Development Corporation page)",
+      "url": "https://jktdc.co.in/Thiksey.aspx",
+      "type": "official",
+      "publisher": "J&K Tourism Development Corporation",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "The Cho-mos of Ladakh: From Servants to Practitioners (Jan Willis, 2004)",
+      "url": "https://www.lionsroar.com/the-cho-mos-of-ladakh-from-servants-to-practitioners/",
+      "type": "secondary",
+      "publisher": "Buddhadharma / Lion's Roar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiksey Monastery (monastery's own history pages)",
+      "url": "http://thiksay.org",
+      "type": "primary",
+      "publisher": "Thiksay Monastery (affiliated site; domain authenticity not independently verified — used for the founding account and festival dates only)",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth); pairs with the verified Hemis record as the atlas's second Ladakh monastery. Officials opened live (no Wayback needed): UT Ladakh Tourism, District Leh (destination page, festival table and embedded point), JKTDC; scholarly-dated layer: Jan Willis's 2004 account (120 monks in 2003, Nyerma nunnery with 26 nuns); the monastery's own site used for the founding account and festival dates with its authenticity caveat disclosed. Wikipedia lead-only throughout. HONEST NEGATIVES: Ganhar & Ganhar 1956 and Cunningham 1854 (open OCR at archive.org) contain no Thiksey content; Rizvi and Lonely Planet lending-restricted; Treasury of Lives entry empty; no source gives a residential-cells count and no timings beyond the JKTDC season note. VARIANCES CARRIED: founding 1433 (district + monastery) vs mid-century/Stagmo variant; founder relationship disciple vs nephew (both spellings given); Maitreya 15 m/49 ft vs 48 ft vs 40 ft (the JKTDC page suffers visible copy-paste corruption — cited for practicalities, not measurements). ASI protection recorded from the national register as mirrored on Wikimedia Commons (the ASI list itself was too large to fetch) — register-level witness, disclosed. FIRST-EVER COORDINATES: approximate at 34.0566, 77.6667 — three witnesses (surveyed OSM way, official district point, photographer EXIF) agree within about 110 m across a tiered complex. Distinctness: Hemis ~27 km (verified sibling), Shey palace ~3.4 km (not a separate record) — no conflation.",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "The principal Gelug seat of the Indus valley near Leh, with some 120 monks at the time of a 2003 scholarly visit, and the seat of the Thiksay Rinpoche line. Its annual Gustor fills the courtyards with masked cham dances; its library and temples preserve the ritual life of the Yellow Hat school in Ladakh; and since the 1990s the monastery has championed Ladakhi nuns, donating land at Nyerma — a tenth-century seat associated with the translator Rinchen Zangpo — for the region's first nunnery. The nearby palace of Shey, the former royal seat, is a separate site some 3 km away; Hemis, the atlas's other verified Ladakh monastery, lies about 27 km away across the Indus.",
+  "architecture": "A defensive-style hill monastery of the Central Tibetan pattern, painted red, ochre and white, whose buildings rise in tiers of increasing sanctity — the standing source of the Potala comparison. Opened accounts describe a twelve-storeyed main block containing ten temples: the assembly hall (dukhang) with Wheel of Life murals and scripture volumes, a Tara temple with twenty-one images, guardian-deity shrines, and the two-storey Maitreya temple with its 15 m gilded statue. A white stupa crowns the highest level, where the Palden Lhamo temple preserves the royal connection; mani walls and entrance stupas mark the approach, and the complex is a motorable-road drive up from the Leh-Manali highway.",
+  "rebuilding": "The fabric seen today is substantially post-1959 rebuilding (assembly hall, accommodation, new main temple, school, kitchen, museum) under the ninth Thiksay Rinpoche, with the 1980s Maitreya temple as the landmark addition. The monument stands in the national register under the Archaeological Survey of India's Leh mini circle (old number N-JK-34, new N-LA-12, per the register as recorded on Wikimedia Commons).",
+  "ritualsNote": "Morning prayers with synchronised sutra chanting are a daily, publicly noted observance drawing worshippers and visitors. The monastery constructs and ritually dissolves sand mandalas of Guhyasamaja, Chakrasamvara and Vajrabhairava annually in the fourth, sixth and eighth Tibetan months. Festival dates follow the Tibetan lunar calendar and should be confirmed with the monastery or the district calendar."
+}

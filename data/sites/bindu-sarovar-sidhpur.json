@@ -1,0 +1,160 @@
+{
+  "id": "bindu-sarovar-sidhpur",
+  "slug": "bindu-sarovar-sidhpur",
+  "name": "Bindu Sarovar, Sidhpur",
+  "altNames": [
+    "Bindu Sarovara",
+    "Bindusarovar",
+    "Siddhpur Bindu Sarovar",
+    "Matru Gaya",
+    "Matrugaya Tirth"
+  ],
+  "kind": "lake",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Kapila",
+    "Vishnu"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Actual named Bindu sarovar worship feature, OpenStreetMap node4585303032 via https://mapcarta.com/N4585303032: 23.90883,72.36363; replaces old Siddhpur town point",
+      "WorldPlaces named Bindu Sarovar Siddhpur entry at https://india.worldplaces.me/view-place/41329506-bindu-sarovar-siddhpur.html: 23.9089,72.36379, about18m away; links Facebook place684077258299738, but original acquisition and independence are unestablished"
+    ],
+    "state": "Gujarat",
+    "city": "Sidhpur",
+    "district": "Patan",
+    "lat": 23.90883,
+    "lng": 72.36363,
+    "note": "Approximate reference within the named Bindu Sarovar pilgrimage precinct, replacing the town-centre pin about 2.2 km to the northeast. It identifies the sacred tank complex rather than a surveyed tank edge, ritual seat or entrance. The neighbouring museum and Alpa Sarovar are separate features."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Bindu Sarovar is a sacred tank within the Matrugaya pilgrimage complex at Sidhpur in Gujarat's Patan district. It is especially associated with shraddha for departed mothers, the Kapila-Devahuti tradition and Parashurama. Gujarat Tourism identifies it among the five holy lakes of pilgrimage tradition.",
+  "legend": [
+    {
+      "text": "Bhagavata Purana 3.21.38-39 describes Bindu-sarovara by the Sarasvati, sanctified by the Lord's tears of compassion for Kardama. Sidhpur's tradition identifies its tank with this sacred setting and remembers Kapila teaching his mother Devahuti. The text and the local identification are related evidence, but the verse itself supplies no modern coordinates.",
+      "attributedTo": "Bhagavata Purana 3.21 and 3.33, Bhaktivedanta Book Trust edition; Sidhpur pilgrimage tradition"
+    },
+    {
+      "text": "Local tradition says Parashurama performed shraddha for his mother here. Gujarat Tourism records this association and the presence of his shrine in the pilgrimage setting.",
+      "attributedTo": "Sidhpur temple tradition recorded by Gujarat Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Documented pilgrimage by 1908",
+        "text": "The Imperial Gazetteer of India, Baroda volume, published in 1908, describes Sidhpur's importance for rites for deceased mothers and separately names Bindu Sarovar as a particularly sacred tank. This establishes an earlier documentary witness to the pilgrimage, without dating the tank's construction.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "Modern interpretation of the precinct",
+        "text": "Shilanyas lists a 2012 urban-design, architecture and landscape project for the Bindu Sarovar and Siddhpur museum, commissioned by Gujarat's tourism corporation. Aakruti describes the museum's pilgrimage, history and society galleries. The project date is not a foundation date for the sacred tank.",
+        "confidence": "certain",
+        "sources": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kartika pilgrimage season, when visitors come for maternal shraddha"
+  ],
+  "visiting": {
+    "bestSeason": "Cooler months are generally more comfortable. Kartika is a prominent pilgrimage period; dates follow the Hindu calendar.",
+    "howToReach": "Sidhpur is accessible by road and has a railway station on the Western Railway network. Ahmedabad is the main regional air gateway. Continue locally to the Bindu Sarovar-Matrugaya precinct, rather than stopping at the town-centre pin or Rudra Mahalaya. Check the district's current travel information and arrange ritual services separately.",
+    "officialUrl": "https://patan.nic.in/tourist-place/bindu-sarovar-matru-tarpan-place-sidhpur/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Bohra Vad, Sidhpur: sacred tanks, Matru Gaya and Parashurama tradition",
+      "url": "https://gujarattourism.com/north-zone/patan/sidhpur.html",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Gujarat Tourism"
+    },
+    {
+      "title": "Bindu Sarovar, Matru Tarpan Place, Sidhpur",
+      "url": "https://patan.nic.in/tourist-place/bindu-sarovar-matru-tarpan-place-sidhpur/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Patan District Administration, Government of Gujarat"
+    },
+    {
+      "title": "Bhagavata Purana 3.21.38-39: Bindu-sarovara passage",
+      "url": "https://vedabase.io/en/library/sb/3/21/38-39/",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "VedaBase, Bhaktivedanta Book Trust edition"
+    },
+    {
+      "title": "Imperial Gazetteer of India, Baroda, 1908, Sidhpur Town, printed pp.82-83",
+      "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/19567/GIPE-017751.pdf?isAllowed=y&sequence=3",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Government Printing, Calcutta; scan hosted by Gokhale Institute"
+    },
+    {
+      "title": "Bindu Sarovar and Siddhpur Museum: project for Tourism Corporation of Gujarat, 2012",
+      "url": "https://shilanyas.com/bindu-sarovar-siddhpur-museum",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Shilanyas Design Consultants"
+    },
+    {
+      "title": "Bindu Sarovar Museum: design account",
+      "url": "https://www.aakrutiarchitects.com/bindu-sarovar-museum",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Aakruti Architects"
+    },
+    {
+      "title": "Bindu Sarovar, the Sacred Lake in Siddhpur: Dr A. K. Chatterjee's illustrated visit, 14 April 2021",
+      "url": "https://discover.hubpages.com/travel/Bindu-Sarovar-the-sacred-lake-in-Siddhpur-Gujarat-India",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Discover HubPages, named visitor's observations"
+    },
+    {
+      "title": "Bindu sarovar: mapped worship feature",
+      "url": "https://mapcarta.com/N4585303032",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap node4585303032"
+    },
+    {
+      "title": "Bindu Sarovar Siddhpur: named location comparison",
+      "url": "https://india.worldplaces.me/view-place/41329506-bindu-sarovar-siddhpur.html",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "WorldPlaces"
+    },
+    {
+      "title": "Bhagavata Purana 3.33: Devahuti and Kapila",
+      "url": "https://vedabase.io/en/library/sb/3/33/",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "VedaBase, Bhaktivedanta Book Trust edition"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened state/district official accounts, specific Bhagavata verse and chapter,1908 gazetteer PDF text, original designers' project accounts, named illustrated2021 visit and actual mapped precinct. Remove unrelated Rudra Mahalaya chronology and town-level pin.2012 project listing is not a2012 museum opening claim. Gazetteer supports earlier pilgrimage, not ancient tank construction; screenshot cache-missed, text was readable. Narayan Sarovar's current Gujarat Tourism page no longer contains the previously reported Bhubaneswar five-lake list: do not cite it as current wording. Keep distinction and identification caution; current Sidhpur page supports this local association. Its tourism page also mixes Sabarmati/Saraswati and generic Patan transport; use district travel guidance, not those conflicting details. OSM node plus WorldPlaces differ~18m but acquisition independence unproven: approximate D15 reference only. Tourism embed points to Bohra Dargah, not tank, and is rejected. No healing guarantee, exclusive global ritual claim, fixed price or images added. Evidence: research/five-sites-thirunindravur-to-pushkar-brahma-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The main tank is a small square, stone-lined basin with steps descending towards the water. Dr A. K. Chatterjee's illustrated 2021 visit distinguishes it from the larger Alpa Sarovar and describes surrounding shrines, a pillared ritual pavilion and the Moksha Pipal tree. The museum provides a separate interpretive space within this larger pilgrimage setting.",
+  "significance": "The name Matru Gaya expresses the special importance given here to remembrance of mothers and maternal ancestors. Gujarat Tourism locates these observances at the Kapilamuni Ashram's sacred tanks. Descriptions of Sidhpur as uniquely important express its pilgrimage status; they do not establish that maternal shraddha is forbidden or absent elsewhere.",
+  "ritualsNote": "Families perform shraddha, pindadana and water offerings with local priestly assistance. Arrangements depend on family custom and the purpose of the visit. Confirm the officiant, required materials and current access directly before travelling; the sarovar's ritual precinct is distinct from the town's livestock fair.",
+  "variants": "Sidhpur, Siddhpur and Siddhapur are spelling variants. This Gujarat tank is distinct from the similarly named Bindu Sagar at Bhubaneswar in Odisha, which also occurs in discussions of sacred-lake identifications. Gujarat Tourism's Sidhpur account supports the local five-lake association; the Bhagavata passage alone does not adjudicate competing modern identifications.",
+  "rebuilding": "The visible precinct includes modern landscaping and museum work. No inscription or measured building history establishing the original tank's construction year was found. Dates for Sidhpur's Rudra Mahalaya temple must not be transferred to this tank."
+}

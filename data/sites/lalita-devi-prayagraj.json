@@ -1,0 +1,160 @@
+{
+  "id": "lalita-devi-prayagraj",
+  "slug": "lalita-devi-prayagraj",
+  "name": "Lalita Devi Temple, Prayagraj",
+  "altNames": [
+    "Lalita Devi Mandir",
+    "Prayaga Shakti Peetha (Lalita)",
+    "Lalita Mata Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Lalita",
+    "Bhava (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wanderlog place page carrying the Google Maps place link for the identified temple (address 270A Meerapur, behind the Kali Mandir): 25.422696, 81.828193",
+      "Divine Mandir page with schema.org geo-coordinates 25.422696, 81.828193 - the same values, likely sharing the Google Places upstream",
+      "Temples.bio embedded map 25.425331, 81.828833 - about 300 m north, same neighbourhood"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Prayagraj",
+    "lat": 25.4227,
+    "lng": 81.82819,
+    "district": "Prayagraj",
+    "note": "Approximate: the temple is absent from OpenStreetMap (English and Hindi searches, map extracts and adjacent-temple names all fail), and the two agreeing web witnesses probably share one Google Places upstream, so no feature-level pin is claimed. The previous pin was a city-centre point about 2.9 km north-east. This is not the Sangam (about 6 km east), not the Alopi Devi record's Alopibagh (about 5 km north-east), and not the city record; Kalyani Devi, the third local claimant, has no atlas record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Lalita Devi Temple in Meerapur, in the old city of Prayagraj, Uttar Pradesh, is the shrine most directly identified with the Prayaga entry of the 51-pitha lists, where the fingers of Sati's hand are said to have fallen - the goddess Lalita with the Bhairava Bhava in Sircar's edition of the list. The district administration counts it among the 51 Siddha Shaktipeeths. It stands about three kilometres from Prayagraj Junction, away from the Sangam crowds, and is regarded locally as one of Prayagraj's three goddess seats, alongside the Alopi Devi and Kalyani Devi temples.",
+  "legend": [
+    {
+      "text": "The late-medieval Pithanirnaya lists Prayaga among the pithas created where parts of Sati's dismembered body fell, naming the fallen part as the fingers of her hand, the goddess Lalita and the Bhairava Bhava. A related recension, the Sivacarita, names the fingers of both hands, the goddess Kamala and Venimadhava; the list tradition is a sacred geography, not a dated event.",
+      "attributedTo": "Pithanirnaya (Mahapithanirupana) as critically edited by D. C. Sircar, The Sakta Pithas (1948)"
+    },
+    {
+      "text": "Devotees at Prayagraj say the fingers of Sati's right hand fell at this spot, and that darshan of Lalita after bathing at the Sangam fulfils wishes. The shrine is also linked in local telling to sage Bharadvaja, to Rama and to the Pandavas, who are said to have prayed here.",
+      "attributedTo": "Local temple tradition, as recorded by pilgrimage guides"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late medieval (textual tradition)",
+        "text": "The 51-pitha list naming Prayaga with Lalita belongs to the Pithanirnaya, a late-medieval treatise whose pitha-count Sircar's edition places around the seventeenth or eighteenth century; the same pairing of Lalita with Prayaga recurs in the 108-pitha Pranatosini list, and Sircar notes an Annadamangala tradition of ten pithas at Prayaga tied to the finders of Sati's hands.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Foundation date unknown",
+        "text": "No inscription, patron or construction record fixes the founding of the standing temple; pilgrimage guides describe repeated renovations with the most recent completed in 1987, a guide-level claim without documentation.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The present structure, with its tall crown and Sri Yantra plan described by the guides, is a modern rebuilding within a living old-city shrine that the district administration lists among its places of interest.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sharadiya and Chaitra Navratri, including Lalita Panchami",
+    "Magh Mela",
+    "Kumbh Mela"
+  ],
+  "visiting": {
+    "howToReach": "Prayagraj Junction is about 3 km away and the airport about 12 km; autos, e-rickshaws and taxis reach 270A Meerapur behind the Kali Mandir, though the final lanes are narrow and best walked.",
+    "officialUrl": "https://prayagraj.nic.in/top-attractions/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Places of Interest: Lalita Devi Temple",
+      "url": "https://prayagraj.nic.in/top-attractions/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Prayagraj, Government of Uttar Pradesh (dedicated entry: Mirapur locality, about 108 feet high, counted among the 51 Siddha Shaktipeeth)"
+    },
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/in.ernet.dli.2015.367514/2015.367514.The-Sakta_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive)"
+    },
+    {
+      "title": "Lalitha Devi Temple, Prayagraj",
+      "url": "https://www.tirthayatra.org/lalitha-devi-temple-prayagraj/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Tirtha Yatra (pilgrimage guide: the three pindis, the 1987 renovation, the Sri Yantra plan, festivals)"
+    },
+    {
+      "title": "Lalita Devi Temple, Prayagraj",
+      "url": "https://www.trawell.in/uttar-pradesh/prayagraj/lalita-devi-temple",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Trawell (one of Prayagraj's three goddess seats; access details)"
+    },
+    {
+      "title": "Lalita Devi Mandir (place details)",
+      "url": "https://wanderlog.com/place/details/6069479/lalita-devi-mandir",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wanderlog (Google Places data: address and map point)"
+    },
+    {
+      "title": "Lalita Devi Temple, Meerapur",
+      "url": "https://www.divinemandir.com/shakti-peeth/lalita-devi-prayagraj.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divine Mandir (Bhairava Bhava with local variants; explicit warning against confusing this temple with Alopi Devi or Kalyani Devi)"
+    },
+    {
+      "title": "Lalita Devi Temple",
+      "url": "https://www.temples.bio/temples/lalita-devi-temple-prayagraj",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Temples.bio (embedded map point about 300 m north of the other witnesses)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Prayagraj district places-of-interest page (official: the dedicated temple entry - Mirapur locality, 108 feet, 51 Siddha Shaktipeeth - distinct from its separate Alopi entry), Sircar's critical edition in full text (primary: the Pithanirnaya Prayaga row - fingers, Lalita, Bhava - with the Sivacarita recension, the Pranatosini 108-list pairing and the Annadamangala ten-pithas note), and two independent pilgrimage guides, plus place-directory pages for coordinates. The seed's greenmesg edition is now robot-blocked and is replaced by Sircar's own tabulation (a stronger source); the 'two temples' framing is corrected to the locally counted three goddess seats, with Kalyani Devi noted as having no atlas record; the claimant relation to the Alopi record is unchanged. The Bhairava 'Abhava' variant was searched for and not found, and is dropped. Coordinates: the temple is absent from OpenStreetMap and the two agreeing web witnesses likely share a Google Places upstream, so the pin is honestly approximate at the identified address point, moving about 2.9 km from the old city-centre position; separations from the Sangam, Alopi and city records are stated. Failed fetches recorded: greenmesg (bot wall), sahasradivine, mapcarta and cybo (403), a geocoding API (401), a state master-plan PDF and a guessed URL.",
+    "lastChecked": "2026-11-14"
+  },
+  "related": [
+    {
+      "siteSlug": "prayagraj",
+      "relation": "part-of",
+      "note": "Temple within the Prayagraj town record."
+    },
+    {
+      "siteSlug": "madhaveshwari-alopi-prayagraj",
+      "relation": "claimant",
+      "note": "Both temples are identified with the Prayaga Shakti Peetha (fingers of Devi; goddess Lalita); sources disagree on which, or whether both."
+    }
+  ],
+  "variants": "Sircar's edition reads the Bhairava as Bhava; no opened source gives 'Abhava' for Prayaga, so that earlier hint is dropped as unverified. Recension variants are real and recorded: the Sivacarita gives the fingers of both hands with the goddess Kamala and Venimadhava, devotional sources specify the right hand (one vernacular verse says two fingers), and the Ashtadasha-pitha tradition names Madhaveshwari at Prayaga - the claim carried by the Alopi record. Local Bhairava-name variants include Laliteshwar Mahadev and Bhawaneshwar. The 1987 renovation and a mid-20th-century renewal rest on guide and user-generated accounts only; no foundation date is established. Kalyani Devi, locally counted the third of Prayagraj's goddess seats, has no atlas record.",
+  "architecture": "The temple rises about 108 feet and is popularly described as modelled on the Sri Yantra, in Nagara style with red sandstone and white marble, a balanced-cantilever crown and elephant statues flanking the entrance. Inside, the goddess is honoured as three pindis - Mahakali, Mahalakshmi and Saraswati - with silver face-coverings; a neighbouring shrine holds a Shivalinga of solidified mercury (parad) to Laliteshwar Mahadev, and images of Hanuman, Rama, Lakshmana, Sita and the Navagrahas stand in the compound beside an old peepal tree.",
+  "significance": "For pilgrims, Lalita Devi completes the Prayagraj goddess circuit that begins at the Sangam; the temple keeps the Lalita-Bhava pairing of the textual list alive in neighbourhood worship, and its pitha claim is shared in local discourse with the Alopi Devi and Kalyani Devi temples.",
+  "ritualsNote": "Darshan is free, with typical hours 05:00-12:00 and 16:00-21:00 though schedules vary by season; offerings include flowers, kumkum and lamps, with Panchmeva, kheer and chana made during Navratri."
+}

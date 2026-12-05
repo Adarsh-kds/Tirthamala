@@ -1,0 +1,138 @@
+{
+  "id": "hemkund-sahib",
+  "slug": "hemkund-sahib",
+  "name": "Hemkund Sahib",
+  "altNames": [
+    "Hemkunt Sahib",
+    "Gurdwara Sri Hemkunt Sahib",
+    "Lokpal (the lake's older local name)"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Granth Sahib"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (30 42 01 N, 79 36 58 E)",
+      "Mapcarta (30.6993 N, 79.6153 E; about 120 m away)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Hemkund, above Ghangaria",
+    "district": "Chamoli",
+    "lat": 30.7,
+    "lng": 79.47,
+    "note": "Sources disagree on the altitude of the shrine: 4,572 m (15,000 ft) in one encyclopaedic account, 4,329 m in the Incredible India entry, and 'over 15,000 feet' on the Chamoli district site; no single figure is adopted here."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Hemkund Sahib is a high-altitude gurdwara beside a glacial lake among seven snow peaks in the Garhwal Himalaya of Uttarakhand, remembered in Sikh tradition as a place of meditation of Guru Gobind Singh and reached each summer by a long trek from Govindghat.",
+  "legend": [
+    {
+      "text": "Sikh tradition, drawing on the Bachittar Natak in the Dasam Granth, links this place with the tenth Guru, Guru Gobind Singh, who is remembered there as having meditated in an earlier existence. The managing trust states that the Guru described the site, adorned with seven snow peaks, around 1700.",
+      "attributedTo": "Sikh tradition citing the Bachittar Natak (Dasam Granth), as reported by the Hemkund Sahib trust and published accounts"
+    },
+    {
+      "text": "Hindu tradition associates the same lake, known locally as Lokpal, with Lakshman, the brother of Rama, and with spiritual practice at the site, citing texts such as the Markandeya Purana; a temple of Lakshman stands near the lake.",
+      "attributedTo": "Hindu tradition as cited by Incredible India (Ministry of Tourism) and published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before the 20th century",
+        "text": "The trust records that local people called the high lake Lokpal, the 'sustainer of life', before it was identified as a Sikh sacred place, and published accounts say a Lakshman temple predates the Sikh shrine. The trust dates the Guru's reference to the site to about 1700 and says the retired army granthi Sant Sohan Singh was motivated in 1934 by the earlier writings of the scholar Bhai Vir Singh.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "1930s: the first gurdwara",
+        "text": "According to the trust, in 1934 a retired army granthi, Sant Sohan Singh, trekked to the lake to confirm the site. With Havildar Modan Singh of the Survey Department he built a modest shrine of about ten feet square by November 1935 and installed a handwritten Guru Granth Sahib in it.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Mid-1960s: the present gurdwara",
+        "text": "Published accounts say design and construction of a larger gurdwara began in the mid-1960s, after a visit by Major General Harkirat Singh; the architect is named as Manmohan Singh Siali of the Military Engineering Services, with the work carried out in very difficult conditions.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ],
+    "notes": "The site's modern history is documented by the managing trust; the older Sikh association is a matter of tradition and textual interpretation."
+  },
+  "festivals": [
+    "Opening of the yatra season in May, with volunteer service (kar seva) to clear and repair the path"
+  ],
+  "visiting": {
+    "bestSeason": "The shrine is open for about six months, from May to October; the Valley of Flowers, reached from Ghangaria, is best seen in July and August.",
+    "closedSeason": "Inaccessible from about October to April because of snow and glaciers.",
+    "howToReach": "The route begins at Govindghat on the Rishikesh to Badrinath highway, about 275 km from Rishikesh; from there a trek of about 13 km leads to the village of Ghangaria, followed by a steep stone-paved climb of some 5 to 6 km. The nearest airport is Jolly Grant, Dehradun, and the nearest railway station is Rishikesh. Altitude sickness is a real risk, and pilgrims should acclimatise."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History & Heritage - Hemkund Sahib",
+      "url": "https://www.shrihemkuntsahib.com/history-heritage/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Hemkund Sahib trust (site presenting itself as the gurdwara trust's)"
+    },
+    {
+      "title": "Hemkund Sahib",
+      "url": "https://chamoli.gov.in/tourist-place/hemkund-sahib/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Chamoli District administration"
+    },
+    {
+      "title": "Hemkund Sahib - Spiritual Trek in Badrinath",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/badrinath/hemkund-sahib",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Hemkund Sahib",
+      "url": "https://www.britannica.com/place/Hemkund-Sahib",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Gurdwara Hemkund Sahib",
+      "url": "https://en.wikipedia.org/wiki/Gurdwara_Hemkund_Sahib",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Hemkund - Mapcarta",
+      "url": "https://mapcarta.com/W229586717",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: re-checked trust page (1700, Lokpal, 1934/1935, Sohan Singh, Modan Singh, 10 ft, school, medical camps), Incredible India (marble star shape, 4,329 m, seven peaks, Lakshman temple, Markandeya Purana, Govindghat, 13 km + 5 km, season May-Oct), Chamoli (over 15,000 ft, 275 km, 13 + 6 km, Oct-Apr snow), Britannica (above 13,000 ft, meditation of Guru Gobind Singh) and Wikipedia (earlier-life meditation, Harkirat Singh, Siali, Nishan Sahibs, May kar seva, Lokpal Lakshman temple predating the shrine). Removed or hedged: Wikipedia named in reader-facing text; trust was wrongly credited with the Lakshman temple and 'first poetic reference to the frozen lake'; Medhasa and Lakshman-penance detail dropped (not found in opened sources); Britannica was wrongly credited with kar seva; Valley of Flowers distance dropped (3 km in Wikipedia vs 5 km in Incredible India); the Guru's life dates removed as uncited. Could not re-check: 'each peak carries a Nishan Sahib' beyond Wikipedia. Coordinates: Wikipedia 30.70022 N 79.61598 E re-read; Mapcarta not re-opened.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The Incredible India entry describes Hemkund Sahib as a star-shaped marble gurdwara standing above a glacial lake and surrounded by seven peaks, each of which is said to carry a Nishan Sahib flag. The shrine sits at roughly 4,300 to 4,600 metres depending on the source, one of the highest gurdwaras in the world. Construction there depended on carrying materials up a steep mountain path, which the sources describe as a major logistical challenge.",
+  "rebuilding": "The present gurdwara replaced the small shrine of the 1930s. The managing Hemkund Sahib trust also operates a school and free medical camps for pilgrims and local families.",
+  "significance": "For Sikhs, Hemkund Sahib is one of the most demanding and revered pilgrimages, linked to Guru Gobind Singh, the tenth Guru. Pilgrims perform seva (service), including repairing the path when the season opens. The shared reverence of Sikhs and Hindus for the lake, and the Lakshman temple close to the gurdwara, make it a place where two traditions worship side by side.",
+  "ritualsNote": "The shrine is a gurdwara: a handwritten Guru Granth Sahib was installed in the first small shrine in 1935, and the scripture remains the centre of worship. According to published accounts, pilgrims perform kar seva, voluntary labour, to repair the paths each May, and the trust describes seva as part of its work with pilgrims and the local community.",
+  "variants": "Altitude is given as 4,572 m (15,000 ft) by one encyclopaedic account, 4,329 m by the Ministry of Tourism's Incredible India entry, 'over 15,000 feet' by the Chamoli district site and 'above 13,000 feet' by Britannica. The final climb from Ghangaria is 5 km in one official account and 6 km in others. The trust's date of 1700 for the Bachittar Natak and the identification of the site in the twentieth century are reported as the trust presents them."
+}

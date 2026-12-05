@@ -1,0 +1,130 @@
+{
+  "id": "thiruvekka-yathothakari",
+  "slug": "thiruvekka-yathothakari",
+  "name": "Thiruvekka Temple, Kanchipuram",
+  "altNames": [
+    "Thiruvekka",
+    "Tiruvekkaa",
+    "Thiruvehka",
+    "Yathothkari Perumal Temple",
+    "Sonnavannam Seida Perumal Temple",
+    "Bhujagasayana Perumal Temple",
+    "Thiruvegavanai"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Yathothakari (Sonnavannam Seida Perumal, Bhujagasayana, Vishnu, reclining)",
+    "Komalavalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 5471051603 (temple)",
+      "Wikipedia infobox (about 26 m north-east, same precinct)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram (Chinna Kanchipuram)",
+    "district": "Kanchipuram",
+    "lat": 12.82395,
+    "lng": 79.71213,
+    "note": "Chinna Kanchipuram; about 620 m east of the Thiruvelukkai shrine and 1 km from the Varadaraja Perumal temple."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiruvekka in Chinna Kanchipuram is the Divya Desam of the reclining Yathothkari Perumal, 'the god who did as he was told', where Poigai Alvar is said to have been born in the temple tank and where fourteen pasurams of five Alvars are sung.",
+  "legend": [
+    {
+      "text": "When the river-goddess Vegavati rushed to drown Brahma's yajna, Vishnu lay across the waters as a dam, the Vega-sethu that gives the place its name. In a second story the god rolled up his serpent bed and left Kanchi when the poet Thirumalisai Alvar's disciple was banished, and returned to lie down again at the poet's word, hence Sonnavannam Seida, 'he who did as told'.",
+      "attributedTo": "Temple sthala purana as recorded by koyil.org and devotional directories"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava to Chola (reported)",
+        "text": "A Pallava-period foundation is believed, and Chola inscriptions of Parantaka I, Rajendra I and the Kulottungas are reported from epigraphic collections cited in encyclopedia accounts; the epigraphic reports themselves were not opened, and a Sangam-era mention in the Perumpanarruppatai remains lead-sourced.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "Later teachers",
+        "text": "Vedanta Desika is held to have composed the Vegasetu Stotram here, and Manavala Mamunigal to have expounded the Sri Bhashya under Kidambi Nayanar in this temple.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Brahmotsavam (ten days)",
+    "Aippasi Poigai Alvar utsavam",
+    "Thai Magam, Thirumalisai Alvar's thirunakshatram",
+    "Vaikuntha Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "In Chinna (Little) Kanchipuram, about 1 km from the Varadaraja Perumal temple, with the Ashtabhujam shrine a short walk away."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham e-texts (parts I-V, verse-level)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Thiruvekka dhivya dhEsam",
+      "url": "https://divyaprabandham.koyil.org/index.php/thiruvekka/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "koyil.org"
+    },
+    {
+      "title": "Thiru Vekka temple",
+      "url": "https://www.divyadesam.com/hindu/temples/kanchipuram/tiruvekka-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Divyadesam.com"
+    },
+    {
+      "title": "Yathothkari Perumal Temple, Thiru Vekka",
+      "url": "https://garudaseva.org/temples/thiru-vekka",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Garuda Seva"
+    },
+    {
+      "title": "OpenStreetMap node 5471051603 (Yathoktakari / Sonnavannam Seytha Perumal)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/5471051603",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Yathothkari Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Yathothkari_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Divya Prabandham e-texts (fourteen pasurams verse-pinned; honest negatives: Bhoothathalvar absent from the whole Irandam Thiruvandhadhi, and no Thiruvaymozhi verse exists for this shrine) with koyil.org, divyadesam.com and garudaseva.org as witnesses. No HR&CE or TN Tourism page exists for this temple (three searches; one wrong tid explored and discarded) — disclosed. Coordinates: OSM node 5471051603 with Wikipedia 26 m away; the only non-OSM second witness is Wikipedia-family, so approximate, disclosed. Corrections: the seed's Bhoothathalvar credit is dropped; Thirumangai and Nammalvar added; the corpus spelling is வெஃகா (not வேக்கா); the Madal verse's attribution varies between editions (Siriya against Periya) and is recorded; Poigai's tank-birth is kept as tradition anchored by koyil.org; the seed's greenmesg source is robot-blocked and dropped.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Dravidian temple of two precincts with a granite wall; the reclining moolavar is rare stucco over the sanctum couch, resting in the reversed maru-sayana attitude with the head on the left arm. The vimana is Vedasara, and sources disagree on the gopuram's tiers (three or five).",
+  "rebuilding": "No rebuilding records were opened; the temple stands under HR&CE administration.",
+  "significance": "One of the 108 Divya Desams with fourteen pasurams by five Alvars, verified in the Project Madurai text with koyil.org concurring: Poigai Alvar (Mudal Thiruvandhadhi 77), Peyalvar (four verses of the Moonram Thiruvandhadhi), Thirumalisai (two), Nammalvar (Thiruviruttam 24) and Thirumangai (four, among them Thirunedunthandakam 8). The Thai Magam festival re-enacts the Thirumalisai legend with a procession to Orikkai.",
+  "ritualsNote": "The evening recitation includes the temple's own pasurams; the Panguni Brahmotsavam closes with theerthavari on the Sravanam star."
+}

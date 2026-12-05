@@ -1,0 +1,155 @@
+{
+  "id": "pavapuri-jal-mandir",
+  "slug": "pavapuri-jal-mandir",
+  "name": "Pavapuri Jal Mandir",
+  "altNames": [
+    "Pawapuri",
+    "Kamal Sarovar temple",
+    "Apapapuri"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Mahavira",
+    "Charan Paduka of Mahavira (the temple's inner deity)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 383621996 'Jal Mandir' (the mapped temple, religion=jain, wikidata-linked): centroid 25.0914335, 85.538894 - the adopted pin",
+      "Bihar Tourism's destination page embedded map pin 25.09163, 85.53896 - about 25 m away",
+      "The Jal Mandir article's coordinate 25.09111, 85.53861 - about 45 m away, agreeing closely"
+    ],
+    "state": "Bihar",
+    "city": "Pawapuri, Nalanda district",
+    "lat": 25.09143,
+    "lng": 85.53889,
+    "note": "Exact: the mapped temple feature with two further witnesses 25 m and 45 m away, all agreeing within about 70 m. This is a NEW pin (the seed carried no coordinates, honestly 'unverified'). The three Pawapuri monuments stay distinct in this record without duplication: the Jal Mandir marks the CREMATION spot in the tank; the Gaon Mandir commemorates the death-spot; the Samosharan marks the last sermon. The nalanda-mahavihara record stands about 10.8 km away and rajgir about 13.8 km - both far beyond the 1 km distinctness band the validation script asserts, and neither absorbed."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Pawapuri - Apapapuri, 'the sinless town' - in Nalanda district, Bihar, is among the holiest Jain tirthas: the place where Mahavira, the 24th Tirthankara, is held to have attained nirvana. The Jal Mandir, a white-marble Shvetambara temple shaped like a vimana (a chariot of the gods), stands in a lotus-filled tank reached by a 600-foot stone bridge, and marks the spot of his cremation; its inner deity is a very old Charan Paduka - the foot-impressions of Mahavira.",
+  "legend": [
+    {
+      "text": "Mahavira died on the night of Dipawali, the new-moon night of Kartik, at the age of 72, during a chaturmas stay at Pawapuri - the event the whole tirtha commemorates.",
+      "attributedTo": "Jain tradition (the traditional reckoning; the sources opened give the year variously as 527 and 528 BC - both carried as traditional)"
+    },
+    {
+      "text": "So many devotees took away pinches of the ashes and the sacred earth around the pyre that a great hollow formed, filled with water, and became the tank in which the temple now stands.",
+      "attributedTo": "Jain tradition, as told by the Pawapuri Tirth trust (the temple's own account)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "6th century BCE (traditional): the nirvana",
+        "text": "The sources opened give the traditional reckoning of Mahavira's nirvana variously as 527 and 528 BC; a scholarly architecture study repeats 528 BC. The event's dating belongs to traditional Jain chronology and is carried as such.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1760s: the present temple",
+        "text": "An architecture thesis dating the monument records the Jal Mandir's construction in the 1760s, in brick and lime mortar.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1910s: the Samosharan",
+        "text": "The sister Samosharan temple - the circular beehive-form shrine marking the last sermon - was built in the 1910s.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1920s: the marble cladding",
+        "text": "The Jal Mandir's renovation and marble cladding date to the 1920s, giving the brick-and-lime core its present white face.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Deepavali (Kartik Amavasya) - the Nirvana Mahotsav, when pilgrims commemorate Mahavira's nirvana",
+    "Pawapuri Mahotsav - a two-day state festival with fairs, held since 2017 (lead source)"
+  ],
+  "visiting": {
+    "howToReach": "Autos and taxis connect Pawapuri with Nalanda and Rajgir; Patna airport is about 101 km and Patna railway station about 90 km, with buses from Patna, Rajgir and Gaya.",
+    "bestSeason": "September to April, per Bihar Tourism.",
+    "officialUrl": "https://tourism.bihar.gov.in/en/destinations/nalanda/jal-mandir-pawapuri"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Jal Mandir, Pawapuri (destination page)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/nalanda/jal-mandir-pawapuri",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Bihar State Tourism Development Corporation, Government of Bihar (opened live: the cremation-spot marking, the Charan Paduka deity, the embedded map coordinate, the season)"
+    },
+    {
+      "title": "Pawapuri Jal Mandir (tourist place)",
+      "url": "https://nalanda.nic.in/en/tourist-place/pawapuri-jal-mandir/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nalanda District Administration, Government of Bihar (opened live: the cremation marking, the 528 BC traditional dating, the Charan Paduka, the access)"
+    },
+    {
+      "title": "Jal Mandir - Pawapuri Tirth (archived)",
+      "url": "https://web.archive.org/web/20151019012538/http://www.pawapuritirth.org/jal-mandir/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Pawapuri Tirth Organization, the Shvetambara trust that owns the temple (via Wayback - the live page transport-errored; the trust's own account: the vimana shape, the 600-foot bridge, the pinch-of-ashes tank origin)"
+    },
+    {
+      "title": "Critical Analysis of Jain Architecture in Bihar (thesis)",
+      "url": "https://jainqq.org/explore/034443/160",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Ravish Kumar, NIT Patna architecture thesis, 2018 (the measured description and the datings: construction 1760s, marble renovation 1920s, Samosharan 1910s; the 528 BC reckoning)"
+    },
+    {
+      "title": "Jal Mandir",
+      "url": "https://en.wikipedia.org/wiki/Jal_Mandir",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Shvetambara trust ownership, the 84-bigha tank measurement, the Gaon Mandir distinction, the 527 BC variant, the Deepavali pilgrimage, the coordinate witness)"
+    },
+    {
+      "title": "Pawapuri",
+      "url": "https://en.wikipedia.org/wiki/Pawapuri",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Apapapuri and Kamal Sarovar names, the Nirvana Mahotsav on Diwali night, the Pawapuri Mahotsav since 2017)"
+    },
+    {
+      "title": "OpenStreetMap way 383621996: Jal Mandir",
+      "url": "https://www.openstreetmap.org/api/0.6/way/383621996",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple feature)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt to the full standard with the Jain framing kept as the record's own: two officials opened live (Bihar Tourism's destination page and the Nalanda district page - both confirming the CREMATION-spot marking, correcting the seed's nirvana-place conflation), the temple's own trust account via Wayback (primary, with the live-fetch failure disclosed), a scholarly architecture thesis supplying the measured description and the 1760s/1910s/1920s datings, and the leads used only where flagged. The nirvana dating stays traditional with its 527/528 BC variance carried; the tank-origin tale is carried as the trust's tradition. Coordinates: the seed's 'unverified' becomes exact - the mapped OSM temple way with Bihar Tourism's embedded pin 25 m away and the lead's coordinate 45 m away; the nalanda and rajgir siblings stand 10.8 and 13.8 km off, well beyond the asserted bands.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A vimana-form temple standing in the tank: a square garbhagriha of about twelve by twelve feet with three doors, an eight-foot circumambulatory, a height of about 23.5 feet, and chhatri domes at the centre and the cardinal points - a brick-and-lime core finished in marble cladding. The tank, the Kamal Sarovar of about 84 bigha (16.8 acres), blooms with red lotuses, and a stone bridge about 600 feet long runs from the bank to the temple. The fish in the tank are protected and fed.",
+  "significance": "For Jains this is a nirvana-sthala of the final Tirthankara. The temple belongs to a Shvetambara trust - and a Digambara notice at Pawapuri asks its own devotees to direct their donations elsewhere - making the town a living example of the two orders sharing one sacred geography. The Jal Mandir is one of Pawapuri's five main temples.",
+  "ritualsNote": "Footwear is removed and modest dress is asked of pilgrims; the feeding of the tank's fish by priests and pilgrims continues as a living custom.",
+  "variants": "The nirvana year varies across opened sources - 528 BC (the district page and the thesis) against 527 BC (the lead article citing Dundas) - and both are carried as traditional reckonings, never flattened into one. The temple's construction appears as c. 1750 CE in unopened search snippets (not cited); the opened thesis datings (1760s build, 1920s marble) are carried instead. The Rajgir distance is given inconsistently (19 km against 38 km across lead pages) and is omitted rather than guessed. The trust site is a 2015 Wayback capture (the live domain transport-errored) - disclosed. The three monuments are kept distinct: Jal Mandir (cremation), Gaon Mandir (death-spot), Samosharan (last sermon) - this record is the Jal Mandir alone. Name variants: Pavapuri/Pawapuri, Apapapuri, Kamal Sarovar. Failed fetches: the trust's live jal-mandir page (transport error; Wayback used)."
+}

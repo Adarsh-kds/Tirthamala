@@ -1,0 +1,136 @@
+{
+  "id": "bhadrakali-nashik",
+  "slug": "bhadrakali-nashik",
+  "name": "Bhadrakali Temple, Nashik",
+  "altNames": [
+    "Bhadrakali Mandir, Nashik",
+    "Shri Bhadrakali Devi Mandir",
+    "Bhadrakali Devi Math",
+    "Janasthana Peetha (local identification)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Bhadrakali"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Yappe's named Bhadrakali Devi Mandir listing, K. Rajendra Vavre Chowk, linking the temple trust; actual Google embed q=20.0018621,73.7916862 (https://yappe.in/maharashtra/nashik/bhadrakali-devi-mandir/462200)",
+      "Wanderlog's same city-shrine address/Google place listing: 2Q2R+PMV, K. Rajendra Vavre Chowk, Nashik (https://wanderlog.com/place/details/1693142/bhadrakali-devi-mandir-shakti-peetha); Google-derived, not independent survey"
+    ],
+    "state": "Maharashtra",
+    "city": "Nashik",
+    "district": "Nashik",
+    "note": "Approximate reference for the city temple near K. Rajendra Vavre Chowk on Bhadrakali Road, replacing a Nashik city-centre pin. The directories identify this shrine but do not provide independent survey precision. Saptashrungi is a separate hill destination; this point is not its location.",
+    "lat": 20.001862,
+    "lng": 73.791686
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Bhadrakali Temple is an active goddess shrine in old Nashik, recognised locally as a guardian deity of the city. Its trust identifies it with the Janasthana peetha, while other pilgrimage interpretations associate that peetha with Saptashrungi near Vani; the city temple and hill shrine are distinct places.",
+  "legend": [
+    {
+      "text": "The temple trust relates the city shrine to Sati's chin falling at Janasthana. The Peetha Nirnaya transcription names Bhramari and Bhairava Vikritaksha for Janasthana; identifying that sacred name with a particular present-day temple is a later interpretation. The local account also regards Bhadrakali's image as self-manifested.",
+      "attributedTo": "Bhadrakali temple trust's local tradition; Peetha Nirnaya / Shakti Peetha Stotram, verse 45, in Green Message's transcription"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1790, institutional attribution",
+        "text": "The temple's Marathi history dates completion of the building to 1790 and associates its construction with Ganpatrao Patwardhan and Dikshit patronage. Pudhari's 2022 report also gives 1790 for rebuilding, although its patron narrative differs. The original document behind these accounts was not examined, so the date is retained as a reported building phase rather than a proven beginning of all worship here.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Continuing religious and educational activity",
+        "text": "The trust describes worship alongside traditional Sanskrit and Vedic study. Independent Marathi reporting in 2022 also records educational support, cultural programmes and the continuation of Navaratri observances. These accounts establish a functioning urban institution without supplying an uninterrupted chronology for every earlier century.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chaitra Navaratri",
+    "Sharad Navaratri",
+    "Ashvin Purnima observances described by the trust"
+  ],
+  "visiting": {
+    "howToReach": "The city shrine is on Bhadrakali Road in old Nashik, near K. Rajendra Vavre Chowk. Reach it by local road transport within Nashik and confirm the final approach in the busy neighbourhood. A visit to Saptashrungi near Vani requires a separate journey.",
+    "officialUrl": "https://bhadrakalidevimandir.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Bhadrakali Devi Mandir: Marathi institutional history",
+      "url": "https://bhadrakalidevimandir.org/information.html",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Shri Bhadrakali Devi Mandir (Shani Mandir) Sarvajanik Nyas, Nashik"
+    },
+    {
+      "title": "Bhadrakali Devi Mandir: institutional programmes",
+      "url": "https://bhadrakalidevimandir.org/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Shri Bhadrakali Devi Mandir (Shani Mandir) Sarvajanik Nyas, Nashik"
+    },
+    {
+      "title": "Nashik's Bhadrakali temple without a kalash, Gaurav Joshi, 29 September 2022",
+      "url": "https://pudhari.news/maharashtra/nashik/336701/nashik-bhadrakali-devi-temple-of-nashik-without-climax",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Pudhari"
+    },
+    {
+      "title": "Shakti Peetha Stotram: Sanskrit text and commentary, verse 45",
+      "url": "https://greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Green Message, devotional transcription"
+    },
+    {
+      "title": "Bhadrakali Devi Mandir, Nashik: named place and map embed",
+      "url": "https://yappe.in/maharashtra/nashik/bhadrakali-devi-mandir/462200",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Yappe"
+    },
+    {
+      "title": "Bhadrakali Devi Mandir: city-shrine address and place link",
+      "url": "https://wanderlog.com/place/details/1693142/bhadrakali-devi-mandir-shakti-peetha",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wanderlog"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified physical city shrine using its named public trust website and independent Pudhari reporting, with peetha evidence checked against actual Sanskrit verse and separated from modern commentary. D25: adopt the well-supported city-temple identity and preserve Saptashrungi as a distinct peetha alternative, not an unresolved physical address. Keep stable slug/name, qualify Janasthana alias, and remove unproven present-image deity inventory. Trust gives 1790 and eighteen-armed metal image; original foundation document not examined. Pudhari patron narrative is inconsistent; do not repeat conflated Shivaji/Chimaji history or 'only spireless temple' claim. English institutional translation is garbled and not proof of ancient foundation/university status. Gazetteer pages failed, dedicated Green Message page returned verification loader and DrikPanchang cache miss; no unread facts adopted. Named Yappe temple embed is used with approximate accuracy; Wanderlog is Google-derived and Sannidhi has reversed coordinate headings, so no independent exact witness. Existing claimant relationship with saptashrungi-vani remains; circuits untouched. Evidence: research/five-sites-mount-mary-to-thirukannamangai-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "significance": "Bhadrakali is worshipped as a gramadevata, or guardian goddess, of Nashik. The institution combines goddess devotion with recitation, music and educational support. Its Janasthana association is part of that living local tradition; uncertainty over an exclusive peetha identification does not make the physical city shrine unlocated.",
+  "variants": "The temple trust and Pudhari's local account associate Nashik's Bhadrakali with Janasthana. Green Message's commentary instead points to Saptashrungi near Vani. The Sanskrit verse supplies the sacred place-name and deity pair, not a modern street address. Both identifications are acknowledged; no exclusive ruling or merger of the two shrines is implied. Bhramari and Vikritaksha are therefore explained as the peetha's textual associations rather than asserted as a verified inventory of images here.",
+  "related": [
+    {
+      "siteSlug": "nashik",
+      "relation": "part-of",
+      "note": "The physical Bhadrakali city shrine is in old Nashik; its Janasthana identification is a local tradition with alternatives."
+    }
+  ],
+  "architecture": "The temple has the outward character of a multi-storeyed wada or math rather than a tall spired shrine. The trust describes a spacious building without a kalash and an eighteen-armed image made of panchadhatu, a traditional metal alloy. That description is an institutional account of the image, not an independent laboratory analysis. The absence of a spire is also reported by Pudhari; explanations that it concealed the shrine from attackers remain local historical tradition.",
+  "rebuilding": "The trust's website mentions renewal and reconsecration work without giving a reliable date. Its older programme notices should not be treated as a current construction announcement. The age of an image, the 1790 building attribution and later maintenance are separate questions.",
+  "ritualsNote": "The trust describes aarti, Saptashati recitation, women's bhajans and an Ashtami homa during Navaratri. Consult the institution for current services and festival arrangements. Its educational residence is described as serving students, so it should not be advertised as general family accommodation."
+}

@@ -1,0 +1,215 @@
+{
+  "id": "takht-hazur-sahib-nanded",
+  "slug": "takht-hazur-sahib-nanded",
+  "name": "Takht Sri Hazur Sahib, Nanded",
+  "altNames": [
+    "Hazur Sahib",
+    "Sachkhand Gurdwara",
+    "Abichal Nagar"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Granth Sahib"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 380132155 'Takhat Sachkhand Sri Hazur Abchalnagar Sahib' (centroid 19.152754, 77.318671)",
+      "Wikipedia infobox (19.1528, 77.3186), about 10-15 m apart and inside the mapped footprint",
+      "Encyclopaedia of Sikhism gazetteer (city-level 19°10′N 77°20′E), concurring at city resolution"
+    ],
+    "state": "Maharashtra",
+    "city": "Nanded",
+    "district": "Nanded",
+    "lat": 19.15275,
+    "lng": 77.31867,
+    "note": "The pin is the centroid of the mapped shrine footprint."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Takht Sri Hazur Sahib — fully, Takht Sachkhand Sri Hazur Abchalnagar Sahib — stands near the Godavari river at Nanded in Maharashtra and is one of the five takhts, the seats of religious authority in Sikhism. It marks the place where Guru Gobind Singh, the tenth Guru, spent his final weeks in 1708 and died on 7 October of that year, and where, according to Sikh tradition, he ended the line of personal Gurus by vesting the Guruship in the Guru Granth Sahib and the Khalsa. Within the shrine the Angitha Sahib marks the spot of the Guru's cremation; the present domed building was raised in 1832-37 under the patronage of Maharaja Ranjit Singh, and the surrounding city holds a wider circuit of gurdwaras associated with the Guru's last days.",
+  "legend": [
+    {
+      "text": "Local Sikh tradition, recorded in modern accounts of the shrine, holds that Guru Nanak visited Nanded with his musician Mardana, meditated at a spot on the riverbank, and told Mardana that this had been his place of penance in the Satya Yuga — promising that in his tenth form he would return there and establish the realm of truth, sach khand. The tradition further holds that Guru Gobind Singh's cremation in 1708 took place on that same spot, and that the shrine's inner realm, Sachkhand, answers Nanak's ancient word.",
+      "attributedTo": "Sikh oral tradition at Nanded, as recorded in the shrine's published literature and scholarly fieldwork on Nanded's pilgrimage sites"
+    },
+    {
+      "text": "Stories of detachment cling to the river ghats nearby: at Nagina Ghat the Guru is said to have flung a costly ring presented by a devotee into the Godavari, and at Hira Ghat to have returned a diamond gifted by the emperor — inviting the givers to look into the water, where they saw the riverbed glittering with jewels.",
+      "attributedTo": "Sikh tradition of the Nanded ghats, as recorded in encyclopaedic and scholarly accounts of the shrine"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "July to September 1708",
+        "text": "Guru Gobind Singh travelled south with the camp of Emperor Bahadur Shah and reached Nanded on the Godavari towards the end of August 1708, staying on when the emperor marched on. Here he met the bairagi ascetic Madho Das, initiated him into the Khalsa as Banda Singh Bahadur in the first week of September, and despatched him towards the Punjab — the beginning of Banda's rising. Bhai Daya Singh and Bhai Dharam Singh, two of the first Five Beloved Ones, later died at Nanded; their cremation is marked within the shrine compound.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4,
+          5,
+          10
+        ]
+      },
+      {
+        "era": "October 1708",
+        "text": "The Guru was stabbed in his quarters by a Pathan assassin — named Jamshed Khan in some accounts, Gul Khan in others, and said in the tradition to have been sent by Wazir Khan of Sirhind; the sources agree that he struck alone or with one companion, that the Guru himself killed one attacker, and that the wound at first healed but reopened when the Guru drew a strong bow. Sikh tradition, carrying near-contemporary sources, holds that he then told the Khalsa that the line of personal Gurus had ended: the bani embodied in the Guru Granth Sahib and the body of the Khalsa would henceforth be their Guru. A Bhatt vahi entry of Talauda, brought to light by Giani Garja Singh, dates the installation to Wednesday 6 October 1708 and the death to 7 October; the 7 October date is given also by Britannica and by modern historians, one of whom notes the Persian-recorded aftermath — a mourning robe conferred on the Guru's adopted son Ajit Singh at Bahadur Shah's court on 10 November 1708. The langar begun at the Guru's instruction to Bhai Santokh Singh is said to have run uninterrupted since.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4,
+          6,
+          9,
+          10
+        ]
+      },
+      {
+        "era": "1708 to 1832",
+        "text": "The Sikhs who remained at Nanded tended a small shrine housing the Guru Granth; in the nineteenth century the management passed to Udasins, with an endowment of some 525 acres of land around the shrine, before local Sikhs — swelled by artisans come for the new building and soldiers of the Nizam of Hyderabad's army — resumed the religious services.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "1832 to 1837",
+        "text": "Maharaja Ranjit Singh financed the first large gurdwara on the cremation site — a domed building in the manner of Amritsar's Harmandir Sahib. The shrine board's own history gives the construction five years, 1832-1837, a span repeated by the state tourism department; a scholarly account, citing published shrine scholarship, dates Ranjit Singh's financing to 1832 and the laying of the inner sanctum's foundation to 1839 — the minor disagreement is carried.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          5,
+          9
+        ]
+      },
+      {
+        "era": "1920s to 1977",
+        "text": "The satellite sacred geography took its present shape: Gurdwara Langar Sahib on the river street (1920s), Mal Tekri (1929), Nagina Ghat (1968), Shikar Ghat (1971) and Mata Sahib Devan Ji (1976-77), among others.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "20 September 1956",
+        "text": "Control of the shrine and its dependent gurdwaras passed to a seventeen-member Gurdwara Board under the Nanded Sikh Gurdwaras Act passed by the Hyderabad legislature — the statutory basis of today's Gurdwara Sachkhand Board.",
+        "confidence": "certain",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "2006 to 2008",
+        "text": "For the tricentenary of the Guru's death and the Gur-ta-Gaddi — the '300 Saal' commemorations, whose main observances fell in October-November 2008 — the shrine and city were transformed: a new airport opened in 2008, the railway station was upgraded, and a fourteen-mile corridor linked the outlying gurdwaras into a pilgrimage parikrama. The relics were carried on a nationwide jagriti yatra from November 2007 to August 2008. The redevelopment also demolished older structures and homes around the complex, a loss documented by conservationists.",
+        "confidence": "certain",
+        "sources": [
+          5,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Dasahra (Dussehra) — the year's largest gathering, commemorating the conferring of the Guruship on the Guru Granth Sahib, with armed nagar kirtan, gatka and Nihang displays",
+    "Diwali, around the period of the Guru's passing",
+    "Hola Mohalla"
+  ],
+  "visiting": {
+    "howToReach": "Nanded is a railhead of consequence: the station is named Huzur Sahib Nanded and lies about a kilometre from the shrine, with direct and special trains linking it to Amritsar and the Punjab in the pilgrimage season. Shri Guru Gobind Singh Ji Airport, opened in 2008 for the tricentenary, is some 4 km away; the state bus stand is about 1.5 km from the complex. The shrine board houses pilgrims across its sarais and niwas and serves free langar.",
+    "bestSeason": "October to March; the Dasahra period is the most charged — and crowded — time to come.",
+    "officialUrl": "https://hazursahib.com"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Hazur Sahib",
+      "url": "https://en.wikipedia.org/wiki/Hazur_Sahib",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Nanded",
+      "url": "https://www.britannica.com/place/Nanded",
+      "type": "secondary",
+      "publisher": "Encyclopaedia Britannica",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Five Takht Sahibs",
+      "url": "https://sgpc.net/five-takht-sahibs/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "History — Takhat Sachkhand (Gurdwara Sachkhand Board site)",
+      "url": "https://hazursahib.com/web/history",
+      "type": "official",
+      "publisher": "Gurdwara Sachkhand Board, Takhat Sachkhand Sri Hazur Abchalnagar Sahib",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Takhat Sachkhand Sri Hazur Sahib, Abichal Nagar, Nanded (SGPC)",
+      "url": "https://sgpc.net/five-takht-sahibs/takhat-sachkhand-sri-hazur-sahib-abichal-nagar-nanded/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sikh pilgrimage sites in the city of Nanded in Maharashtra (Knut A. Jacobsen)",
+      "url": "https://ebrary.net/149754/religion/sikh_pilgrimage_sites_city_nanded_maharashtra",
+      "type": "secondary",
+      "publisher": "In Spaces of Religion in Urban South Asia (Routledge), via ebrary.net",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Guru Gobind Singh (biography)",
+      "url": "https://www.britannica.com/biography/Guru-Gobind-Singh",
+      "type": "secondary",
+      "publisher": "Encyclopaedia Britannica",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Hazur Sahib Gurudwara (destination page)",
+      "url": "https://maharashtratourism.gov.in/temple/hazur-sahib-gurudwara/",
+      "type": "official",
+      "publisher": "Directorate of Tourism, Government of Maharashtra",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "The Encyclopaedia of Sikhism, Vol. I (A-D), ed. Harbans Singh (full text)",
+      "url": "https://archive.org/stream/TheEncyclopediaOfSikhism-VolumeIA-d/TheEncyclopediaOfSikhism-VolumeIA-d_djvu.txt",
+      "type": "secondary",
+      "publisher": "Punjabi University Patiala (archive.org scan)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sachkhand Gurudwara of Nanded (district page)",
+      "url": "https://nanded.gov.in/en/tourist-place/sachkhand-gurudwara/",
+      "type": "official",
+      "publisher": "District Collector Office Nanded, Government of Maharashtra",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 380132155 (Takhat Sachkhand Sri Hazur Abchalnagar Sahib)",
+      "url": "https://openstreetmap.org/api/0.6/way/380132155.json",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). Institutional layer opened: the Gurdwara Sachkhand Board's own site (hazursahib.com — domain authenticity checked via board structure, convergence with SGPC and two Maharashtra government pages; treated as institutional, not state-verified, and set as officialUrl), the SGPC Hazur-specific page, the Maharashtra tourism destination page and the Nanded district page (the latter retrieved through the search integration's page fetch after direct fetch failed — caveat disclosed). Scholarly layer: Jacobsen's Routledge chapter (opened) and the Encyclopaedia of Sikhism full text (archive.org) for the Abchalnagar entry; an OUP chapter page (Grewal) was opened at abstract level for the 7 October 1708 date and succession framing — PDFs of two specialist essays would not fetch, flagged. The day-level 1708 chronology (6-7 October) is presented as the tradition's own records (Bhatt vahi of Talauda; Sri Gur Sobha; rahitnamas) relayed through scholarly and tertiary layers, with the assassin's name varying across sources (Jamshed Khan / Gul Khan; patron Wazir Khan per tradition) — stated neutrally without adjudication. The 1832-37 construction is now multi-source (board, state tourism, scholarship) with an 1839 inner-sanctum variant carried. EXCLUDED: the 2024-26 board-act controversy (aggregator-reported; underlying news links not opened). Coordinates: exact — the mapped OSM footprint, the Wikipedia infobox and the encyclopaedia gazetteer agree.",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "The principal centre of Sikh pilgrimage in the Deccan — Maharashtra's tourism department calls Nanded the second holiest Sikh city after Amritsar, and the district administration likens it to a 'Kashi of the South'. The shrine's distinct weight lies in what happened here in October 1708 — the death of the tenth Guru and, in the tradition's own telling, the transfer of the Guruship to the scripture (Gur-ta-Gaddi) — and in its ritual conservatism: Hazur Sahib preserves early practices largely set aside elsewhere, including the seating of the Dasam Granth alongside the Guru Granth Sahib, an evening ceremony in which the Guru's weapons are displayed, and the sandalwood tilak applied to priests and local devotees. The pilgrimage tradition holds that every Sikh should visit Hazur Sahib at least once before the age of sixty.",
+  "architecture": "The present shrine, raised in 1832-37 on a high base, reads as two storeys but is technically four, with basement rooms and a small square chamber on the second floor bearing a gilded ribbed dome, a tall gilded pinnacle and an umbrella-shaped finial; the first-floor roof corners carry domed kiosks on octagonal pedestals, and oriel windows and an ornate roof-top railing enrich the exterior. The interior, in white marble with floral inlay on the lower walls and stucco and mirror-and-gilt (tukari) work above and on the ceiling, deliberately echoes the Harmandir Sahib at Amritsar, blending Mughal and Sikh elements. At the heart of the complex is the Angitha Sahib, the inner room over the cremation spot, its walls sheathed in gold plate; behind the two sanctums — one seating the Guru Granth Sahib (carried within to a marble platform at night) and one the Dasam Granth — lies a vault holding the Guru's relics, entered only by the head priest: a chakra, a broad sword, a steel bow and arrow, a gurj, a small kirpan, five golden swords, a golden dagger, a matchlock gun, a quiver of thirty-five arrows and a steel shield studded with precious stones. The complex also contains the Bunga Mai Bhago and the room marking the cremation of Bhai Daya Singh and Bhai Dharam Singh.",
+  "rebuilding": "Continually enlarged since Ranjit Singh's masonry of the 1830s, with later Sikh rulers adding donations. The decisive modern rebuilding came in 2006-08 for the tricentenary, when the parikrama corridor around the main shrine was redesigned to hold large congregations, new marble cladding and ancillary buildings transformed the complex, and a fourteen-mile road linked the outlying gurdwaras — at the documented cost of demolishing historic structures and roughly 750 homes of Sikhs living around the takht. Expansion continues along the parikrama route.",
+  "ritualsNote": "Hazur Sahib consciously preserves the shrine's early liturgical world. The day opens with Asa di Var and continuous recitation; the Guru Granth Sahib is seated in the room before the sanctum by day and carried within at night. In the evening the pujari performs a relic darshan, displaying the Guru's weapons one by one — a ceremony, like the arati preserved here long after most gurdwaras set it aside, without parallel in the Punjab. Sandalwood tilak is applied to the foreheads of priests and local devotees, a practice the tradition traces to the Guru himself. Historical sources also record the ritual offering of goats to anoint the weapons in earlier times; scholarly fieldwork reports the practice now confined, if at all, to the opening of the great Dasahra procession. In another annual rite, the weapons are carried to the Godavari and ceremonially bathed. Langar runs continuously, as it has, by tradition, since 1708."
+}

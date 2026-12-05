@@ -1,0 +1,143 @@
+{
+  "id": "bairat-ambika",
+  "slug": "bairat-ambika",
+  "name": "Ambika Temple, Bairat",
+  "altNames": [
+    "Viratnagar Ambika Peetha",
+    "Virat Shakti Peeth",
+    "Ambika Shaktipeeth",
+    "Virata Shakti Peetha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Ambika",
+    "Amrita (Bhairava, in the peetha tradition)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Viratnagar town article, https://en.wikipedia.org/wiki/Viratnagar : 27.433189,76.181591; rechecked 2026-11-06, town only, not the Ambika shrine"
+    ],
+    "state": "Rajasthan",
+    "city": "Viratnagar (Bairat)",
+    "district": "Kotputli-Behror",
+    "lat": 27.43319,
+    "lng": 76.18159,
+    "note": "Viratnagar town-area reference only. The Ambika shrine has not been independently geolocated; this pin must not be used for final temple directions."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "The Ambika shrine associated with Virata is worshipped in the Viratnagar (Bairat) region of Rajasthan. Official tourism documents recognise an Ambika Temple at Viratnagar, but the precise shrine location and its identification in the wider peetha tradition still require clarification.",
+  "legend": [
+    {
+      "text": "The Pithanirnaya tradition names Virata as a seat of Ambika with Bhairava Amrita and associates it with Sati’s toes. The text’s anatomical expression does not consistently settle right versus left in later accounts. Connecting this sacred seat to a modern temple is a separate question from the devotional meaning of the list.",
+      "attributedTo": "Pithanirnaya tradition, in the Green Message edition and the De Gruyter appendix on peetha lists"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Modern official recognition",
+        "text": "Rajasthan Tourism procurement documents and a Government of India tourism-project list include Ambika Temple among the Viratnagar destinations, alongside Bijak and Jainnasiya. This confirms official recognition of a shrine under that regional name, but neither document supplies a foundation date, a measured building history or coordinates for its sanctum.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Reach the Viratnagar region by road from Jaipur. DD News and a regional newspaper identify Papdi village with the Ambika shrine, but the final temple approach and identification should be confirmed locally. This record retains a town-area reference, not a verified temple entrance.",
+    "officialUrl": "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/tender-pdf/BIDDOC.pdf"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tourism development procurement document: Viratnagar Ambika Temple",
+      "url": "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/tender-pdf/BIDDOC.pdf",
+      "type": "official",
+      "publisher": "Department of Tourism, Rajasthan",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Tourism schemes annexure: Viratnagar Ambika Temple",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc202488369701.pdf",
+      "type": "official",
+      "publisher": "Government of India / Press Information Bureau",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Virata Shakti Peetha: Pithanirnaya verse 55",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/virata_shakti_peetha.php",
+      "type": "secondary",
+      "publisher": "Green Message",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Appendix: A Prototypical 51 Pitha List, p. 473",
+      "url": "https://uplopen.com/chapters/12396/files/2df73e2d-2f67-4f0a-8277-950cb7e5fade.pdf",
+      "type": "secondary",
+      "publisher": "De Gruyter, 2026; UPL Open",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Shri Ambika Shaktipith, Viratnagar: dated pilgrimage account",
+      "url": "https://gyandutt.com/2023/06/06/shri-ambika-shaktipith-viratnagar/",
+      "type": "lead",
+      "publisher": "Gyan Dutt Pandey",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Urban local body bill status, 2024: Viratnagar under Kotputli-Behror",
+      "url": "https://msrgy.rajasthan.gov.in/Content/public/Downloads/March_2025/ef29c677-b0b3-4905-883c-626328c08d9d.pdf",
+      "type": "official",
+      "publisher": "Government of Rajasthan",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Viratnagar town reference",
+      "url": "https://en.wikipedia.org/wiki/Viratnagar",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Lok Sabha reply 1697, Rajasthan Swadesh Darshan projects, 31 July 2023",
+      "url": "https://tourism.gov.in/sites/default/files/2023-08/H-usq.1697%20for%2031.07.2023.pdf",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Shaktipeeths formed from the limbs of Sati, 14 October 2026",
+      "url": "https://ddnews.gov.in/shaktipeeths-formed-from-the-limbs-of-sati-eternal-symbols-of-religious-faith-and-cultural-unity/",
+      "type": "official",
+      "publisher": "DD News / Prasar Bharati, with IANS input",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Ambika temple at Papdi, 3 October 2024",
+      "url": "https://www.haribhoomi.com/state-local/rajasthan/news/navratri-special-every-shaktipeeth-immense-see-sitting-at-home-know-recognition-and-importance-50598",
+      "type": "secondary",
+      "publisher": "Haribhoomi, Sudhir Singh",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "notes": "Revisited 2026-11-06. Rajasthan Tourism tender p.25 and Ministry of Tourism parliamentary reply independently confirm official recognition of an Ambika Temple at Viratnagar. DD News (14 October 2026; IANS input) and Haribhoomi (3 October 2024) identify Papdi; Haribhoomi also calls it Mansa Mata. These are locality leads, not independent shrine coordinates. DD News names Bijak hill without map evidence; no Buddhist-site point substituted. Private guide points 27.441069,76.17038 and 27.4529,76.1824 remain unproven. Town reference rounded from re-opened article and explicitly area only. Classical Ambika/Manasa identification and exact shrine location remain unresolved; keep draft/needs-review. Earlier scholarly appendix could not be reopened (403), so its old accessed date retained. Drik Panchang and YatraDham full pages, and official PDF screenshots, were inaccessible. No ancient construction date or rock-art dating adopted. Evidence: research/five-sites-abhayapradhan-to-aravindalochana-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "significance": "Viratnagar is the regional identification followed here because it has both official tourism recognition and textual-pilgrimage support. The ancient Buddhist remains at Bairat belong to a different monument and do not establish the age of Ambika worship. Likewise, the Ambika Mata temple at Jagat near Udaipur is a separate shrine.",
+  "variants": "A modern scholarly compilation lists Ambika in Viratnagar and Manasa near Viratnagar as separate suggested identifications, alongside Dantakali at Birajpur in Nepal and an unspecified West Bengal location. Popular Papdi/Papri and Bharatpur descriptions do not yet establish a uniquely corroborated shrine point. Jagat’s Ambika temple near Udaipur is distinct.",
+  "architecture": "A dated pilgrim account from June 2023 describes a small hill shrine approached by steps, with a sign identifying it as Ambika Shakti Peeth. This is useful evidence of a visited place, but is not an archaeological survey. A construction period, architectural school and original patron have not been securely established.",
+  "rebuilding": "No documented sequence of rebuilding has been established for the shrine. Tourism development listings should not be treated as proof that a particular restoration was completed.",
+  "ritualsNote": "A verified temple-specific festival calendar and ritual schedule have not been established. Confirm observances with the local custodians."
+}

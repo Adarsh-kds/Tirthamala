@@ -1,0 +1,174 @@
+{
+  "id": "naimisharanya",
+  "slug": "naimisharanya",
+  "name": "Naimisharanya",
+  "altNames": [
+    "Naimisaranya",
+    "Neemsar",
+    "Nimsar",
+    "Nimkhar",
+    "Thirunaimisaranyam",
+    "Naimisharanyam",
+    "Nimisharanya"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "deities": [
+    "Vishnu (Naimishnath, Devaraja)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 1197279690 (place=village, 'Naimisharanya'): 27.3511877, 80.4851978 - a surveyed village feature within the kshetra, found via the photon geocoder",
+      "Sitapur district Religious Places page: the Misrikh complex is '10 KM away' from Naimisharanya - the separation check that fixes the kshetra against the rail town",
+      "The Chakra Tirtha tank itself is unmapped in every source opened (photon has no Nimsar tank or shrine feature), so no shrine-level point exists to prefer"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Naimisharanya (Nimsar)",
+    "district": "Sitapur",
+    "lat": 27.35119,
+    "lng": 80.4852,
+    "note": "Town-record convention: the pin marks the kshetra core on the surveyed OSM village node, approximate by design and not identifying any single shrine. The previous pin (27.3486, 80.4864, from the Naimishnath temple's Wikipedia infobox) moves about 310 m north-west onto the village node, which also de-duplicates this hub record from the separate Devaraja Perumal temple record's pin about 240 m south-west. Misrikh town (27.4327, 80.5315) and its Misrikh Tirath railhead lie about 10 km north-east and are deliberately excluded - Misrikh is a separate town with its own Dadhichi-Sitakund complex, not this kshetra."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Naimisharanya, today's Nimsar (Nimkhar) on the Gomati in Sitapur district, Uttar Pradesh, is the forest-kshetra that opens the Mahabharata: the grove where, after Saunaka's twelve-year sacrifice, the bard Ugrashravas Sauti recited the epics and Puranas to the assembled sages. Its centre is the Chakra Tirtha tank, and it counts as a Divya Desam sung by Thirumangai Alvar and among the eight Swayam Vyakta kshetras of Sri Vaishnava listing - the Vishnu shrine itself, Naimishnath (Devaraja), is held in this atlas as its own separate record.",
+  "legend": [
+    {
+      "text": "Brahma, asked by the twenty-eight thousand sages led by Indra to show the holiest ground, flung his discus from his seat on Kailas; it fell at Naimisharanya and opened the earth, creating the Chakra Tirtha, while three and a half crore tirthas settled within ten miles of the spot.",
+      "attributedTo": "Local tradition, recorded in the 1905 Sitapur District Gazetteer and told by the Sitapur district administration's own page"
+    },
+    {
+      "text": "The Mahabharata's first section has Ugrasrava Sauti, fresh from Janamejaya's snake-sacrifice, recite Vyasa's Bharata to the sages who have just completed Saunaka's twelve-year sacrifice in the Naimisha forest - the recitation-seat from which much of the Puranic corpus is framed.",
+      "attributedTo": "Mahabharata, Adi Parva, Section I (Ganguli translation, read on Wisdom Library)"
+    },
+    {
+      "text": "The name is derived from nimisha, the twinkling of an eye - the forest where the sage Gauramukha destroyed an army of asuras in that instant.",
+      "attributedTo": "Etymology recorded in the 1905 gazetteer"
+    },
+    {
+      "text": "Thirumangai Alvar sang ten verses of repentance and surrender on Naimeesaranayam, each closing with the refrain that the Lord who stays there is his refuge.",
+      "attributedTo": "Thirumangai Alvar, Periya Thirumozhi 1.6 (pasurams 998-1007, read in the Project Madurai translation)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Epic-Puranic frame-story",
+        "text": "The Naimisha forest is the recitation-seat framing the Mahabharata and several Puranas: the opened Adi Parva passage names Saunaka's twelve-year sacrifice and Sauti's recitation there.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "Alvar hymn",
+        "text": "Thirumangai Alvar's decad on Naimisaranyam stands as Periya Thirumozhi 1.6; a search of the opened Prabandham part 1 (the verses of the seven other Alvars) finds no other mention, so the Mangalasasanam is his alone.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Mughal record",
+        "text": "The Ain-i-Akbari notes Nimkhar as possessing a large fort, temples and a reservoir - an early historical witness to the Chakra Tirtha complex.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1805",
+        "text": "The fort on the mound south-west of the tank was reportedly rebuilt in 1805.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Phagun parikrama, ending at Misrikh on the full moon",
+    "The monthly Chakra Tirath fair on the last day of the dark half",
+    "The monthly Lalta Debi fair on the fourteenth of the bright half"
+  ],
+  "visiting": {
+    "bestSeason": "Winter is the most comfortable; full-moon and amavasya bathing days are the busiest.",
+    "howToReach": "Nimsar lies on the Gomati in Sitapur district, reached by road from Sitapur and from Lucknow; the nearest railhead is Misrikh Tirath, about 10 km north-east - Misrikh being a separate town, not the kshetra.",
+    "officialUrl": "https://sitapur.nic.in/tourist-place/chakra-tirth/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sitapur District Gazetteer (Nevill, 1905)",
+      "url": "https://archive.org/download/dli.ministry.08651/GR041_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "United Provinces Government Press (via Internet Archive, full text read: the discus legend, the nimisha etymology, the hexagonal tank, the Lalita Devi as chief temple, the Ain-i-Akbari fort record, the 1805 rebuild, the parikrama and the fairs)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 2 (Hart translation), Thirumangai Alvar",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (Periya Thirumozhi 1.6, pasurams 998-1007, on Naimeesaranayam, read in translation)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 1 (Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0621_eng.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the verses of the seven other Alvars searched: no other Naimisaranyam mention - the Mangalasasanam is Thirumangai's alone)"
+    },
+    {
+      "title": "Mahabharata, Adi Parva, Section I (Ganguli translation)",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc3860.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdom Library (Saunaka's twelve years' sacrifice in the Naimisha forest and Sauti's recitation - the frame-story, opened in the translation)"
+    },
+    {
+      "title": "Chakra Tirth",
+      "url": "https://sitapur.nic.in/tourist-place/chakra-tirth/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Sitapur, Government of Uttar Pradesh (re-opened live: Brahma's wheel opening the earth, the purifying bath)"
+    },
+    {
+      "title": "Religious Places, District Sitapur",
+      "url": "https://sitapur.nic.in/religious-places/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Sitapur (the anchor shrines - Chakratirth, Lalita Devi, Vyas Gaddi, Soot Gaddi, Hanuman Garhi, Panch Pandav - and the Misrikh-Dadhichi complex 10 km away)"
+    },
+    {
+      "title": "OpenStreetMap node 1197279690: Naimisharanya (village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1197279690",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Swayam Vyakta Sthalams (Shlokam)",
+      "url": "https://shlokam.org/shloka/swayam-vyakta-sthalam.htm",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Shlokam (the Swayam Vyakta membership listing, retained from the record's earlier sources; not re-opened this pass, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The hub record is re-grounded on two primaries opened in full text - the 1905 Nevill Sitapur gazetteer (the discus legend with the three-and-a-half-crore tirthas, the hexagonal 120-foot tank, Lalita Devi as chief temple, the Ain-i-Akbari witness, the 1805 fort rebuild, the parikrama route and the monthly fairs) and the Ganguli Adi Parva translation on Wisdom Library (the Saunaka-Sauti frame-story verbatim) - plus two live official district pages (the Chakra Tirth page re-opened; the Religious Places page verifying every anchor shrine) and the Project Madurai Prabandham (Thirumangai's decad 1.6 read in translation, with the part-1 search establishing no other Alvar sang it). Hub scope held: the Devaraja Perumal temple record stays separate (its pin de-duplicated from this one), the Lalita shrine is an anchor not a record, and Misrikh's Dadhichi complex is excluded with the 10 km separation stated. Coordinates: the pin moves 310 m onto the surveyed OSM village node under the town convention, approximate by design with the tank itself unmapped everywhere (disclosed). Dropped as unverified: the Ramayana horse-sacrifice legend and the '45 miles from Lucknow' distance. Failed fetches: none (Britannica and UP Tourism skipped per known blocks; Incredible India has no Naimisharanya page).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A town-scale sacred geography rather than a single monument. The kshetra centres on the nearly hexagonal Chakra Tirtha tank, about 120 feet across as the gazetteer measured it, ringed by companion tanks - Panch Prayag beside the Lalita Devi temple, Godavari, Kashi, Gangotri and Gumti. Around them stand the Lalita Devi temple, the chief temple of the old settlement; Vyas Gaddi and Soot Gaddi beside the tank, honouring the dividing of the Vedas and the Sauti-Saunaka discourse; Hanuman Garhi with its large Hanuman image; the Naimishnath (Devaraja Perumal) shrine held in its own record; and a ruined fort mound over the Gomti to the south-west.",
+  "significance": "Naimisharanya is the Puranic seat of recitation itself - the grove in which the epics and Puranas are imagined as first spoken to the sages - a Divya Desam sung by Thirumangai Alvar, and the northern anchor of a sacred geography that runs ten kilometres to Misrikh, where the traditional parikrama ends.",
+  "ritualsNote": "Pilgrims bathe in the Chakra Tirtha; the month-long parikrama of the Phagun month walks from Naimisharanya through Korauna and Hardoi villages to end at Misrikh's tank on the full moon.",
+  "variants": "The seed's Ramayana elements - Rama's horse sacrifice performed here with Lava and Kusha reciting the epic - could not be verified from any opened source this pass and are not asserted; the Mahabharata frame, by contrast, is now quoted from the opened Adi Parva translation. The Swayam Vyakta membership rests on the retained Shlokam lead (and the district's own pages are silent on it), so it is carried in the summary with that attribution. Spelling variants confirmed across sources: Naimisharanya / Naimisaranya / Neemsar / Nimsar / Nimkhar (the gazetteer's spelling, added to altNames) / Nimisharanya, and the district page's own 'Namisharanya'; the Divya Desam name appears as Thirunaimisaranyam / Naimeesaranayam. The kshetra-vs-Misrikh geography is the record's key correction risk: the Dadhichi ashrama and Sitakund belong to Misrikh, 10 km north-east, and belong to no record here; the parikrama, however, legitimately links the two. The 1905 gazetteer's '45 miles north of Lucknow' distance is period road mileage and is not restated. No separate Naimish Lalita Devi record exists in the atlas (the lalita-devi record is Prayagraj's), so the shrine is described as an anchor of the kshetra."
+}

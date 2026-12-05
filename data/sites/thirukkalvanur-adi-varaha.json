@@ -1,0 +1,158 @@
+{
+  "id": "thirukkalvanur-adi-varaha",
+  "slug": "thirukkalvanur-adi-varaha",
+  "name": "Thirukkalvanur Temple, Kanchipuram",
+  "altNames": [
+    "Thirukkalvanur",
+    "Tirukkalvanur",
+    "Thirukalvanur",
+    "Thirukkalvanoor",
+    "Adivaraha Perumal Shrine"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Adi Varaha Perumal (Vishnu, Varaha)",
+    "Anjilaivalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 368576617 'Kamakshi Amman Temple' (label point 12.8405896, 79.703254) — the host complex; no OSM node for the shrine itself exists in any query variant",
+      "Wikipedia Thirukkalvanur infobox (12.840845, 79.703205), ~18 m from the Kamakshi point — same lineage, complex-level",
+      "The atlas's own verified kamakshi-kanchipuram record at the same point"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram (inside the Kamakshi Amman Temple)",
+    "district": "Kanchipuram",
+    "note": "CO-LOCATED SHRINE: the pin deliberately denotes the Kamakshi Amman temple complex, within which the shrine stands beside the central sanctum; sub-complex precision is not honestly available and is not claimed. This intentional overlap with the parent temple record is documented, not deduplicated.",
+    "lat": 12.8406,
+    "lng": 79.7033
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thirukkalvanur ('the sacred town of the Thief') is one of the 108 Divya Desams of the Srivaishnava tradition and the unlikeliest of them: a small Vishnu sannidhi kept inside the precincts of a great Shakti temple, the Kamakshi Amman temple of Kanchipuram, where it stands against the Gayatri Mandapam just outside the goddess's sanctum. Vishnu is worshipped here as Kalva Perumal, also called Adi Varaha Perumal, in standing posture, with Anjilai Valli Nachiyar as consort. Devotional accounts hold that the original Thirukkalvanur shrine stood a little distance away and fell into ruin, after which the image was moved into the Kamakshi temple — when and from where, no available source says. The name preserves a joke of the goddess: Vishnu, caught eavesdropping, was nicknamed 'Kalvan', the thief.",
+  "legend": [
+    {
+      "text": "A quarrel in Vaikuntha: Vishnu cursed Mahalakshmi with a dark complexion, and she came to Kanchipuram to seek Kamakshi's help and regain her form through penance. When Vishnu followed and, finding her in conversation with the goddess, hid himself to listen, Kamakshi noticed him, smiled, and nicknamed him 'Kalvan' — the thief. His sannidhi within her temple preserves the joke in the place-name. A related local explanation says Vishnu resides here because he is Kamakshi's brother.",
+      "attributedTo": "Local sthala purana as retold by devotional sources (Divine Traveller, 108divyadesam.org, collectingmoments.in) — traditional, not historical"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally ascribed)",
+        "text": "Thirumangai Alvar is credited with the shrine's mangalasasana, but the verse-level basis is thin and is stated honestly: the place-name Thirukkalvanur appears nowhere in his Periya Thirumozhi or Thandakams (full negative check across the corpus), and the sole hook is the vocative 'kaLvA' in Thirunedunthandakam 8 (pasuram 2059, opening 'nIrakaththAy'), which tradition reads as addressing Kalva Perumal here — the same shared verse that names Neeragam, Kanchi-Ooragam, Karagam and Karvanam. The dedicated stanza cited for this desam comes from the post-Alvar 108 Thiruppathi Andhadhi.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Undated relocation",
+        "text": "The original Thirukkalvanur shrine stood 'a little away' from the Kamakshi temple and was lost to ruin; the deity was then installed inside the Kamakshi complex (devotional guides converge; the traditional dossier itself says no information on the original desam exists). No opened source dates the move or identifies the old site.",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Present arrangement",
+        "text": "The sannidhi functions inside the Kamakshi Amman temple against the Gayatri Mandapam, outer wall of the sanctum; a replica of Adi Varaha was in recent years placed in the Yathothkari (Thiruvekka) temple (a Sri Vaishnava Q&A records the practice of shrines changing position over time).",
+        "confidence": "certain",
+        "sources": [
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "No festival peculiar to the Adi Varaha sannidhi is attested in any opened source; the calendar is the Kamakshi complex's — the Panguni (March-April) float and chariot festivals, Vasanta Utsavam, Sankara Jayanti and Aadi Pooram"
+  ],
+  "visiting": {
+    "howToReach": "Plan this as a station inside a Kamakshi Amman temple visit rather than a separate destination: enter the complex near the Kanchipuram bus station and the Sankara Mutt, and ask for the Adi Varaha sannidhi against the Gayatri Mandapam just outside the goddess's central sanctum — temple staff point the way. Timings follow the Kamakshi temple (roughly 5:30-12:30 and 16:30-20:30 per a devotional guide; confirm locally). Combine with the town's other embedded Divya Desams at the Ulagalantha Perumal and Ekambaranathar temples.",
+    "bestSeason": "Year-round; the Kamakshi complex's Panguni festival season for the fullest observances."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, part 2 (Periya Thirumozhi + both Thandakams, 948-2081, Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 4 (2032-2790, both Thandakams, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Kanchipuram Kamakshi Amman Temple guide",
+      "url": "https://nammacalendar.com/en/temples/kamakshi",
+      "type": "secondary",
+      "publisher": "Namma Calendar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiru Kalvanoor",
+      "url": "https://divinetraveller.net/2024/02/thiru-kalvanoor.html",
+      "type": "secondary",
+      "publisher": "Divine Traveller (devotional travel)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Adi Varaha Perumal Temple, Kanchipuram (Divya Desam 54)",
+      "url": "https://108divyadesam.org/temples/kanchipuram-adi-varaha-perumal-temple",
+      "type": "secondary",
+      "publisher": "108divyadesam.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "thiru kaLvanUr (dhivya dhEsam dossier)",
+      "url": "http://acharya.org/dd/k/thiru-kaLvanUr.html",
+      "type": "secondary",
+      "publisher": "acharya.org (koyil.org's per-desam reference)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thirukkalvanur (lead)",
+      "url": "https://en.wikipedia.org/wiki/Thirukkalvanur",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 368576617 (Kamakshi Amman Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/368576617",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). CO-LOCATION VERIFIED: every opened substantive source — the traditional dossier (acharya.org), an editorial guide, devotional guides and Wikipedia's lead — places the Adi Varaha (Kalva Perumal) sannidhi INSIDE the Kamakshi Amman complex, against the Gayatri Mandapam; no source places the present shrine elsewhere, and the Kamakshi-attribution belongs to THIS record alone (not to Thiruneeragam, q.v.). THE DECISIVE CORPUS FINDING, stated in the record: Thirumangai's corpus never names Thirukkalvanur (full negative check, Tamil and English, PT proper and both Thandakams; PT 952's 'kaLvanEn' is the Alvar's self-description 'I became a thief', not a shrine); the sole hook is the vocative 'kaLvA' in Thirunedunthandakam 8 (pasuram 2059), a shared verse, and the dedicated stanza comes from the post-Alvar 108 Thiruppathi Andhadhi — the dossier itself admits 'no information on original divyadesam'. The undated relocation from a ruined original shrine is a well-converged TRADITIONAL account, never asserted as history. Facing west (dossier, devotional guides) vs south-east (editorial guide) carried unreconciled. Coordinates: approximate, complex-level by design — no shrine-level OSM object exists (photon empty in all variants); the intentional pin overlap with the verified kamakshi-kanchipuram parent is documented in the note. GUARDS HELD: distinct from srimushnam-bhuvarahaswamy (verified, a different Varaha temple) and from the Mahabalipuram Aadhi Varaha cave shrine — no conflation in any opened source; the seed's 'related' link to kamakshi-kanchipuram preserved.",
+    "lastChecked": "2026-11-17"
+  },
+  "related": [
+    {
+      "siteSlug": "kamakshi-kanchipuram",
+      "relation": "same-complex",
+      "note": "Divya Desam shrine housed inside the Kamakshi Amman Temple complex (Green Message; Wikipedia, lead)."
+    }
+  ],
+  "significance": "For pilgrims and map-makers alike, Thirukkalvanur's interest lies in its setting — a Vaishnava Divya Desam lodged within one of Shaktism's principal temples, in a town where several Divya Desams survive as small sannidhis inside larger complexes — and in its textual slimness, honestly stated: of the whole Nalayira Divya Prabandham as edited by Project Madurai, no verse actually names Thirukkalvanur. The shrine's place on the list of 108 rests on a traditional reading of a single word — the vocative 'kaLvA' ('O thief') in Thirumangai Alvar's Thirunedunthandakam 8 (pasuram 2059), the one item in that verse's litany of holy places without a place-name — and on a dedicated stanza in the post-Alvar 108 Thiruppathi Andhadhi of Pillai Perumal Aiyangar. It is a case study in how the Divya Desam catalogue pairs canon with local tradition.",
+  "architecture": "This is sannidhi-scale architecture inside a much larger Shakta complex. The shrine stands on the wall of the Gayatri Mandapam outside the Kamakshi sanctum, with the moolavar Kalva (Adi Varaha) Perumal standing and — per the shrine's own traditional dossier — facing west (one editorial guide says south-east; the disagreement stands unreconciled). Its notional vimana is the Vamana vimanam and its tank the Nithya Pushkarini, honoured within the Kamakshi complex rather than as structures of their own. Beside Perumal stands a Mahalakshmi image with two hands folded in worship, and devotees traditionally greet her before him.",
+  "rebuilding": "Nothing shrine-specific is attested. The rebuilding history that frames a visit is the host complex's (Pallava-period origins, rebuilds in the 14th and 17th centuries, the present five-acre layout); the one event specific to this shrine is the undated relocation of the deity from the ruined original shrine into the Kamakshi complex.",
+  "ritualsNote": "Worship is conducted as part of the Kamakshi temple's routine; no separately administered cult is attested. The distinctive local practice: the formless Lakshmi beside Perumal is greeted first, before the moolavar. The witnessing sage of the shrine's dossier is Ashvatta Narayana."
+}

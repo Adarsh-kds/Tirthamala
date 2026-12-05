@@ -1,0 +1,154 @@
+{
+  "id": "thirukannamangai-bhaktavatsala",
+  "slug": "thirukannamangai-bhaktavatsala",
+  "name": "Bhaktavatsala Perumal Temple, Thirukannamangai",
+  "altNames": [
+    "Thirukkannamangai",
+    "Tirukannamangai",
+    "Lakshmivanam",
+    "Perumpurakkadal Perumal",
+    "Bhaktaravi Perumal"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Bhaktavatsala Perumal (Vishnu)",
+    "Abhishekavalli Thayar (Kannamangai Nayaki)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project's actual named temple Google embed q=10.799764,79.586495 (https://tntemplesproject.in/2017/12/25/bhaktavatsala-perumal-tirukannamangai-tiruvarur/)",
+      "Wikipedia temple infobox: 10d47m58sN,79d35m13sE = 10.7994444,79.5869444 (https://en.wikipedia.org/wiki/Bhaktavatsala_Perumal_temple,_Tirukannamangai); about 61m away, independent provenance not established"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukannamangai",
+    "district": "Tiruvarur",
+    "note": "Approximate reference for this temple near Tiruvarur, on the western side of its large tank. Nearby published points agree but do not establish independent exact positioning. This is distinct from the Bhaktavatsala temple at Thirunindravur near Chennai; no surveyed entrance or sanctum is claimed.",
+    "lat": 10.799764,
+    "lng": 79.586495
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Bhaktavatsala Perumal Temple at Thirukannamangai, near Tiruvarur, is a Divya Desam praised by Thirumangai Alvar. The Vishnu shrine is associated with Lakshmi as Kannamangai Nayaki or Abhishekavalli, the Darshana Pushkarini tank, and a tradition of the divine wedding.",
+  "legend": [
+    {
+      "text": "Local tradition says Vishnu came here to marry Lakshmi. The bees associated with the goddess's shrine are understood as gods who attended the wedding and chose to remain. Sriram V's account connects this tradition with Muthuswami Dikshitar's composition Bhaktavatsalam; it does not establish that a single hive has survived unchanged since antiquity.",
+      "attributedTo": "Local temple tradition, discussed by Sriram V in The Gods, and the bees, 2014, and by Koyil.org"
+    },
+    {
+      "text": "Another devotional account remembers Kannamangai Andan, a disciple of Nathamuni, for devoted service and cleaning at the temple, and for ultimately merging with the Lord. This belongs to the shrine's religious memory rather than a dated biography established here.",
+      "attributedTo": "Dinamalar's temple account and local Srivaishnava tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar hymn tradition",
+        "text": "Thirumangai Alvar's Periya Thirumozhi 7.10 addresses Kannamangai. The devotional text index and Madhavakkannan V's named translation identify the sequence, while historian Chithra Madhavan confirms the temple's Divya Desam and Alvar association. This supports its literary identity, not a construction date for the surviving buildings.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Chola-period record and later inscriptions",
+        "text": "Madhavan reports a damaged Chola inscription and a 1583 record concerning a Ramanuja-kutam, or feeding house. She also discusses a 1621 consecration record, probably a reconsecration, and a later Nayak-period donation for offerings, the feeding house and repairs. These attest different phases of patronage; none alone proves an exact foundation year.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chithirai temple festival associated with Chitra Purnima",
+    "Kannamangai Andan observance on Thiruvonam in Aani"
+  ],
+  "visiting": {
+    "howToReach": "Thirukannamangai is reached by road from Tiruvarur on the route towards Kumbakonam. Tiruvarur is a nearby rail gateway. Use the HR&CE listing for the temple's current visitor information, and distinguish this village from similarly named Thirukkannangudi, Thirukkannapuram and Thirunindravur.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=14414"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Bhakthavatchala Perumal Temple, Thirukkannamangai, TM014414: contact and identity",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=14414",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Where the devotee is important, Chithra Madhavan, 30 December 2020",
+      "url": "https://www.newindianexpress.com/opinions/2020/dec/30/where-the-devotee-is-important-2242846.html",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "The New Indian Express"
+    },
+    {
+      "title": "The Gods, and the bees – Tirukkannamangai, Sriram V, 25 April 2014",
+      "url": "https://sriramv.com/2014/04/25/the-gods-and-the-bees-tirukkannamangai/",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Sriram V, first-hand visit and musical interpretation; originally The Hindu"
+    },
+    {
+      "title": "ThirukkaNNamangai: Srivaishnava temple tradition",
+      "url": "https://koyil.org/index.php/thirukkannamangai/",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Koyil.org"
+    },
+    {
+      "title": "Irandamayiram text index: Periya Thirumozhi 7.10, Kannamangai",
+      "url": "https://acharya.org/dp/index.php?dp=2",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Acharya.org, Srivaishnava Sampradhayam"
+    },
+    {
+      "title": "Periya Thirumozhi 7.10: Madhavakkannan V's translation, 4 February 2000",
+      "url": "https://www.ramanuja.org/sri/BhaktiListArchives/Article?p=feb2000/0021.html",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Ramanuja.org Bhakti List Archives, named devotional translation"
+    },
+    {
+      "title": "Bhaktavatsala Perumal, Tirukanna Mangai: temple map embed",
+      "url": "https://tntemplesproject.in/2017/12/25/bhaktavatsala-perumal-tirukannamangai-tiruvarur/",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Sri Bhaktavatsala Perumal temple: festival and local traditions",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=335",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Bhaktavatsala Perumal temple, Tirukannamangai: coordinate lead",
+      "url": "https://en.wikipedia.org/wiki/Bhaktavatsala_Perumal_temple,_Tirukannamangai",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened HRCE TM014414 contact page (identity/address; main page inaccessible), Madhavan's named historical account, Sriram V's original visit/musical interpretation, named 2000 hymn translation, Acharya text index, Koyil, Dinamalar and map leads. Hymn 7.10 is supported; direct Acharya text link failed, so do not claim original Tamil critical edition read. Inscriptions are historian-reported, not an independently examined epigraphic edition; 1621 may be reconsecration. Do not assign a precise ninth-century foundation. Distinct from Thirunindravur and other Kanna-name temples. Image-name and tower-level variations retained/omitted as appropriate; no hive continuity or healing guarantees. TTD 108 Divya Desams volume exceeds size limit; Commons photo pages cache-missed and search metadata's GPS-version tag alone is not latitude/longitude evidence. TN Temples Project's named map target and Wikipedia differ ~61m but provenance independence is unproven: downgrade old exact mean to an approximate named-site reference under D15. NIE sidebar 10.47,79.35 is not a usable decimal site coordinate. Old taluk discrepancy not claimed resolved; HRCE confirms village/district. Evidence: research/five-sites-mount-mary-to-thirukannamangai-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "A gateway tower leads into a walled temple with the large Darshana Pushkarini outside. The east-facing principal Vishnu image stands beneath the Utpala vimana. There are separate goddess and Garuda shrines and pillared spaces, including a pavilion traditionally related to the four Vedas. Sriram V describes the temple on the tank's western bank and the goddess shrine off the outer corridor. Published accounts count the gateway levels differently, so a precise storey count is not essential to identifying the building.",
+  "rebuilding": "The inscriptional history includes repairs and consecration activity, and the surviving complex has accumulated work from different periods. A precise ninth-century foundation, a full dynasty-by-dynasty building sequence, or the dating of every visible hall is not established by the evidence used here.",
+  "significance": "The temple belongs to the Divya Desam tradition and is also counted among the five Pancha Krishnaranya shrines. Its devotional literature emphasises the Lord's care for his devotees. Alvar poetry and later Carnatic music provide different layers of the place's religious memory; they should not be treated as interchangeable eyewitness records of the same building phase.",
+  "ritualsNote": "Garuda has a prominent place in local worship. Sriram V describes special clothing and an Amrita Kalasam sweet offering in his visit account. The temple guide also records thanksgiving through tirumanjanam and offerings of cloth. These are devotional practices; current services and festival dates should be checked with the temple rather than inferred from older accounts.",
+  "variants": "Bhaktavatsala, Bhaktaravi and Perumpurakkadal occur in accounts of this shrine, but writers differ in assigning names to principal and processional images. Madhavan also distinguishes the principal goddess's Kannamangai Nayaki name from the Abhishekavalli processional name. The association is retained without treating every name as a separate deity. Sriram V's seasonal beehive description is an observation and tradition reported in 2014, not a guarantee of its present condition."
+}

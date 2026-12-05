@@ -1,0 +1,89 @@
+{
+  "id": "anjaneri",
+  "slug": "anjaneri",
+  "name": "Anjaneri Hill",
+  "altNames": [
+    "Anjaneri Fort",
+    "Anjaneri Hills"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Hanuman",
+    "Anjani"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Indiahikes documented trek: upper Hanuman temple 19°55′19.68″N, 73°34′18.38″E = 19.922133, 73.571772",
+      "Mapcarta / OpenStreetMap worship node 3205666989: 19.92193, 73.57147, about 39 m away"
+    ],
+    "state": "Maharashtra",
+    "city": "Anjaneri",
+    "district": "Nashik",
+    "lat": 19.92213,
+    "lng": 73.57177,
+    "note": "Reference pin is the upper Hanuman temple on Anjaneri, not the lower Anjani Mata shrine, roadside temples, village or the whole plateau. Area accuracy reflects this hill-landscape record; no surveyed entrance or sanctum."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Anjaneri Hill near Trimbakeshwar in Nashik district is a pilgrimage landscape associated in local tradition with Hanuman’s birth and his mother Anjana. The route climbs past Anjani Mata’s shrine and a lake to the upper Hanuman temple.",
+  "legend": [
+    {
+      "text": "Local tradition regards Anjaneri as the place where Anjana gave birth to Hanuman in a cave. The hill’s pilgrimage connects mother and son through their separate shrines. This is a regional sacred tradition, not a historically demonstrated birthplace.",
+      "attributedTo": "Local tradition recorded by the Ministry of Tourism’s Incredible India"
+    },
+    {
+      "text": "The lake on the route is associated with Hanuman’s left footprint. Its outline becomes easier to see from above, but the explanation belongs to devotional tradition rather than a geological account of how the lake formed.",
+      "attributedTo": "Local tradition recorded by Incredible India and Indiahikes"
+    }
+  ],
+  "history": {
+    "periods": []
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "October to March is recommended by Incredible India. Monsoon rock steps can be slippery.",
+    "howToReach": "Reach Anjaneri village from the Nashik–Trimbakeshwar road, then follow the hill trail. The documented route passes the forest-department starting area and Anjani Mata’s temple before continuing to the upper Hanuman temple. Allow for a steep walk; the pin is uphill and is not a motor-vehicle destination.",
+    "closedSeason": "Access depends on local forest permissions and weather; confirm conditions before the climb.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/maharashtra/nashik/anjaneri-hills"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Anjaneri Hills",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/nashik/anjaneri-hills",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Anjaneri Fort Trek: documented route and GPS waypoints",
+      "url": "https://indiahikes.com/documented-trek/anjaneri-fort-trek",
+      "type": "secondary",
+      "publisher": "Indiahikes",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Anjaneri upper temple map",
+      "url": "https://mapcarta.com/N3205666989",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official tourism and independent documented trek corroborate shrines, legends and approach; independent OSM and Indiahikes upper-temple waypoints agree within about 39 m. Replaced rounded hill point with explicit upper Hanuman reference; retained area because record covers the entire hill pilgrimage. Anjani Mata waypoint on trek is separate, roughly 1 km northeast. Removed uncorroborated Jain cave dating, Raghunathrao retreat claim, 2017 reserve notification and misspelled/unopened Bhavartha Ramayana attribution. Removed conflicting numerical elevation. Gazetteer full PDF exceeded reader size and biodiversity report returned 403, so neither is claimed read or used to date the shrines. Indiahikes claim that no other Anjani temple exists rejected as unsupported.",
+    "lastChecked": "2026-10-31"
+  },
+  "significance": "Anjaneri brings together Hanuman devotion and a demanding hill walk. The upper temple presents Hanuman in child form in the national tourism account. Other regional traditions also associate different places with his birth; the Anjaneri claim is presented as local belief.",
+  "architecture": "The pilgrimage occupies a basalt hill landscape rather than one enclosed temple compound. Rock steps and steep paths link the lower plateau, Anjani Mata’s temple and the upper Hanuman shrine. Jain caves and temples also occur in the wider Anjaneri landscape; they should not be assigned the dates or identity of the modern Hanuman shrines without separate evidence.",
+  "rebuilding": "A dated foundation or rebuilding sequence for the hill’s Hanuman and Anjani Mata shrines has not been established in the sources reviewed.",
+  "ritualsNote": "Darshan involves distinct shrines along the ascent. A verified temple-specific festival calendar was not established; confirm observances locally.",
+  "variants": "Hanuman’s birthplace is associated with several regional sacred landscapes. Anjaneri’s claim is local tradition; it does not establish an exclusive historical birthplace."
+}

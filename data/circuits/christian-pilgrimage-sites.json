@@ -1,0 +1,68 @@
+{
+  "id": "christian-pilgrimage-sites",
+  "slug": "christian-pilgrimage-sites",
+  "name": "Christian Pilgrimage Sites",
+  "altNames": [],
+  "traditions": [
+    "christian"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of prominent Christian shrine basilicas and pilgrimage centres in India, gathered as a navigational convenience of this atlas.",
+  "members": [
+    {
+      "siteSlug": "velankanni-basilica",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bom-jesus-basilica",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "st-thomas-mount-chennai",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mount-mary-basilica-mumbai",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The love of Mary at Vailankanni (India): Letter to the Bishop of Thanjavur (1 August 2024)",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240801_lettera-vescovo-tanjore_en.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Dicastery for the Doctrine of the Faith, Holy See"
+    },
+    {
+      "title": "Address of Pope John Paul II: Visit to the Church of Mount Saint Thomas in Madras (5 February 1986)",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1986/february/documents/hf_jp-ii_spe_19860205_monte-s-tommaso.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Holy See (vatican.va)"
+    },
+    {
+      "title": "Basilica of Bom Jesus",
+      "url": "https://northgoa.gov.in/tourist-place/basilica-of-bom-jesus/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "North Goa District, Government of Goa"
+    },
+    {
+      "title": "History — Basilica of Our Lady of the Mount, Bandra",
+      "url": "https://www.mountmarybasilicabandra.in/history.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Basilica of Our Lady of the Mount, Bandra"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened Vatican primary documents (2024 DDF letter on Velankanni and 1986 papal address at St. Thomas Mount), North Goa District's official Basilica of Bom Jesus page, and Mount Mary Basilica Bandra's institutional history page, together with the four already-verified member records. Explicitly described as an illustrative editorial selection rather than a canonical circuit.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Christian pilgrimage in India encompasses both ancient St. Thomas traditions along the southern coasts and early modern shrines established during the Portuguese and later colonial eras. Among the four minor basilicas currently represented in the atlas, St. Thomas Mount in Chennai commemorates ancient apostolic tradition on the hillock south of Mylapore with a sixteenth-century Portuguese sanctuary; the Basilica of Bom Jesus in Old Goa, consecrated in 1605, enshrines the relics of St. Francis Xavier within a World Heritage church complex; the Shrine Basilica of Our Lady of Good Health at Velankanni in Nagapattinam district grew from sixteenth- and seventeenth-century Marian devotion under Franciscan and diocesan care and received minor-basilica rank in 1962; and the Basilica of Our Lady of the Mount at Bandra in Mumbai, rebuilt in 1904 on a sixteenth-century foundation, hosts the annual Bandra Fair.",
+  "significance": "Each of these shrines draws large multi-community crowds during annual feasts — such as the September feast of the Nativity of Mary at Velankanni and Bandra and the December feast of St. Francis Xavier at Old Goa — while remaining independent destinations rather than stops on a single canonical circuit.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not an ecclesiastical or traditional circuit, and is illustrative rather than exhaustive; other major Indian Christian pilgrimage centres (such as San Thome Basilica in Chennai, Malayattoor and Vallarpadam in Kerala, and Sardhana in Uttar Pradesh) exist outside the current four-site selection."
+}

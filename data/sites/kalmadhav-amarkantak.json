@@ -1,0 +1,155 @@
+{
+  "id": "kalmadhav-amarkantak",
+  "slug": "kalmadhav-amarkantak",
+  "name": "Kalmadhav Shaktipeeth, Amarkantak",
+  "altNames": [
+    "Kali Madhav",
+    "Kalmadhav Shaktipeeth",
+    "Kalamadhava Shakti Peetha",
+    "Kali Madhav Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kali (Kalmadhav)",
+    "Asitanga (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "GeoNames populated-place record for Amarkantak town (22.67486, 81.759084); retained at town level because no Kalmadhav shrine exists to map",
+      "Nearest mapped sacred features, about 275 m south: OpenStreetMap way 762779890 (Narmada Udgam Kund) at 22.672483, 81.759573 and the Anuppur district map point 22.672462, 81.759636 for the Narmada Udgam temple; the popular identification of the peetha with that complex is not adopted for the pin"
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Amarkantak",
+    "district": "Anuppur",
+    "lat": 22.6749,
+    "lng": 81.7591,
+    "altitudeM": 1048,
+    "note": "Area-level pin only. The Pithanirnaya tradition assigns Kalamadhava no location; no Kalmadhav or Kali temple appears in the district's official tourist lists, in OpenStreetMap, or in consistent popular usage; see the possible-duplicate link to the Narmada Udgam record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Kalmadhav (Kalamadhava) is a Shakti Peetha known from the fifty-one-peetha lists, named in the Pithanirnaya corpus with the goddess Kali and the Bhairava Asitanga, where Sati's buttock is said to have fallen. The lists point to the Sone-river country near Amarkantak in Anuppur district, Madhya Pradesh, the plateau where the Narmada, Sone and Johila rise. No distinct Kalmadhav temple exists on the ground today: pilgrims seeking the peetha are directed by popular websites to the Narmada Udgam temple complex, which the same lists treat as the separate Shondesh peetha.",
+  "legend": [
+    {
+      "text": "The Pitha-list tradition holds that when Vishnu's Sudarshana chakra dismembered Sati's body, her buttock (nitamba; the left in the Sivacarita recension) fell at Kalamadhava, where she is worshipped as Kali with Asitanga as Bhairava - the Tantrachudamani verse reads that at Kalamadhava the Devi is Kali, bestower of accomplishments, and the Bhairava Asitanga. The same lists place the right buttock nearby at Shondesh on the Narmada's source.",
+      "attributedTo": "Pithanirnaya/Tantrachudamani tradition as compiled by D. C. Sircar (The Sakta Pithas, 1948); popular Hindi fifty-one-peetha lists"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pitha-list textual tradition (late medieval)",
+        "text": "Kalamadhava appears as an entry of the Pithanirnaya beside the Narmada pitha, and Sircar's 1948 study of the corpus assigns it no modern site, cross-referencing only the Mathura name-cluster; even Hindi encyclopedic tradition conveys doubt about its location while popularly fixing it near Amarkantak on the Sone.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Amarkantak temple town (11th-12th century onward)",
+        "text": "The Narmada Udgam temple complex, to which Kalmadhav-seeking pilgrims are commonly directed, was built by the Kalachuris around the twelfth century by the district account, its kund made by a Rewa nayaka, the temple reshaped by the Bhonsles of Nagpur and renovated by Ahilyabai Holkar; this history belongs to the Udgam complex, not to any Kalmadhav shrine.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri, per popular sources",
+    "Narmada Jayanti and Makar Sankranti at the Narmada Udgam complex"
+  ],
+  "visiting": {
+    "howToReach": "Amarkantak is about 71 km from Anuppur by road, with railheads at Pendra Road (about 42 km) and Anuppur, and airports at Jabalpur (about 228 km) and Raipur (about 230 km); the Narmada Udgam complex stands in the town centre and Sonmuda, the Sone's source, lies about 2 km south."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (Royal Asiatic Society of Bengal, 1948) - full text",
+      "url": "https://archive.org/stream/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal (via Internet Archive)"
+    },
+    {
+      "title": "Narmada Udgam Temple (Tourist Place)",
+      "url": "https://anuppur.nic.in/en/tourist-place/narmada-udgam-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Anuppur, Government of Madhya Pradesh (NIC)"
+    },
+    {
+      "title": "Tourist Places (Anuppur district)",
+      "url": "https://anuppur.nic.in/en/tourist-places/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Anuppur, Government of Madhya Pradesh"
+    },
+    {
+      "title": "Divine Amarkantak",
+      "url": "https://www.mptourism.com/destination-amarkantak.php",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Madhya Pradesh Tourism Board"
+    },
+    {
+      "title": "Chaitra Navratri 2024: the 51 Shakti Peeths (Hindi list)",
+      "url": "https://www.aajtak.in/religion/news/story/chaitra-navratri-2024-mata-sati-51-shakti-peeth-in-india-pakistan-nepal-and-bangladesh-tlifdu-1918069-2024-04-17",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "AajTak (India Today group)"
+    },
+    {
+      "title": "Kalamadhav Shakti Peeth (Hindi encyclopedic entry)",
+      "url": "https://bharatdiscovery.org/india/कालमाधव_शक्तिपीठ",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Bharat Discovery (Bharatkosh)"
+    },
+    {
+      "title": "Kalmadhava / Kali Shakti Peeth, Amarkantak",
+      "url": "https://www.shaktipeethas.in/kalmadhava-shaktipeeth.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Shaktipeethas.in (devotional compilation)"
+    },
+    {
+      "title": "Shondesh Narmada Devi and Kalmadhav Kali temple, Amarkantak (archived)",
+      "url": "https://web.archive.org/web/20250620053113/https://www.astrojyoti.com/shondesh-narmada-devi-temple-kalmadhav-kali-temple-amarakantak.htm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Astrojyoti (via Wayback Machine; live site returned HTTP 500)"
+    },
+    {
+      "title": "OpenStreetMap way 762779890: Narmada Udgam Kund",
+      "url": "https://www.openstreetmap.org/api/0.6/way/762779890",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Core finding, verified from Sircar's 1948 study opened in full (primary scholarly): the Pithanirnaya names Kalamadhava (Kali, Asitanga, nitamba) but assigns it no location, and it is the adjacent Narmada pitha that Sircar ties to the river rising at Amarkantak. The Amarkantak association is popular tradition: the Anuppur district tourist list and MP Tourism's Amarkantak page name no Kalmadhav or Kali temple, OpenStreetMap has no such feature near Amarkantak, and devotional sites disagree among themselves (Sone-bank cave; Narmada Udgam complex; a Kali temple 10 km away - the astrojyoti page reached only via Wayback after HTTP 500). The record is therefore verified as a textual peetha without a locatable shrine: the pin stays town-level (area) with the limitation disclosed, the possible-duplicate link to the Narmada Udgam record is retained and strengthened, and no identification is forced. The seed's greenmesg Peetha Nirnaya page could not be re-opened (robots block) and is replaced by Sircar plus the Bharat Discovery entry carrying the Tantrachudamani verse. Mahanirvana Tantra canonical-list handling was not opened within budget and is not claimed.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Kalmadhav matters as a case of a peetha name outliving its site: the name and its deities are stable across the lists, yet the shrine was never fixed, leaving an unlocatable seat beside Amarkantak's well-attested Narmada-source pilgrimage.",
+  "related": [
+    {
+      "siteSlug": "narmada-udgam-amarkantak",
+      "relation": "possible-duplicate",
+      "note": "Popular lists place both the Kalamadhava and the Narmada/Shona peethas at Amarkantak; the Peetha Nirnaya Tantra treats them as distinct peethas (goddess Kali vs Shona)."
+    }
+  ],
+  "variants": "Sircar's study confirms the Pithanirnaya names Kalamadhava (Kali, Asitanga) with the buttock (nitamba; the left in the Sivacarita recension, the right assigned to the adjacent Narmada pitha) but assigns it no site, while connecting the Narmada pitha with the river rising at Amarkantak. Popular lists variously place Kalmadhav on the Sone bank with a cave, within the Narmada Udgam complex, or at a Kali temple about 10 km away on a hill; the Bhairava appears as Asitanga in the textual tradition but as Asitananda on some devotional sites.",
+  "architecture": "No Kalmadhav temple survives to be described. Popular sites describe only a white stone temple beside sacred kunds - the architecture of the Narmada Udgam complex itself, which this record does not claim.",
+  "ritualsNote": "Pilgrims at Amarkantak perform Narmada Kund bathing and Narmada worship; no distinct Kali ritual at a Kalmadhav shrine is documented."
+}

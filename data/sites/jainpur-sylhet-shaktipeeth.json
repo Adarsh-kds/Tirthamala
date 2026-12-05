@@ -1,0 +1,153 @@
+{
+  "id": "jainpur-sylhet-shaktipeeth",
+  "slug": "jainpur-sylhet-shaktipeeth",
+  "name": "Shri Shail Shakti Peetha, Sylhet",
+  "altNames": [
+    "Shri Shail",
+    "Joinpur",
+    "Greeba Mahapeeth",
+    "Mahalakshmi Bhairabi Griba Maha Peetha"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Mahalakshmi",
+    "Sambaranand (Sambarananda), the Bhairava"
+  ],
+  "location": {
+    "country": "Bangladesh",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "A Google Maps place of worship 'Mahalaxmi Shakti Peeth' at 24.8650956, 91.8756915, reached through the community heritage page's map links - the adopted pin, the Devi shrine itself",
+      "The Wikipedia/Wikidata coordinate 24.8650, 91.8756 - about 15 m away, agreeing closely but NOT independent (shared lineage), disclosed as such",
+      "The companion Google place of worship 'Sri Sri Sarbanand Bhairav... Shiva temple' at 24.8687605, 91.8779044 - about 465 m north-east, corroborating the two-shrine geography the tradition describes"
+    ],
+    "state": "Sylhet Division",
+    "city": "Joinpur, near Gotatikar",
+    "district": "Sylhet",
+    "lat": 24.8651,
+    "lng": 91.87569,
+    "note": "Approximate, honestly: the pin rests on a community-sourced map place with no survey provenance, the near-identical encyclopaedic value is the same lineage, and the map layer carries no mapped temple at all (the OSM extract of the pin area returned zero amenity features; Photon's only 'Joypur' is a different village 55 km west - the negatives recorded). The companion Bhairava place 465 m away corroborates the GEOMETRY, not the precision. NEW PIN: the record previously carried none ('unverified') - the earlier pass found only unresolvable map links. The pin marks the DEVI shrine, not the Bhairava temple. Separations a validation script asserts: about 249 km from the verified chandranath-sitakunda pin (22.63349, 91.68466) - the two Bangladesh peethas cleanly separate - and >100 m from every other record. DIRECTION DISPUTE DISCLOSED: the community and Bengali pages say '3 km north-east' of Sylhet and the English one 'south-east'; the map places the pins about 3.8 km SOUTH of the city in Dakshin Surma - the map's reading is carried with the dispute noted."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Shri Shail - formally Shri Shri Mahalakshmi Bhairabi Griba Maha Peetha - is a Shakta pitha at Joinpur village in Dakshin Surma, about 3 km south of Sylhet city in Bangladesh, where Sati's neck (griva) is held to have fallen, the goddess Mahalakshmi worshipped with the Bhairava Samvarananda. The corpus standing is unusually strong for a living shrine: Sircar's critical edition of the Pithanirnaya carries the row under the names Srisaila/Srihatta and argues - since Sriparvata (Srisailam) appears separately elsewhere in the list - that this verse 'may actually be to Srihatta (modern Sylhet)', locating the pitha at Gotatikar-Jainpur near Sylhet in his own words. The living shrine is an open-air black stone, which the tradition says the goddess refused to have confined; the Bhairava's Shiva temple stands on the Gotatikar mound nearby.",
+  "legend": [
+    {
+      "text": "Sati's neck fell at Srihatta. A local tradition tells that twelfth-thirteenth-century road workers unearthed an immovable black stone; a girl appeared, struck a labourer and vanished; the overseer Debiprasad Das was told in a dream to worship the stone - and the goddess later refused a confining temple, saying she wished to remain in the open. The saint Brahmananda Giri sensed the Bhairava on the mound to the north-east; his disciple Birajanath Nyayabagish's dream (in the Bangabda year 1286) led to the unearthing of the Shivalinga there.",
+      "attributedTo": "The Pithanirnaya corpus as critically edited by Sircar, for the neck; the Sylhet local tradition as reported by the Bangladesh Hindu Samaj heritage page and the Bengali encyclopaedia"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Pithanirnaya textual tradition",
+        "text": "The Mahapithanirupana, dated by the Banglapedia survey to about 1690-1720, carries the row - Srisaila with the Srihatta variant reading, the neck, Mahalakshmi, Samvarananda - and Sircar's note argues the verse points to Srihatta, modern Sylhet, locating the pitha at Gotatikar-Jainpur near the city. The Banglapedia's Bangladesh table lists Shrihatt (Jainpur/Kalagol, throat) among the country's seven pithas.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "The stone-discovery and Bhairava accounts (traditional)",
+        "text": "The Debiprasad Das and Brahmananda Giri/Birajanath narratives of the stone and the mound are traditional; no inscription or study of the shrine's fabric was found, and none is invented here.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          4
+        ]
+      },
+      {
+        "era": "British-period patronage and the modern committee",
+        "text": "The Banglapedia survey records zamindar patronage of the Mahalakshmi temple near Sylhet town, and a Hindu temple committee formed in 1960 after the patrons' migration to India - the community's own modern continuity.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "From Sylhet city travel about 3 km to Joinpur in Dakshin Surma upazila, on the west side of the Sylhet-Fenchuganj road (the sources disagree on the direction; the map reads south-south-east). Foreign pilgrims, including those from India, require a valid Bangladesh visa and should confirm current travel permissions, border or air arrangements (Osmani International Airport serves Sylhet) and local access with the responsible authorities."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar), full text",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Motilal Banarsidass reprint of the JRASB edition, via the Internet Archive (the critical edition opened in full: Pithanirnaya row 27 with the Srisaila/Srihatta columns, the neck-Mahalakshmi-Samvarananda triad, Sircar's own note that the verse 'may actually be to Srihatta (modern Sylhet)' and his locating of the pitha 'at Gotatikar-Jainpur near Sylhet' - and the rival 18-pitha list's SriSaila-Bhramarambika)"
+    },
+    {
+      "title": "Srisail Shakti Peeth, Sylhet",
+      "url": "https://bdhindu.org/en/docs/heritage/shaktipeeth/bangladesh/sylhet-srishaila/",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Bangladesh Hindu Samaj heritage pages (re-opened: the living-shrine account, the stone legend with the goddess's refusal of a temple, the Bhairava mound, and the two map links that ground the coordinates)"
+    },
+    {
+      "title": "Shri Shail",
+      "url": "https://en.wikipedia.org/wiki/Shri_Shail",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the identity layer and the coordinate that agrees 15 m with the community map place - same lineage, disclosed)"
+    },
+    {
+      "title": "Sakta-pitha (Masahiko Togawa, 2012)",
+      "url": "https://en.banglapedia.org/index.php?title=Sakta-pitha",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Banglapedia, Asiatic Society of Bangladesh (the scholarly survey: the Shrihatt/Jainpur-Kalagol/throat row, the Mahapithanirupana's c. 1690-1720 dating, the zamindar patronage and the 1960 committee)"
+    },
+    {
+      "title": "Shri Shail Shakti Peeth (Bengali Wikipedia)",
+      "url": "https://bn.wikipedia.org/wiki/%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B6%E0%A7%88%E0%A6%B2_%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%80%E0%A6%A0",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Bengali Wikipedia (opened: the corpus verse in Bengali, the eighteen-armed iconography, the Kalagul variant, the road-side location)"
+    },
+    {
+      "title": "Google Maps places: the Devi and Bhairava shrines",
+      "url": "https://goo.gl/maps/8oLjz56D6maqCfmU9",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Google Maps places of worship (the redirect targets of the community page's links, resolved directly: 'Mahalaxmi Shakti Peeth' at the adopted pin and the Sarbanand Bhairava Shiva temple 465 m north-east - community-sourced POIs, provenance disclosed)"
+    },
+    {
+      "title": "Photon and the OSM map extract: Joinpur",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=91.870,24.861,91.883,24.872",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the negative check: no temple feature mapped near the pins, and Photon's only 'Joypur' a different village 55 km west - the map-layer basis of the approximate class)"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: Shrishaila Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/shrishaila_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (retained from the seed - the site is robot-blocked and cannot be re-opened, disclosed; the row as the seed's edition read it, identifying Shrishaila with Srisailam, now contextualised by the opened Sircar edition whose note reads the verse the other way)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's stated needs all close: the primary - Sircar's full text opened, and unusually the survey ITSELF locates the pitha at Gotatikar-Jainpur near Sylhet, the strongest corpus support any living peetha shrine in this atlas has received; the scholarly secondary - the Banglapedia survey with the row, the corpus dating and the modern committee; and the coordinates - the community map places resolved directly (the Devi shrine and the Bhairava temple 465 m apart, the geometry the tradition describes), grounded as NEW pins with the community-POI provenance and the OSM negative disclosed. The access disclosure is carried hinglaj-style; the claimant link and the circuit's wording preserved; the chandranath separation asserted at 249 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "variants": "THE CORPUS CONTEST NOW RUNS IN THE RECORD'S FAVOUR AT THE TEXTUAL LEVEL, and the record says so: the blocked edition read the Shrishaila row as Srisailam, but Sircar's opened edition carries the Srihatta variant reading and its own note argues the verse points to Sylhet - 'The Pitha is located at Gotatikar-Jainpur near Sylhet' - while his separate 18-pitha list supports the Srisailam-Bhramarambika rival. The claimant link to bhramaramba-srisailam stands; the contest is carried in both directions. The body part varies by gloss: neck (griva, Sircar), throat (Banglapedia's table), 'back of the jaw/cheek region' (the Bengali gloss). The deity's name varies: Samvarananda (Sircar's form), Sambaranand/Sarbananda elsewhere. The Kalagul tea-garden Kalibari (with its 9 Falgun puja and healing kund) is a DISTINCT local claimant for the neck - carried here as the variant it is, its observances not adopted into this record's calendar. The direction from Sylhet city is disputed across the sources (north-east/south-east/south) - the map's south-south-east carried with the dispute noted. The twelfth-thirteenth-century and Bangabda datings stay traditional. No dates invented; no failed fetches this pass.",
+  "related": [
+    {
+      "siteSlug": "bhramaramba-srisailam",
+      "relation": "claimant",
+      "note": "Both places are identified with the Shrishaila peetha (neck, Mahalakshmi, Bhairava Sambarananda); the Peetha Nirnaya Tantra edition read identifies Srisailam, Bangladeshi tradition identifies Joinpur, Sylhet."
+    }
+  ],
+  "architecture": "The Devi is worshipped as an open-air black stone ringed with brickwork, per the tradition that she rejected a confined temple; the Bengali tradition describes Mahalakshmi as eighteen-armed. The Sarbanand Bhairava shrine - a Shivalinga with its Gauripatta - stands on the small Gotatikar hill to the north-east, about 465 m away by the map. No dated building survey was found.",
+  "significance": "One of the few living Shakta pitha shrines of the Sylhet region, sustained by the local Hindu community after its zamindari patrons left - and a claimant, alongside Srisailam, for the Shrishaila peetha of the corpus, a contest the record carries in both directions: Sircar's Pithanirnaya note tilts the verse toward Sylhet, while his rival 18-pitha list gives SriSaila with Bhramarambika. The shakti-peethas circuit's claimant wording stands.",
+  "ritualsNote": "Daily worship is maintained by the descendants of Debiprasad Das per the local tradition; no specific festival calendar for the Joinpur shrine was verified in the opened sources."
+}

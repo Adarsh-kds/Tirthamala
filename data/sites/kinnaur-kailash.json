@@ -1,0 +1,158 @@
+{
+  "id": "kinnaur-kailash",
+  "slug": "kinnaur-kailash",
+  "name": "Kinnaur Kailash",
+  "altNames": [
+    "Kinner Kailash",
+    "Kinnar Kailash"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 8653586718 (natural=peak, 'Kinnaur Kailash Peak', ele 6050): 31.5201385, 78.3624349",
+      "Wikipedia infobox / GeoNames 31.52056, 78.36361, about 0.12 km east - agreeing closely"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Near Kalpa and Reckong Peo",
+    "district": "Kinnaur",
+    "lat": 31.52014,
+    "lng": 78.36243,
+    "altitudeM": 6050,
+    "note": "The pin marks the summit of the massif, which is the record's sacred object (kind: mountain). The 79-foot shivling pillar - the devotional target of the yatra - is a distinct feature on the flank about 2 km north (OpenStreetMap node 7650642025: 31.53648, 78.35476, ele 4740) and is deliberately not conflated with the peak. The Wikidata item's coordinate (31.452942, 78.40079) is an outlier about 8.3 km south-east and was rejected."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Kinner Kailash (Kinnaur Kailash), about 6,050 metres high, is the sacred massif of the Kinner Kailash range rising above the Sutlej across from Kalpa - the old Chini - and Reckong Peo in Kinnaur district, Himachal Pradesh. The range's highest summit is actually Jorkanden (6,473 m), but devotional focus falls on Kinner Kailash, revered by both Hindu and Buddhist Kinnauris and counted fourth among the Panch Kailash. The pilgrimage target is a 79-foot monolithic rock pillar on the mountain's flank, worshipped as a Shiva lingam at roughly 4,500-4,800 metres.",
+  "legend": [
+    {
+      "text": "Shiva and Parvati are believed to reside on Kinner Kailash; the glacial lake Parvati Kund below the summit is held to be Parvati's creation, and Shiva is said to hold a winter court of gods and local deities on the peak.",
+      "attributedTo": "Local Hindu tradition, as reported in trek documentation and lead accounts"
+    },
+    {
+      "text": "A gazetteer of 1910 recorded the local belief that the peak called Kailas held the souls of the dead while the neighbouring Khaskar was Shiva's abode, and that a fakir who importuned Shiva was turned into a rock - visible north of Kailas - that shows white at sunrise, red at midday and green at sunset; the colour-changing rock is still described today.",
+      "attributedTo": "Punjab States Gazetteer (Simla Hill States), 1910, Bushahr State chapter"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Princely Bushahr (to 1947)",
+        "text": "Kinnaur lay within Bushahr state; the 1910 Simla Hill States gazetteer already documented the sacred character of the peaks above Chini village and the legend of the lingam rock.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "1891-1960",
+        "text": "The valley was administered as Chini tehsil (created 1891) of Mahasu district until Kinnaur district was formed on 1 May 1960, in part for border-area reorganisation.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "Contemporary",
+        "text": "The August shivling yatra is now a regulated district-administration affair, with a daily pilgrim cap, medical screening and an organising committee chaired by the sub-divisional magistrate at Kalpa.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kinner Kailash Shivling Yatra, mid-August (2026: 17-23 August) by the Purwani route, with a fifty-pilgrim daily cap, offline registration and medical screening"
+  ],
+  "visiting": {
+    "howToReach": "Kalpa and Reckong Peo lie on NH-5 about 235 km from Shimla. The shivling trek takes two to three days: the classic route starts at Tangling village near Powari via Kailash Dhaar, Ashiqui Park, Bheem Dwar and Parvati Kund, while the current official yatra route starts at Purwani (registration 7-10 am, vehicles to Panosantang, then a guided walk and a 1:30 am ascent). The parikrama (June-September) runs from Thangi over five days via Charang La to Chitkul and needs a written permit from the SDM at Reckong Peo.",
+    "bestSeason": "August for the shivling yatra; June to September for the parikrama.",
+    "officialUrl": "https://hpkinnaur.nic.in/kinnaur-kailash-yatra-2026-important-public-notice/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kinnaur Kailash",
+      "url": "https://en.wikipedia.org/wiki/Kinnaur_Kailash",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Punjab States Gazetteer vol. VIII: Simla Hill States (1910), full text",
+      "url": "https://archive.org/download/dli.pahar.1916/1911%20Punjab%20States%20Gazetteer%20vol%208--Simla%20Hill%20States%201910%20s_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government of the Punjab (via Internet Archive)"
+    },
+    {
+      "title": "Kinnaur Kailash Yatra 2026 - Important Public Notice",
+      "url": "https://hpkinnaur.nic.in/kinnaur-kailash-yatra-2026-important-public-notice/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Kinnaur, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Kinnaur district website (History)",
+      "url": "https://hpkinnaur.nic.in/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Kinnaur, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Kinner Kailash Shivlingam Trek",
+      "url": "https://indiahikes.com/documented-treks/kinner-kailash-shivlingam-trek",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Indiahikes"
+    },
+    {
+      "title": "Kinnaur Kailash Parikrama (Charang-La) trek account",
+      "url": "https://raachotrekkers.com/kinnaur-kailash-parikrama-trek-blogcharang-la-5270m/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Raacho Trekkers"
+    },
+    {
+      "title": "OpenStreetMap node 8653586718: Kinnaur Kailash Peak",
+      "url": "https://www.openstreetmap.org/api/0.6/node/8653586718",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "OpenStreetMap node 7650642025: Kinnaur Kailash (shivling)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7650642025",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q3634666 (Kinnaur Kailash)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3634666.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (coordinate rejected as an 8.3 km outlier; elevation variant 6,032 m)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Kinnaur district site and its 2026 yatra public notice (official: the shivalinga on the peak, the regulated August yatra with dates, route, cap and permit committee, and the district's 1960 formation history), the 1910 Punjab States Gazetteer in full text via Internet Archive (primary: the sacred peaks above Chini, Khaskar as Shiva's abode, the fakir-rock legend with its colour changes), Indiahikes and Raacho Trekkers (secondary: trek routes, pillar dimensions, parikrama logistics), plus the OpenStreetMap peak and shivling nodes and Wikidata. Mountain conventions: the pin marks the summit (the record's kind is mountain), upgraded from area to exact on the identified OSM peak node with Wikipedia/GeoNames agreeing within 0.12 km; the shivling pillar is reported separately in the note and never conflated, and the Wikidata coordinate outlier of 8.3 km is rejected with reasoning. Failed fetches recorded: Peakbagger (transport error then 403), himachaltourism.gov.in destination page (transport error), a Google Books page (429) - none cited.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Counted fourth among the Panch Kailash and sacred to both Hindu and Buddhist Kinnauris; the shivling darshan of August and the Charang-La parikrama are distinct devotional acts on the same sacred mountain.",
+  "variants": "Elevation is given as 6,050 m (OpenStreetMap and the lead article's text), 6,055 m (infobox, citing Sanan and Swadi 2002) and 6,032 m (Wikidata); Jorkanden (6,473 m), not Kinner Kailash, is the highest summit of the range - a 1910 gazetteer conflated them, calling the highest peak 'Kailas'. The shivling's height is given variously as about 4,800 m, 4,740 m, 15,004 ft (4,573 m) and 4,500 m, and Charang La as 5,200-5,270 m. The gazetteer's Khaskar is identified in the record's sources as the abode of Shiva. 'Kinner Kailash' is the local form of the name; trek operators reserve 'Kinner/Kinnaur Kailash Shivling' for the rock pillar and 'Parikrama' for the Charang-La circuit.",
+  "architecture": "The shrine is natural: the 79-foot (about 24 m) monolithic shivling pillar, 30-40 feet wide, facing Reckong Peo. Trail shrines and landmarks include the Nag Devta temple at Tangling, the Bheem Dwar cave and the Parvati Kund glacial lake; the parikrama circuit passes the Rangrik Tungma monastery at Charang and crosses the Charang La at about 5,200-5,270 metres.",
+  "ritualsNote": "Yatra darshan of the shivling involves a pre-dawn ascent; the parikrama circumambulates the whole range by way of Charang La, ending at Chitkul."
+}

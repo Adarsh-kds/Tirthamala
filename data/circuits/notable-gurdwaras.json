@@ -1,0 +1,68 @@
+{
+  "id": "notable-gurdwaras",
+  "slug": "notable-gurdwaras",
+  "name": "Other Major Gurdwaras",
+  "altNames": [],
+  "traditions": [
+    "sikh"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of major historic Sikh gurdwaras across India and Pakistan outside the five seats of temporal authority (Panj Takht).",
+  "members": [
+    {
+      "siteSlug": "golden-temple-amritsar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "hemkund-sahib",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nankana-sahib",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kartarpur-sahib",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sri Harmandir Sahib",
+      "url": "https://sgpc.net/sri-harmandir-sahib/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee (SGPC)"
+    },
+    {
+      "title": "Hemkund Sahib",
+      "url": "https://chamoli.gov.in/tourist-place/hemkund-sahib/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chamoli District, Government of Uttarakhand"
+    },
+    {
+      "title": "Nankana Sahib Massacre (Encyclopaedia of Sikhism)",
+      "url": "https://eos.learnpunjabi.org/NANKANA%20SAHIB%20MASSACRE.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Punjabi University, Patiala (Encyclopaedia of Sikhism)"
+    },
+    {
+      "title": "Kartarpur (Encyclopaedia of Sikhism)",
+      "url": "https://eos.learnpunjabi.org/KARTARPUR.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Punjabi University, Patiala (Encyclopaedia of Sikhism)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened SGPC documentation (Sri Harmandir Sahib), Chamoli District's official Hemkund Sahib page, and Punjabi University Patiala's Encyclopaedia of Sikhism entries for Nankana Sahib and Kartarpur, alongside all four verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Beyond the five Takhts, Sikh sacred geography centres on gurdwaras marking the lives of the ten Gurus and the enshrinement of the Adi Granth (Guru Granth Sahib). Foremost among all Sikh sanctuaries is Sri Harmandir Sahib (the Golden Temple) at Amritsar, excavated and founded under Guru Ram Das and Guru Arjan in the late sixteenth century, where the Adi Granth was first installed in 1604 and gilded copperwork was added under Maharaja Ranjit Singh. West of the 1947 border in Pakistan's Punjab province stand two foundational Guru Nanak sites: Gurdwara Janam Asthan at Nankana Sahib (marking Guru Nanak's birthplace, and site of the 1921 Gurdwara Reform martyrdoms) and Gurdwara Darbar Sahib at Kartarpur on the Ravi (where Guru Nanak settled and passed away in 1539, linked to India since 2019 by the visa-free Kartarpur Corridor).\n\nIn the high Garhwal Himalaya of Chamoli district, Uttarakhand, Gurdwara Sri Hemkund Sahib beside a glacial lake above 4,300 metres commemorates the austere meditation locus described in the Bachittar Natak associated with Guru Gobind Singh.",
+  "significance": "Embodying the Sikh institutions of continuous kirtan, open four-door welcome, sarovar bathing and communal langar, these four shrines draw pilgrims from across the global Sikh diaspora alongside the Panj Takht.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not a traditional numbered list; note that Sri Harmandir Sahib stands within the same Amritsar complex as Sri Akal Takht Sahib (listed under Panj Takht), while scores of other historic gurdwaras — such as Sis Ganj and Bangla Sahib in Delhi, Panja Sahib in Hasan Abdal, Goindwal Sahib, Tarn Taran and Paonta Sahib — lie outside the current four-site selection."
+}

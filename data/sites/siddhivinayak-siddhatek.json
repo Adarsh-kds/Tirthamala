@@ -1,0 +1,157 @@
+{
+  "id": "siddhivinayak-siddhatek",
+  "slug": "siddhivinayak-siddhatek",
+  "name": "Siddhivinayak Temple, Siddhatek",
+  "altNames": [
+    "Siddhatek Ganpati",
+    "Siddhatek Ashtavinayak Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Siddhivinayak)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 914145016 'Siddhivinayak Temple' (amenity=place_of_worship, denomination=Ganapatya, wikidata-linked): centroid 18.44437, 74.72637 of the mapped building footprint (18.4441828-18.4445511 N, 74.7262356-74.7265065 E) - the adopted pin",
+      "The Wikipedia/Wikidata point 18.4441139, 74.7262583 - about 30 m south of the centroid, just off the footprint's south edge; one lineage (Wikidata's P625 is imported from the encyclopaedic article), disclosed as such"
+    ],
+    "state": "Maharashtra",
+    "city": "Siddhatek",
+    "district": "Ahilyanagar (formerly Ahmednagar)",
+    "lat": 18.44437,
+    "lng": 74.72637,
+    "note": "Approximate, honestly (the Morgaon/Ranjangaon precedent): the mapped temple building with one agreeing independent witness about 30 m away - two genuinely distinct datasets (the OSM trace and the encyclopaedic coordinate), short of the exact bar's surveyed third witness. Photon resolves the name to the same way (OSM-derived, disclosed). The pin moves about 30 m north-north-east onto the mapped building. Separations a validation script asserts: about 210 km from siddhivinayak-mumbai (19.01692, 72.8304 - THE PAIR GUARD: the namesakes share a name and nothing else); about 47 km from moreshwar-morgaon, 62 km from mahaganapati-ranjangaon, 125 km from girijatmaj-lenyadri, 159 km from ballaleshwar-pali and 72 km from chintamani-theur - the eight are distinct shrines - and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Siddhivinayak Temple at Siddhatek stands on a hillock on the north bank of the Bhima in Karjat taluka, Ahilyanagar (formerly Ahmednagar) district, Maharashtra - the only Ashtavinayaka shrine in that district. It is the prescribed second stop of the Ashtavinayaka pilgrimage after Morgaon, though the convenient road leads many pilgrims to visit it third, after Morgaon and Theur. Its swayambhu Ganesha, sheathed in brass, is the only one of the eight images with the trunk turned to the right - the powerful siddhi-bestowing form that gives temple and village their name - and tradition counts the seat a jagrut kshetra, an 'awakened' place. The Chinchwad Devasthan Trust administers it with Morgaon and Theur.",
+  "legend": [
+    {
+      "text": "The Mudgala Purana telling: at creation Brahma emerged from the lotus at sleeping Vishnu's navel; the demons Madhu and Kaitabha rose from the dirt of Vishnu's ear and wrecked the creation; Vishnu could not defeat them until Shiva revealed that he had forgotten to invoke Ganesha. Pencing at Siddhatek with the mantra 'Om Sri Ganeshaya Namah', Vishnu won the siddhis and slew the pair - the place is named for the siddhi won here.",
+      "attributedTo": "The Mudgala Purana, as retold in the published accounts and the state tourism page"
+    },
+    {
+      "text": "The original shrine was founded by Vishnu himself and lost in time; a cowherd's vision rediscovered the buried icon. Morya Gosavi of Morgaon and Narayan Maharaj of Kedgaon are counted among the saints who attained siddhi here.",
+      "attributedTo": "Local and devotional tradition, via the lead account and the archived devotional directory (with its shloka)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The original shrine (legend)",
+        "text": "The Vishnu-founded temple destroyed in time, the cowherd's rediscovery of the icon - the founding layer is legend, carried as such.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "14th-17th century (disputed)",
+        "text": "Morya Gosavi - whose dates the accounts dispute across the thirteenth to seventeenth centuries - and his son Narayan Maharaj are held to have worshipped and attained siddhi here; the devotional directory carries the shloka of the seat.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Late 18th century",
+        "text": "The present black-stone temple was raised under Ahilyabai Holkar of Indore, and the Peshwa sardar Haripant Phadke - his twenty-one days' circumambulation and penance having regained him his commander-in-chief post, in the telling - added the Nagarkhana drum-chamber and paved the approach.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "1939-1970",
+        "text": "The outer sabha-mandapa, built by Mairal of Baroda, was demolished in 1939 and rebuilt in 1970, when the temple underwent further expansion.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhadrapada Shukla Chaturthi (Ganesh Chaturthi), days one to five, with a three-day palkhi procession",
+    "Ganesh Jayanti (Magha Shukla Chaturthi), days one to five of Magha",
+    "The Vijayadashami fair",
+    "Somavati Amavasya"
+  ],
+  "visiting": {
+    "howToReach": "By road from Pune via Daund-Kasti-Padgaon, Shirur-Shrigonda or Karjat-Rashin; the nearest railhead is Daund Junction, 19 km; the Shirapur bus stop lies about 1 km before the temple, across the Bhima by bridge or boat; Pune is the airport.",
+    "bestSeason": "The cooler months; the Chaturthi days draw the largest crowds.",
+    "officialUrl": "https://maharashtratourism.gov.in/ashtavinayak/siddhatek/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Siddhatek (Ashtavinayak), Maharashtra Tourism",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/siddhatek/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Maharashtra (re-opened live - the seed official, now substantive: the Vishnu penance legend, the Ahilyabai patronage, the 1970 expansion, the festivals with the palkhi, the access via Daund 19 km and the Shirapur crossing)"
+    },
+    {
+      "title": "Siddhivinayak Temple, Siddhatek",
+      "url": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Siddhatek",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the Feldhaus-cited order-two prescription, the right-trunked uniqueness, the north-facing black-stone temple, the Haripant Phadke telling, the 1939/1970 mandapa, the cowherd rediscovery; its Grimes/Feldhaus/Gunaji book citations remain unopened pointers - disclosed)"
+    },
+    {
+      "title": "Shree Siddhivinayak - Siddhatek (devotional directory, archived)",
+      "url": "https://web.archive.org/web/20110904123050/http://www.ashtavinayak.net/siddhatek/index.php",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "ashtavinayak.net via the Internet Archive (the devotional directory, tier honestly noted: the shloka, the Morya Gosavi and Narayan Maharaj siddhi tradition, the Haripant Phadke 21-day penance)"
+    },
+    {
+      "title": "OpenStreetMap way 914145016: Siddhivinayak Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/914145016",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building, its own tag reading 'Second temple in Ashtavinayak yatra' - the pin basis)"
+    },
+    {
+      "title": "Wikidata Q7508177: Siddhivinayak Temple, Siddhatek",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7508177.json",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Wikidata (opened to establish the coordinate lineage: the P625 imported from the encyclopaedic article - one lineage, disclosed)"
+    },
+    {
+      "title": "Photon geocoder: Siddhivinayak Temple Siddhatek",
+      "url": "https://photon.komoot.io/api/?q=Siddhivinayak%20Temple%20Siddhatek&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (both query variants converging on the one temple feature - the resolution basis)"
+    },
+    {
+      "title": "Ashtavinayaka",
+      "url": "https://en.wikipedia.org/wiki/Ashtavinayaka",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened - disclosed; the eight-shrine framing. The seed's own note stands: this page's Raigad/Mahad district swap is an error and is not followed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated gap - no official or independent source - closes on the state tourism page RE-OPENED LIVE and now substantive (the legend, the patronage, the festivals, the access), plus the archived devotional directory as a tiered secondary and the scholar-citing lead. The history gains its dated spine (Ahilyabai's late-18th-century temple, the 1939/1970 mandapa cycle); the order-two membership is grounded on the Feldhaus-cited prescription with the visit-third variance carried as the pilgrimage's own. Coordinates: the mapped temple building with the one-lineage witness 30 m away - approximate honestly, the Morgaon precedent; the pin refines 30 m onto the feature. All six Ashtavinayak separations asserted; the Mumbai pair guard at ~210 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A north-facing black-stone temple with two sabha-mandapas, a demon-head threshold sculpture and the Nagarkhana above. The garbhagriha (about 15 by 10 ft) has a dome-shaped stone ceiling and brass Jaya-Vijaya gatekeepers flanking the brass-sheathed, vermilion-covered right-trunked image seated with Siddhi (usually hidden under the garlands); a Shiva panchayatana and a Shivai shrine stand in the precinct.",
+  "ritualsNote": "Devotees perform the sevenfold pradakshina of the whole hillock on an unpaved thorny path, many walking barefoot.",
+  "significance": "The siddhi-seat of the eight and the sole right-trunked Ashtavinayaka - the jagrut kshetra of the Ganapatya tradition. A standard member of this atlas's Ashtavinayak circuit at order 2 (each of the eight regarded in tradition as self-manifested and visited in a customary order) - the prescribed second after Morgaon, though road convenience leads many pilgrims to take it third; the variance is the pilgrimage's own.",
+  "variants": "THE ORDER QUESTION RESOLVED PER THE FELDHAUS-CITED BODY: prescribed SECOND after Morgaon, though often visited third for road convenience - the article's own garbled lead ('the temple third') is resolved by its body and carried so. THE BANK CORRECTED: north bank of the Bhima (the old note's 'south bank' had no support; the state page says only 'banks'). NO 'AHMAD SHAH' PATRONAGE in any opened source - dropped. Morya Gosavi's dates are disputed across the accounts (13th-17th c.) - carried as the dispute they are. The state page's 'approximately 200 km from Pune' exceeds every other figure it and the lead give (Daund 19 km) - recorded, not resolved. The Pune-district tourism listing of the temple is a listing convenience; the village is in Ahilyanagar district (the seed's own finding, retained). The namesake pair guard held: siddhivinayak-mumbai ~210 km away, never conflated. Failed fetches: none this pass (a heritage-temples index was checked and simply holds no Siddhatek page - a negative, not a failure). The seed's rebuilding field is folded into the dated history periods."
+}

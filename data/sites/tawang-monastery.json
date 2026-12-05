@@ -1,0 +1,133 @@
+{
+  "id": "tawang-monastery",
+  "slug": "tawang-monastery",
+  "name": "Tawang Monastery",
+  "altNames": [
+    "Galden Namgyal Lhatse"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 507428055 'Tawang Monastery' (alt_name 'Tawang Gompa; Gaden Namgyal Lhatse'; surveyed building, centroid 27.5866091, 91.8573902)",
+      "Wikipedia infobox (27.58639, 91.8575), about 28 m apart — of the Wikipedia/Wikidata lineage and not counted independent"
+    ],
+    "state": "Arunachal Pradesh",
+    "city": "Tawang",
+    "district": "Tawang",
+    "lat": 27.58661,
+    "lng": 91.85739,
+    "note": "The pin moves about 25 m onto the surveyed monastery building; the accuracy stays approximate because the second close witness shares the Wikipedia lineage and the mapped way is one building of a sprawling complex."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Tawang Monastery — in Tibetan Galden Namgey Lhatse, 'the celestial paradise of complete victory' — stands on a ridge above the Tawang valley in western Arunachal Pradesh at over 10,000 feet, and is the largest Buddhist monastery in India. Founded in 1680-81 by Merak Lama Lodre Gyatso at the wish of the Fifth Dalai Lama, this Gelug monastery of the Monpa country is built like a fortress: a three-storeyed main complex within a 282-metre compound wall, some sixty-five residential buildings, a library of old scriptures led by the Kangyur and Tengyur, and its own printing press. Tradition says the site was chosen by the founder's horse.",
+  "legend": [
+    {
+      "text": "Merak Lama Lodre Gyatso, sent by the Fifth Dalai Lama to found a monastery, searched long for a site and at last retired into a cave to pray for divine guidance. Coming out, he found his horse missing; searching, he found it grazing peacefully on the hilltop of Tana Mandekhang, where the palace of King Kala Wangpo had once stood — and took this as the auspicious sign that fixed the monastery's place, building it there with the local people's help in the latter part of 1681.",
+      "attributedTo": "Monastic tradition, as told by the Ministry of Tourism's Incredible India page and the Tawang district administration's history page"
+    },
+    {
+      "text": "A second tradition derives the name Tawang from the treasure-revealer Terton Pemalingpa, who is said to have given initiations here — 'Ta' abbreviated from Tamdin, 'wang' meaning initiation.",
+      "attributedTo": "Local tradition recorded by the Tawang district administration"
+    },
+    {
+      "text": "A third story tells of a white horse from Lhasa that wandered into the area and was revered by the locals, who built the monastery where it was found.",
+      "attributedTo": "Local tradition as retold in a dated travel feature (30stades, 2025)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1680 to 1681",
+        "text": "Founded by Merak Lama Lodre Gyatso at the behest of the Fifth Dalai Lama, Ngawang Lobsang Gyatso — the dates 1680-81 given consistently by the state tourism and district pages (Incredible India says only 'the 17th century'; one popular-history site's 1643-47 estimate is noted as its alone). When the founder met difficulties at Tsosum, the ancient name of the place, the Dalai Lama is said to have directed the people to help him, and to have given a ball of yarn whose length fixed the monastery's perimeter.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "17th to 19th century",
+        "text": "Before the Gelug ascendancy the Nyingma school was dominant locally and, with the Drukpas of Bhutan, at times hostile to the founder — one reason the monastery was built like a fort on a defensible ridge. In 1844 the monastery entered two agreements with the East India Company (February and May) over duars and posa payments; its officials long collected monastic dues almost to the Assam plains. The pundit Nain Singh, visiting in 1874-75 for the Trigonometrical Survey, recorded its parliamentary administration — the Kato council of chief lamas.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "20th to 21st century",
+        "text": "The monastery remains the region's great religious centre, with several hundred monks and, in recent decades, a school, a museum and a debate courtyard; a dated feature records its oversight of seventeen smaller gompas. Road access has transformed the pilgrimage: the Tezpur-Tawang road crosses the 13,700-foot Sela Pass, and the Sela Tunnel, dedicated on 9 March 2024, gives the route all-weather connectivity.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Torgya (Tawang Torgya) — the monastery's masked-cham festival, held in the courtyard per the Tibetan calendar",
+    "Losar — the Tibetan new year"
+  ],
+  "visiting": {
+    "howToReach": "Tawang town is reached by road from Tezpur in Assam through Bhalukpong, Bomdila and over the Sela Pass (the 2024 Sela Tunnel now gives all-weather access); the drive is commonly broken at Bomdila or Dirang. Incredible India lists the nearest airports as Lokpriya Gopinath Bordoloi International (Guwahati) and Tezpur, and the nearest railway station as Rangapara; visitors should confirm current entry requirements for the state with official tourism channels before travelling.",
+    "bestSeason": "March to October for open roads; winter for the festivals, with heavy snow and cold."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tawang Monastery (destination page)",
+      "url": "https://www.incredibleindia.gov.in/en/arunachal-pradesh/tawang/tawang-monastery",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "History — Tawang District",
+      "url": "https://tawang.nic.in/history",
+      "type": "official",
+      "publisher": "District Administration Tawang (NIC)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tawang Monastery",
+      "url": "https://en.wikipedia.org/wiki/Tawang_Monastery",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tawang: The monastery above the clouds (24 May 2025)",
+      "url": "https://30stades.com/travel/tawang-the-monastery-above-the-clouds-in-arunachal-pradesh-9303555",
+      "type": "secondary",
+      "publisher": "30stades.com",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 507428055 (Tawang Monastery)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/507428055",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). RESEARCH NOTE, disclosed: this record was researched by the main session directly — four delegated research attempts were blocked by the platform's content filter before any output (session IDs recorded), so the lead-researcher fetches stand in. Opened directly: Incredible India (official, full page), the OSM way (surveyed geometry, mapper PolGeoNow), and photon. Retrieved through the search integration's page render (full text returned verbatim; direct fetch failed on connection close — the standing .nic.in pattern): the Tawang district history page; likewise Wikipedia's article and the dated 30stades feature. That satisfies the bar: two independent substantive sources with one official (Incredible India direct; the district page as a second official via render, disclosed). Kept neutral: nothing on boundaries beyond what sources state; no permit specifics asserted (not in opened officials — visitors directed to official channels). 'Largest monastery in India' carried as Incredible India's official phrasing, measure unstated (disclosed); 'second largest in the world' NOT found in opened sources — excluded. The 1643-47 founding variant (one popular-history site, seen only in a secondary aggregator's citation) noted but not adopted; officials' 1680-81 kept. Monk numbers vary across sources (several hundred) — no census asserted. Urgelling (Sixth Dalai Lama's birthplace), the war memorials and the ani gompas name-checked from Incredible India's own nearby list, never absorbed. Coordinates: approximate — surveyed OSM building plus the Wikipedia-lineage witness 28 m away.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A fortified hill monastery of the Central Tibetan pattern, painted red, ochre and white. The three-storeyed main building is enclosed by a 925-foot (282 m) compound wall entered through the Kakaling, a hut-like stone gate whose roof bears mandalas and whose interior walls are painted with divinities and saints. The library occupies the entire second floor, housing the Kangyur and Tengyur scriptures along with Gyetengpa, Doduipa, Mamtha and Zungdui — some damaged by insects — and the complex keeps a printing press producing religious books on locally made paper with wooden blocks for the Monpa lamas' rituals. The assembly hall (dukhang) holds the principal gilded Buddha; residential buildings for the monks number about sixty-five within the walls, and the monastery stands above the town with ravines to south and west.",
+  "significance": "The Ministry of Tourism's Incredible India pages call it the largest monastery in India and a magnificent example of Mahayana Buddhism; the town of Tawang takes its name from the monastery ('ta', horse, 'wang', chosen — the district's own etymology of the horse-chosen site). The monastery has been the fountainhead of the region's religious and social life for over three centuries, historically linked with Drepung of Lhasa, and remains the seat of monastic learning for the Monpa people. Nearby stand the smaller gompas it oversees and the birthplace at Urgelling of Tsangyang Gyatso, the Sixth Dalai Lama (1683-1706), the poet of the Himalayas — a distinct pilgrimage site name-checked here, not absorbed.",
+  "rebuilding": "No dated rebuild campaigns appear in the opened sources; the fabric is that of the founding settlement with continuous maintenance and modern additions (school, museum, debate courtyard). Nothing specific is asserted.",
+  "ritualsNote": "Daily life turns on the assembly hall's prayers and the monastic calendar of the Gelug school; butter-lamp offerings and the recitation of the Kangyur mark the great days. The monastery is open to visitors roughly 7 a.m. to 7 p.m. (Incredible India); modest dress and decorum are expected in a living monastic community."
+}

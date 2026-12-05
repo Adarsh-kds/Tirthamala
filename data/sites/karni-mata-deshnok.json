@@ -1,0 +1,142 @@
+{
+  "id": "karni-mata-deshnok",
+  "slug": "karni-mata-deshnok",
+  "name": "Karni Mata Temple, Deshnok",
+  "altNames": [
+    "Rat Temple",
+    "Karni Mata Mandir",
+    "Karni Mata Temple, Deshnoke",
+    "Shri Karni Mata Temple, Deshnok"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Karni Mata"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 1209690187 (temple footprint about 58 by 55 m, tagged wikidata Q15233884): centroid 27.790974, 73.340984",
+      "Wikipedia infobox / Wikidata Q15233884 coordinate 27.790556, 73.340833, about 49 m south-west, at the traced footprint's south-western edge"
+    ],
+    "state": "Rajasthan",
+    "city": "Deshnok",
+    "district": "Bikaner",
+    "lat": 27.79097,
+    "lng": 73.34098,
+    "note": "The pin is the traced footprint of the identified Deshnok temple; the two witnesses fall on the same complex, 49 m apart. This temple is distinct from the Karni Mata hill temple in Bikaner city, about 27 km north, which is a separate shrine."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Shakta temple at Deshnok, about 30 km south of Bikaner in Rajasthan, dedicated to the Charan saint Karni Mata, traditionally dated 1387-1538 and revered by her devotees as an incarnation of Durga. It is famed for the many thousands of rats - kaba - who live freely in the shrine and are revered as Karni Mata's reincarnated kinsmen, and it is administered by the Charan Depavat community.",
+  "legend": [
+    {
+      "text": "Karni Mata's young stepson Laxman drowned in Kapil Sarovar at Kolayat. She petitioned Yama, the god of death, to restore him; moved by her plea he agreed, and she ordained that her Charan kin would be reborn as rats at Deshnok, returning as humans after death.",
+      "attributedTo": "Charan tradition, as recounted by Rajasthan Tourism"
+    },
+    {
+      "text": "The temple rats are not rats but kaba, reincarnated descendants of Karni Mata's Charan lineage cared for as kin; eating food they have nibbled is a blessing, and one who accidentally kills a kaba must replace it with a rat of gold or silver.",
+      "attributedTo": "Charan tradition, recorded in ethnographic scholarship and by Rajasthan Tourism"
+    },
+    {
+      "text": "A few white kaba are held to be manifestations of Karni Mata and her close kin; sighting one is considered especially auspicious.",
+      "attributedTo": "Temple tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "15th-16th century",
+        "text": "Karni Mata, a Charan ascetic revered as an incarnation of Durga, is traditionally dated 1387-1538; she is said to have founded Deshnok in 1419 and, at the Rathore rulers' request, to have laid the foundation stones of the Mehrangarh and Bikaner forts. After her mahaprayana - traditionally 1538, when she is said to have vanished into a flame - her idol was installed in the Deshnok shrine.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Early 20th century",
+        "text": "The temple's present marble facade and solid silver doors, in a Mughal-influenced style, were completed under Maharaja Ganga Singh of Bikaner, and marble carvings and silver gates were further added in 1999 by Kundan Lal Verma.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Karni Mata Fair, Chaitra Shukla Ekam to Dashami (March-April)",
+    "Karni Mata Fair, Ashwin Shukla Ekam to Dashami (September-October), during Navratri"
+  ],
+  "visiting": {
+    "howToReach": "Deshnok is 30 km south of Bikaner by road, with rail service at Deshnok and Bikaner the nearest major station; the nearest airports are Bikaner, Jaipur and Delhi.",
+    "officialUrl": "https://www.tourism.rajasthan.gov.in/karni-mata-temple.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Karni Mata Mandir, Bikaner",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/bikaner/karni-mata-mandir",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Karni Mata Temple, Bikaner",
+      "url": "https://www.tourism.rajasthan.gov.in/karni-mata-temple.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Rajasthan"
+    },
+    {
+      "title": "Trembley (2022), Jatikaran and the Karni Mata temple rats (journal record and abstract)",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1177/25148486221094132",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Environment and Planning E (SAGE), via Semantic Scholar (publisher page returned HTTP 403)"
+    },
+    {
+      "title": "Karni Mata Temple",
+      "url": "https://en.wikipedia.org/wiki/Karni_Mata_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Karni Mata",
+      "url": "https://en.wikipedia.org/wiki/Karni_Mata",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Wikidata item Q15233884 (Karni Mata Temple, Deshnoke)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q15233884.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    },
+    {
+      "title": "OpenStreetMap way 1209690187: Karni Mata Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1209690187",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Ministry of Tourism's Incredible India page and the Rajasthan Tourism temple page (both official: identity, legends, Ganga Singh construction, architecture, idol, fairs, offerings, hours) and the Semantic Scholar record of Trembley's 2022 peer-reviewed ethnography (kaba as reincarnated Charan kin, community administration); Wikipedia articles retained as leads for the traditional biography. Rat counts and dates kept attributed with variants recorded; the monolithic-idol and trust-name claims were not found in opened sources. Coordinates: the pin is the traced temple footprint (OSM way tagged to the temple's own Wikidata item) with the Wikipedia/Wikidata point 49 m away at its south-western edge - exact. The distinctness from the Bikaner-city Karni Mata hill temple (about 27 km north) was checked and the record remains the Deshnok shrine only. Failed fetch: the SAGE journals page returned HTTP 403, so the scholarly source is cited through its opened Semantic Scholar DOI record and abstract.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A marble structure in a Mughal-influenced Rajput style, with a marble facade and solid silver doors whose panels depict the goddess's legends. The inner sanctum holds a 75-cm crowned idol of Karni Mata holding a trishul, flanked by her sisters, and grilles and netting shield the kaba from birds of prey.",
+  "significance": "Karni Mata is the tutelary deity of the Rathore royal houses of Jodhpur and Bikaner and a central figure of Charan devotion; the temple is among the most important living centres of the Charan devotional tradition.",
+  "ritualsNote": "Charan priests perform the Mangla Aarti at dawn and bhog offerings, and devotees offer milk and sweets to the kaba; offerings divide into dwar bhent, for priests and temple workers, and kalash bhent, for temple upkeep. The temple is open daily 04:00-22:00 with no entry fee.",
+  "variants": "Rat counts vary between about twenty thousand in ethnographic and press accounts and twenty-five thousand in the two official tourism pages, so no single figure is asserted. Karni Mata's dates (1387-1538) are traditional: Rajasthan Tourism says only that she lived in the fourteenth century, and the temple article's 'constituted around 1530' sits oddly against the traditional 1538 mahaprayana, so all dates stay attributed. The white kaba are called her sons by one official account and her four nephews by the lead article. Fair dates are lunar tithis, so their Gregorian months shift annually. The trust's formal name and a 42-km Oran parikrama appear only in lead sources and are not asserted."
+}

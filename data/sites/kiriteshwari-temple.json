@@ -1,0 +1,167 @@
+{
+  "id": "kiriteshwari-temple",
+  "slug": "kiriteshwari-temple",
+  "name": "Kiriteshwari Temple",
+  "altNames": [
+    "Kiriteswari",
+    "Kiritkona",
+    "Kiritakona",
+    "Mukuteswari",
+    "Bhavanir Than",
+    "Gupta Math"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kiriteshwari (Vimala)",
+    "Samvarta (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia/Wikidata coordinate 24.20000, 88.21861 - the pin's only effective witness (24.2 is an exactly round degree input, and Wikidata references the same article, so this counts once)",
+      "OpenStreetMap node 7199769891 (PHC Kiriteswar) 24.20131, 88.21765, about 180 m north",
+      "OpenStreetMap node 8190122980 (PHC Kiriteswar) 24.19888, 88.21053, about 830 m south-west"
+    ],
+    "state": "West Bengal",
+    "city": "Kiritkona, Nabagram",
+    "district": "Murshidabad",
+    "lat": 24.2,
+    "lng": 88.21861,
+    "note": "Approximate, village-level: the temple is not individually mapped in OpenStreetMap (all photon and map-call searches returned nothing relevant), so the pin keeps its existing Wikipedia-derived position, which falls inside the OSM-attested Kiriteswar village cluster on the Nabagram-Lalbag Road side, consistent with the opened access descriptions. No pin movement."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Kiriteshwari Temple stands at Kiriteshwari (Kiritkona) village in Murshidabad district, West Bengal, near the west bank of the Bhagirathi. Shakta tradition counts it among the 51 pithas, marking the fall of Sati's crown (kirita); the goddess is worshipped as Kiriteshwari (Vimala) with Samvarta as Bhairava. Unusually, the shrine holds no image of the goddess: a small vedi crowned by a painted face receives the worship, and in 2023 the village was named the Best Tourism Village of India.",
+  "legend": [
+    {
+      "text": "The Peetha Nirnaya's Shakti Peetha Stotram places the fall of Sati's diadem (kirita) at this pitha, where the Devi is Vimala and the Bhairava Samvarta. Because an ornament rather than a limb fell, some tantric authorities class it as an upapitha, not a full pitha.",
+      "attributedTo": "Peetha Nirnaya Tantra tradition, as edited online by Green Message and analysed in D. C. Sircar's The Sakta Pithas"
+    },
+    {
+      "text": "Nawab Mir Jafar, suffering at the end of his life, is said to have asked for the goddess's charanamrita (sanctified water) on his Hindu dewan's advice.",
+      "attributedTo": "Local Murshidabad tradition, as reported in the lead articles"
+    },
+    {
+      "text": "The land on which the temple stands was donated by a Muslim family, which still arranges a grand feast on Durga Puja Ashtami.",
+      "attributedTo": "Local tradition reported by Rangan Datta in The Telegraph (2023)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Textual tradition",
+        "text": "Sircar locates the Kirita/Kiritakona pitha at Vatanagara near Lalbag and regards it as one of the late Bengal additions to the pitha list. The place had renown under Pathan-Mughal rule - the Riyaz-us-Salatin and Rennell's map call it Tirtakona - and Bijayram Sen's Tirtha-Mangal of 1177 BS (about 1770 CE) describes Kiriteshwari worship here.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          5
+        ]
+      },
+      {
+        "era": "16th-18th century (patronage)",
+        "text": "Tradition records Bhagavan Rai, kanungo under Akbar, renovating the shrine then called Bhavanir Than; his descendant Darpanarayan Rai, kanungo under Aurangzeb and founder of the Lalgola house, cleared the forest, renovated the shrine, built a new east-facing Devi temple, Shiva shrines and the Kalisagar tank, and began the Pausha-Tuesday mela. The site was then called Gupta Math.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "19th century (reported)",
+        "text": "Local folklore dates the present main structure to the 19th century and attributes it to Darpanarayan of Lalgola; several surrounding structures are older, including a char-chala shrine thought to be seventeenth-century, and the ruined original temple survives across the pond. A claim that the original temple was destroyed in 1405 appears only in unverified web sources.",
+        "confidence": "traditional",
+        "sources": [
+          4,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Pausha-Tuesday mela (December-January), instituted under Darpanarayan Rai's patronage",
+    "Durga Puja Ashtami, marked by the donor Muslim family's feast"
+  ],
+  "visiting": {
+    "howToReach": "On the Bhagirathi's west bank opposite Murshidabad town: cross by the Lalbagh or Ichaganj ferry (boats carry cars and totos), then about 5-6 km by road; or via the Nabagram-Lalbag Road, with Dahapara Dham station about 5 km and Lalbag Court Road station about 3 km away; Kolkata airport about 195-215 km."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Motilal Banarsidass / Royal Asiatic Society of Bengal (via Internet Archive)"
+    },
+    {
+      "title": "Shaktipeeth Shri Kiriteswari Temple (archived district page)",
+      "url": "http://web.archive.org/web/20250502112525/https://murshidabad.gov.in/tourist-place/shaktipeeth-shri-kiriteswari-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Murshidabad, Government of West Bengal (live page transport-error; archived copy opened)"
+    },
+    {
+      "title": "Kirita Shakti Peetha (Peetha Nirnaya Tantra edition, archived)",
+      "url": "http://web.archive.org/web/20250113065215/https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/kirita_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Green Message (live page robot-blocked; archived copy opened)"
+    },
+    {
+      "title": "Dahapara Kiriteshwari - Kirita Shakti Peetha (archived)",
+      "url": "http://web.archive.org/web/20250624085401/https://greenmesg.org/bharatavarsha/pilgrimages/west_bengal/dahapara-kiriteshwari.php",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Green Message (live page robot-blocked; archived copy opened)"
+    },
+    {
+      "title": "Kiriteswari Temple",
+      "url": "https://en.wikipedia.org/wiki/Kiriteswari_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Kiriteshwari Temple (Bengali)",
+      "url": "https://bn.wikipedia.org/wiki/কিরীটেশ্বরী_মন্দির",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (Bengali; cites Binay Ghosh and the Murshidabad district gazette material)"
+    },
+    {
+      "title": "Murshidabad's Kiriteswari temple village gets 'Best Tourism Village' crown (2 October 2023, archived)",
+      "url": "http://web.archive.org/web/20251022190310/https://www.telegraphindia.com/my-kolkata/places/murshidabads-kiriteswari-temple-village-gets-best-tourism-village-crown/cid/1970502",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Telegraph (live page 403; archived copy opened)"
+    },
+    {
+      "title": "OpenStreetMap node 7199769891: Kiriteswar (village feature)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7199769891",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "OpenStreetMap node 8190122980: Kiriteswar (village feature)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/8190122980",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Sircar's The Sakta Pithas in full (primary: the Kirita/Kiritakona entry with Vimala and Samvarta, the upapitha classification, the Vatanagara location, and Mukutesvari's distinctness), the Murshidabad district page via Wayback (official: Kiritkona/Nabagram location), the Green Message Peetha Nirnaya and Dahapara pages via Wayback (primary-text edition and reference: the worship object, the Rai-family patronage, the Kalisagar tank, the Pausha mela), the Telegraph's 2023 report via Wayback (the Best Tourism Village award, the Muslim land donation and Ashtami feast, the ferry access, the ruins), and both lead articles. Key findings: the goddess is worshipped aniconically - no image, a vedi with her painted face - and the Bhairava image resembles a meditating Buddha; the earlier 'headless goddess' hypothesis is unsupported and is not asserted. Coordinates: the temple is unmapped in OSM, so the pin stays approximate at its existing Wikipedia-derived position (one effective witness, round-number latitude), corroborated by the surrounding OSM village nodes; no movement forced. Live-page failures (district site, greenmesg, Telegraph) were all worked around via Wayback with disclosure.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The main shrine is a small char-chala temple whose cornice curve is repeated up the roof in eight segments, with an ek-bangla porch, per McCutchion's survey of Bengal temples as summarised in the lead article. The open complex beside a pond holds many subsidiary shrines in varying decay, among them the Bhairava temple and the ruined original.",
+  "significance": "Revered as one of Bengal's oldest pitha sites and the presiding deity of the old Murshidabad royal milieu; in 2023 the Union Tourism Ministry named Kiriteswari the Best Tourism Village of India from a field of 795 villages.",
+  "variants": "Sircar's form of the place-name is Kiritakona (the earlier 'Kiritkoti' reading in the record was wrong); historical names include Vatanagara (Sircar), Tirtakona (Riyaz-us-Salatin and Rennell), and the site names Bhavanir Than and Gupta Math. The goddess is Vimala in the lists (variants Bhuvanesi, Siddhirupa) and Kiriteshwari locally; the Bhairava is Samvarta (variant Kiritin). 'Mukuteswari' is a popular alias only - Sircar's Mukutesvari is a separate pitha (at Kota, Markota or Makota), so the alias is kept with caution. Dating conflicts: the 1405 destruction claim rests on low-quality web sources, the Telegraph explicitly calls the 19th-century Darpanarayan construction local folklore, Green Message places Darpanarayan in Aurangzeb's reign, and the Bengali lead dates a char-chala in the complex to the 17th century - all kept attributed, none asserted.",
+  "ritualsNote": "The Devi has no anthropomorphic image: in the main temple a small vedi atop a taller stone vedi is worshipped as her kirita, her face painted on it; the old-temple image remains perpetually covered with a red sari. The Samvarta Bhairava image resembles a meditating Buddha, cited as evidence of the region's Buddhist past."
+}

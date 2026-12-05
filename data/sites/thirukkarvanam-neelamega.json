@@ -1,0 +1,151 @@
+{
+  "id": "thirukkarvanam-neelamega",
+  "slug": "thirukkarvanam-neelamega",
+  "name": "Thirukkarvaanam Temple, Kanchipuram",
+  "altNames": [
+    "Thirukkarvaanam",
+    "Tirukkarvanam",
+    "Thirukarvanam",
+    "Karvanam",
+    "Kalvar Perumal Shrine",
+    "Kalva Perumal"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Karvanar (Kalvar; also listed as Neelamega Perumal, Vishnu)",
+    "Kamalavalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 1157063806 'Ulagalantha Perumal Temple' (12.8390957, 79.7051469) — the host complex; no OSM object carries the shrine's own name (photon searches empty)",
+      "Wikipedia infobox (12.83917, 79.705) and the Divya Desam list's row for the shrine (12.839122, 79.705185), all complex-level points within ~20 m"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "note": "Shrine-within-complex: the pin moves ~15 m from the shared placeholder to the complex's OSM node and intentionally shares the Ulagalantha complex point with the thiruneeragam sibling (documented overlap — the two shrines stand in the same enclosure with no separately surveyed points). A community-platform pin ~800 m south is demonstrably unreliable (mismatched gallery photos) and is rejected.",
+    "lat": 12.8391,
+    "lng": 79.70515,
+    "district": "Kanchipuram"
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thirukkarvanam — no. 53 of the 108 Divya Desams — is not a freestanding temple: the shrine sits in the second precinct of the Ulagalantha (Trivikrama) Perumal temple at Kanchipuram, one of four Divya Desam shrines (with Thiruooragam, Thirukkaragam and Thiruneeragam) enclosed in that single complex, which the Ministry of Tourism notes are believed to have once been independent temples. Vishnu is worshipped here as Kalvar, 'the dark one' — also addressed as Thiruk-Kaar-Vaanar, 'he of the sacred rain-cloud'; several modern lists record the deity under the Sanskrit equivalent Neelamega Perumal ('blue-cloud'), the same epithet borne by the distant Thanjavur Mamani Koil, an altogether different Divya Desam. His consort is Kamalavalli Thayar. The shrine's entire corpus basis is a single celebrated verse of Thirumangai Alvar.",
+  "legend": [
+    {
+      "text": "The sthala tradition explains the name: Kaar is the dark monsoon cloud. Just as the world cannot survive without rain, the Lord shows that the waters of this world are his own likeness, and he comes as the rain by which all things live — hence the deity is called the cloud-dark one of Kaarvaanam. A devotional tradition adds that Gowri (Parvati) had darshan of Vishnu here. The shrine otherwise shares the legend of its parent temple: Vishnu as the dwarf Vamana asked Mahabali for three paces of land, then grew into the world-striding Trivikrama whom Mahabali beheld.",
+      "attributedTo": "Sthala purana as given by Srivaishnava temple-list traditions and the koyil.org commentary on Thirunedunthandakam 8; the Vamana-Trivikrama account per the Bhagavata Purana as retold for the Ulagalantha temple"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditional)",
+        "text": "Mangalasasana by Thirumangai Alvar in a single shared verse, Thirunedunthandakam 8 (pasuram 2059); the verse qualifies only Ooragam with 'Kanchi', leaving open — as temple writers note — whether Karvanam originally stood elsewhere.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "9th to 16th century (complex-level)",
+        "text": "The parent temple is believed Pallava in origin, its earliest inscription 846 CE (Nandivarman III; Nagaswamy calls it the oldest temple in Kanchipuram); an 1110 CE record of Kulothunga Chola I, sixteenth-century Sambuvarayar gifts, and development attributed to Rajendra Chola I follow. Wikipedia's lead credits Vijayanagara and Nayak contributions even as its body notes no Vijayanagara donations — the internal tension is carried.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          6
+        ]
+      },
+      {
+        "era": "Consolidation (undated) and present",
+        "text": "The four shrines 'believed to have once been independent temples' were consolidated into the complex at an undocumented date; the temple is administered today by the Tamil Nadu HR&CE.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "No festival specific to the Kalvar shrine is attested; the parent temple celebrates Brahmotsavam in Thai (January-February) and Vamana Jayanti in Avani (August-September)"
+  ],
+  "visiting": {
+    "howToReach": "Inside the Ulagalantha Perumal temple, Kamakshi Amman Sannidhi Street, Periya Kanchipuram, a short walk from the Kamakshi Amman temple; the other three Divya Desam shrines are in the same enclosure, so one visit covers all four. Open approximately 6 a.m.-12 p.m. and 4-8 p.m. Base city Kanchipuram (railway station about 2 km); nearest airport Chennai, about 63 km.",
+    "bestSeason": "October to February; Thai for the complex's Brahmotsavam."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, part 2 (Periya Thirumozhi + both Thandakams, 948-2081, Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 4 (2032-2790, both Thandakams, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "thirunedunthANDakam 8 (text and traditional vyakhyanam)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2018/04/thirunedunthandakam-8/",
+      "type": "primary",
+      "publisher": "divyaprabandham.koyil.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Ulagalantha Perumal Temple, Kanchipuram",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/sri-ulagalantha-perumal-temple",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tirukkaarvaanam (Divya Desam df053)",
+      "url": "http://templenet.com/Tamilnadu/df053.html",
+      "type": "secondary",
+      "publisher": "Templenet (K. Kannikeswaran)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "108 Divya Desams — Thirukkaarvanam",
+      "url": "https://indian-heritage.org/temple/divyadesams/divya53.html",
+      "type": "secondary",
+      "publisher": "indian-heritage.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Ulagalantha Perumal Temple, Kanchipuram",
+      "url": "https://en.wikipedia.org/wiki/Ulagalantha_Perumal_Temple,_Kanchipuram",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 1157063806 (Ulagalantha Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1157063806",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). CORPUS CORRECTED, recorded against reintroduction: the attribution is ONE pasuram — Thirunedunthandakam 8 (2059), 'kArvAnaththuLLAy' — verified in the Tamil e-text and the koyil.org commentary; there is NO Periya Thirumozhi decad on this shrine (full negative check, English and Tamil, all centums); Hart's translation reads the toponym as 'you stay in the sky' while the tradition reads the place — both senses carried. NAME RECONCILED: Kalvar / Thiruk-Kaar-Vaanar is the shrine name; 'Neelamega Perumal' is a list-layer Sanskrit synonym (Wikipedia's deity column, one community platform), not a distinct deity claim — the record leads with Kalvar. Variances carried: facing north (official + the article's scholarly source) vs west (three temple directories); Thayar Kamalavalli vs one 'Komalavalli'; an uncorroborated 'Aranavalli' shrine mention. EPITHET GUARD HELD IN-BATCH: 'Neelamegha/Neelamega' also names thanjavur-mamanikoil-neelamegha (~300 km away, verified this batch, corpus anchor PT 953 — entirely distinct) and even Thirukkannapuram's article title; bare use of the epithet as identifier is avoided throughout. Garga's penance belongs to Thirukkaragam, not here (kept distinct). Coordinates: approximate, complex-level — no shrine-level OSM object exists (photon empty for the name); the documented intentional overlap with thiruneeragam-jagadeesha at the same complex point is by design.",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "Thirumangai Alvar's Thirunedunthandakam 8 (pasuram 2059, opening 'nIrakaththAy') strings a garland of shrines — Neeragam, the tall mountain, Nilathingal Thundam, Kanchi-Ooragam, Thiruvekka, Karagam, Karvanam, Peragam — so the verse simultaneously names all four shrines of today's complex. The Tamil phrase 'kAr vAnam' means 'dark rain-cloud sky', and the commentators relish the double sense: the Lord 'who has the nature of a cloud, pouring rain without asking who deserves it', grace falling on all alike. Kausalya Hart's English rendering takes the phrase as 'you stay in the sky', dissolving the place-name into an epithet — a reminder that the verse works on both levels, and a translation variance the record carries. This is the only pasuram for the shrine; the Periya Thirumozhi, exhaustively checked, contains no decad on Thirukkarvanam.",
+  "architecture": "A small sannidhi in the second precinct of the Dravidian-style Ulagalantha Perumal temple, whose three-tiered rajagopuram with seven kalasas spreads over roughly 60,000 sq ft. The moolavar Kalvar stands in samabhanga; sources divide on orientation — the Ministry of Tourism and the scholarly source behind the article say north-facing, the long-running temple directories say west-facing (both carried). Kamalavalli Thayar is the consort shrine; one list additionally mentions an Aranavalli Thayar shrine nearby (uncorroborated elsewhere, noted). The vimana over the shrine is called the Pushkala Vimana; its water-bodies are Gauri Tatakam and Taratara Tatakam.",
+  "rebuilding": "No shrine-specific rebuilding events are attested in the opened sources. The structural fact is the absorption of the (probably independent, early) shrine into the Ulagalantha complex at an undocumented date; the parent temple shows Pallava, Chola and later layers per its inscriptions. Any dates for the Kalvar sannidhi itself would be invention.",
+  "ritualsNote": "The complex follows the Pancharatra Agama and maintains six daily pujas with alankaram, naivedyam and deepa aradanai to nagaswaram and tavil. The shrine is visited as part of one circuit of the four Divya Desams inside the temple; the verse traditionally associated with all four is Thirumangai's Thirunedunthandakam 8."
+}

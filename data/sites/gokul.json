@@ -1,0 +1,147 @@
+{
+  "id": "gokul",
+  "slug": "gokul",
+  "name": "Gokul",
+  "altNames": [
+    "Gokula",
+    "Thiruvaipadi",
+    "Gokulam",
+    "Ayppadi",
+    "Aayarpadi",
+    "Thiruvayppadi",
+    "Gokulam Divya Desam",
+    "Navamohana Krishna Temple, Gokul"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna (Navamohana Krishna in the Divya Desam tradition)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap Gokul town node2377766084, acquired through https://mapcarta.com/14887796 : 27.43907,77.72037. The page also aggregates GeoNames1271059, Wikidata and Wikipedia; these are not separate independent witnesses.",
+      "Gokul2016 site-visit report, https://rowfoundation.org/data/files/Gokul-report-july2016.pdf , p1 identifies the town on the east bank of the Yamuna near Mathura. Its coarse27.45,77.72 reference matches widely copied town coordinates and is contextual, not an independent shrine survey."
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Gokul",
+    "district": "Mathura",
+    "lat": 27.43907,
+    "lng": 77.72037,
+    "note": "Approximate reference for modern Gokul town on the Yamuna, not for a single Navamohana Krishna temple. Mahavan/Purana Gokul and other places in the wider Krishna pilgrimage landscape have their own locations."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Gokul is a Krishna pilgrimage town on the Yamuna near Mathura, closely associated with Nanda, Yashoda and the Pushtimarg tradition. Sri Vaishnava pilgrimage identifies Ayppadi or Thiruvaipadi with Gokula; this record covers the town and its sacred associations.",
+  "legend": [
+    {
+      "text": "The Bhagavata Purana tells how Vasudeva carried the infant Krishna to Nanda's settlement and placed him beside Yashoda. Pilgrimage tradition associates this childhood landscape with Gokul and nearby Mahavan. The sacred narrative is distinct from evidence for the boundaries of a modern town or the age of an individual building.",
+      "attributedTo": "Bhagavata Purana 10.3.51 and Braj pilgrimage tradition described by Mathura district"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sixteenth-century Pushtimarg development",
+        "text": "Shandip Saha's historical study describes Gokul as a centre of Vallabha's community and its expansion under his son Vitthalnath. It discusses a 1577 imperial grant protecting Vitthalnath's household and holdings, and subsequent grants. Such documentary patronage is distinct from later devotional stories of personal meetings with Akbar.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Tamil devotional and pilgrimage tradition",
+        "text": "R. K. K. Rajarajan's survey identifies Ayppadi with Gokula among the northern Divya Desams. Andal's Tiruppavai imagines the cowherd community of Ayarpadi and the household of Nandagopa and Yashoda. This literary identification does not date a surviving shrine in the modern town.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach Gokul by road from Mathura. Identify the individual temple, haveli or riverfront stop when arranging local travel, and check separately if the destination is in Mahavan/Purana Gokul. The town map reference does not locate every place associated with Krishna's childhood.",
+    "officialUrl": "https://mathura.nic.in/afternoon-circuit/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Creating a Community of Grace, chapter 3, especially printed pp109-110,122-128",
+      "url": "https://www.academia.edu/9013858/Creating_a_Community_of_Grace_A_History_of_the_Pusti_Marga_in_Northern_and_Western_India_1493_1905_",
+      "type": "primary",
+      "publisher": "Shandip Saha, University of Ottawa PhD, 2004, author's publicly posted full-text transcription",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Afternoon Circuit: Gokul and Mahavan",
+      "url": "https://mathura.nic.in/afternoon-circuit/",
+      "type": "official",
+      "publisher": "Mathura District Administration, Government of Uttar Pradesh",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Bhagavata Purana 10.3.51: Krishna taken to Nanda's settlement",
+      "url": "https://vedabase.io/en/library/sb/10/3/51/",
+      "type": "primary",
+      "publisher": "A. C. Bhaktivedanta Swami Prabhupada translation, Bhaktivedanta Book Trust / Vedabase",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Historical sequence of the Vaishnava Divyadesas, Acta Orientalia 74 (2013), printed pp46,50",
+      "url": "https://www.wisdomlib.org/uploads/journals/acta-orie/vol-74-2013/4468-3923-13440.pdf",
+      "type": "primary",
+      "publisher": "R. K. K. Rajarajan, public scholarly PDF via Wisdom Library",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Andal-Tiruppavai: scholarly introduction and selected translations, especially verse 1",
+      "url": "https://archana.faculty.ucdavis.edu/translations/andal-tiruppavai/",
+      "type": "primary",
+      "publisher": "Archana Venkatesan, University of California Davis faculty site; The Secret Garland excerpts",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Municipal directory: Gokul and Mahavan Nagar Panchayats",
+      "url": "https://mathura.nic.in/municipal-corporation/",
+      "type": "official",
+      "publisher": "Mathura District Administration, Government of Uttar Pradesh",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Gokul town: OpenStreetMap node2377766084",
+      "url": "https://mapcarta.com/14887796",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors and associated gazetteers",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Gokul site-visit report, 23 July 2016, geographic and fieldwork introduction",
+      "url": "https://rowfoundation.org/data/files/Gokul-report-july2016.pdf",
+      "type": "primary",
+      "publisher": "Rivers of the World Foundation; S&M Engineering Services study with local institutional coordination",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Sri Vallabhacharya and His Doctrines, 1984 edition, printed p25 and33-34",
+      "url": "https://pushtimarg.net/beta.vallabhvedant.online/newPushti/eBooks/sri%20vallabhacharya%20and%20his%20doctrines%20english.pdf",
+      "type": "primary",
+      "publisher": "Prof. G. H. Bhatt, Shri Vallabha Publications; source for chronology check",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Actual district visitor/municipal entries, Saha2004 author's posted full text (printed109-110,122-128), primary Bhagavata verse, Venkatesan's scholarly Andal translation and Rajarajan2013 printed46,50 read. Town identity, Pushtimarg development and Ayppadi literary association have independent substantive scholarly/official support. Preserve owner's prior town merge and stable slug; no new temple or split. Remove contradictory claim that a separate Divya Desam record still exists. Inherited temple alias kept for discoverability with explicit town scope; Rukmini/Satyabhama list from a private guide not promoted to a verified presiding-deity group for the whole town. Seed's1550CE rediscovery claim removed: Bhatt's chronology has Vallabha dying1531; no inference that1550 is necessarily a correctly transmitted Vikram year or replacement exact rediscovery date. Saha distinguishes grants from personal Akbar-meeting legends; no original farman manuscript claimed inspected. Growse NLS PDF/Philtar timed out, Saha bibliographic discoveries not counted until author's full text opened. ROW study used for observed town geography only, not copied religious history or unverified crowd/health claims. OSM named town reference replaces an unexplained intermediate seed point; map remains approximate under D15, no identified single Navamohana temple claimed. Native name, kind, tier, Vaishnava tradition, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "significance": "Gokul connects Braj's Krishna-childhood traditions with the Pushtimarg's history and the Tamil Alvar pilgrimage world. Its significance belongs to a sacred settlement and wider landscape, so the town reference should be distinguished from directions to a particular haveli, ghat or nearby Mahavan shrine.",
+  "nameNative": "திருவாய்ப்பாடி",
+  "architecture": "Gokul is a town of temples and riverfront pilgrimage places, rather than one architectural monument. Pushtimarg's historic household residences also served as shrines, bringing domestic space and devotional worship together.",
+  "variants": "Sacred geography and modern municipal boundaries do not coincide exactly. Mathura district lists Gokul and Mahavan separately as present-day places, while traditional accounts also use Gokul for the wider childhood landscape. Thiruvaipadi/Ayppadi is retained as the Divya Desam identification; the inherited Navamohana Krishna temple search alias does not imply that one independently located building has been established here."
+}

@@ -1,0 +1,143 @@
+{
+  "id": "jeshoreshwari-kali-temple",
+  "slug": "jeshoreshwari-kali-temple",
+  "name": "Jeshoreshwari Kali Temple",
+  "altNames": [
+    "Jashoreshwari",
+    "Jessoreswari",
+    "Yashoreshwari"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Jeshoreshwari (Yashoreshwari, Kali)",
+    "Chanda (Bhairava)"
+  ],
+  "location": {
+    "country": "Bangladesh",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia article point 22.30622, 89.11277",
+      "The Daily Star's published Google Maps target 22.30606, 89.11274, about 20 m away; both are map-compilation references without stated survey provenance"
+    ],
+    "state": "Khulna Division",
+    "city": "Ishwaripur, Shyamnagar",
+    "district": "Satkhira",
+    "lat": 22.30611,
+    "lng": 89.11278,
+    "note": "The pin marks the temple within Ishwaripur village. The GeoNames record for Ishwaripur is a village point about 2 km away and is not the temple."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "A Kali temple at Ishwaripur in Shyamnagar, Satkhira, Bangladesh, counted among the 51 Shakta pithas as the place where Sati's palm fell, its present form tied to the riverside capital of Maharaja Pratapaditya of Jessore.",
+  "legend": [
+    {
+      "text": "The Peetha Nirnaya Tantra edition read names Yashora as the place where the lotus-like hand (pani padma) of Sati fell, with the goddess Yashoreshwari and the Bhairava Chanda, and identifies it with the Jeshoreshwari temple at Ishwaripur, Satkhira district. Popular accounts give the palms of the hands and soles of the feet.",
+      "attributedTo": "Peetha Nirnaya Tantra (Shakti Peetha Stotram), as given in the Green Message online edition"
+    },
+    {
+      "text": "Local tradition tells that a general of Maharaja Pratapaditya's army followed a beam of light into the undergrowth and found a stone shaped like a human palm, and that the king raised the temple on the spot. Another account credits a Brahmin named Anari with an earlier hundred-door temple, and the Sena king Lakshman Sen with renovation of the hall beside it.",
+      "attributedTo": "Local tradition of Ishwaripur, as recorded in published accounts including the local research work Satkhira Purakriti"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late 12th-16th century (traditional)",
+        "text": "Temple tradition credits Anari with founding a hundred-door temple in the late twelfth century, Lakshman Sen with renovation, and Maharaja Pratapaditya of Jessore, whose capital stood at Ishwaripur from about 1590 to 1610, with rebuilding the shrine, instituting regular worship and erecting the natmandir. No inscription substantiating these dates has been published here.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "17th-20th century",
+        "text": "After Pratapaditya's fall the area relapsed into forest and the shrine was long served by local devotee families, with worship sustained even when the village emptied. The covered natmandir hall crumbled after 1971 and only its pillars survive.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          5
+        ]
+      },
+      {
+        "era": "2021-2024",
+        "text": "The temple was renovated and whitewashed before the visit of India's prime minister on 27 March 2021, when he placed a gold-plated silver crown on the goddess. The crown was stolen on 10 October 2024; a police case was filed at Shyamnagar, temple-linked suspects were arrested, and the Indian high commission urged investigation and recovery. No source opened here confirms the crown's recovery.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kali Puja",
+    "Durga Puja"
+  ],
+  "visiting": {
+    "howToReach": "Reached by road from Satkhira or Khulna to Shyamnagar and then by local transport to Ishwaripur village; direct buses also run from Dhaka to Shyamnagar, from which the temple, mosque and church of the old capital can be visited in a day."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Peetha Nirnaya Tantra: yashora Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/yashora_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram; re-verification on 2026-11-14 was blocked by a bot check)"
+    },
+    {
+      "title": "Ishwaripur: The once capital of Maharaja Pratapaditya",
+      "url": "https://www.tbsnews.net/features/explorer/ishwaripur-once-capital-maharaja-pratapaditya-254641",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Business Standard, 2 June 2021"
+    },
+    {
+      "title": "Finding Bangladesh: The Pratapaditya Trail",
+      "url": "https://www.thedailystar.net/supplements/28th-anniversary-supplements/deshi-first/news/finding-bangladesh-1705273",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Daily Star, 24 February 2019"
+    },
+    {
+      "title": "Jashoreshwari Kali Mandir: Case filed over theft of crown gifted by Modi, 4 arrested",
+      "url": "https://unb.com.bd/category/Bangladesh/jashoreshwari-kali-mandir-case-filed-over-theft-of-crown-gifted-by-modi-4-arrested/144694",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "United News Bangladesh, 12 October 2024"
+    },
+    {
+      "title": "History of Jashoreswari, Orakandi temples comes to limelight",
+      "url": "https://www.observerbd.com/news/305213",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Daily Observer, 25 March 2021 (citing the local research work Satkhira Purakriti)"
+    },
+    {
+      "title": "Jeshoreshwari Kali Temple",
+      "url": "https://en.wikipedia.org/wiki/Jeshoreshwari_Kali_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, Satkhira/Shyamnagar/Ishwaripur location and the peetha tradition stand on the previously read Peetha Nirnaya text (Green Message, 2026-10-04; today's re-fetch was blocked by a bot check and is honestly recorded) and opened Bangladeshi reporting and features (The Business Standard, The Daily Star, Daily Observer, UNB). The 2024 crown theft, previously a Wikipedia-only claim, is now documented by UNB's report of the case and arrests; no opened source confirms recovery, so none is claimed. The founding dates (Anari, late 12th century; Lakshman Sen; Pratapaditya c. 1590-1610) remain traditional, attributed to temple tradition and the local research work Satkhira Purakriti. Coordinates: the Wikipedia point and The Daily Star's published Google Maps target agree within about 20 m, but both are map compilations without survey provenance, so the pin stays approximate under D15; the GeoNames village point 2 km away is rejected.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The whitewashed temple is of the Bengali ratna type, its shrine fronted by the rectangular covered natmandir from whose surviving pillars devotees view the goddess; the present structure reflects successive modern renovations, and the adjacent Chanda Bhairav temple of the Sena period and other monuments of old Ishwaripur stand nearby.",
+  "significance": "The temple is one of the Shakti pithas of Bangladesh, drawing Hindu pilgrims from both Bangladesh and India to the old capital on the Ichhamati river, where Durga Puja immersion processions of the two countries share the river on the final day.",
+  "variants": "The part is the lotus hand or palm in the Peetha Nirnaya Tantra edition read, and the palms and soles in popular accounts. GeoNames places Ishwaripur at about 22.2858 N 89.1225 E, a village-centre point about 2 km from the temple coordinate.",
+  "rebuilding": "Pratapaditya's rebuilding of the shrine is the traditional foundation of its present form; the natmandir attributed to him collapsed after 1971, and a further renovation and white finish preceded the 2021 diplomatic visit.",
+  "ritualsNote": "Kali is worshipped daily by the resident sevayat families who have long cared for the shrine; worship pauses only on rare occasions of crisis, as after the 2024 theft."
+}

@@ -1,0 +1,113 @@
+{
+  "id": "thiruaadhanur-andalukkum-aiyyan",
+  "slug": "thiruaadhanur-andalukkum-aiyyan",
+  "name": "Andalukkum Aiyyan Perumal Temple, Thiruaadhanur",
+  "altNames": [
+    "Adanur",
+    "Aadhanur",
+    "Adhanoor",
+    "Thiru Aadanoor",
+    "Tiruvaadanoor",
+    "Andalakkum Aiyan Temple",
+    "Andalukkum Aiyan Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Andalukkum Aiyyan Perumal (Vishnu, reclining)",
+    "Ranganayaki Thayar (Bhargavi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project temple directions: 10.976492, 79.313445",
+      "Thiru Aadanoor Temple encyclopedia infobox: 10.97639, 79.31333, about 17 m away; underlying mapping provenance not established"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruaadhanur (Adhanoor)",
+    "district": "Thanjavur",
+    "note": "Temple-site reference near Swamimalai, not another village called Adanur. References agree, but independent survey provenance is not established; entrance/sanctum position is not surveyed.",
+    "lat": 10.97649,
+    "lng": 79.31345
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "At Thiruaadhanur near Swamimalai, Vishnu is worshipped as the reclining Andalakkum Aiyan, with Ranganayaki or Bhargavi as consort. This Divya Desam is closely associated with Thirumangai Alvar and a legend of the Lord measuring payment for temple workers.",
+  "legend": [
+    {
+      "text": "Local temple tradition says Vishnu appeared as a merchant when Thirumangai Alvar needed money for work at Srirangam. He measured sand with a marakkal; for honest workers it became gold. The merchant was revealed as the Lord, explaining the measuring vessel and writing implements associated with his image.",
+      "attributedTo": "Temple tradition recorded by Dinamalar, TN Temples Project and A. Mahalakshmi’s temple study"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval devotional tradition; building date uncertain",
+        "text": "Thirumangai Alvar’s praise places the shrine within the Divya Prabandham pilgrimage tradition. That literary association should not be read as a construction date for the standing temple. No independently checked foundation inscription or dated building sequence is established here.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Brahmotsavam in Vaikasi (May–June), as described by Dinamalar and the temple study"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler part of the year is more comfortable for visiting the Kumbakonam region.",
+    "howToReach": "Approach by road from Kumbakonam via the Swamimalai area, specifying Thiruaadhanur Andalakkum Aiyan Temple. Kumbakonam provides the regional railway connection."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Athanur Sri Andalakum Ayyan Temple, A. Mahalakshmi",
+      "url": "https://zenodo.org/records/10587166/files/7.%20Mahalakshmi.pdf",
+      "type": "primary",
+      "publisher": "Pandian Tamil Journal of Temple Studies, 2024",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Sri Andalakkum Aiyan temple",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=345",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Andalakkum Aiyan, Adhanoor",
+      "url": "https://tntemplesproject.in/2017/12/29/andalakkum-aiyan-adhanoor-thanjavur/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Thiru Aadanoor Temple: coordinate lead",
+      "url": "https://en.wikipedia.org/wiki/Thiru_Aadanoor_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Guide to 108 Divya Desams: Tiru Aadanoor",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "secondary",
+      "publisher": "Tamarapu Sampath Kumaran / Prapatti",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, reclining Vishnu and consort cross-checked with Dinamalar, Mahalakshmi study, Prapatti and illustrated guide. Scholarly study also cites Wikipedia, so not treated as independent archaeological evidence; no dynastic foundation adopted. Tamil Virtual Academy target failed; Ahobila Mutt services PDF returned bot challenge, so no newly verified official URL or administration claim added. Vaikasi festival follows Dinamalar and study; conflicting Aippasi video claim omitted. Tank names differ (Chandra versus Surya), so not resolved by guesswork. TN Temples Project and encyclopedia points agree within about 17 m but provenance independence is unclear; retained approximate, not surveyed exact. Removed research-pending stub language.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The reclining Lord is associated with a marakkal measuring vessel, a palm leaf and a stylus. Ranganayaki has a separate shrine. These distinctive features connect the worshipped form to the payment legend; the precise age of the surviving fabric remains uncertain.",
+  "significance": "Thiruaadhanur belongs to the Chola-country Divya Desams. Its identity is the shrine near Swamimalai and Kumbakonam, rather than the several other Tamil Nadu villages with similar names.",
+  "ritualsNote": "Published guides describe Pancharatra worship. Confirm special observances locally."
+}

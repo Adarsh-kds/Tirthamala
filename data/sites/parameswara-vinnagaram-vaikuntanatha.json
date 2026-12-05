@@ -1,0 +1,147 @@
+{
+  "id": "parameswara-vinnagaram-vaikuntanatha",
+  "slug": "parameswara-vinnagaram-vaikuntanatha",
+  "name": "Thiru Parameswara Vinnagaram Temple, Kanchipuram",
+  "altNames": [
+    "Thiru Parameswara Vinnagaram",
+    "Tiru Parameswara Vinnagaram",
+    "Thiruparameshwara Vinnagaram",
+    "Vaikunta Perumal Temple, Kanchipuram",
+    "Paramechuravinnagaram",
+    "Vishnugriha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vaikuntanatha (Paramapadanatha) Perumal",
+    "Vaikuntavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap relation 5477382 'Vaikuntha Perumal Temple' (multipolygon with Tamil name tag; centroid 12.8371226, 79.7099119, edited 2025)",
+      "Wikipedia infobox (12.83694, 79.71), about 25 m apart, at the mapped polygon's south edge"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.83712,
+    "lng": 79.70991,
+    "note": "The pin moves about 40 m north-east onto the mapped temple relation; the feature is a relation, not a way (outer ways 368613466/368613461)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vaikunta Perumal Temple at Kanchipuram — Thiru Parameswara Vinnagaram in the Srivaishnava canon — is a Pallava-era Vishnu temple of the late eighth century and one of the 108 Divya Desams, among the fourteen counted in Kanchipuram in the 'Vishnu Kanchi' quarter. Its reigning deity Vaikuntanatha (Paramapadanatha) is enshrined in three postures — seated, reclining and standing — one on each storey of its three-tiered vimana, and the temple is a centrally protected monument under the Archaeological Survey of India. Thirumangai Alvar sang it in a single decad of the Periya Thirumozhi whose every verse closes on the Pallava king who 'bowed' here.",
+  "legend": [
+    {
+      "text": "The sage Bharadvaja, distracted from penance by a celestial nymph, fathered a son; the boy was guarded by Shiva and Vishnu, and Vishnu — in one telling as a hunter, in another handing him to a childless Pallava king — raised or gave away the child named Parameswara Varman. When Yama came for the boy, Vishnu lay with his head to the north, a posture believed to shorten the recliner's own life, and would not move until Yama granted him long life; the boon is said to have fallen on a Vaikunta Ekadasi day, and worship here on that day is believed to extend the devotee's life. The boy, the story concludes, built the temple enshrining Vishnu's three postures. Devotional retellings name the builder Parameswara Varman and quote the alvar's refrain accordingly; the corpus itself says only that 'the Pallava king' worshipped — it names no builder.",
+      "attributedTo": "Sthala purana as recorded in R. Vijayalakshmy's study of the Divya Prabandham (2001) and elaborated in temple guides — traditional; flagged by its own scholarly source as departing from the historical consensus"
+    },
+    {
+      "text": "A second purana makes the region Vidharba country under a childless king Virocha; Shiva, answered through Kanchi's Kailasanatha, caused Vishnu's doorkeepers to be born as the king's sons, and their sacrifice won them Vishnu's darshan as Vaikundanatha.",
+      "attributedTo": "Temple sthala purana (Dinamalar guide)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late 8th century (Pallava)",
+        "text": "Ascribed by scholarship to Nandivarman II Pallavamalla (r. c. 731-796 CE); reported datings range from Hultzsch's 690 CE (an outlier) through the late eighth century to stylistic datings of c. 770-775 CE read as a Vaishnava answer to Rajasimha's Kailasanatha. Thirumangai, traditionally a contemporary, is held to have sung the temple within the king's lifetime (perhaps c. 790 CE). A 'foundation inscription of Paramesvaravarman' sometimes mentioned could NOT be verified in any opened source — not asserted.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "9th century",
+        "text": "Continued royal patronage reported: a golden vessel of 10,000 kalanju attributed to Dantivarman (with an internally inconsistent date report in the source article), a gold image from 'Abhimanasiddhi', and endowments of 3,000 kalanju and a feeding charity.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "A protected monument under the Archaeological Survey of India, Chennai Circle (serial 65 of the Tamil Nadu alphabetical list, opened via an archived copy of the ASI's own page).",
+        "confidence": "certain",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Brahmotsavam — ten days, May-June",
+    "Vaikunta Ekadasi — Margazhi (December-January), the temple's signature festival, tied to the longevity legend; the first-floor reclining shrine is open to devotees on ekadasi days"
+  ],
+  "visiting": {
+    "howToReach": "In Kanchipuram town (Vishnu Kanchi) on Araperum Selvi Street, walking distance from the railway station; open roughly 7:30 a.m.-12:00 p.m. and 4:30-7:30 p.m. Published address: Sri Vaikunda Perumal Swami Temple, Parameswara Vinnagaram, Kancheepuram 631 502 (OSM records postcode 631 501 — minor variance carried); Chennai airport about 63 km.",
+    "bestSeason": "October to March; Vaikunta Ekadasi and the Vaikasi Brahmotsavam for the great days."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tiru Parameswara Vinnagaram",
+      "url": "https://en.wikipedia.org/wiki/Tiru_Parameswara_Vinnagaram",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, Part 2 (Periya Thirumozhi 948-2081, Kausalya Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Periya Thirumozhi (Tamil, part 1, 948-1447)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "periya thirumozhi 2.9.8 kudaiththiRal (word-by-word commentary)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2022/04/periya-thirumozhi-2-9-8/",
+      "type": "primary",
+      "publisher": "divyaprabandham.koyil.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Alphabetical List of Monuments - Tamil Nadu (archived ASI page)",
+      "url": "https://web.archive.org/web/2017/http://asi.nic.in/asi_monu_alphalist_tamilnadu.asp",
+      "type": "official",
+      "publisher": "Archaeological Survey of India, Chennai Circle (via Wayback)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Paramapada Nathar temple (id 271)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=271",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap relation 5477382 (Vaikuntha Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/5477382",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth); first of the Kanchipuram Divya Desam run. CORPUS VERIFIED at verse level by two independent corpus witnesses (Project Madurai's Hart translation and koyil.org's word-by-word commentary plus the Tamil e-text): PT 2.9 = pasurams 1128-1137, TEN verses, Thirumangai ONLY — Nammalvar negative-checked (TVM 6.3 is a non-Kanchi Thiruvinnagaram; TVM 6.10 is Thiruvengadam; zero Kanchi/Parameswara hits in the TVM parts). Near-name fences verified: PT 2.8 = Kanchi Ashtabhujakaram (the immediately preceding decad, a verified sibling record), PT 3.9 = Thirunangur's Thiruvaikuntha Vinnagaram (a DIFFERENT Divya Desam — distinctness guard held), 3.4 Kazhi-Sirama Vinnagaram, 3.10 Arimeya Vinnagaram, 5.10 Nandipuram. KEY CAUTION WRITTEN INTO THE RECORD: the corpus refrain says the Pallava king WORSHIPPED here ('paNinda'), not that he built — the builder attribution (Nandivarman II) and all datings are scholarly claims with a spread (690 / late 8th c. / c. 770-775 / poem c. 790); Dinamalar's 'Parameswara Varman built it' is a devotional reading that contradicts the corpus refrain and is not adopted. EXCLUSIONS: the 'foundation inscription of Paramesvaravarman' unverified — not asserted; 'Mrityunjaya' associations found in NO opened source — not asserted. ASI protection confirmed from the ASI's own archived list (Sl. 65; the live page exceeds fetch limits). Minakshi's sculpture monograph would not fetch (PDF) — panel descriptions rest on the article's summary citing it, disclosed. Coordinates: exact — the mapped relation and the infobox agree within about 25 m; pin moved onto the polygon centroid.",
+    "lastChecked": "2026-11-17"
+  },
+  "nameNative": "திருப்பரமேச்சுர விண்ணகரம்",
+  "significance": "The sole alvar witness is Thirumangai Alvar: Periya Thirumozhi 2.9 (decad 19 of the Hart numbering; pasurams 1128-1137, opening 'coLLuvan coRporul tAnavaiyAy'), ten verses each closing on the refrain 'pallavar kOn paNinda paramEscura viNNagaram' — the Parameswara Vinnagaram to which the Pallava king bowed — verses that also celebrate that king's victories over the southern rulers. Nammalvar does not sing it: the Thiruvaimozhi's near-name decads are the non-Kanchi Thiruvinnagaram (6.3) and the Thiruvengadam decad (6.10). The cloister reliefs form one of the earliest carved dynastic genealogies in Indian temple art, narrating the Pallava line from its claimed descent from Brahma through the coronations and wars of the historical kings to the selection of the boy who became Nandivarman II.",
+  "architecture": "A three-storey sandstone-and-granite vimana of early Dravidian type — locally Mummada Koil, 'the three-storey temple' — built as three concentric squares with circumambulatory passages and a stepped pyramidal crown. Vishnu is seated on the ground floor; reclining on Adisesha with Sridevi and Bhoodevi on the first (open to worshippers on ekadasi days, the Lord's head to the north); and standing on the second. The vimana is of the Ashtanga type; lion-pillared cloisters — forerunners of the later thousand-pillared halls — enclose the precinct (the four lions now replaced by Garuda images), and a drainage moat around the vimana base has been read symbolically as the milk ocean ringed about Mount Vaikuntha. The wall niches carry Mahabharata figures recalling Mamallapuram, and the cloister walls carry the historical relief panels of the Pallava genealogy and wars. Thayar Vaikuntavalli has an east-facing shrine in the front mandapa; worship follows the Vaikhanasa agama.",
+  "rebuilding": "No rebuilding campaigns are verified from opened sources; later 'Chola/Vijayanagara additions' appear only in unopened low-reliability search results and are not asserted.",
+  "ritualsNote": "Six daily services run from about 7:30 a.m. to 7:30 p.m., with Divya Prabandham recitation to nadasvaram and tavil; offerings include sarkarai pongal, curd rice and aval. Adisesha is honoured at a spot beneath twin joined trees in the prakara; the theertham is 'the thousand theerthams'."
+}

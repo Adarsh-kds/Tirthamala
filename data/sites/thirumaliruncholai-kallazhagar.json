@@ -1,0 +1,177 @@
+{
+  "id": "thirumaliruncholai-kallazhagar",
+  "slug": "thirumaliruncholai-kallazhagar",
+  "name": "Kallazhagar Temple, Alagar Koyil",
+  "altNames": [
+    "Thirumaalirunjolai",
+    "Thirumaliruncholai",
+    "Tirumaliruncholai",
+    "Alagar Koil",
+    "Alagarkovil",
+    "Sundararaja Perumal Temple, Alagar Koil",
+    "Maalirunsolai Nambi",
+    "Thirumaliruncholai Paramaswami",
+    "Rishabagiri",
+    "Maalirungundram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Kallazhagar (Sundararaja Perumal, Azhagar)",
+    "Sundaravalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 1104858361 (Arulmigu Kallazhagar Sundaraja Perumal Temple building): centroid 10.0748335, 78.2134356",
+      "TN Temples Project map embed 10.074379, 78.214335, about 110 m south-east, at the corner of the mapped building's bounds and within the same temple precinct"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Alagar Koyil",
+    "district": "Madurai",
+    "lat": 10.07483,
+    "lng": 78.21344,
+    "note": "The pin is the mapped temple building; the two witnesses identify the same precinct. The HR&CE portal's own stated latitude-longitude is plainly inaccurate and was not used."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Divya Desam at the foot of the wooded Alagar hills north of Madurai, where Vishnu is worshipped as Sundararaja Perumal, better known as Kallazhagar, with Sundaravalli Thayar; the official temple history counts six Alvar saints among its singers, and its Chithirai journey to the Vaigai river binds it to Madurai's Meenakshi temple.",
+  "legend": [
+    {
+      "text": "The sage Sutapa, bathing in the Noopura Ganga spring on the hill, failed to notice the passing Durvasa and was cursed to frog-hood; Kallazhagar is said to have come from the foothills to release him as Manduka rishi.",
+      "attributedTo": "Sthala purana, as told by published temple accounts"
+    },
+    {
+      "text": "Yama, given fangs by Shiva, worshipped Vishnu here to keep his face handsome and asked him to stay; the last worship of the night is traditionally said to be performed by Yama himself.",
+      "attributedTo": "Sthala purana, as told by published temple accounts"
+    },
+    {
+      "text": "Kallazhagar, the brother of Meenakshi, set out from the hills for her wedding at Madurai, but learning at the Vaigai that it was over, he gave his gifts on the riverbank and returned - the narrative at the core of the Chithirai festival.",
+      "attributedTo": "Local Madurai tradition, as recorded in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sangam corpus",
+        "text": "The official temple history notes that the Paripadal names this hill as Maalirungundram, worshipped for Vishnu and Balarama - making it, by that reckoning, the only Vaishnava shrine named in Sangam poetry - and that the Silappatikaram also mentions the hill and the temple.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Alvar age (traditionally 6th-9th century)",
+        "text": "Six Alvars sang this shrine in 128 pasurams by the official count; Nammalvar's Tiruvaymoli decads 2.10 and 10.7 and Tirumangai Alvar's Periya Tirumozhi decads 9.8 and 9.9 are verified in the opened e-texts, with further name-mentions elsewhere in the Prabandham.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "era": "Pandya to Nayak period (13th-17th century)",
+        "text": "Inscriptions name the deity Thirumaliruncholai Paramaswami, with the name Azhagar appearing from a 1342 inscription onward; the core temple is ascribed to Jatavarman Sundara Pandyan, Tirumalai Nayak built a mandapam whose pillar bears his statue, and an unfinished gopuram is attributed to Krishnadeva Raya.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chithirai festival (April-May): Kallazhagar's journey to Madurai and his entry into the Vaigai",
+    "Aadi full-moon car festival",
+    "Float festival",
+    "Navaratri",
+    "Vaikunta Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "About 25 km by road north of Madurai in Melur taluk, reached by the Alagar Koil road with city buses and taxis from Madurai.",
+    "officialUrl": "https://alagarkoilkallalagar.hrce.tn.gov.in"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Kallalagar Temple portal [TM032123]",
+      "url": "https://alagarkoilkallalagar.hrce.tn.gov.in",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple History (sthala varalaru), Arulmigu Kallalagar Temple",
+      "url": "https://alagarkoilkallalagar.hrce.tn.gov.in/hrcehome/history.php?tid=32123",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple Speciality, Arulmigu Kallalagar Temple",
+      "url": "https://alagarkoilkallalagar.hrce.tn.gov.in/hrcehome/speciality.php?tid=32123",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Tiruvaymoli (S. Satyamurthi Ayyangar English translation)",
+      "url": "https://www.wisdomlib.org/hinduism/book/tiruvaymoli-english/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdomlib (decads 2.10 and 10.7 read in translation)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part IV: Tiruvaymoli 1-5 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 2.10 refrain read in the original)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part V: Tiruvaymoli 6-10 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 10.7 refrain and signature, and 10.8.5, read in the original)"
+    },
+    {
+      "title": "Periya Tirumozhi part 2 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decads 9.8 and 9.9 refrains read in the original)"
+    },
+    {
+      "title": "Sundararaja Perumal (Kallazhagar), Alagarkovil, Madurai",
+      "url": "https://tntemplesproject.in/2018/09/29/sundararaja-perumal-kallazhagar-alagarkovil-madurai/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "OpenStreetMap way 1104858361: Arulmigu Kallazhagar Sundaraja Perumal Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1104858361",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the temple's own HR&CE portal (official, TM032123: home, history and speciality pages - Alvar count of six saints and 128 pasurams, Sangam and Silappatikaram references, inscriptional deity names including the 1342 Azhagar inscription, the two forts, Nayak mandapam and Aadi car festival), the Project Madurai Tamil e-texts and wisdomlib translation verifying the Nammalvar and Tirumangai decads in the original, TN Temples Project, and the OSM feature for the temple building. The old record's Alvar figures from lead listings are replaced by the official count; Thirumagal is dropped from the deities in favour of Sundaravalli Thayar; the previously lead-sourced rebuilding claim (2015 temple car) and the 1653 Thenur mandapam move could not be verified in any opened source and are removed rather than asserted. Coordinates: the mapped OSM building with the TN Temples Project point at its south-eastern bounds as second witness (exact, same precinct, 110 m centroid separation disclosed); the HR&CE portal's own stated coordinates are plainly wrong and were not used; the old pin moved about 105 m. The central hrce.tn.gov.in index renders only a JS shell and one Project Madurai part contained no relevant decad - both recorded.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A fort-like complex of two walled precincts - the inner Hiranyan kottai and the outer Alagapuri kottai - spanning roughly a hundred acres at the hill's foot, entered by an eighteen-step eastern approach watched by Karuppannasamy; sub-shrines serve Sundaravalli Thayar, Andal, Sudarshana and Yoga Narasimha, and the Noopura Ganga spring rises on the hill above the temple.",
+  "significance": "One of the 108 Divya Desams and, by the official reckoning, the only one already named in Sangam poetry; Nammalvar's second decad urges devotees to climb the hill while still young.",
+  "nameNative": "திருமாலிருஞ்சோலை",
+  "variants": "Pasuram totals conflict: 128 pasurams by six Alvars in the official HR&CE history (Nammalvar four tirumozhis, Periyalvar three, Andal one, Tirumangai two, Boothattalvar two verses) against 108 on the earlier devotional listing; the opened e-texts verify decads 2.10 and 10.7 of the Tiruvaymoli and 9.8-9.9 of the Periya Tirumozhi, but the fourth Nammalvar decad could not be identified from opened sources. The Thayar is Sundaravalli by the opened accounts, with Thirumagal appearing only in a lead-class variant. Wisdomlib's section heading naming 10.8 for Tirumaliruncolai was treated cautiously, as its Tamil refrain addresses Thirupper.",
+  "ritualsNote": "Six daily services are held; the last worship of the night is traditionally assigned to Yama, and dosai made from the farmers' first harvest is the famed prasadam."
+}

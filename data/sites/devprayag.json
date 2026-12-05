@@ -1,0 +1,101 @@
+{
+  "id": "devprayag",
+  "slug": "devprayag",
+  "name": "Devprayag",
+  "altNames": [
+    "Deoprayag",
+    "Dev Prayag",
+    "Devaprayag"
+  ],
+  "kind": "confluence",
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "deities": [
+    "Raghunath (Rama)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Babasaheb Bhimrao Ambedkar University geology field report, 29 September 2019, Sangam Devprayag, PDF page 21: 30°8′43.88″N,78°35′52.12″E = 30.14552222,78.59781111; https://www.bbau.ac.in/dept/geology/Rishikesh%20%20field%20report%202019.pdf",
+      "Tehri district Devprayag Direction link https://www.google.com/maps/dir//30.1457944,78.5970377 gives a nearby town/riverbank target, about 80m northwest; not the same observed point"
+    ],
+    "state": "Uttarakhand",
+    "city": "Devprayag",
+    "district": "Tehri Garhwal",
+    "lat": 30.14552,
+    "lng": 78.59781,
+    "note": "Approximate reference near the meeting of the Alaknanda and Bhagirathi, taken from a university field observation at the sangam. It marks the confluence setting, not Raghunath temple or a designated bathing entrance. The river junction and usable bank access vary with water conditions."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Devprayag is the confluence in Uttarakhand where the Alaknanda and Bhagirathi join and the river downstream is called the Ganga. It is the lowest of the five Panch Prayag along the Alaknanda, with the Raghunathji temple standing above the river junction.",
+  "legend": [
+    {
+      "text": "Local tradition connects the name with the sage Dev Sharma, whose penance was rewarded with a divine vision. Rama and his father Dasharatha are also believed to have meditated in this sacred setting; Dasharathshila on the nearby hill preserves that association.",
+      "attributedTo": "Local tradition recorded by Tehri Garhwal district administration and Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1803 earthquake and early nineteenth-century repair",
+        "text": "An archival study reproduces surveyor F. V. Raper's account of damage to Devprayag's houses and the Raghunath temple in the 1803 Garhwal earthquake. The account, associated with his May 1808 visit, records repairs undertaken by Brahmins sent by Daulat Rao Scindia. This provides a documented rebuilding episode, without establishing the temple's original foundation date.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "The national tourism guide recommends October to April for visiting the town and confluence.",
+    "howToReach": "Devprayag lies on the road between Rishikesh and Srinagar on the Badrinath route. Rishikesh is a railway approach, while Jolly Grant near Dehradun is the airport gateway. Continue by road and use local paths and steps to reach the riverbank.",
+    "officialUrl": "https://tehri.nic.in/tourist-place/devprayag/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Devprayag: confluence, sacred places and access",
+      "url": "https://tehri.nic.in/tourist-place/devprayag/",
+      "type": "official",
+      "publisher": "Tehri Garhwal District Administration, Government of Uttarakhand",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devprayag: the sacred confluence where the Ganga is born",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/new-tehri/devprayag",
+      "type": "official",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "1803 Earthquake in Garhwal Himalaya: Archival Materials with Commentary, IJHS 49.1 (2014), pp21-33",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol49_1_3_Sdasgupta.pdf",
+      "type": "primary",
+      "publisher": "Sujit Dasgupta and Basab Mukhopadhyay, Indian National Science Academy",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Geology field report: Sangam Devprayag, 29 September 2019, PDF page 21",
+      "url": "https://www.bbau.ac.in/dept/geology/Rishikesh%20%20field%20report%202019.pdf",
+      "type": "primary",
+      "publisher": "Babasaheb Bhimrao Ambedkar University, Department of Geology",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Confluence identity and regional context checked in district and Ministry tourism pages; 1803 damage/repair independently supported by Raper's 1808 survey account reproduced in Dasgupta and Mukhopadhyay 2014, printed p25. Unsupported 1893 date and precise foundation claims removed. Selected university field observation at the sangam replaces the old town point; district map target corroborates nearby setting, not a surveyed same point. D15 approximate, with scope explicit. Altitude and fixed river-colour assertions omitted. The catalogue already contains thirukkandam-devaprayag-purushottama for the Raghunath/Divya Desam temple, so the old recommendation to add the confluence to that circuit is not adopted. Separate temple and circuit files unchanged. Stable slug, kind, tier and images preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "Raghunathji temple occupies a terrace above the confluence. The district describes substantial stone masonry and a pyramidal form topped by a white cupola and finial. The sacred riverbank setting also includes the Brahm Kund and Vasisht Kund bathing places, associated with the Bhagirathi and Alaknanda respectively.",
+  "rebuilding": "The early nineteenth-century repair concerns an existing temple damaged by an earthquake. Traditional claims of great antiquity should be distinguished from evidence for the surviving building and its successive repairs.",
+  "significance": "The meeting of the two Himalayan headstreams makes Devprayag a major river pilgrimage. The other Panch Prayag lie upstream: Vishnuprayag, Nandaprayag, Karnaprayag and Rudraprayag. The town is also connected with the priestly families of Badrinath. Its confluence and the nearby Rama temple provide distinct, closely linked settings for devotion.",
+  "ritualsNote": "Ritual bathing, prayer and offerings are associated with the sangam. Follow local directions about riverbank access and designated bathing places; the map reference is not an instruction to enter the water.",
+  "variants": "The temple's original foundation is not established by the opened evidence. Traditional antiquity claims do not date the current structure. The 1803 earthquake is supported by an early survey account reproduced in scholarly research; the former unsupported 1893 date is not adopted."
+}

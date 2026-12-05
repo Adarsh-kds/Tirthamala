@@ -1,0 +1,157 @@
+{
+  "id": "siddhivinayak-mumbai",
+  "slug": "siddhivinayak-mumbai",
+  "name": "Siddhivinayak Temple, Mumbai",
+  "altNames": [
+    "Shri Siddhivinayak Ganapati Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Siddhivinayak)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 27036332 'Siddhivinayak Mandir' (amenity=place_of_worship): the pin 19.01692, 72.83040 lies inside the mapped building footprint (19.0167815-19.0169847 N, 72.8302935-72.8305100 E) - the grounded basis",
+      "The Wikidata P625 coordinate 19.01692, 72.830409 - identical to the pin (the record's existing Wikipedia-lineage value, disclosed as one lineage with the seed's source)",
+      "The OpenStreetMap religious-landuse parcel way 236614961 enclosing the building: centroid 19.0169609, 72.8302949, about 15 m - a second mapped agreement within the same family, disclosed as such"
+    ],
+    "state": "Maharashtra",
+    "city": "Prabhadevi, Mumbai",
+    "district": "Mumbai City",
+    "lat": 19.01692,
+    "lng": 72.8304,
+    "note": "Exact: the pin falls inside the mapped temple building, with the Photon centroid about 5 m away and the enclosing parcel 15 m off - the mapped-feature-plus-close-witnesses pattern, with the lineage structure disclosed (the identical Wikidata value shares the encyclopaedic import lineage; the OSM building trace and parcel are the independent survey family). The namesake 'Siddhivinayak Temple' of Pant Nagar (11 km north-east) and the metro-station nodes named for the temple were rejected as different features. The pin does not move - validated in place; the seed's approximate class upgrades to exact. Separations a validation script asserts: about 210 km from siddhivinayak-siddhatek (18.4441, 74.7263 - THE PAIR GUARD: the Mumbai city shrine and the Bhima-bank Ashtavinayaka share a name and nothing else) and >100 m from every other record; the nearest atlas record of any kind (ballaleshwar-pali) is about 67 km away - the only Mumbai record in the atlas."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Shri Siddhivinayak Ganapati Mandir at Prabhadevi is Mumbai's most visited Ganesha temple. The trust records its consecration on 19 November 1801, when a small shrine was raised over a black stone image of Ganesha whose trunk turns to the right - the wish-granting siddhi form, flanked by Riddhi and Siddhi. Rebuilt in the early 1990s as a six-storey building crowned with a gold-plated dome directly over the sanctum, it is among India's wealthiest temple trusts, drawing its heaviest crowds on Tuesdays and the Chaturthi days.",
+  "legend": [
+    {
+      "text": "Devotees regard the right-trunked Siddhivinayak as a fulfiller of desires - the siddhi form - and the temple is popularly approached for vows (navas) and new beginnings; the trust calls it a temple 'that fulfills the desires of the worshipers'.",
+      "attributedTo": "Temple tradition as framed by the Shree Siddhivinayak Ganapati Temple Trust"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1801: the founding",
+        "text": "The trust states the temple was consecrated on Thursday 19 November 1801, a date it says is noted in government records, the original building a small structure housing a black stone idol about two and a half feet wide. Published accounts name the founders as Laxman Vithu and Deubai Patil - the latter a childless woman who, tradition holds, wished Ganesha to grant children to others; the founders' names rest on the lead account and unopened tourism text, not the trust's opened pages, and are carried as probable.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "1990-1994: the rebuilding",
+        "text": "The trust records that renovation commenced in 1990 and was completed in three years at about three crore rupees under the architect Sharad Athale, modelled on the Ambernath Shiva temple's solid stone elevation; the state tourism page likewise dates the present complex to the 1993 modifications. The crown installation and Kumbhabhishek took place on 13 June 1994 at the hands of the Shringeri Shankaracharya Bharati Tirtha Mahaswamiji.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "Trust governance",
+        "text": "The temple is run by a statutory trust registered under the Bombay Public Trusts Act 1950 and regulated by a 1980 Maharashtra Act adopted on 11 October 1980. In December 2004, after public interest litigation, the Bombay High Court had retired judge V P Tipnis head a scrutiny committee over donation disbursements; the dated reporting of that year described it as the city's richest temple trust with an income of about ten crore rupees - the sensitive matter carried from that one dated piece, neutrally.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          8
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ganesh Chaturthi of Bhadrapada",
+    "Sankashti and Angarki Chaturthi",
+    "The Kumbhabhishek anniversary (Jyeshtha Shukla Chaturthi, 13 June)"
+  ],
+  "visiting": {
+    "officialUrl": "https://www.siddhivinayak.org/",
+    "howToReach": "On S.K. Bole Marg at Prabhadevi, central Mumbai; Dadar is the nearest suburban rail hub, and a metro station named for the temple lies just south on Kakasaheb Gadgil Marg.",
+    "bestSeason": "November to February is cooler; Tuesdays and Chaturthi days are the most crowded."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "About the Temple (the trust's own page)",
+      "url": "https://siddhivinayak.org/about-the-temple",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shree Siddhivinayak Ganapati Temple Trust, Mumbai (re-opened: the 19 November 1801 consecration 'noted in government records', the right-trunked iconography with Riddhi and Siddhi and the forehead eye, the wish-fulfilling framing)"
+    },
+    {
+      "title": "Temple Architecture (the trust's own page)",
+      "url": "https://siddhivinayak.org/about-the-temple-architecture",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shree Siddhivinayak Ganapati Temple Trust, Mumbai (the 1990-93 renovation at about three crore rupees under Sharad Athale, the Ambernath model, the 13 June 1994 Kumbhabhishek by the Shringeri Shankaracharya, the forty-seven crowns and the gold dome, the two-lakh Tuesday figures)"
+    },
+    {
+      "title": "Siddhivinayak Temple, Mumbai",
+      "url": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the founders' names, the Ashtavinayaka-carved doors and gold sanctum roof, the 1980 Act, the Hanuman shrine)"
+    },
+    {
+      "title": "Mumbai City district (Maharashtra Tourism)",
+      "url": "https://maharashtratourism.gov.in/districts/mumbai-city",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Maharashtra (opened live: the 1801 founding and the 1993 expansion in the state's own district framing - the independent official phrasing)"
+    },
+    {
+      "title": "OpenStreetMap way 27036332: Siddhivinayak Mandir",
+      "url": "https://www.openstreetmap.org/api/0.6/way/27036332",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building - the exact-class basis)"
+    },
+    {
+      "title": "Wikidata Q13115097: Siddhivinayak Temple",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q13115097.json",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Wikidata (opened to establish the coordinate lineage: the P625 value identical to the pin, the encyclopaedic import - one lineage, disclosed as such)"
+    },
+    {
+      "title": "Photon geocoder: Siddhivinayak Temple Mumbai",
+      "url": "https://photon.komoot.io/api/?q=Siddhivinayak%20Temple%20Mumbai&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the building centroid about 5 m from the pin, and the Pant Nagar namesake's rejection - the resolution basis)"
+    },
+    {
+      "title": "Siddhivinayak donations under scrutiny (TOI, December 2004, archived)",
+      "url": "https://web.archive.org/web/20121014095424/http://articles.timesofindia.indiatimes.com/2004-12-10/mumbai/27160131_1_donations-devotees-trust",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Times of India, 10 December 2004, TNN (via the Internet Archive - the one dated piece for the 2004 scrutiny: the Tipnis committee, the about-ten-crore income, the richest-trust framing)"
+    },
+    {
+      "title": "Shree Siddhivinayak Temple Mumbai (Wikimedia Commons image page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Shree_Siddhivinayak_Temple_Mumbai.jpg",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Wikimedia Commons (the image page checked for GPS EXIF - none present; the recorded negative of the coordinate search)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated gaps all close: the independent official layer (the state tourism district page with its own 1801/1993 phrasing), the second coordinate source (the mapped temple building with the pin inside its footprint - the class upgrades to exact with the lineage structure disclosed), and the rebuilding history (1990-94 with the Kumbhabhishek date, from the trust's own architecture page). The trust's two pages are the official primary; the dated 2004 press piece carries the one sensitive matter neutrally; the founders' names stay honestly probable. The pair guard against siddhivinayak-siddhatek asserted at ~210 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "The present building is a multiangular six-storey structure in marble and pink granite, its summit a cluster of gold and panchadhatu crowns - the trust counts forty-seven gold-plated elements around a main twelve-foot crown - above the gold-plated central dome directly over the sanctum. The wooden sanctum doors are carved with the Ashtavinayaka, the inner sanctum roof is gold-plated, and a Hanuman shrine stands in the periphery; the floors above hold puja and darshan space, the naivedya kitchen, offices and a public library.",
+  "significance": "Mumbai's principal Ganesha shrine and one of India's wealthiest temple trusts; when the sanctum is crowded the dome itself receives darshan, on the Pandharpur analogy the trust draws. A standard member of this atlas's Notable Ganesha Temples grouping - an editorial collection of famous Ganesha temples beyond the Ashtavinayak, a convenience of this atlas, not a traditional list.",
+  "ritualsNote": "Tuesdays, Sankashti and Angarki Chaturthi draw the heaviest crowds - the trust estimates up to about two lakh devotees - and after 1 a.m. darshan continues from the mezzanine floor. The current schedule and booking are the trust's to confirm on its site.",
+  "variants": "THE 1801 DATE IS CARRIED CERTAIN on the trust's own 'noted in government records' statement plus the state's district page - with the caveat stated that no primary government record was opened; the trust's assertion is its own. The founders' names (Laxman Vithu and Deubai Patil) rest on the lead account and an unopened tourism snippet - carried as probable, not certain. The rebuilding chronology is reported as given, not reconciled: the trust's 'commenced 1990, completed in three years' against the Kumbhabhishek of 13 June 1994 - the crown installation following the completion. The 2004 donation scrutiny is carried solely from the one dated TOI piece, neutrally; the 2026 donation-racket coverage seen only as lead citations was NOT opened and is not carried - the sensitive-matter discipline. The trust's crowns text is garbled in the source ('3 fine feet crowns and 33 3.5 feet crowns') - the total of forty-seven gold-plated elements carried per the trust. The old shrine's appearance is inferred from the Kashi-Vishveshwar comparison, not described. Failed fetches (honest list): the trust's architecture page under a trailing-slash form (404 - the no-slash form works), the state portal's dedicated temple URL (returned an unparseable image; its snippet naming Deubai Patil remains an unverified lead), and an AAI-portal mirror (transport error). THE PAIR GUARD held throughout: the siddhatek namesake ~210 km away, never conflated."
+}

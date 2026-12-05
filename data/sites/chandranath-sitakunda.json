@@ -1,0 +1,142 @@
+{
+  "id": "chandranath-sitakunda",
+  "slug": "chandranath-sitakunda",
+  "name": "Chandranath Temple, Sitakunda",
+  "altNames": [
+    "Chandranath Mandir",
+    "Chandranath Hill shrine",
+    "Sitakunda Peetha",
+    "Chattala Shakti Peetha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta",
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva as Chandranath or Chandrashekhara",
+    "Bhavani, goddess of the associated Chattala peetha tradition"
+  ],
+  "location": {
+    "country": "Bangladesh",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named summit temple building, OpenStreetMap way867012398 via https://mapcarta.com/14760234:22.63349,91.68466",
+      "Bangladesh Tourism Board's Shiv Chaturdashi Fair page links https://www.google.com/maps?q=22.633702%2C91.684044, about67m away; https://beautifulbangladesh.gov.bd/district-event/chattogram/events/173. Coordinate acquisition independence is unproven.",
+      "Old Wikipedia22.63361,91.68431 is about38m away; not an independent survey witness. Heights vary among sources, so no precise altitude is retained."
+    ],
+    "state": "Chattogram Division",
+    "city": "Sitakunda",
+    "district": "Chattogram",
+    "lat": 22.63349,
+    "lng": 91.68466,
+    "note": "Approximate reference for the summit Chandranath Shiva temple, rather than Sitakunda town, a lower shrine or the trail entrance. Official visitor information links a point about 67 m away, but neither source documents an independent survey. This pin does not locate every shrine associated with the wider Bhavani peetha tradition."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Chandranath is the summit Shiva temple on Chandranath Hill above Sitakunda in Bangladesh's Chattogram district. The hill and its surrounding shrines also belong to the Chattala Shakti Peetha tradition of Bhavani and Chandrashekhara. The annual Shiva Chaturdashi pilgrimage combines worship with a substantial climb on foot.",
+  "legend": [
+    {
+      "text": "The Peetha Nirnaya text transcribed by Green Message names Chattala as the place of Sati's right arm, with Bhavani as goddess and Chandrashekhara as Bhairava. Banglapedia identifies this peetha with Sitakunda. These are religious identifications of the sacred landscape; they do not require every deity name to designate an image beside the summit Shiva linga.",
+      "attributedTo": "Peetha Nirnaya, verse 17 in Green Message's online text; Banglapedia's Sakta-pitha article"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early sixteenth-century pilgrimage patronage",
+        "text": "Banglapedia associates the establishment of Sitakunda's hill and valley as a pithasthan with a Tripura ruler in the early sixteenth century. This describes regional pilgrimage patronage, rather than a securely dated foundation of every surviving temple.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Reconstruction reported after 1848",
+        "text": "Adharlal Sen's 1884 account says a Tripura royal temple on the summit fell in the 1848 cyclone and that the smaller replacement was erected by the merchant Ram Sundar Sen. This is a nineteenth-century historical report; it does not establish that the present building survives unchanged from that rebuilding.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "Modern scholarly documentation",
+        "text": "Partha Sarathi Nath's 2021 study identifies Chandranath as a Shiva temple and discusses the hill's Nath, Shaiva and Bhavani associations. Its accounts of earlier rulers and sacred origins draw on chronicles and regional traditions, which should be distinguished from dated construction evidence.",
+        "confidence": "certain",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shiva Chaturdashi, associated with Shivaratri in the Bengali month of Falgun"
+  ],
+  "visiting": {
+    "howToReach": "Travel from Chattogram to Sitakunda, then continue to the hill approach and ascend on foot. Bangladesh Tourism Board explicitly describes a long walk to the temple. Confirm the current route and local arrangements before climbing, especially during the Shiva Chaturdashi gathering.",
+    "officialUrl": "https://beautifulbangladesh.gov.bd/district-event/chattogram/events/173"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shiv Chaturdashi Fair, Sitakunda",
+      "url": "https://beautifulbangladesh.gov.bd/district-event/chattogram/events/173",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Bangladesh Tourism Board"
+    },
+    {
+      "title": "Sakta-pitha: Sitakunda identification and historical patronage",
+      "url": "https://en.banglapedia.org/index.php?title=Sakta-pitha",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Banglapedia, Asiatic Society of Bangladesh"
+    },
+    {
+      "title": "Peetha Nirnaya Sanskrit text and translation, Chattala verse 17",
+      "url": "https://greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Green Message online transcription and translation"
+    },
+    {
+      "title": "The Shrines of Sitakund, Adharlal Sen,1884, printed pages 3,5,44-46",
+      "url": "https://ignca.gov.in/Asi_data/22573.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Thacker, Spink & Co., Calcutta; ASI library scan hosted by IGNCA"
+    },
+    {
+      "title": "Nath Pantha Shrines and Perpetual Tradition in Bangladesh, Partha Sarathi Nath,2021, pages 211-213",
+      "url": "https://www.asiaticsociety.org.bd/wp-content/uploads/2022/05/Humanities_Dec_2021.pdf",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Journal of the Asiatic Society of Bangladesh, Humanities 66(2),187-215"
+    },
+    {
+      "title": "Sitakunda Upazila: district and heritage inventory",
+      "url": "https://en.banglapedia.org/index.php?title=Sitakunda_Upazila",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Banglapedia, Asiatic Society of Bangladesh"
+    },
+    {
+      "title": "Chandranath Temple: summit building map",
+      "url": "https://mapcarta.com/14760234",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap way 867012398"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened official tourism, Banglapedia, Peetha Nirnaya transcription and2021 Asiatic Society article. Authorised public IGNCA22573 download after sandbox network failure; title page establishes Adharlal Sen1884. Direct scan inspection printed44-46 distinguishes summit linga, Sambhunath/Virupaksha and reports1848 cyclone/replacement by Ram Sundar Sen. Reported historical evidence, not a present fabric survey. Remove misleading beside-Bhavani formulation, ambiguous Bhavani Temple alias and unsupported exact altitude; no new separate entity. Tourism thousand-year age and fixed early-March date not adopted as archaeological/festival certainty. OSM temple point and official outgoing map target agree within67m; acquisition independence unproven, approximate under D15. Dedicated Green Message location page returned verification challenge, respected; main Sanskrit transcription was readable. Evidence:research/five-sites-chandi-devi-to-hirapur-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The shrine occupies the hill crest above a long ascent. Sen describes the summit deity as a linga and treats Sambhunath and Virupaksha as distinct shrines in the pilgrimage landscape. Modern scholarly documentation likewise lists several temples and kundas around the hill. No precise foundation date or complete architectural sequence for the current summit building was established.",
+  "significance": "The destination joins a prominent Shiva pilgrimage with the Shakta geography of Bhavani. Its significance extends beyond the summit building to shrines, sacred waters and routes around Sitakunda. The associated peetha and the individual temples should remain distinguishable when planning a visit.",
+  "variants": "Chattala/Chattal is the textual peetha name; Chandranath denotes the summit Shiva temple and is also used loosely for the wider pilgrimage. Bhavani's association does not establish a goddess image standing beside the summit linga. Reported hill heights vary around 310-350 m and are not retained as an exact survey. Mapcarta's automated Suabil/Fatikchhari locality label is not adopted over the official Sitakunda identification.",
+  "rebuilding": "Sen's account records a cyclone loss and replacement, demonstrating that the history of the sacred hill and the age of an individual building are different questions. Later repairs are not assigned exact dates without a building record.",
+  "ritualsNote": "Bangladesh Tourism Board documents the annual gathering for worship of Shiva. Its lunar date should be checked each year; a recurring pilgrimage is not a fixed Gregorian appointment. Sen also records the festival in the nineteenth century, supporting its historical continuity without validating modern crowd estimates."
+}

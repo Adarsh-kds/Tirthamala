@@ -1,0 +1,195 @@
+{
+  "id": "takht-patna-sahib",
+  "slug": "takht-patna-sahib",
+  "name": "Takht Sri Patna Sahib",
+  "altNames": [
+    "Takhat Sri Harmandar Ji",
+    "Harmandir Sahib Patna",
+    "Patna Sahib"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Granth Sahib"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 771685751 'Takht Shri Harmandir Ji Patna Sahib' (centroid 25.5958292, 85.2297928; amenity=place_of_worship, religion=sikh)",
+      "Wikipedia infobox (25.59598, 85.23), about 27 m apart, both on the building footprint"
+    ],
+    "state": "Bihar",
+    "city": "Patna",
+    "district": "Patna",
+    "lat": 25.59583,
+    "lng": 85.22979,
+    "note": "The pin moves about 40 m south-west of the former neighbourhood point onto the mapped takht building; the Encyclopaedia's city-level figure (25°37'N 85°10'E) is several km off and is not used."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Takht Sri Patna Sahib — properly Takhat Sri Harmandir Ji, in the old Patna City quarter of Patna, Bihar — is the seat of Sikh religious authority built over the birthplace of Guru Gobind Singh, the tenth Guru, who was born here on 22 December 1666 while his father Guru Tegh Bahadur was away in the eastern hills. One of the five takhts and the axis of Sikh pilgrimage in eastern India, it was rebuilt in the 1950s after the 1934 Bihar earthquake destroyed Maharaja Ranjit Singh's building of 1839, and draws vast crowds each late December and January for the Guru's Prakash Utsav.",
+  "legend": [
+    {
+      "text": "Sikh tradition holds that Guru Tegh Bahadur, before leaving his family at Patna while he toured the east, sent a hukam to the sangats foretelling the birth: 'jo Gobind kia theek kia, tehi parkash hamara bhayo, Patna Sahib viche bhav layo'.",
+      "attributedTo": "Sikh tradition, as related by the SGPC's Takht Sahib history (Punjabi)"
+    },
+    {
+      "text": "Guru Nanak is said to have stayed at Patna at the house of the confectioner Jaita and, through the jeweller Salas Rai, to have seeded the sangat over which the takht later rose; the accompanying tale of a jewel sent for appraisal is expressly marked 'according to tradition' by the Encyclopaedia of Sikhism.",
+      "attributedTo": "Sikh janam-sakhi tradition, per the Encyclopaedia of Sikhism 'Patna' entry"
+    },
+    {
+      "text": "At Maini Sangat the childless Rani of Raja Fateh Chand Maini prayed for a son; the child Gobind Rai climbed into her lap and called her mother, and she fed him and his playmates boiled salted gram — a prasad of boiled gram is still distributed there each morning.",
+      "attributedTo": "Sikh tradition, per the Encyclopaedia of Sikhism and Bihar Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "First decade of the 16th century",
+        "text": "Guru Nanak visits Patna, staying with followers in the old city; the Bari Sangat at Gai Ghat and the household of the jeweller Salas Rai — later the Chhoti Sangat over which the takht rose — trace to this visit.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1666 to 1670",
+        "text": "Guru Tegh Bahadur arrives with his family and leaves them at Patna under his brother-in-law Kirpal Chand while he proceeds east; Guru Gobind Singh is born here on 22 December 1666 (a date on which all opened sources agree). The father's return and the meeting with his son at the garden now marked by Gurdwara Guru ka Bagh is dated Baisakh sudi 7, 1727 Bikrami (17 April 1670), and the family then leaves for Anandpur, camping the first night at Danapur (Gurdwara Handi Sahib).",
+        "confidence": "probable",
+        "sources": [
+          3,
+          5
+        ]
+      },
+      {
+        "era": "1665 to 1887",
+        "text": "The birth-house is said to have been raised in 1665 by Raja Fateh Chand Maini; the orientalist Charles Wilkins described the shrine in 1781; Maharaja Ranjit Singh commissioned a new building in 1839, and the rulers of Patiala, Jind and Faridkot added extensions in 1887. (A divisional page's '18th century' commissioning date is inconsistent with Ranjit Singh's lifetime and is rejected.)",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1925",
+        "text": "Patna's standing as one of the five takhts was recognised, with the other pre-1966 takhts, in the Sikh Gurdwaras Act, 1925 — the fifth takht, Damdama Sahib, was only declared by the SGPC in 1966.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          2
+        ]
+      },
+      {
+        "era": "1930 to 1956",
+        "text": "A line of mahants administered the shrine until the last died in 1930; management passed to a five-member committee under the Patna District Judge, Baba Kartar Singh Bedi was removed for maladministration in 1954, and a new constitution created the present fifteen-member Prabandhak Committee in 1956.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1934 to 1957",
+        "text": "The 1934 Bihar earthquake badly damaged Ranjit Singh's central building; the present structure was rebuilt with the sangat's support under Sant Nischal Singh and Sant Kartar Singh — completed in 1957 per the Encyclopaedia of Sikhism, while Bihar Tourism's brochure and Wikipedia's infobox give 19 November 1954 and the state site says broadly 'the 1950s'. The completion year is thus reported variously as 1954 or 1957.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Prakash Utsav (Prakash Parv) of Guru Gobind Singh, late December to January — the committee kept the 359th on 25-27 December 2025 and the 360th is scheduled 13-16 January 2027, with state participation",
+    "Gurpurbs of the Sikh calendar per the committee's jantri"
+  ],
+  "visiting": {
+    "howToReach": "In old Patna City (Patna Sahib, PIN 800008) on Ashok Raj Path. Patna Sahib railway station — the renamed old city station — is 1.8 km away; Patna Junction about 14 km by auto, taxi or city bus; Jay Prakash Narayan International Airport 19 km.",
+    "bestSeason": "September to April (Bihar Tourism); late December to early January for Prakash Parv.",
+    "officialUrl": "https://www.takhatpatnasahib.com"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Takht Sri Patna Sahib",
+      "url": "https://en.wikipedia.org/wiki/Takht_Sri_Patna_Sahib",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Five Takht Sahibs",
+      "url": "https://sgpc.net/five-takht-sahibs/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Takhat Sri Harmandar Ji, Patna Sahib (Punjabi)",
+      "url": "https://sgpc.net/five-takht-sahibs/takht-sri-harmandar-ji-patna-sahib/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Patna (Encyclopaedia of Sikhism entry)",
+      "url": "https://www.thesikhencyclopedia.com/patna/",
+      "type": "secondary",
+      "publisher": "The Sikh Encyclopedia (Encyclopaedia of Sikhism, Punjabi University Patiala — web reproduction)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Takht (Encyclopaedia of Sikhism entry)",
+      "url": "https://www.thesikhencyclopedia.com/takht/",
+      "type": "secondary",
+      "publisher": "The Sikh Encyclopedia (Encyclopaedia of Sikhism, Punjabi University Patiala — web reproduction)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Takhat Sri Harimandir Ji Patna Sahib (destination page)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/patna/takht-shri-harmandir-sahib",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Bihar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Takhat Sri Harimandir ji Patna Sahib (tourist place)",
+      "url": "https://patna.nic.in/tourist-place/takhat-sri-harimandir-ji-patna-sahib/",
+      "type": "official",
+      "publisher": "District Administration Patna (NIC)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Takhat Sri Harimandir Ji, Patna Sahib Prabandhak Committee (official website)",
+      "url": "https://www.takhatpatnasahib.com/",
+      "type": "official",
+      "publisher": "Takhat Sri Harimandir Ji Prabandhak Committee",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Prakash Parv (event page)",
+      "url": "https://www.utsav.gov.in/view-event/prakash-parv",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India (utsav.gov.in)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 771685751 (Takht Shri Harmandir Ji Patna Sahib)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/771685751",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth) — completes the five takhts (the other four verified in earlier batches by the same method). Officials opened: the SGPC's Patna-specific page (Punjabi; translation disclosed), Bihar Tourism, the Patna district page (opened live), the committee's own takhatpatnasahib.com (domain authenticity checked: functional sarai booking and donation apparatus, presidents list, cross-linked services portal at takhatpatnasahib.in sharing phone and address, PAN published for verification — set as officialUrl) and utsav.gov.in. Scholarly spine: the Encyclopaedia of Sikhism 'Patna' and 'Takht' entries (Punjabi University text via a self-declared web reproduction — mirror status disclosed). Several Bihar pages (tourism destination, district, utsav) were retrieved through the search integration's page render rather than direct fetch — disclosed. Variances carried, not silently resolved: rebuild completion 1957 (Encyclopaedia) vs 19 November 1954 (Bihar Tourism brochure, Wikipedia infobox) vs 'the 1950s' (state site); Prakash Parv observance dates vary by organising body (committee 25-27 Dec 2025; a 360th scheduled 13-16 Jan 2027); the divisional page's '18th century' Ranjit Singh commissioning rejected as inconsistent. The 1925 Act takht-recognition framing rests on the Encyclopaedia layer. Satellite gurdwaras (Guru ka Bagh, Bal Leela, Gai Ghat, Handi Sahib) name-checked only, never absorbed. Distinctness guard held: no conflation with Amritsar's Harmandir Sahib — different shrine, city and event. Coordinates: exact — the mapped OSM building and the Wikipedia infobox agree within about 27 m.",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "The SGPC lists it among the five Takht Sahibs as 'Takhat Sri Harmandar Ji, Patna Sahib'; the Encyclopaedia of Sikhism calls Patna one of the most sacred places of Sikh pilgrimage as the Tenth Guru's birthplace and a seat of high religious authority, and records that the takhts other than Damdama Sahib were recognised under the Sikh Gurdwaras Act, 1925. Bihar's tourism and district administrations style it the second holiest takht, consecrated by three Gurus — Nanak, who visited in the first decade of the sixteenth century; Tegh Bahadur, who lodged his family here; and Gobind Singh, born on the spot. It is administered by the Takhat Sri Harimandir Ji Prabandhak Committee under a 1956 constitution, not directly by the SGPC.",
+  "architecture": "The present building, completed in the 1950s, is a five-storeyed edifice crowned by a ribbed lotus dome over the sanctum, with smaller corner domes bearing gold pinnacles and an umbrella-shaped finial. The inner sanctum marks the birth-room of Guru Gobind Singh, ringed by a circumambulatory passage and fronted by a great hall whose ceiling is lined with reflecting glass; the front arch is gold-plated with embossed floral work over marble. Three canopied seats stand in the sanctum — two for the Guru Granth Sahib and one for the Dasam Granth — and relics attributed to Guru Tegh Bahadur and Guru Gobind Singh (wooden sandals, an old gown, weapons, hukamnamas) are preserved here.",
+  "rebuilding": "Ranjit Singh's 1839 building and the 1887 Patiala-Jind-Faridkot extensions were destroyed in the 1934 earthquake; the present edifice rose under Sants Nischal Singh and Kartar Singh, completed 1957 per the Encyclopaedia (1954 per Bihar Tourism and Wikipedia's infobox — variance carried). The satellite Gurdwara Guru ka Bagh's present building dates from 1971-72.",
+  "ritualsNote": "Services run roughly 5 a.m. to 10 p.m. with free entry; head covered, shoes removed. The birth anniversary is the great occasion: a nagar kirtan led by the Panj Pyaras with a palanquin of the Guru Granth Sahib processes through Patna City, akhand paths and langar run through the days, and the main function falls at midnight, in keeping with the tradition of the Guru's night birth. At neighbouring Bal Leela (Maini Sangat) boiled salted gram is served as prasad each morning in memory of the Rani of Maini."
+}

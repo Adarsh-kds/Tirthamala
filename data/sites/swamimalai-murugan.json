@@ -1,0 +1,213 @@
+{
+  "id": "swamimalai-murugan",
+  "slug": "swamimalai-murugan",
+  "name": "Swamimalai Murugan Temple",
+  "altNames": [
+    "Swaminatha Swamy Temple",
+    "Swamimalai Murugan Temple",
+    "Thiruveragam",
+    "Tiruveragam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "kaumara"
+  ],
+  "deities": [
+    "Murugan (Swaminatha Swami)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 1473192191 'Swamimalai Murugan temple' (10.9569638, 79.3259015) with the mapped building footprint (way 355738303) agreeing",
+      "English Wikipedia coordinates (10.956844, 79.325776), about 19 m away"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Swamimalai",
+    "district": "Thanjavur",
+    "lat": 10.95696,
+    "lng": 79.3259,
+    "note": "The GeoNames village point (about 0.35 km east) is village-only and is no longer counted a temple witness. The OSM node carries a Wikidata link and the node and footprint share one changeset, leaving one clearly independent close witness, so accuracy stays approximate although the pin sits on the hill temple."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Swamimalai, on a Kaveri tributary 6 km west of Kumbakonam in Thanjavur district, Tamil Nadu, is the fourth of the six Arupadai Veedu, the abodes of Murugan. The god is worshipped as Swaminatha — 'lord of his own father' — because, in the local tradition, the son expounded the meaning of the Pranava (Om) to Shiva, who sat before him as a pupil. The shrine stands on an artificially constructed stone hill in a delta that has no natural hills, climbed by sixty steps named for the sixty years of the Tamil cycle.",
+  "legend": [
+    {
+      "text": "The young Murugan asked Brahma how he created living beings; Brahma answered 'through the Vedas', beginning with Om, but could not explain the mantra's meaning, and Murugan imprisoned him and took over creation. When the gods appealed, Shiva came to reason with his son; Murugan agreed to release Brahma only if Shiva would hear the meaning of the Pranava as a student — and the son whispered it into his father's ear. Because the son stood as guru to his own father he is called Swaminatha Swami, and the place keeps the hierarchy in stone: Murugan's shrine on the hill, Shiva's at its foot.",
+      "attributedTo": "Kaumara sthala purana of Swamimalai, variant A, as retold in published temple accounts"
+    },
+    {
+      "text": "In the temple administration's own telling, under a curse of the sage Bhrigu, Shiva forgot the Pranava mantra itself; he sent for his son Subrahmanya, who consented to teach it only if the Lord would learn it properly, so Shiva stood with folded hands before his young guru and received the mantra. A 1514 Sanskrit inscription frames the theology differently again, calling the gift-day that of Subrahmanya imparting brahma-jnana to Vishnu.",
+      "attributedTo": "Kaumara sthala purana, variant B, as told by the temple's archived official site; inscriptional allusion per R. Nagaswamy's reading"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sangam-era corpus (conventional dating circa 1st to 3rd century CE)",
+        "text": "The Tirumurukarrupatai of Nakkeerar praises six abodes of Murugan; the fourth, Tiruveragam (Swamimalai), receives thirteen of its lines. The text's own dating is debated and no opened source dates it precisely.",
+        "confidence": "traditional",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "15th century (conventional)",
+        "text": "Arunagirinathar composes the Tiruppugazh; 38 hymns on this temple survive. The department's history page dates him to the 15th century, encyclopaedic accounts to the 14th — carried as a variance.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          0
+        ]
+      },
+      {
+        "era": "30 October 1514",
+        "text": "Krishnadevaraya, on an Uttana Dvadasi pilgrimage, grants the village to the temple as a tax-free sarvamanya endowment; the bilingual Tamil-Sanskrit record names the deity Swaminatha and the hill Harikanta-purva-malai. The temple's own epigraph register lists exactly two inscriptions: this one (A.R. 496/1907) and a Sevvappa Nayak record.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          12
+        ]
+      },
+      {
+        "era": "15 October 1573",
+        "text": "Sevvappa Nayak of Thanjavur endows wet and dry lands for the deity's abhisheka, lamps and the Velayudha Swami matha (A.R. 497/1907). Published scholarship notes the temple 'rose to great prominence from the early 16th century'.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          12
+        ]
+      },
+      {
+        "era": "9 September 2015",
+        "text": "After renovation at a cost of about two crore rupees, the mahakumbhabhishekam is performed, consecrating the rajagopuram and the kattai gopuram.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          13
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Tirukarthikai (November-December), which the Dinamalar guide calls the temple's most important festival",
+    "Vaikasi Visakam (May-June), named the major festival in encyclopaedic accounts — the two rankings conflict and both are carried",
+    "Chithirai Brahmotsavam, Aavani Pavithrotsavam, Navarathri, Aipasi Skanda Sashti, Margazhi Tiruvadirai, Thai Poosam and the Panguni Valli Kalyanam"
+  ],
+  "visiting": {
+    "howToReach": "Swamimalai town is 6 km west of Kumbakonam, Thanjavur district, with frequent buses from Kumbakonam; the nearest railway station given by the department and temple guides is Kumbakonam (8 km) — a small rail halt named Swamimalai lies about 1.6 km south, though official pages do not mention it — and the nearest airport Tiruchirappalli (60 km per the department). The sixty-step climb is manageable for most visitors; lodging is concentrated at Kumbakonam.",
+    "bestSeason": "November-December for Tirukarthikai; Vaikasi (May-June) for Visakam."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Swaminatha Swamy Temple",
+      "url": "https://en.wikipedia.org/wiki/Swamimalai_Murugan_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Swaminatha Swamy Temple (Mapcarta)",
+      "url": "https://mapcarta.com/N1473192191",
+      "type": "lead",
+      "publisher": "Mapcarta (OpenStreetMap)",
+      "accessed": "2026-10-04"
+    },
+    {
+      "title": "GeoNames: Swamimalai (populated place)",
+      "url": "https://www.geonames.org/search.html?q=Swamimalai&country=IN",
+      "type": "lead",
+      "publisher": "GeoNames",
+      "accessed": "2026-10-04"
+    },
+    {
+      "title": "Arulmigu Swaminatha Swamy Temple, Swamimalai [TM018002] — About Temple",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=18002",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "HR&CE — Temple History (Swaminatha Swamy Temple)",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=18002",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "HR&CE — Inscriptions (Swaminatha Swamy Temple)",
+      "url": "https://hrce.tn.gov.in/hrcehome/inscription.php?tid=18002",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "HR&CE — Towers and Speciality (Swaminatha Swamy Temple)",
+      "url": "https://hrce.tn.gov.in/hrcehome/towers.php?tid=18002",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "HR&CE — Consecration record (Swaminatha Swamy Temple)",
+      "url": "https://hrce.tn.gov.in/hrcehome/consecrated.php?tid=18002",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Legend Connected with The Temple (archived official temple site)",
+      "url": "https://web.archive.org/web/20131211134400/http://swaminathaswamytemple.org/legend.htm",
+      "type": "primary",
+      "publisher": "Swaminathaswamy Temple administration (via Wayback)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "About The Temple (archived official temple site)",
+      "url": "https://web.archive.org/web/20131211134623/http://swaminathaswamytemple.org/aboutus.htm",
+      "type": "primary",
+      "publisher": "Swaminathaswamy Temple administration (via Wayback)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Swaminathaswami temple (id 720)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=720",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 1473192191 (Swamimalai Murugan temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1473192191",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Krishnadevaraya visits Swamimalai (R. Nagaswamy)",
+      "url": "https://www.kamakoti.org/kamakoti/articles/Krishnadevaraya%20visits%20Swamimalai.html",
+      "type": "secondary",
+      "publisher": "Shri Kanchi Kamakoti Peetham (article by R. Nagaswamy)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Kumbabishekam performed (9 September 2015)",
+      "url": "https://web.archive.org/web/20181226035338/https://www.thehindu.com/todays-paper/tp-national/tp-tamilnadu/kumbabishekam-performed/article7635135.ece",
+      "type": "secondary",
+      "publisher": "The Hindu (via Wayback)",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). OFFICIAL LAYER OPENED: seven HR&CE pages for temple TM018002 (about, history, inscriptions, towers, speciality, consecration, location) plus the temple administration's own archived site (legend/about, via Wayback) — an atlas first for this record. KEY CORRECTION: the department's own inscription register lists EXACTLY TWO inscriptions (A.R. 496/1907, Krishnadevaraya 1514; A.R. 497/1907, Sevvappa Nayak 1573) — NO Chola inscriptions — so the seed-era Chola-foundation and 'semposham' claims are DROPPED as unsupported by every opened source (exclusion recorded against reintroduction); the attested patronage is Vijayanagara/Nayak, 1514 and 1573, the dates corroborated by Nagaswamy's published reading. Soora Samharam EXCLUDED — not attested for this site in any opened, accepted source (a devotional aggregator making the claim was examined and rejected). 'Five aadhitams' step-grouping found nowhere — not asserted. Festival-majority conflict (Tirukarthikai vs Vaikasi Visakam) carried, both attributed. Arunagirinathar dating 15th (department) vs 14th (encyclopaedic) carried. Moolavar iconography descriptions differ (staff vs kalasa-and-rosary) — both reported. Coordinates: pin retained on the OSM node/footprint; approximate, because the node carries a Wikidata link and shares a changeset with the footprint, leaving one clearly independent close witness (disclosed); GeoNames dropped as temple witness (village-only).",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "Because the Kaveri delta has no natural hills and Murugan belongs to the hill landscape, the temple's 'hill' is a constructed stone mound — listed in the department's own structure register as a karungal kattumalai, a stone-built hill — reported at about 18 m high. Sixty steps rise to the summit, each identified with one of the sixty year-names of the Tamil calendar. The plan is unusual: three precincts at three levels — at the hill's base, halfway up, and around the summit sanctum. At the foot stand the foothill shrines (Shiva given as Sundareswarar with Meenakshi in encyclopaedic accounts; the temple's own archived site describes a shrine of the Goddess and the vajra-teertha well), with consorts Valli and Devasena also enshrined; midway, sculptures depict the founding legend. There are three gopurams — a five-tiered south rajagopuram, a west kattai gopuram and an east three-tier gopuram at the hill entrance; the archived temple site of 2013 recorded only the south gopuram as then towered, so the western and eastern tower work is comparatively recent (undated in opened sources). The summit moolavar is about six feet tall, described with a staff (danda) in the guru-at-meditation posture in temple guides, though a scholarly account describes the sanctum image holding an amrita-kalasa and rosary — the descriptions differ. In place of the usual peacock, an elephant stands as vahana — an iconography the temple shares, per encyclopaedic accounts, only with Tiruttani — said to have been gifted by Indra after Murugan destroyed the demon Harikesa.",
+  "significance": "The site's sacred rank rests on a literary pedigree rather than early inscriptions: Nakkeerar's Tirumurukarrupatai, the classic of Murugan's six abodes, names it (as Tiruveragam) fourth in the sequence, and Arunagirinathar left 38 Tiruppugazh hymns on the temple, including the chariot-shaped chitrakavi Tiruezhukkurrirukkai, carved in its ratha form on a stone in the temple's south wall. The temple is administered by the Tamil Nadu HR&CE department as Arulmigu Swaminatha Swamy Temple (TM018002), which classes it an upadesa sthalam, a 'place of teaching'. The town is also one of India's great living bronze-casting centres, a craft tradition of the town rather than the shrine.",
+  "rebuilding": "Renovated at about two crore rupees with mahakumbhabhishekam on 9 September 2015 (rajagopuram and kattai gopuram consecrated). The 2013-vs-present tower count (one towered then, three in today's register) suggests later tower work whose dating no opened source gives.",
+  "ritualsNote": "The deity's aspect changes with the abhisheka: in sacred ash he is Gnanaguru, the wisdom-teacher; in sandal paste, a 'majestic Bala Subramania' — so the 'Bala-Murugan' of popular parlance is an alankara of the moolavar, not a separate processional image. The steps themselves receive worship: padi puja with coconuts, fruit and hymns on Tamil and English New Year days, likened in devotional guides to the eighteen steps of Sabarimala. Tuesdays draw the largest ordinary crowds, with extended hours on monthly Krittikai and festival days."
+}

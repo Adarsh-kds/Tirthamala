@@ -1,0 +1,148 @@
+{
+  "id": "thiruvanparisaram-thiruvazhmarban",
+  "slug": "thiruvanparisaram-thiruvazhmarban",
+  "name": "Thiruvazhmarban Temple, Thiruvanparisaram",
+  "altNames": [
+    "Thirupathisaram",
+    "Thiruppathisaram",
+    "Tiruvanparisaram",
+    "Thiruvazhmarban Temple",
+    "Kuralappa Perumal Temple, Thirupathisaram",
+    "Tiruvenparisaram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Thiruvazhmarban (Thirukkuralappan) Perumal",
+    "Kamalavalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (temple point)",
+      "OpenStreetMap node 11822519359 (village centre, ~120 m)",
+      "TN Temples Project page (numeric value not visible in page text)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruppathisaram",
+    "district": "Kanyakumari",
+    "lat": 8.2083,
+    "lng": 77.4473,
+    "note": "Thiruppathisaram village, Thovalai taluk, about 5 km north-east of Nagercoil; no mapped temple feature exists, so the pin stays at village accuracy."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiruppathisaram near Nagercoil is the Divya Desam of Thiruvanparisaram, where Vishnu is honoured as Thiruvazhmarban, 'he who bears Lakshmi on his chest', in a katusarkara image, and where one verse of Nammalvar's Tiruvaymozhi is sung.",
+  "legend": [
+    {
+      "text": "After Narasimha's fury, Lakshmi is said to have performed tapas in a lotus here; Vishnu calmed, took her to his chest, and stands as Thiruvazhmarban. The temple's purana links the site's Soma Tirtham with the saptarishis and with Suchindram's Gnanaranyam.",
+      "attributedTo": "Temple sthala purana as recorded by the HR&CE pages"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chera king Kulasekhara (tradition)",
+        "text": "The royal Alvar Kulasekhara is held by tradition to have built the temple after finding the deity's horse at Soma Tirtham, endowing flagstaff, wall and vahanas; his own Perumal Thirumozhi, however, names Thiruvanparisaram nowhere (checked across the work), so his connection is builders' tradition rather than hymn.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "12th to 18th century (inscriptions)",
+        "text": "The HR&CE inscription register records three inscriptions, a gift dated 1139 and records of 1613 and 1785; a stepped tank of the Thirumalai Nayak period is reported in encyclopedia accounts.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5
+        ]
+      },
+      {
+        "era": "Travancore era",
+        "text": "The mahamandapam and eastern prakaram were completed in the reign of Srimoolam Thirunal (1931-48), with a forty-foot copper flagpole and a gold Garuda.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chithirai Brahmotsavam (ten days with a chariot procession)",
+    "Aadi Swati, the asterism of Kulasekhara Alvar",
+    "Vaikuntha Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "About 5 km north-east of Nagercoil in Kanyakumari district; Nagercoil is the railhead, and the Suchindram temple lies on the same road.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38692"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Thiruvazhi Marban Temple, Thiruppathisaram (HR&CE, history/shrines/inscription pages, TM038692)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38692",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt V (Tiruvaymozhi 8.3)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "TVM 8.3.7 (varuvar selvAr vanparisAraththu)",
+      "url": "https://www.uveda.org/divya-prabandam/TVM/8/3/7/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Uveda.org"
+    },
+    {
+      "title": "Nalayira Divya Prabandham (Kulasekhara's Perumal Thirumozhi, negative check)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tiru Vazh Marban, Tirupatisaram, Kanyakumari",
+      "url": "https://tntemplesproject.in/2016/12/22/tiru-vazh-marban-tirupatisaram-kanyakumari/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Thiruvazhmarban temple",
+      "url": "https://en.wikipedia.org/wiki/Thiruvazhmarban_temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "OpenStreetMap node 11822519359 (Thiruppathisaram village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/11822519359",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM038692, index/history/shrines/inscription pages; the official name is Arulmigu Thiruvazhi Marban Temple), the Tiruvaymozhi e-text and uveda's TVM 8.3.7 opened directly (the 'வருவார் செல்வார் வண்பரிசாரத்து' verse naming place and deity), with the TN Temples Project page as witness. CORPUS NEGATIVE: Kulasekhara's Perumal Thirumozhi swept clean of parisaram stems, recasting him from 'hymnist' to builder-tradition; the verse's decad also names other kshetras, so only the one verse is credited. COORDINATES: no OSM temple feature exists (photon empty across eight query forms); Wikipedia's temple point stands with the village node 120 m away and the TNTP numeric value unviewable in page text — approximate at village accuracy, disclosed. Nammalvar 'born here' claims corrected to the mother's-natal-home tradition, attributed. The thayar name Kamalavalli is shared with Thiruvanvandoor, a different temple; no conflation. 'Thiruvazhmarban' as epithet of Thiruvalla's Sri Vallabha and 'Kuralappan' at Aranmula noted as distinct shrines.",
+    "lastChecked": "2026-11-17"
+  },
+  "nameNative": "திருவண்பரிசாரம்",
+  "significance": "One of the 108 Divya Desams of Malai Nadu: Nammalvar's Tiruvaymozhi 8.3 names 'the Lord dwelling at good Parisaram' in a single verse, numbered 8.3.6 in the Project Madurai text and 8.3.7 in other editions, verified in both. The decad sings the Alvar's longing from Thirunagari, and tradition names this village the natal home of his mother Udayanangai, where she prayed.",
+  "architecture": "A Dravidian temple of garbhagriha, antarala and mandapas with a one-tala 'Indra Kalyana' vimana. The 2.24-metre seated moolavar is katusarkara, made of lime, herbs and sugar, so no abhishekam is performed and worship is offered to the utsava Srinivasa; Lakshmi sits on the deity's left chest with no separate Thayar shrine.",
+  "rebuilding": "The mahamandapam and eastern prakaram date from the Srimoolam Thirunal works of 1931-48, and the Kolumandapam is ascribed by tradition to the 16th century.",
+  "ritualsNote": "Six daily rituals follow the Tenkalai system; Ramanavami and Nammalvar's nakshatra days are observed.",
+  "variants": "The hymn verse is numbered 8.3.6 in the Project Madurai edition and 8.3.7 in uveda's presentation and older translations; Kulasekhara's Perumal Thirumozhi contains no verse for this shrine, leaving his role to builder-tradition; the HR&CE page itself spells the village Tiruvenparisaram."
+}

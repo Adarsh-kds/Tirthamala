@@ -1,0 +1,81 @@
+{
+  "id": "char-dham",
+  "slug": "char-dham",
+  "name": "Char Dham",
+  "altNames": [
+    "Bada Char Dham",
+    "Chaturdham"
+  ],
+  "traditions": [
+    "vaishnava",
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "The four pan-Indian pilgrimage abodes at the cardinal horizons of the subcontinent — Badrinath in the north, Dwarka in the west, Puri in the east and Rameswaram in the south — distinct from Uttarakhand's Himalayan Chota Char Dham.",
+  "members": [
+    {
+      "siteSlug": "badrinath-temple",
+      "order": 1,
+      "role": "standard",
+      "note": "Northern dham (Uttarakhand); shared with the Himalayan Chota Char Dham."
+    },
+    {
+      "siteSlug": "dwarkadhish-temple",
+      "order": 2,
+      "role": "standard",
+      "note": "Western dham (Gujarat)."
+    },
+    {
+      "siteSlug": "jagannath-temple-puri",
+      "order": 3,
+      "role": "standard",
+      "note": "Eastern dham (Odisha)."
+    },
+    {
+      "siteSlug": "rameshwaram-ramanathaswamy",
+      "order": 4,
+      "role": "standard",
+      "note": "Southern dham (Tamil Nadu); also one of the Twelve Jyotirlingas."
+    }
+  ],
+  "countInTradition": 4,
+  "sources": [
+    {
+      "title": "Explore Dwarka's Historical Dwarkadhish Temple",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/dwarkadhish-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Shree Jagannath Temple, Puri",
+      "url": "https://puri.odisha.gov.in/en/tourism/tourist-places/shree-jagannath-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Puri District, Government of Odisha"
+    },
+    {
+      "title": "Badrinath",
+      "url": "https://chamoli.gov.in/tourist-place/badrinath/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chamoli District, Government of Uttarakhand"
+    },
+    {
+      "title": "Sri Ramanathaswamy Temple, Rameswaram",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/rameswaram/sri-ramanathaswamy-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened Incredible India (Dwarka explicitly naming the four Char Dham shrines: Dwarka, Rameswaram, Badrinath and Puri, and noting the traditional Adi Shankara association), Puri District ('one of the Dhamas out of four Dhamas i.e. Puri, Dwarika, Badrinath & Rameswar'), Chamoli District, and Rameswaram official pages. Kept Adi Shankara's founding role attributed to tradition alongside historical context, and noted in variantsNote that no single travel sequence is mandatory. All four member records are verified.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Each of the four sanctuaries possesses an ancient independent history: Himalayan Badrinath along the Alaknanda, coastal Dwarka on the Gomti creek and Arabian Sea, Purushottama-kshetra at Puri on the Bay of Bengal, and the island Jyotirlinga of Ramanathaswamy at Rameswaram. Hindu tradition widely attributes the pairing of these four cardinal dhams (and four associated monastic seats, or mathas) to the eighth-century Advaita philosopher Adi Shankaracharya, while historians of South Asian pilgrimage also trace how trans-regional mendicant orders, royal endowments and modern rail networks popularized the all-India four-abode yatra.",
+  "significance": "Spanning mountain and sea across North, West, East and South, the Char Dham maps the subcontinent as a single sacred geography. Three of the abodes — Badrinath, Dwarka and Jagannath Puri — centre on Vishnu and Krishna traditions, while Rameswaram is a principal Shiva Jyotirlinga tied directly to the Ramayana narrative, making the circuit a shared horizon for Vaishnava, Shaiva and Smarta devotees alike.",
+  "variantsNote": "Unlike Uttarakhand's west-to-east Chota Char Dham route, there is no single mandatory travel sequence across the pan-Indian Char Dham; lists variously order the four clockwise from Badrinath (North, East, South, West) or enumerate Badrinath, Dwarka, Puri and Rameswaram. In northern India the circuit is often called Bada Char Dham to avoid confusion with Uttarakhand's four mountain shrines, which share Badrinath."
+}

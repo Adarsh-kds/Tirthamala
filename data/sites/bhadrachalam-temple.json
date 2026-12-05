@@ -1,0 +1,139 @@
+{
+  "id": "bhadrachalam-temple",
+  "slug": "bhadrachalam-temple",
+  "name": "Bhadrachalam Sri Sitaramachandraswamy Temple",
+  "altNames": [
+    "Bhadradri",
+    "Bhadrachalam Rama Temple",
+    "Dakshina Ayodhya"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Rama (Vaikuntha Rama)",
+    "Sita",
+    "Lakshmana"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Bhadradri Kothagudem district's actual temple Direction target: 17.666922, 80.882761 (https://kothagudem.telangana.gov.in/tourist-place/sri-seetha-ramachandra-swamy-devasthanam/)",
+      "Vayusutha's named Google temple-place link: 17.6667718, 80.8826244; about 22m from district point (https://vayusutha.in/vs4/temple188.html); independent positional provenance not established"
+    ],
+    "state": "Telangana",
+    "city": "Bhadrachalam",
+    "district": "Bhadradri Kothagudem",
+    "lat": 17.666922,
+    "lng": 80.882761,
+    "note": "The pin is the district's reference for the main temple, replacing a town-level point. Nearby published temple references agree, but the district point also matches Wikipedia and the photograph annotation has no original GPS; independent precise corroboration is not established. It is not a surveyed sanctum or entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Bhadrachalam's Sri Sitaramachandraswamy Temple is a Rama shrine beside the Godavari in Telangana's Bhadradri Kothagudem district. It is closely associated with the devotee-composer Kancherla Gopanna, known as Bhadrachala Ramadasu, and the annual ritual wedding of Rama and Sita.",
+  "legend": [
+    {
+      "text": "The district's shrine account relates the name Bhadragiri to Bhadra, a devotee described as the child of Meru and Menaka. It says Vishnu appeared here in Rama's form to fulfil his promise to Bhadra. The surrounding Dandakaranya and nearby Parnasala are associated with Rama's exile in this sacred geography; these are devotional identifications, not archaeological proof of the epic's events.",
+      "attributedTo": "Local sacred tradition recorded by Bhadradri Kothagudem District Administration"
+    },
+    {
+      "text": "TTD's Bhakta Ramadas retells how Gopanna expanded an earlier shelter associated with Dammakka, spent revenue on Rama's shrine, and was imprisoned. In its devotional narrative, Rama and Lakshmana themselves repay the ruler and obtain his release. The miraculous intervention should be read as religious tradition rather than a documented financial transaction.",
+      "attributedTo": "Bhakta Ramadas, TTD Srinivasa Bala Bharati series, 2014"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Seventeenth-century association",
+        "text": "National tourism places the temple's construction in the seventeenth century. Ramadasu is remembered as the revenue official and composer responsible for developing the shrine. A pre-existing place of worship and his later enlargement need not be competing accounts of a single foundation. Precise construction, imprisonment and release dates remain uncertain in the accounts reviewed.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1960–1961",
+        "text": "Historian Dyavanapalli Satyanarayana dates the present Kalyana Mandapam to 1960–1961 and credits the sculptural programme to the sthapati Ganapati. This dates that pavilion, rather than every part of the temple complex.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sri Rama Navami and Sitarama Kalyanam, the ritual wedding of Rama and Sita"
+  ],
+  "visiting": {
+    "bestSeason": "Rama Navami is an important pilgrimage period with special arrangements. Check the Devasthanam's current festival information before planning a visit.",
+    "howToReach": "The temple is reached by road within Bhadrachalam. Kothagudem, also served by Bhadrachalam Road railway station, is a regional rail gateway; the station is not beside the shrine. Parnasala is a separate excursion, not part of the main temple compound.",
+    "officialUrl": "https://bhadradritemple.telangana.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Seetha Ramachandra Swamy Devasthanam: district shrine account and directions",
+      "url": "https://kothagudem.telangana.gov.in/tourist-place/sri-seetha-ramachandra-swamy-devasthanam/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Bhadradri Kothagudem District Administration"
+    },
+    {
+      "title": "Sree Seethaaramachandra Swamy Vaari Devasthanam",
+      "url": "https://bhadradritemple.telangana.gov.in/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Telangana Endowments Department / Bhadrachalam Devasthanam"
+    },
+    {
+      "title": "Bhadrachalam Hills",
+      "url": "https://www.incredibleindia.gov.in/en/telangana/khammam/bhadrachalam-hills",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Bhadrachalam Kalyana Mandapam — a masterpiece, Dr Dyavanapalli Satyanarayana, 21 April 2021",
+      "url": "https://telanganatoday.com/bhadrachalam-kalyana-mandapam-a-masterpiece",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Telangana Today"
+    },
+    {
+      "title": "Bhakta Ramadas, S. B. L. Narasimhacharyulu; English translation S. Laxmana Murthy, 2014",
+      "url": "https://ebooks.tirumala.org/downloads/bhaktha_ramdas.pdf",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Tirumala Tirupati Devasthanams, Religious Publications 1085"
+    },
+    {
+      "title": "Sri Anjaneya and Sri Vaikuntha Rama temple, Bhadrachalam, G. K. Kaushik",
+      "url": "https://vayusutha.in/vs4/temple188.html",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Vayusutha"
+    },
+    {
+      "title": "Sita Ramachandraswamy Temple, Bhadrachalam: iMahesh own-work photograph, 17 April 2024",
+      "url": "https://commons.wikimedia.org/wiki/File:Sita_Ramachandraswamy_Temple,_Bhadrachalam.jpg",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "iMahesh / Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District identity/location and sacred geography, national tourism's broad date, independent named historian's pavilion account and the TTD 2014 devotional biography substantiate the place. TTD is an official religious retelling, not critical historiography; its Kabir encounter and miracles are not used as historical proof. Remove unsupported precise administration/release dates, old altitude, Srirangam-model claim and unrechecked additional festivals. National tourism's 'clearly documented' epic events are treated as tradition, not archaeological fact. Kaushik's named devotional account supplies attributed iconography, not independent epigraphy. Official booking homepage contains template text and a mismatched Vemulawada email; do not copy contacts or infer history from boilerplate. About page timed out. The district map matches Wikipedia, and iMahesh's nearby 2024 camera annotation lacks EXIF GPS; do not count these as two independent exact witnesses. Approximate temple reference retained under D15. Census PDF unsupported content type; Sahitya Akademi PDF timed out twice; MCRHRDI and Vivekananda Kendra PDFs exceeded size limits, not claimed read. Evidence: research/five-sites-mount-mary-to-thirukannamangai-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The principal deity is described in the devotional account by G. K. Kaushik as four-armed Vaikuntha Rama, bearing Vishnu's conch and discus as well as bow and arrow, with Sita seated on his lap and Lakshmana beside him. The complex has several shrines and halls. The Kalyana Mandapam's carved pillars present Ramayana scenes, Ramadasu and his wife witnessing the wedding, and four-armed Rama performing the marriage ritual. Its base and platforms include animal and dance motifs. These carvings narrate sacred and remembered history; their subject matter does not date the events depicted.",
+  "significance": "The shrine connects Godavari pilgrimage with Telugu Rama devotion and the songs remembered under Ramadasu's name. TTD's biography presents him as a poet-musician and includes examples of his devotional songs. That continuing musical and religious association is distinct from proving every episode in the saint's life.",
+  "ritualsNote": "The annual Sitarama Kalyanam is a central observance, confirmed by the Devasthanam's own website. Consult its current notices for festival arrangements, worship and bookings rather than relying on fixed schedules in travel summaries.",
+  "rebuilding": "The complex includes substantial modern work, notably the twentieth-century wedding pavilion. It should not be described as an entirely unchanged seventeenth-century monument. Detailed dates for every gateway and the start of state administration have not been independently established in this review.",
+  "variants": "Accounts differ over whether Gopanna built or enlarged an existing shrine and over the chronology of his imprisonment and release. The religious narrative of divine repayment is retained as tradition. Reports about a seventeenth-century temple should not be used to assign that date to the modern Kalyana Mandapam. Parnasala and the other associated shrines are separate places."
+}

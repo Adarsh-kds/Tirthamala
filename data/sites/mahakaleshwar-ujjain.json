@@ -1,0 +1,180 @@
+{
+  "id": "mahakaleshwar-ujjain",
+  "slug": "mahakaleshwar-ujjain",
+  "name": "Mahakaleshwar Temple, Ujjain",
+  "altNames": [
+    "Mahakal",
+    "Mahakaleshwar Jyotirlinga",
+    "Shri Mahakaleshwar Temple",
+    "Mahakal Temple",
+    "Mahakaleswar",
+    "Mahakal Jyotirlinga",
+    "Mahakal Mandir, Ujjain"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Mahakala, Mahakaleshwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for Mahakaleshwar Jyotirlinga (23°10′58″N 75°46′6″E)",
+      "Mapcarta, OpenStreetMap-based entry for the Mahakaleshwar Temple parking area (23.1820, 75.7691), which places the temple about 150 m to the north-west"
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "district": "Ujjain",
+    "lat": 23.1828,
+    "lng": 75.7683
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Mahakaleshwar is the Shiva temple of Ujjain in Madhya Pradesh, on the Shipra river, counted among the twelve Jyotirlingas. Its lingam faces south, and the present temple dates largely from the eighteenth century, after an earlier temple was destroyed in the thirteenth.",
+  "legend": [
+    {
+      "text": "According to the Kotirudra Samhita of the Shiva Purana, a learned Brahmin named Vedapriya lived in ancient Avantika (Ujjain) with four devout sons. A demon named Dushana, who had gained strength through penance, attacked the city and its Brahmins. While the sons prayed to Shiva, a pit opened where their earthen linga stood, and Shiva appeared as Mahakala and destroyed the demon and his army. Asked for a boon, the sons requested that he remain in Ujjain for the good of all, and he agreed.",
+      "attributedTo": "Kotirudra Samhita of the Shiva Purana, as retold in devotional summaries"
+    },
+    {
+      "text": "A local version, quoted by the state tourism board, tells of a devotee named Shrikhar, a follower of King Chandrasena, who prayed to Shiva when enemy kings planned to attack Ujjain. Shiva appeared in his Mahakala form, protected the city, and stayed there as a lingam.",
+      "attributedTo": "Local tradition of Ujjain, as given by Madhya Pradesh Tourism"
+    },
+    {
+      "text": "The shrine belongs to the wider Jyotirlinga tradition, in which Shiva is said to have revealed himself as an endless pillar of light. The lingam at Mahakaleshwar is regarded as swayambhu, self-manifested, drawing power from within itself rather than from consecration.",
+      "attributedTo": "Shaiva tradition, as summarised by Madhya Pradesh Tourism and the Ujjain district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early historic Ujjain",
+        "text": "Ujjain was the capital of the ancient kingdom of Avanti and later a major centre of trade and learning. The classical poet Kalidasa is noted by the district administration as one of many Sanskrit writers who praised Mahakala, and his Meghaduta refers to the evening worship of the deity in Ujjain. The temple's exact age is not fixed by the sources consulted, so its antiquity rests on tradition supported by the city's early importance.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "1234 to 1235",
+        "text": "The temple complex was destroyed during the raid of Iltutmish, the Delhi sultan, on Ujjain. Britannica likewise records a destruction in 1235 and a later restoration.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          4
+        ]
+      },
+      {
+        "era": "18th century",
+        "text": "The present temple was built in the 1730s and 1740s, during Maratha rule in Malwa. The state tourism board dates construction to the fourth and fifth decades of the eighteenth century, and Incredible India credits the Maratha commander Ranoji Shinde. Another published summary attributes the rebuilding to the Maratha diwan Ramachandra Sukthankar, so published accounts differ on who directed the work.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, with a large fair near the temple and night-long worship; the state tourism board describes a nine-day Shiva Navratri preceding it",
+    "Mahakal Sawari, the procession of the deity in a palanquin to the Shipra ghat during the months of Shravan and Bhadrapada",
+    "Nag Panchami, when the Nagchandreshwar shrine is opened",
+    "Simhastha Kumbh Mela, held in Ujjain every twelve years"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from October to March are the most comfortable, since summer temperatures in Ujjain can reach the mid-forties Celsius. Festival days such as Maha Shivaratri and the Sawari processions are very crowded.",
+    "closedSeason": "The temple is open through the year.",
+    "howToReach": "Ujjain Junction is on the main rail network, and national and state highways link the city with Indore, about 53 km away, whose Devi Ahilya Bai Holkar Airport is the nearest airport with regular flights. The temple stands in the centre of the city."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Mahakaleshwar Temple, Ujjain district tourist place",
+      "url": "https://ujjain.nic.in/en/tourist-place/shri-mahakaleshwar-temple/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "District Ujjain, Government of Madhya Pradesh"
+    },
+    {
+      "title": "Shree Mahakaleshwar Jyotirlinga Temple, Ujjain",
+      "url": "https://www.mptourism.com/mahakaleshwar-jyotirlinga-temple-ujjain-mp.html",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Madhya Pradesh Tourism"
+    },
+    {
+      "title": "Ujjain",
+      "url": "https://www.britannica.com/place/Ujjain",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Mahakaleshwar Temple",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/ujjain/mahakaleshwar-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)"
+    },
+    {
+      "title": "Mahakaleshwar Jyotirlinga",
+      "url": "https://en.wikipedia.org/wiki/Mahakaleshwar_Jyotirlinga",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Mahakaleshwar Jyotirlinga legend and Kotirudra Samhita reference",
+      "url": "https://www.drikpanchang.com/hindu-gods/trimurti/lord-shiva/dwadasha-jyotirlinga/mahakaleshwara/mahakaleshwara-jyotirlinga.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Drik Panchang"
+    },
+    {
+      "title": "Jyotirlingas of Lord Shiva from the Shiva Purana",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/puranas/shiva_purana/jyotirlingas.php",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "GreenMesg"
+    },
+    {
+      "title": "Shri Mahakal Mahalok",
+      "url": "https://en.wikipedia.org/wiki/Shri_Mahakal_Mahalok",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Mahakaleshwar Temple Parking map entry",
+      "url": "https://mapcarta.com/W443087448",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Ujjain district (official), Madhya Pradesh Tourism (official) and Incredible India (official) pages opened and agree on the south-facing lingam, the five-level structure, the Nagchandreshwar shrine and the eighteenth-century date; Britannica and Wikipedia confirm the 1234 to 1235 destruction. Legend cross-checked against a Kotirudra Samhita summary. Coordinates are set to approximate: Wikipedia gives 23.1828, 75.7683 and the only independent map entry found is the temple parking area with a stated offset of about 150 m, so no direct second temple coordinate was found. The Shakta pitha association mentioned in Wikipedia and the Chanda Pradyota and Paramara details rest on secondary or tourism accounts and are kept at traditional or probable confidence. Seed name, state and tradition were correct. AUDIT 2026-09-30: Checked Ujjain district page, MP Tourism, Incredible India, Britannica, Wikipedia pages: south-facing lingam, Omkareshwar, Nagchandreshwar, Ganesha/Parvati/Kartikeya/Nandi, Shrikhar legend, 4th-5th decade 18th-century date, Bhumija/Maratha/Chalukya, Ranoji Shinde, Sukthankar, 1235 destruction, five levels, post-1947 administration, Mahakal Lok figures and 11 Oct 2022, Bhasma Aarti silver crown all supported. Removed: Chanda Pradyota/Kumarasena and punch-marked coin claims and the 12th-century Paramara reconstruction (Udayaditya, Naravarman), which none of the opened pages contained although attributed to the state tourism account; Indore distance changed to 53 km per district page. Shakta pitha remains only in notes. Word count still above 600. NAMES/IDENTITY 2026-10-04: Name: 'Mahakaleshwar Temple' is used by the district and tourism pages; Mahakal is the common short form (stotra: 'Ujjayinyam Mahakalam'). The Mahakal Mahalok corridor is part of the same precinct, not a separate entity. Not a duplicate of the Ujjain town record: link added. 4A-1 PASS 2026-10-04: altNames re-checked, all are spellings of this shrine; no change. Stotra verse 1 reads Ujjayinyam Mahakalam; membership confirmed.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "महाकालेश्वर मंदिर",
+  "architecture": "The temple stands within a large courtyard enclosed by massive walls, close to a lake, and combines Maratha, Bhumija and Chalukya features under a tall carved shikhara. It has five levels, one of them below ground, where the main lingam is worshipped in the sanctum. Uniquely among the twelve Jyotirlingas, the lingam faces south, and the official district account calls it dakshinamurti. Around the sanctum are images of Ganesha to the west, Parvati to the north and Kartikeya to the east, with Nandi to the south. A shrine of Omkareshwar occupies an upper level, and a higher shrine of Nagchandreshwar is opened to devotees only on Nag Panchami.",
+  "rebuilding": "After independence in 1947 the temple passed to the municipal authorities and then to the district collectorate, which now administers it. The Shri Mahakal Mahalok project greatly enlarged the precinct from about 2.9 hectares to some 47 hectares, with a broad pedestrian corridor, 108 pillars, murals of Shiva Purana stories and a museum. It was inaugurated on 11 October 2022.",
+  "significance": "Mahakaleshwar is the presiding deity of Ujjain, which was long a reference point for Indian timekeeping. Devotees seek the lord of time for protection from untimely death and for long life. The city also hosts the Simhastha Kumbh Mela every twelve years.",
+  "ritualsNote": "The temple is known for a pre-dawn ritual called Bhasma Aarti, in which the lingam is adorned with sacred ash, and for the decoration of the deity with a silver crown and serpent. Participation is regulated by the temple administration and usually requires advance registration through official channels.",
+  "variants": "The founding legend differs: the Shiva Purana account names the Brahmin Vedapriya and the demon Dushana, while the local tradition given by Madhya Pradesh Tourism names the devotee Shrikhar and King Chandrasena. Accounts also differ on who directed the eighteenth-century rebuilding (Ranoji Shinde, or the diwan Ramachandra Sukthankar).",
+  "related": [
+    {
+      "siteSlug": "ujjain",
+      "relation": "part-of",
+      "note": "Temple within the city of Ujjain; the city record covers the wider town."
+    }
+  ]
+}

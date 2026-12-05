@@ -1,0 +1,127 @@
+{
+  "id": "jama-masjid-delhi",
+  "slug": "jama-masjid-delhi",
+  "name": "Jama Masjid, Delhi",
+  "altNames": [
+    "Masjid-i Jahan-Numa",
+    "Masjid-e Jahan Numa",
+    "Congregational mosque of Shahjahanabad"
+  ],
+  "kind": "mosque",
+  "traditions": [
+    "islamic"
+  ],
+  "deities": [
+    "Allah"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap relation 3926057 (Jama Masjid, building=mosque, linked to Wikidata Q233678), centroid 28.65068, 77.23296",
+      "Wikipedia article point 28.6508, 77.2333, about 35 m northeast of the mapped mosque relation"
+    ],
+    "state": "Delhi",
+    "city": "Delhi",
+    "district": "Central Delhi",
+    "lat": 28.6507,
+    "lng": 77.233,
+    "note": "The pin is an identified mosque-compound reference from the mapped building relation, not a surveyed sanctum position."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The great congregational mosque of Shah Jahan's capital Shahjahanabad in Old Delhi, built between 1650 and 1656, among the largest mosques in India and still the principal mosque of the capital.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "1650-1656",
+        "text": "The foundation was laid on 6 October 1650 (10 Shawwal 1060 AH) on the Bhojla Pahari hill under the supervision of the wazir Saadullah Khan and Fazil Khan, at a recorded cost of ten lakh rupees, and the mosque was inaugurated in July 1656 by Syed Abdul Ghafoor Shah Bukhari of Bukhara, appointed its first Shahi Imam, whose family has held the office since. Delhi Tourism's pages give 1644 as the start year, a date not supported by the scholarly account.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "era": "1857-1862",
+        "text": "After the uprising of 1857 the British seized the mosque and quartered European guards and a Sikh regiment in it, while proposals circulated for its demolition or conversion; it was returned to the Muslim community on 28 November 1862 under an agreement (ikrarnamah) of 26 November 1862 with a ten-member managing committee.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Modern administration",
+        "text": "The mosque is not a protected monument under the Ancient Monuments and Archaeological Sites and Remains Act, 1958. In a 2024 affidavit to the Delhi High Court the Union government, through the ASI, stated that it is under the Delhi Waqf Board under the Waqf Act, 1995, while the ASI has carried out conservation work at the mosque committee's request since 1955.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Eid al-Fitr",
+    "Eid al-Adha"
+  ],
+  "visiting": {
+    "howToReach": "The mosque stands off Netaji Subhash Marg west of the Red Fort in Old Delhi, amid the lanes of Chandni Chowk; Delhi Tourism names Chawri Bazaar as the nearest metro station. It publishes separate visiting hours for Indian and foreign tourists, after which only devotees are admitted for the night prayer; shoes are removed and robes can be hired at the northern gate.",
+    "officialUrl": "https://delhitourism.gov.in/tourist_place/jama_masjid.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Jama Masjid (Tourist Places)",
+      "url": "https://delhitourism.gov.in/tourist_place/jama_masjid.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Delhi Tourism and Transportation Development Corporation, Government of NCT of Delhi"
+    },
+    {
+      "title": "Jama Masjid, Delhi",
+      "url": "https://www.incredibleindia.gov.in/en/delhi/delhi/jama-masjid",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Sadia Aziz, Mosque, Memory and State: A Case Study of Jama Masjid (India) and the Colonial State c. 1857, The Polish Journal of Aesthetics 47(4), 2017, pp. 13-29",
+      "url": "https://pjaesthetics.uj.edu.pl/documents/138618288/138653014/pja_47_1.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "The Polish Journal of Aesthetics (PDF downloaded and read; copy at research/jama-masjid-colonial-state-2026-11-14.pdf)"
+    },
+    {
+      "title": "Declaring Jama Masjid protected monument will have substantial impact: Centre to Delhi HC",
+      "url": "https://indianexpress.com/article/cities/delhi/centre-expresses-hesitation-to-declare-jama-masjid-a-protected-monument-9635079/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Indian Express, 23 October 2024"
+    },
+    {
+      "title": "OpenStreetMap relation 3926057: Jama Masjid",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/3926057",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Jama Masjid, Delhi",
+      "url": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official sources opened (Delhi Tourism; Incredible India) plus a scholarly, archival-based study (Sadia Aziz, Polish Journal of Aesthetics 47(4)/2017, DOI 10.19205/47.17.1, PDF downloaded and read) and 2024 High Court reporting. Key correction: contrary to the previous record's assumption and Wikipedia's 'Monument of National Importance' label, the mosque is NOT a protected monument under the AMASR Act 1958; per the Union government's October 2024 affidavit it is under the Delhi Waqf Board (Waqf Act 1995), with ASI conservation work done at the mosque's request since 1955. The 1650 foundation, supervisors and 1656 inauguration follow the scholarly study; Delhi Tourism's 1644 start and 1658 completion figures are recorded here as a variant. Crowd capacity (25,000) and cost (one million rupees) are reported as figures given by tourism authorities and the scholarly study, not as measured data. Coordinates: the mapped OSM mosque relation and the Wikipedia article point agree within about 35 m, supporting an identified-site exact reference. Volatile fees and hours are left to Delhi Tourism's official page.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Built of red sandstone striped with white marble, the mosque stands on a raised platform with three gateways (the eastern royal gate used by the emperor), four corner towers, two 40-metre minarets and three domes; its great courtyard is described by tourism authorities as holding some 25,000 worshippers.",
+  "significance": "The mosque served as the imperial mosque of the Mughal emperors until 1857, its Friday sermon legitimising the ruling sovereign, and it remained a symbol of Mughal authority and of the social life of Shahjahanabad; today it is among Delhi's greatest monuments and a centre of congregational worship.",
+  "ritualsNote": "Five daily prayers and the Friday congregation are held in the mosque. During Ramadan it hosts iftar, and the Eid al-Fitr and Eid al-Adha prayers draw large congregations. A collection of relics revered as associated with the Prophet Muhammad, including a Quran said to be written on deerskin, is kept at the mosque."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "major-tirthas",
+  "slug": "major-tirthas",
+  "name": "Major Tirthas",
+  "altNames": [],
+  "traditions": [
+    "other",
+    "vaishnava"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of five classical river, lake and forest tirthas of northern and eastern India — Pushkar, Kurukshetra, Gaya, Rishikesh and Naimisharanya — gathered as a convenience of this atlas.",
+  "members": [
+    {
+      "siteSlug": "pushkar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kurukshetra",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "gaya-vishnupad",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "rishikesh",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "naimisharanya",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pushkar Tourism",
+      "url": "https://tourism.rajasthan.gov.in/pushkar.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Rajasthan"
+    },
+    {
+      "title": "Kurukshetra",
+      "url": "https://www.incredibleindia.gov.in/en/haryana/kurukshetra",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Vishnupad Temple, Gaya",
+      "url": "https://tourism.bihar.gov.in/en/destinations/gaya/vishnupad-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Bihar"
+    },
+    {
+      "title": "Rishikesh",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Nalayira Divya Prabandham Part 2 (Kausalya Hart translation, Project Madurai pmuni0622_eng)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Project Madurai"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official tourism pages from Rajasthan Tourism (Pushkar), Incredible India (Kurukshetra and Rishikesh), and Bihar Tourism (Vishnupad, Gaya), together with Project Madurai's Nalayira Divya Prabandham translation (for Naimisharanya) and all five verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Across the Mahabharata's Tirthayatra-parva and the major Puranas, sacred fords, lakes and hermitage forests (tirthas) form the backbone of North Indian pilgrimage alongside built temples. Pushkar's desert lake at the edge of the Aravallis is celebrated in Puranic tradition as Brahma's yajna ground; Kurukshetra's tanks (Brahma Sarovar and Sannihit Sarovar) anchor the forty-eight-kos Mahabharata and Gita landscape in Haryana; Gaya along the Phalgu river in Bihar has served since antiquity as the premier centre for ancestral shraddha and pinda-dana centred on the Vishnupad sanctuary; Rishikesh marks the Ganga's emergence from the Garhwal foothills as an ashram town and gateway to the Himalayan shrines; and Naimisharanya on the Gomti in Sitapur district is revered in epic and Puranic framing as the forest assembly where Ugrashrava Sauti recited the Mahabharata and Puranas to Shaunaka and the sages.",
+  "significance": "Each of these five tirthas is visited primarily for sacred bathing, solar- or lunar-eclipse observances, Kartika Purnima fairs, Puranic parikrama or ancestral rites (Pitrupaksha shraddha at Gaya and Pushkar), complementing the temple-centred circuits elsewhere in the atlas.",
+  "variantsNote": "This page is an editorial convenience of this atlas rather than a numbered scriptural group. Other major pan-Indian river tirthas — such as Varanasi, Prayagraj, Haridwar, Ujjain and Nashik — are grouped under Sapta Puri and Kumbh Mela Cities, while Naimisharanya also belongs to the 108 Divya Desams and the Eight Swayam Vyakta Kshetras."
+}

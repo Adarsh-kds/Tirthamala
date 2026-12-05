@@ -1,0 +1,128 @@
+{
+  "id": "varadvinayak-mahad",
+  "slug": "varadvinayak-mahad",
+  "name": "Varadvinayak Temple, Mahad",
+  "altNames": [
+    "Varadavinayak Temple, Mahad",
+    "Varada Vinayaka",
+    "Mahad Ganpati",
+    "Varadvinayak"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Varadvinayak)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 8589563847 (Varadvinayak Ashtavinayak Temple, mapped place of worship with Marathi name, Ganapatya denomination and address tags, postcode 410202)",
+      "Location corroborated by the Raigad district and Maharashtra Tourism pages (Mahad village, Khalapur taluka, near Khopoli) and the Kolaba Gazetteer's village position about a mile south of Khalapur"
+    ],
+    "state": "Maharashtra",
+    "city": "Mahad (Khalapur taluka, near Khopoli)",
+    "district": "Raigad",
+    "lat": 18.8105,
+    "lng": 73.3013,
+    "note": "The pin is the mapped temple node in Mahad village. Two other mapped features sit in the same complex: an OSM tourism=attraction node about 250 m south-west and the village node about 140 m north-east. This Mahad is in Khalapur taluka; the town of Mahad in Mahad taluka (around 18.08, 73.42, near Raigad Fort) is a different place about 90 km away and must not be used."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Varadvinayak at Mahad village in Khalapur taluka of Raigad district, reached off the Mumbai-Pune corridor near Khopoli, is the fourth of the eight Ashtavinayaka Ganesha temples of Maharashtra. Its self-manifested (swayambhu) image, said to have been found in an adjacent lake, is unusually open to direct touch and abhishek by devotees, and the Nandadeep oil lamp in the sanctum is recorded as burning since 1892.",
+  "legend": [
+    {
+      "text": "Maharashtra Tourism tells the temple's own version: the prince Rukmangada received a Ganesh mantra from the sage Grutsamad, through which Varadvinayak, 'the boon-granting Ganesha', manifested here. A fuller telling on a temple information site, framed on the Ganesh Purana, has the childless king Bhima and queen Gunavati blessed by Vishwamitra, their son Rukmangada born of the mantra, and Ganesha appearing to Grutsamad in penance to remain in this forest as a boon-giver.",
+      "attributedTo": "Ashtavinayaka tradition, as told by Maharashtra Tourism and the varadvinayak.org temple information site"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "18th century",
+        "text": "The Raigad district page records that the temple was restored in 1725 by Ramji Mahadev Biwalkar, a general of the Peshwa era; Maharashtra Tourism instead says the temple's 18th-century construction is attributed to Ranoji Shinde, a Maratha noble. The disagreement is unresolved and both attributions are recorded.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1892",
+        "text": "The Nandadeep, an oil lamp in a corner of the sanctum, is recorded by Maharashtra Tourism as burning continuously since 1892, a detail a local directory repeats.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhadrapada Shukla Chaturthi (Ganesh Chaturthi) with abhishek and processions",
+    "Magha Chaturthi (Ganesh Jayanti), the biggest fair day",
+    "Monthly Sankashti Chaturthi fast with moonrise worship"
+  ],
+  "visiting": {
+    "bestSeason": "October to February is the comfortable period for the Pune-side circuit.",
+    "howToReach": "Off the Mumbai-Pune corridor via Panvel, Khalapur and Khopoli, about 110 km from Mumbai and 120 km from Pune; the rail heads are Khopoli and Karjat (Khopoli is the nearer at about 7-20 km by account). Local directories list darshan broadly 6:00 to 22:30 with aartis through the day.",
+    "officialUrl": "https://maharashtratourism.gov.in/ashtavinayak/mahad/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mahad (Ashtavinayak), Maharashtra Tourism",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/mahad/",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Maharashtra Tourism (Department of Tourism)"
+    },
+    {
+      "title": "Religious Places in Raigad District",
+      "url": "https://raigad.gov.in/en/tourist-place/religious-places-in-raigad/",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Raigad District Administration"
+    },
+    {
+      "title": "OpenStreetMap node 8589563847 (Varadvinayak Ashtavinayak Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/8589563847",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Varadvinayak Temple, Mahad (directory entry quoting the Kolaba Gazetteer 1964 and the official leaflet)",
+      "url": "https://sanatanbodh.in/en/directory/mandir/varadvinayak-mahad",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "SanatanBodh"
+    },
+    {
+      "title": "Varadvinayak Mahad Temple",
+      "url": "https://mykhopoli.com/top-spots.php?slug=varadvinayak-mahad-temple",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "MyKhopoli"
+    },
+    {
+      "title": "Shri Varadvinayak Temple, Mahad (information site, not trust-affiliated)",
+      "url": "https://varadvinayak.org",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "varadvinayak.org"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Full build from 22 words: legend, two history periods, architecture, festivals and visiting all new, from Maharashtra Tourism and the Raigad district page (both officials re-opened today, verbatim builder text checked), a directory quoting the Kolaba Gazetteer 1964, a local directory and a temple information site. COORDINATE RESOLUTION: the record had no pin; the mapped OSM place-of-worship node 8589563847 (opened; Marathi name, Ganapatya denomination, address tags, 'Fourth temple in Ashtavinayak yatra' description) is adopted as exact, corroborated by the official pages' Khalapur-taluka location and the gazetteer's village position about a mile south of Khalapur; no second numeric source exists (Mapcarta 403; a Google short-link unfetchable) and that is disclosed. TRAPS: Mahad village (Khalapur taluka) vs Mahad town (Mahad taluka, ~90 km away) recorded in the note; the GeoNames Khopoli town point was NOT used. Ashtavinayaka order confirmed from the official navigation list; Ozar and Pali are separate records. The 1892 Nandadeep is kept as 'recorded', not fact. Failures: gazetteers.maharashtra.gov.in transport errors (gazetteer facts only via the directory), varadvinayak.org architecture subpage 404.",
+    "lastChecked": "2026-11-23"
+  },
+  "variants": "Builder or restorer: the Raigad district page credits the 1725 restoration to Ramji Mahadev Biwalkar; Maharashtra Tourism attributes construction to Ranoji Shinde. The sanctum-image placement differs between the official web page (image from the lake in the sanctum) and the printed leaflet it cites (original outside, newly consecrated image within), a discrepancy a directory flags. Maharashtra Tourism's 'NH 66' is likely an error for the old Mumbai-Pune road. The village is spelled Madh in the 1964 Kolaba Gazetteer.",
+  "architecture": "A modest stone sanctuary beneath a dome of about 25 feet carved with a cobra canopy, with the Nandadeep lamp room beside the swayambhu image and images of the Navagrahas, Mushaka and a Shivalinga; the Raigad page describes four elephant figures guarding the four sides of the shrine. The image found in the adjacent lake is housed in the sanctum, with a directory tradition that the original sits outside and a newly consecrated one within.",
+  "rebuilding": "The documented work is the 1725 restoration (Raigad district page) within the 18th-century construction window that Maharashtra Tourism attributes to Ranoji Shinde; no later rebuilding is recorded in the opened sources.",
+  "significance": "The fourth of the eight Ashtavinayaka temples in the canonical circuit order (Morgaon, Siddhatek, Pali, Mahad, Theur, Lenyadri, Ozar, Ranjangaon). Devotees here may personally touch the swayambhu image and perform abhishek, an access the official page itself notes as unusual, and the continuous Nandadeep of 1892 is the temple's own marker of age."
+}

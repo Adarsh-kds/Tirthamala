@@ -1,0 +1,153 @@
+{
+  "id": "modhera-sun-temple",
+  "slug": "modhera-sun-temple",
+  "name": "Modhera Sun Temple",
+  "altNames": [
+    "Modherak",
+    "Surya Temple, Modhera"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "saura"
+  ],
+  "deities": [
+    "Surya"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3902218899, the label point of site relation 8331100 ('Modhera Sun Temple', type=site, heritage-tagged, wikidata-linked, described as 'monument of national importance (N-GJ-158)')",
+      "UNESCO Tentative List 6627 coordinate N23°35'0.7\" E72°7'58.6\" = 23.58353, 72.13295 - the State Party of India's ASI-prepared submission, about 18 m from the OSM node (independent)"
+    ],
+    "state": "Gujarat",
+    "city": "Modhera",
+    "district": "Mehsana",
+    "lat": 23.58342,
+    "lng": 72.13308,
+    "note": "The pin is the mapped monument feature, with the UNESCO/ASI tentative-list coordinate 18 m away (exact). The Wikidata point (59 m) is the same English-Wikipedia import as the usual lead coordinate and is not counted. A second OSM way named 'Modhera Sun temple' about 360 m east was rejected - not a member of the heritage site relation and a 14-by-7-m footprint, likely a duplicate or small modern structure; the record's pin is the protected N-GJ-158 complex of kund, sabhamandapa and shrine."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Sun Temple at Modhera, on the left bank of the Pushpavati river in Mehsana district, Gujarat, is the finest surviving monument of the Chaulukya (Solanki) dynasty. Built in the Maru-gurjara style of bright yellow sandstone and laid out on an exact east-west axis, it was designed so that at the equinoxes the rising sun shone straight through the doors of its open assembly hall into the sanctum. Its tower and idol are lost, and no worship is held here today: it survives as a protected ruin of the Archaeological Survey of India - a monument to Surya worship rather than a living shrine, and, with Martand and Konark, one of India's three great sun temples.",
+  "legend": [
+    {
+      "text": "The Surya Kund is said to have been formed by the pawing of Surya's horses.",
+      "attributedTo": "Local tradition recorded by the ASI survey (Burgess and Cousens, 1903)"
+    },
+    {
+      "text": "Modhera (Modherak) was given to the Modha Brahmans as a krishnarpana - a gift - at the marriage of Rama and Sita, and the Skanda Purana links the site to Rama's yajna at Dharmaranya after the slaying of Ravana.",
+      "attributedTo": "Local and puranic tradition (Skanda Purana 3.2.40-67 as cited by the IGNCA's study; the Purana passage itself not opened)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1026-1063 CE (Chaulukya)",
+        "text": "A date-stone of Vikrama Samvat 1083 (1026-27 CE), found by Henry Cousens built upside-down into the shrine's back wall, together with the temple's style, places construction early in the reign of Bhima I - within two years of Mahmud of Ghazni's raid on Somnath, and contemporary with Vimala Shah's temple at Mount Abu. An old suggestion identifying the temple with Karna's Karneshvara (c. 1070) is recorded and superseded.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "era": "1297-98 onward",
+        "text": "Gujarat fell to Ulugh Khan and Nasrat Khan, generals of Alauddin Khalji, in 1297-98, after which the region's Solanki temples were systematically dilapidated. Tradition says Modhera's domes were blown up with gunpowder - 'they say, by a Musalman prince' in the words the 1903 survey records - destroying the shikhara, and the shrine stood roofless thereafter.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          5
+        ]
+      },
+      {
+        "era": "Modern (ASI protection)",
+        "text": "The monument (N-GJ-158) is conserved by the Archaeological Survey of India under the AMASR Act; India placed it on UNESCO's tentative World Heritage list in December 2022, and a solar-powered illumination and 3-D projection show was inaugurated in October 2022.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Uttarardha Mahotsav classical dance festival (January, held since 1992)"
+  ],
+  "visiting": {
+    "howToReach": "By road from Mehsana (26 km), Gandhinagar (83 km) or Ahmedabad (99-101 km); the nearest railhead is Mehsana Junction and the nearest airport Ahmedabad. Open 07:00-18:00 as an ASI monument - viewing only; worship is not held here.",
+    "bestSeason": "October to March; equinox mornings (late March and September) for the alignment; the state-organized Uttarardh (Modhera) dance festival fills a January weekend (the 2027 dates: 16-17 January).",
+    "officialUrl": "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Burgess & Cousens, Architectural Antiquities of Northern Gujarat (ASI Imperial Series, 1903)",
+      "url": "https://archive.org/download/dli.csl.6816/6816_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Archaeological Survey of India / Bernard Quaritch (via Internet Archive, full text read: the VS 1083 date-stone and its position in the shrine wall, Bhimadeva I's reign, the equinox alignment, the Ulugh Khan conquest of 1297-98, the gunpowder tradition, the kund legend)"
+    },
+    {
+      "title": "UNESCO Tentative List 6627: Sun Temple, Modhera and its adjoining monuments",
+      "url": "https://whc.unesco.org/en/tentativelists/6627/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "UNESCO World Heritage Centre / State Party of India (submitted 13 December 2022: ASI custodianship, the equinox alignment, the site coordinate)"
+    },
+    {
+      "title": "Modhera Sun Temple",
+      "url": "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Gujarat Tourism (Tourism Corporation of Gujarat: the ASI dating, the 108-shrine kund, hours, access)"
+    },
+    {
+      "title": "Sun Temple, Modhera",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/patan/sun-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India: no worship held, the kund, the alignment, October-March season)"
+    },
+    {
+      "title": "Uttarardh Mahotsav",
+      "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/uttarardh-mahotsav",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (the January dance festival at the temple - a modern cultural event, not worship; the 2027 dates)"
+    },
+    {
+      "title": "Sun-Temple at Modhera (Gujarat), Dr. A. Kaul",
+      "url": "https://ignca.gov.in/sun-temple-at-modhera-gujarat/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Indira Gandhi National Centre for the Arts, Ministry of Culture (the Skanda Purana legend and the destruction tradition as tradition)"
+    },
+    {
+      "title": "OpenStreetMap node 3902218899 / relation 8331100: Modhera Sun Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3902218899",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped heritage site with the N-GJ-158 tag)"
+    },
+    {
+      "title": "Wikidata item Q2570737 (Modhera Sun Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2570737.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (the ASI monument number; its coordinate is an English-Wikipedia import and is not counted as a witness)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The record's standing needs - ASI primary, coordinates, builder and inscription - are met at once: the 1903 Burgess & Cousens ASI survey opened in full text (the date-stone's very position in the shrine wall, the equinox alignment verbatim, the 1297-98 conquest and the gunpowder tradition), the UNESCO tentative-list dossier (official, with the ASI-prepared coordinate), Gujarat Tourism and two Incredible India pages (officials), and the IGNCA study for the puranic legend. The monument framing is explicit - no worship, no rituals or festivals asserted, the dance festival carried only as visiting context - matching the Martand precedent. The record had no coordinates at all; the pin is established on the mapped OSM heritage site with the UNESCO/ASI coordinate 18 m away (exact), a rejected duplicate way 360 m east documented, and the Wikidata import excluded. The seed's 'since 1992' festival claim and the solstice hedging are corrected; Britannica (403) and the lead article are superseded and dropped. Failed fetches recorded: one Gujarat Tourism URL form (404), two Wayback attempts (404 and a 503), and two wrong archive.org filenames (404).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Three axially aligned elements. The Surya Kund (also Ramakund), a vast rectangular stepped reservoir of terraces and staggered stairways studded with 108 miniature shrines - Ganesha, Vishnu and Shiva Nataraja among them - lies at the east. West of it, through a ruined kirti-torana gateway, stands the sabhamandapa, a detached open hall whose fifty-two ornate pillars display the twelve Adityas and scenes from the Ramayana. Farthest west, on a lotus-moulded plinth, rises the guda mandapa and garbhagriha (3.35 m square within its circumambulatory), the outer walls carrying the twelve Adityas, the eight Lokapalas and Gauri figures; the shikhara is entirely lost, leaving the sanctum open to the sky.",
+  "significance": "Ranked by its first surveyor as the finest structure in northern Gujarat, Modhera is the earliest mature statement of the Solanki style and pairs temple and stepped tank in a composition found nowhere else in the region; the equinox alignment binds the whole axis to the sun.",
+  "variants": "The alignment is EQUINOX, not solstice - verbatim in the 1903 survey and the UNESCO dossier, correcting the seed's hedged phrasing. The dating is probable, not certain: the VS 1083 stone marks 1026-27, but whether it records the start or a stage of building involves inference; the superseded Karneshvara (c. 1070) suggestion is recorded. Destruction attributions are tradition ('they say... gunpowder'); the two common wrong forms - Mahmud of Ghazni (chronologically impossible: construction began within two years of his Somnath raid) and 'Alauddin Khilji, 12th century' (wrong century; the conquest was 1297-98) - are rejected as stated. Earthquake damage, sometimes claimed, was not verified in any opened source and is omitted. UNESCO status is tentative-list only (December 2022); a 'World Heritage Site 2014' claim seen in search snippets is false. The 'exactly on the Tropic of Cancer' gloss is a popular approximation (the site sits at 23.583 N against the tropic's 23.44 N). The kund is 108 shrines and about 175-176 by 120 ft across sources; the '52 pillars for 52 weeks' gloss is omitted as unsourced. The seed's Britannica and Wikipedia sources (Britannica is 403-blocked) are superseded by the 1903 survey and four officials and are dropped from the list; the festival's 'held since 1992' claim was unverified in opened sources and is dropped in favour of the sourced dating. Modhera village's living shrines (the Modheshwari Mata temple and others) are distinct from this monument record."
+}

@@ -1,0 +1,159 @@
+{
+  "id": "venkateswara-tirumala",
+  "slug": "venkateswara-tirumala",
+  "name": "Venkateswara Temple, Tirumala",
+  "altNames": [
+    "Tirupati Balaji",
+    "Tirumala Tirupati",
+    "Srinivasa",
+    "Balaji",
+    "Tirumala Venkateswara Temple",
+    "Sri Venkateswara Swamy Temple",
+    "Venkatachalapati",
+    "Tiruvengadam",
+    "Thiruvenkatam",
+    "Venkatadri",
+    "Tirumala Balaji"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Venkateswara (Srinivasa)",
+    "Sridevi and Bhudevi (consorts of the processional image)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia temple infobox (13.68325, 79.34719)",
+      "Mapcarta, OpenStreetMap-derived Tirumala town centre, about 700 m away (13.68682, 79.35241)",
+      "Elevation cross-check: Britannica gives about 2,800 ft, consistent with 853 m"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Tirumala",
+    "district": "Tirupati",
+    "lat": 13.6833,
+    "lng": 79.3472,
+    "altitudeM": 853,
+    "note": "Two independent sources agree within about 700 m; the point is the temple area, not a surveyed sanctum point."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Sri Venkateswara Swamy Temple stands on Venkatadri, the seventh of the Tirumala hills in Tirupati district, Andhra Pradesh, and enshrines Vishnu as Venkateswara or Srinivasa. It has been managed by the Tirumala Tirupati Devasthanams since the 1930s and carries a very large body of temple inscriptions.",
+  "legend": [
+    {
+      "text": "The Tirumala Tirupati Devasthanams' own account of the legend draws on the Varaha Purana, the Padma Purana and the Skanda Purana. It tells that Vishnu, as Adi Varaha, lifted the earth from the deluge and slew the demon Hiranyaksha. Later, after the sage Bhrigu offended Lakshmi and she left Vaikuntha, Vishnu wandered the earth searching for her and took shelter on Venkatadri under a tamarind tree beside a Pushkarini.",
+      "attributedTo": "Tirumala Tirupati Devasthanams, drawing on the Varaha, Padma and Skanda Puranas"
+    },
+    {
+      "text": "The account goes on to describe the marriage of Srinivasa to the princess Padmavati, for which the Lord is said to have taken a large loan from Kubera, and it ends with the Lord becoming a granite image in front of his two consorts, who also became stone, so that all three remain there.",
+      "attributedTo": "Tirumala Tirupati Devasthanams, legend page"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava period",
+        "text": "The TTD's history page says a silver image was presented to the temple by a Pallava queen named Saamavai (Perundevi) in 614 CE. A published account instead calls a Pallava queen Samavai's endowment of jewels and land in 966 CE the first recorded gift. The two dates are not reconciled in the sources consulted, and many early inscriptions on the temple walls are reported to have been lost.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Vijayanagara period",
+        "text": "According to the TTD, a hall was built in 1461 by Mallanna, a minister of the Vijayanagara empire, and four corner pavilions in the Sampangi Pradakshinam were raised by Saluva Narasimha Raya in 1470. It records that the emperor Krishnadevaraya installed statues on 2 January 1517. A published account says the temple gained most of its present wealth and size under the Vijayanagara empire.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "19th and 20th centuries",
+        "text": "A published account says the East India Company handed management to the Hathiramji mahants in 1843 and that the Tirumala Tirupati Devasthanams was created by legislation in 1933, with later changes to its governance.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Brahmotsavam, the annual nine-day festival with processions on different vahanas",
+    "Vaikuntha Ekadashi, the winter festival",
+    "Srinivasa Kalyanam, Vasantotsavam and Sahasrakalasabhishekam, listed by the TTD",
+    "Theppotsavam, the float festival on the Swami Pushkarini"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months of October to February are generally more comfortable; Brahmotsavam and Vaikuntha Ekadashi bring very large crowds.",
+    "howToReach": "Tirumala is on a hill above Tirupati and is reached by road and by walking routes from the town. Tirupati has a major railway station and an airport.",
+    "officialUrl": "https://www.tirumala.org"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tirumala Tirupati Devasthanams, Temple Legend",
+      "url": "https://www.tirumala.org/TempleLegend.aspx",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tirumala Tirupati Devasthanams"
+    },
+    {
+      "title": "Tirumala Tirupati Devasthanams, Temple History",
+      "url": "https://www.tirumala.org/TTDTempleHistory.aspx",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tirumala Tirupati Devasthanams"
+    },
+    {
+      "title": "History of Tirumala Venkateswara Temple",
+      "url": "https://en.wikipedia.org/wiki/History_of_Tirumala_Venkateswara_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Venkateswara Temple, Tirumala",
+      "url": "https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Tirumala (town, map feature)",
+      "url": "https://mapcarta.com/14854424",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Tirupati (Venkateswara temple at Tirumala)",
+      "url": "https://www.britannica.com/place/Tirupati",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Swayam Vyakta Sthalams (Shlokam)",
+      "url": "https://shlokam.org/shloka/swayam-vyakta-sthalam.htm",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Shlokam"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official TTD legend and history pages (counted once) plus Britannica (independent secondary) agree on the location on Venkata Hill about 6 miles from Tirupati, the Dravidian style and the Ananda Nilayam gilded dome, and Britannica's 2,800 ft is consistent with the 853 m used. Coordinates: Wikipedia infobox and OSM-derived Mapcarta within about 700 m (kept approximate). Remaining caveats: the Pallava-queen gift is dated 614 CE by the TTD and 966 CE by a published account, left unreconciled in the text; the 1843 and 1933 administration dates rest on a Wikipedia-derived account and are hedged; Swayam Vyakta membership comes from the seed and is stated as 'some lists'. No scholarly epigraphic source (Epigraphia Indica, TTD inscription volumes) was opened. | Exact-data pass 2026-10-04: removed deity 'Padmavati' (her own temple is at Tiruchanur, about 5 km from Tirupati, a different place; at Tirumala the processional Malayappa image is flanked by Sridevi and Bhudevi per Wikipedia). Swayam Vyakta membership (Venkatadri) confirmed by Shlokam and Green Message. altName 'Tirupati Balaji' kept as the common name though Tirupati is the town at the foot of the hill.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is in the Dravidian style, with concentric enclosures around the sanctum. The sanctum is covered by the three-storeyed gold-plated tower called the Ananda Nilayam, and the main image stands beneath it. The temple tank, Swami Pushkarini, lies to the north of the main shrine and covers more than an acre, with the annual float festival held on it. The walls carry roughly 640 inscriptions, mostly in Tamil with others in Kannada, Sanskrit and Telugu, and about 3,000 copper plates preserve the devotional songs of the poet Tallapaka Annamacharya and his descendants, according to published accounts.",
+  "rebuilding": "The TTD names Vijayanagara additions in the 15th and 16th centuries, and a published account credits Krishnadevaraya with gold for the gilding over the sanctum. The tower was renovated again in the 20th century. Administration has moved from the mahants to the TTD trust board, which also runs the Varahaswami and other temples in Tirumala.",
+  "significance": "Tirumala is counted among the 108 Divya Desams, the Vishnu shrines praised in the hymns of the Alvars, and some lists also place it among the Swayam Vyakta Kshetras, the places where the deity is held to have manifested himself. Published accounts say worship follows the Vaikhanasa agama. Britannica describes it as a temple of great antiquity and popularity, built in the Dravidian style and crowned over the sanctum by a gilded dome called Ananda Nilayam, and notes that large numbers of pilgrims visit every day. Devotional practices include the offering of hair and the distribution of a sweet offering, the Tirupati laddu, which holds a geographical indication.",
+  "ritualsNote": "The TTD runs darshan, worship services (sevas), accommodation and transport for pilgrims, and publishes current arrangements on its official website. Queue systems, ticketing and rules change often and are not given here.",
+  "variants": "Earliest recorded Pallava gift: silver image in 614 CE (TTD history page) versus jewels and land in 966 CE (published account). Altitude: 853 m versus about 980 m."
+}

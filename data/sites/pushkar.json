@@ -1,0 +1,153 @@
+{
+  "id": "pushkar",
+  "slug": "pushkar",
+  "name": "Pushkar Lake",
+  "altNames": [
+    "Pushkar Sarovar",
+    "Pushkara"
+  ],
+  "kind": "lake",
+  "traditions": [
+    "other",
+    "vaishnava"
+  ],
+  "deities": [
+    "Brahma"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 6693390585 'Brahma Ghat' (a mapped feature at the lake's west shore, by the Brahma temple): 26.4880689, 74.5525231 - the adopted pin, marking the principal bathing-ghat core",
+      "OpenStreetMap way 196365349 'Pushkar Lake' (natural=water, wikidata-linked), extent 26.48598-26.48928 N, 74.55213-74.55600 E - the pin sits on the feature's western edge, the ghat fringe",
+      "Photon's lake centroid 26.487634, 74.5540484 - the water's middle, confirming the geometry"
+    ],
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "district": "Ajmer",
+    "lat": 26.48807,
+    "lng": 74.55252,
+    "note": "Approximate, honestly, per this atlas's lake-record convention (the narayan-sarovar and pampa-sarovar precedent): the pin marks the sacred ghat core - the Brahma/Gandhi ghat strip beside the Brahma temple - a zone rather than a surveyed point, not the water's centre. The record's previous pin (26.4875, 74.554, the lake-centre value from GeoNames and the town infobox) moves about 160 m west-north-west, out of the open water onto the ghat fringe where the pilgrimage actually happens. Separations a validation script asserts: about 367 m from the verified pushkar-brahma-temple pin (26.48734, 74.54893) - distinct features of one sacred complex, inside the 100 m-2 km band - and about 1.62 km from the manibandh-gayatri-pushkar pin."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Pushkar Lake, in a valley of the Aravalli hills some 11 km north-west of Ajmer in Rajasthan's Ajmer district, is ringed by the town's fifty-two bathing ghats and counted among Hinduism's five Pancha-Sarovar lakes - with Manasarovar, Bindu (Siddhpur), Narayan and Pampa, the same five this atlas's narayan-sarovar and pampa-sarovar records carry. Tradition holds that a lotus fell from Brahma's hand and the waters sprang up where it struck, and that Brahma performed his yajna on this shore. Pilgrims bathe through the month of Kartik, above all on Kartik Purnima, when the great snan coincides with the famous Pushkar fair.",
+  "legend": [
+    {
+      "text": "Brahma, puzzling where to perform a sacrifice, let fall his lotus; the earth gaped in three places, water issued, and he named the spot Pushkar after the flower, performed his yajna there in the month of Kartik, and ordained that the tirtha would rest on earth only from Kartik ekadashi to the full moon - the gods carrying it to Brahmaloka for the rest of the year.",
+      "attributedTo": "The Pushkar Mahatmya of the Padma Purana, as retold at length in the 1875 Ajmer-Merwara gazetteer (the seed's second-hand Purana citation now grounded in an opened primary text)"
+    },
+    {
+      "text": "The lake's virtue was forgotten until Raja Nahar Rao Parihar of Mandor, chasing a white boar, dipped his hand in the water to drink and found his leucoderma healed; he is said to have had the lake excavated and the first ghats built.",
+      "attributedTo": "Local tradition recorded in the 1875 gazetteer (dated locally to the 9th century - traditional)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Antiquity",
+        "text": "The 1875 gazetteer already calls Pushkar a celebrated pilgrimage, its lake's sanctity ranked by Tod second only to Manasarovar, with the Sarasvati said to reappear here in five streams.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "The rediscovery (dated locally to the 9th century)",
+        "text": "The Nahar Rao Parihar legend carries the lake's rediscovery and the first excavation and ghats.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Mughal period",
+        "text": "The old temples suffered under the Mughals - the gazetteer records that Aurangzeb 'retains the reputation of having destroyed all the temples' - so the present buildings around the lake are later.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "18th-19th century",
+        "text": "Bathing ghats were built around nearly the whole circumference, and the princely families of Rajputana raised houses on the lake margin - those of Raja Man of Jaipur, Ahilya Bai Holkar, Jawahar Mal of Bharatpur and Bijay Singh of Marwar among them; later accounts credit Man Singh I, Daulat Rao Scindia and others with specific ghats (that finer patron list at lead level).",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Kartik Purnima snan (October-November), the climactic bath of the Kartik pilgrimage month",
+    "The Pushkar fair - the five-day camel-and-livestock mela of the snan season, which the gazetteer already described as the pilgrims' opportunity for trade"
+  ],
+  "visiting": {
+    "bestSeason": "October to March; the fair falls on the Kartik full moon.",
+    "howToReach": "About 11 km by road north-west of Ajmer, the railhead; Jaipur is the nearest major airport.",
+    "officialUrl": "https://tourism.rajasthan.gov.in/pushkar.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Gazetteer of Ajmer-Merwara in Rajputana (Latouche, 1875), full text",
+      "url": "https://archive.org/download/in.gov.ignca.30757/30757_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government Press, Calcutta (via the Internet Archive/IGNCA scan; the Pushkar Mahatmya retold at length - the lotus-drop, the three Pushkars, the Kartik tirtha-window - the Nahar Rao legend, the Tod comparison, the Aurangzeb layer, the princely lake-margin houses, the fair-as-trade observation, the natural-depression description)"
+    },
+    {
+      "title": "Pushkar (tourism page)",
+      "url": "https://tourism.rajasthan.gov.in/pushkar.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Rajasthan (opened live: the fifty-two ghats and four-hundred-temple ring, the 'Tirtha Raj' epithet, the lotus legend, the fair, the season)"
+    },
+    {
+      "title": "Fair and fun",
+      "url": "https://www.thehindu.com/features/friday-review/history-and-culture/fair-and-fun/article5386709.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu, 24 November 2013 (an eyewitness account of the snan season: the Kartik Purnima bath with tens of thousands in the water, the livestock trading before it, the bath-then-temple sequence)"
+    },
+    {
+      "title": "Pushkar Lake",
+      "url": "https://en.wikipedia.org/wiki/Pushkar_Lake",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Pancha-Sarovar five - the identical list of this atlas's siblings; the ghat patrons after the City Development Plan; the Brahma Ghat naming and the Gandhi Ghat renaming after the immersion of Gandhi's ashes; the ten nationally-important ghats)"
+    },
+    {
+      "title": "OpenStreetMap way 196365349: Pushkar Lake",
+      "url": "https://www.openstreetmap.org/api/0.6/way/196365349",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped water feature and its extent)"
+    },
+    {
+      "title": "OpenStreetMap node 6693390585: Brahma Ghat",
+      "url": "https://www.openstreetmap.org/api/0.6/node/6693390585",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped ghat feature - the pin basis)"
+    },
+    {
+      "title": "Pushkar (Britannica)",
+      "url": "https://www.britannica.com/place/Pushkar",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica (retained from the seed, not re-opened this pass - it 403s - with the seed-era lake/ghat/temple confirmation and the ~10 km Ajmer distance; disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's three stated gaps are all closed: the second coordinate source (the mapped ghat node plus the mapped lake way), the primary text (the 1875 Ajmer-Merwara gazetteer opened in full text, grounding the Padma Purana legend second-hand no longer), and the circuit-membership check (the Pancha-Sarovar five verified identical to the narayan-sarovar and pampa-sarovar siblings' list; the major-tirthas membership stated per that circuit's framing - both read-only). The official layer is Rajasthan Tourism live; The Hindu supplies the independent eyewitness secondary; Britannica retained with its non-reopening disclosed. The lake-record convention is followed: the pin marks the ghat core, approximate by design, with the geometry disclosed and the temple sibling's 100 m-2 km band asserted and held at 367 m. The unsupported dam and coin claims are excluded; the fair's trade character is grounded in both the gazetteer and the press account.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "An oval sheet of water hemmed by hills on three sides and closed on the fourth by drifting sands - a natural depression without an outlet, as the 1875 gazetteer described it - with flights of ghats descending along almost the whole circumference. Fifty-two ghats serve the bathers; ten of them, among them Varaha, Gau (Gandhi), Saptarishi, Gwalior and Jaipur, are counted monuments of national importance.",
+  "significance": "A member of the Pancha-Sarovar five of Hindu tradition - named with Manasarovar, Bindu (Siddhpur), Narayan and Pampa, the identical list this atlas's verified narayan-sarovar and pampa-sarovar records carry - and of this atlas's major-tirthas grouping; in Rajasthan Tourism's phrase, the 'Tirtha Raj' among Hindu water-tirthas. A dip is believed to cleanse sins and to cure skin disease.",
+  "ritualsNote": "Pilgrims bathe at the ghats - Brahma Ghat, where Brahma himself is said to have bathed, chief among them - and then walk to the Brahma temple; the gazetteer's legend fixes the tirtha's presence on earth from Kartik ekadashi to the Kartik full moon.",
+  "variants": "The 'Tirtha Raj' epithet is Rajasthan Tourism's own phrase for Pushkar - recorded here in prose rather than reinstated as an altName (the earlier removal stands: 'Tirtharaj' is also Prayag's usual epithet, and the ambiguity was judged disqualifying). The Mahatmya's three lakes (Jyeshta, Madhya and Kanishta Pushkar) are carried inside the legend rather than as altNames, since the record is the one town's lake. The Gayatri-purification and Savitri-curse episodes belong to the temple and hill-shrine tellings - the pushkar-brahma-temple and manibandh siblings' scope - and are name-checked only. The 12th-century dam and the 4th-century-BC coin finds rest on unopened sources and are omitted, as does any assertion beyond the gazetteer's 'natural depression without outlet'. The ghat-patron list beyond the gazetteer's own (Man Singh I, Daulat Rao Scindia and the rest) is lead-level. Ajmer distances vary trivially (about 10 km in Britannica against 11 km in the officials - road figures). Failed fetches: two Incredible India URL forms (404), a SAGE journal piece (403), Britannica re-verification (403), and the 1904 Rajputana district gazetteer full text (404) - left for a later pass."
+}

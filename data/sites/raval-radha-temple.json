@@ -1,0 +1,130 @@
+{
+  "id": "raval-radha-temple",
+  "slug": "raval-radha-temple",
+  "name": "Raval",
+  "altNames": [
+    "Rawal",
+    "Raval Dham",
+    "Ladli Lal Mandir, Raval"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Radha",
+    "Krishna (as Ladli Lal, with Radha in childhood forms)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 6173925611 (place=village 'Raval'): 27.4772120, 77.7258387 - the adopted pin, the mapped village core",
+      "Photon geocode 'Raval Mathura': the same node as the single unambiguous hit, its postcode 281305 matching the village's PIN - the confirmation that this is the Mathura-district Braj village"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Raval, Mathura district",
+    "district": "Mathura",
+    "lat": 27.47721,
+    "lng": 77.72584,
+    "note": "Approximate by design, per this atlas's village-record convention (the barsana, nandgaon and gokul precedents): the pin marks the surveyed village node - the village core - not the temple, for which no separately mapped node exists; the basis is disclosed. NEW PIN: the seed carried no coordinates at all ('unverified'). CONFLATION RECORD: the Wikipedia infobox coordinate (27.75694, 77.69444) is REJECTED - it contradicts the article's own '5 km north of Gokul' text and points about 31 km north, near Chhata, at a different Rawal; recorded so it is not reintroduced. Separations a validation script asserts: about 4.28 km from the verified gokul pin (27.43907, 77.72037), about 4.47 km from mathura (27.49555, 77.68556), with katyayani-vrindavan about 11.5 km, barsana about 39.4 km and nandgaon about 42.4 km - all far beyond the 500 m band, separate villages of the Braj country with distinct pins."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A village on the Yamuna's east bank in Mahavan tehsil, Mathura district, about 5 km north of Gokul - held by the Braj tradition to be Radha's birth village, her mother's native place, where her father Vrishabhanu is said to have lived before settling at Barsana. The devotional poets themselves are ambivalent between Rawal and Barsana for the birth, and Barsana's accepted claim has long eclipsed this village; what Raval holds is the birth-station role - the Ladli Lal temple, the Radha Rani Janam Sthal, where Radha and Krishna are worshipped in childhood forms and the present shrine dates from the early nineteenth century.",
+  "legend": [
+    {
+      "text": "Radha was not born of a womb here but found: her father Vrishabhanu, bathing in the Yamuna at midday, saw a golden lotus glowing on the water with an infant girl within its petals; Brahma appeared, placed the child in his arms, and told him she was the origin of Lakshmi.",
+      "attributedTo": "A telling attributed to the Padma Purana, as narrated by the Tirtha Yatra pilgrimage portal; the finding-of-Radha tradition at Rawal is recorded in Entwistle's Braj study"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "From the sixteenth century",
+        "text": "Rawal appears in the Braj pilgrimage corpus from the early 1500s onward - the Vrajavilasastava, Vrajabhaktivilasa, Bhaktiratnakar and later Pushtimarg and Gaudiya itineraries - under the names raval(a) or ravali, always as Radha's birthplace; a modern Gokul mahatmya calls it 'Old Barsana'. Two Kharoshthi inscriptions found on the village mound (one a collar-bone relic deposit) suggest a Buddhist stupa once stood there, though the finds may have been imported.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Early nineteenth century",
+        "text": "The Radha (Ladli-ji) temple was built by Kushal Seth, replacing an earlier shrine washed away by the Yamuna - the river formerly flowed close to the sanctum's spot.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Modern era",
+        "text": "Barsana's accepted claim to Radha's birth and childhood has eclipsed Raval, which now draws few pilgrims; a visit by Chaitanya is also claimed by local tradition.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Radhashtami - Radha's birthday on the eighth of Bhadra's bright fortnight, celebrated here on a smaller scale than at Barsana"
+  ],
+  "visiting": {
+    "howToReach": "About 13 km from Mathura by road and roughly 5 km from Gokul; autos and cabs run from Mathura or Vrindavan, with Mathura the nearest rail junction."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Braj: Centre of Krishna Pilgrimage (A. W. Entwistle, 1987), OCR full text",
+      "url": "https://archive.org/download/entwistles-braj-center-of-krsna-pilgramage/Entwistle%27s%20Braj%20center%20of%20Krsna%20pilgramage_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Egbert Forsten, via the Internet Archive (the scholarly monograph's Rawal gazetteer entry and myth chapters: the poets' ambivalence on the birth place, Vrishabhanu's residence before Barsana, Barsana's eclipsing, the Kushal Seth temple of the early nineteenth century replacing the shrine washed away by the Yamuna, the Radhashtami observance, the Kharoshthi finds, the 'Old Barsana' gloss, the Karttik circumambulation query)"
+    },
+    {
+      "title": "Rawal, Uttar Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Raval,_Uttar_Pradesh",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the village data, PIN, distances and the temple name; its infobox coordinate is REJECTED as pointing at a different Rawal near Chhata - see the location note)"
+    },
+    {
+      "title": "Brij Parikrama",
+      "url": "https://mathura.nic.in/brij-parikrama/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Mathura, Government of Uttar Pradesh (opened live: the district's own 84-kos description naming the major stations - Barsana, Nandgaon, Vrindavan, Mathura, Kosi, Radha Kund and Govardhan - among which Raval does not appear; the basis of the membership caveat)"
+    },
+    {
+      "title": "Raval - the birthplace of Radharani",
+      "url": "https://www.tirthayatra.org/raval/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Tirtha Yatra devotional pilgrimage portal (the Ladli Lal temple's deities in childhood forms, the baby-Radha image, the golden-lotus telling attributed to the Padma Purana, the access)"
+    },
+    {
+      "title": "Photon geocoder: Raval, Mathura",
+      "url": "https://photon.komoot.io/api/?q=Raval%20Mathura&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot/OSM (the single unambiguous village hit with the matching postcode)"
+    },
+    {
+      "title": "OpenStreetMap node 6173925611: Raval (village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/6173925611",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped village node - the pin basis)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The two-lead, no-coordinate seed is rebuilt on the Entwistle monograph opened in full text - the scholarly primary the Braj records have long needed - with the devotional portal as a substantive secondary and the district's own 84-kos page as the official layer (carrying, honestly, a NEGATIVE finding: Raval is not among the named stations, which becomes the record's membership caveat). The village-node pin is new and approximate by design under the village-record convention, with the postcode match resolving the many-Rawal-villages risk and the WRONG Wikipedia infobox coordinate rejected and recorded. The birth-claim ambivalence is carried as the sources give it, keeping the barsana sibling's framing intact; the Radhashtami observance, the 19th-century temple and the Kharoshthi finds all rest on the opened primary.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A small white-marble temple whose door leads straight to the altar: Radha and Krishna stand in childhood forms with a revered baby-Radha image. Farmlands and a goshala surround it, the Yamuna passes one side, and a garden of Radharani lies opposite; a pair of conjoined trees, one dark and one light, is shown as Radha and Krishna.",
+  "significance": "Within the Braj landscape Raval holds the birth-station role that complements Barsana's childhood-home role (the barsana record of this atlas carries the same pairing); the devotional poets are ambivalent between the two villages for the birth itself. A member of this atlas's braj-84-kos grouping, with the caveat carried honestly: the district's own 84-kos description does not name Raval among the major stations, and the scholarly account notes only that it 'may be included in the circumambulation of Gokul'.",
+  "ritualsNote": "Worship centres on Radha as the darling daughter (ladli) rather than the youthful Radha of Barsana.",
+  "variants": "Name variants: Raval / Rawal / raval(a) / ravali (the corpus forms in the scholarly study); the shrine as Ladli Lal / Ladili-ji / Larili-lala Mandir / Shri Radha Rani Janam Sthal - the temple name is added to altNames and the record keeps the village name per the earlier owner ruling. THE BIRTH-CLAIM AMBIVALENCE IS THE HEADLINE FRAMING: the devotional poets are ambivalent between Rawal (the mother's native village) and Barsana (the father's later house), some Gaudiya authorities holding that Vrishabhanu lived at Rawal before settling at Barsana, and Barsana having 'eclipsed whatever importance Rawal might have had' - carried exactly so, complementing (never contradicting) the verified barsana sibling's own 'born here or born at Rawal' statement. The eyes-opening-of-baby-Radha motif is told at Raval by the devotional portal (Krishna at her cot at the birth celebration) while Barsana tells it differently - a variant, not merged. The temple-date claim traces to Growse via the scholarly study (not opened directly - disclosed). The Vajranabh-established Krishna deity figure (a commercial tour site via the lead) is lead-only and kept out of the history. The 'Ravalavana, sub-forest of Vrindavan' etymology is lead-only and omitted. Failed fetches (honest list): a district raval page form (404), a lowercase archive filename (404; resolved via the directory listing), two empty websearches; UP Tourism not reached, so no officialUrl is carried. A second district page (the Afternoon Circuit) opened but is silent on Raval - an honest negative, not cited."
+}

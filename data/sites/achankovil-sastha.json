@@ -1,0 +1,94 @@
+{
+  "id": "achankovil-sastha",
+  "slug": "achankovil-sastha",
+  "name": "Achankovil Sastha Temple",
+  "altNames": [
+    "Achankovil Sree Dharmasastha Temple",
+    "Achankovil Andavan"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ayyappa"
+  ],
+  "deities": [
+    "Sastha (Ayyappa) with consorts Purna and Pushkala"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "DTPC Kollam official temple-page embedded map: 9.09193037150715,77.12172141424722; https://www.dtpckollam.com/destination/achankovil-sree-dharmasastha-temple, checked 2026-10-31.",
+      "OpenStreetMap way 202371906 via Mapcarta: 9.09177,77.12161; https://mapcarta.com/W202371906, checked 2026-10-31; approximately 22 metres from the official tourism map."
+    ],
+    "state": "Kerala",
+    "city": "Achankovil",
+    "district": "Kollam",
+    "lat": 9.09193,
+    "lng": 77.12172,
+    "note": "Official tourism map point corroborated by the OpenStreetMap place-of-worship feature. Exact identifies the temple site, not a surveyed entrance."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Achankovil Sastha Temple is a riverside shrine in Kollam district, Kerala, where Dharmasastha is worshipped with Purna and Pushkala. This householder form distinguishes its devotional identity within the wider Ayyappa pilgrimage tradition. [1, 2]",
+  "legend": [
+    {
+      "text": "Kerala Tourism records the belief that Parashurama installed the image. This attribution belongs to the sacred foundation tradition; it does not provide a construction date for the surviving buildings. [2]",
+      "attributedTo": "Parashurama consecration tradition recorded by Kerala Tourism"
+    },
+    {
+      "text": "The deity is associated with protection from snakebite. Accounts describe sandalwood paste and holy water held by the image, and the shrine has a longstanding reputation among devotees for healing. These are descriptions of religious belief and ritual symbolism, rather than evidence of a medical cure. [1, 2]",
+      "attributedTo": "Achankovil devotional tradition recorded by Kerala Tourism and DTPC Kollam"
+    }
+  ],
+  "history": {
+    "periods": [],
+    "notes": "The Travancore Devaswom Board lists Achankovil under its Punalur group in an official administrative document. That establishes the institutional connection but does not date the foundation. No inscription or securely dated building record was established in the sources reviewed. [3]"
+  },
+  "festivals": [
+    "Ten-day annual festival in Dhanu, corresponding approximately to December-January. Check the current temple announcement for dates. [1]"
+  ],
+  "visiting": {
+    "howToReach": "DTPC Kollam identifies Punalur as the road and rail approach, with its bus stand and railway station roughly 43 kilometres from the shrine. The final approach is through the forested border region. Confirm current transport and festival arrangements before travelling. [1]",
+    "officialUrl": "https://www.dtpckollam.com/destination/achankovil-sree-dharmasastha-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Achankovil Sree Dharmasastha Temple: description, festival, access and embedded map",
+      "url": "https://www.dtpckollam.com/destination/achankovil-sree-dharmasastha-temple",
+      "type": "official",
+      "publisher": "District Tourism Promotion Council, Kollam",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Temples associated with Sabarimala: Achankovil section",
+      "url": "https://www.keralatourism.org/sabarimala/temple-associated-with-sabarimala",
+      "type": "official",
+      "publisher": "Kerala Tourism",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Punalur group administrative list: Achankovil Devaswom",
+      "url": "https://travancoredevaswomboard.org/wp-content/uploads/2021/10/PUNALUR.pdf",
+      "type": "primary",
+      "publisher": "Travancore Devaswom Board",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Achankovil Sastha Temple: OpenStreetMap place-of-worship coordinates",
+      "url": "https://mapcarta.com/W202371906",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap contributors",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Cross-checked identity, Kollam district, householder deity and attributed foundation tradition against DTPC Kollam and Kerala Tourism. These share a web developer and may share tourism text; independent TDB administrative evidence supports the temple identity and board connection. Official DTPC embedded-map URL supplies a point within approximately 22 m of OSM way 202371906. Removed conflicting elevations, unsupported style/orientation, precise founding claims and festivals not independently corroborated. No historical foundation date is established. Medical efficacy is not asserted. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The temple stands beside the Achankovil River in a forested setting near the Kerala-Tamil Nadu border. Official tourism accounts describe strong Tamil connections in its rituals and festivals. The distinctive feature confirmed here is the householder deity with his two consorts; no unverified elevation, building orientation or architectural date is assigned. [1, 2]",
+  "significance": "Achankovil is recognised as a prominent Sastha shrine by both state and district tourism authorities. Its identity centres on Dharmasastha as a married householder, providing a different devotional emphasis from the forms worshipped at other Ayyappa temples. [1, 2]",
+  "ritualsNote": "The snakebite association is presented as devotional tradition. The article does not recommend ritual substances as treatment. [1, 2]"
+}

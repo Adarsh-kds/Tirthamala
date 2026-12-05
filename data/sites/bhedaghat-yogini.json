@@ -1,0 +1,116 @@
+{
+  "id": "bhedaghat-yogini",
+  "slug": "bhedaghat-yogini",
+  "name": "Chausath Yogini Temple, Bhedaghat",
+  "altNames": [
+    "Chausath Yogini Temple, Jabalpur",
+    "Chousat Yogini Temple",
+    "Gauri Shankar Temple (central shrine)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Yoginis, associated with an 81-goddess scheme",
+    "Gauri-Shankar, Shiva and Parvati, in the later courtyard shrine"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "National Monuments Authority, Heritage Byelaws for Chaunsath Jogini Temple, Jabalpur, section3.0, printed22/PDF27:GPS23d7m47.04sN,79d48m4.90sE =23.12973333,79.80136111. https://www.nma.gov.in/showfile.php?lang=2&level=2&lid=63&ls_id=74&nma_type=0. Location imagery and ASI site plan inspected at printed22 and32/PDF27 and37.",
+      "Wikipedia23.1297,79.8013 is about7m away, but acquisition independence is undocumented. The former UNESCO-derived23.1728,79.9646 point is about17.36km away and rejected for this monument; see https://whc.unesco.org/en/tentativelists/6804/."
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Bhedaghat",
+    "district": "Jabalpur",
+    "lat": 23.12973333,
+    "lng": 79.80136111,
+    "note": "Approximate monument reference from NMA's explicitly stated GPS coordinate and identified site plan, replacing a point about 17.36 km east-northeast of the actual temple. This locates the hilltop enclosure rather than Jabalpur city, Dhuandhar Falls or the river landing. Independent acquisition of the agreeing Wikipedia point is unproven; no surveyed entrance is claimed."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Chausath Yogini Temple at Bhedaghat is a circular stone sanctuary on a hill above the Narmada in Jabalpur district. Its yogini sculptures and open courtyard belong to the Kalachuri-period religious landscape. A later Gauri-Shankar shrine stands within the enclosure. The familiar name means sixty-four yoginis, although scholarship identifies an 81-goddess scheme here.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Late tenth to early eleventh century",
+        "text": "Chiara Policardi's 2020 study discusses palaeographic comparisons behind a proposed 975-1025 date for the yogini sanctuary. The broader Kalachuri-period attribution is well supported, but the exact founding ruler remains interpretive. NMA records an attribution to Yuvarajadeva I; scholarship also considers later royal patronage.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Twelfth-century courtyard shrine",
+        "text": "NMA attributes Gauri-Shankar to Alhanadevi around 1155. Policardi explains the objection: the 1155 inscription records a Vaidyanatha temple and monastery, but its findspot does not securely attach it to this building. An undated inscription at the courtyard shrine names Gosaladevi and her sons, supporting a later-twelfth-century association. An exact 1155 foundation is therefore not certain.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mahashivratri",
+    "Makar Sankranti"
+  ],
+  "visiting": {
+    "howToReach": "Travel by road from Jabalpur to Bhedaghat and continue to the temple's stepped hill approach. The marble gorge, waterfall and temple are separate stops. Confirm current opening and access arrangements locally; the monument's climb should be considered when planning the visit.",
+    "officialUrl": "https://www.mptourism.com/chausath-yogini-temple-jabalpur.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Heritage Byelaws for Chaunsath Jogini Temple, Jabalpur, sections 3.0-3.4 and 6.8; location and ASI plans",
+      "url": "https://www.nma.gov.in/showfile.php?lang=2&level=2&lid=63&ls_id=74&nma_type=0",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "National Monuments Authority, Ministry of Culture"
+    },
+    {
+      "title": "La dinastia Kalacuri e il tempio delle 81 dee di Bheraghat, Chiara Policardi,2020, especially pages 335-340",
+      "url": "https://air.unimi.it/retrieve/dfa8b9a4-08b9-748b-e053-3a05fe0a3a96/Policardi%202020%20-%20La%20dinastia%20Kalacuri%20e%20il%20tempio%20delle%2081%20dee%20di%20Bheraghat.pdf",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Kervan 24/2, University of Milan repository; original scholarly study"
+    },
+    {
+      "title": "Chausath Yogini Temple, Jabalpur",
+      "url": "https://www.mptourism.com/chausath-yogini-temple-jabalpur.html",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Madhya Pradesh Tourism"
+    },
+    {
+      "title": "Serial nomination of Chausath Yogini Temples, Tentative List 6804",
+      "url": "https://whc.unesco.org/en/tentativelists/6804/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "UNESCO World Heritage Centre, India submission; Bhedaghat coordinate rejected"
+    },
+    {
+      "title": "Chausath Yogini Temple, Bhedaghat: comparison coordinate",
+      "url": "https://en.wikipedia.org/wiki/Chausath_Yogini_Temple,_Bhedaghat",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official NMA monument documentation plus independent Policardi2020 scholarly study support identity, architecture and qualified chronology. Direct reading of article sections on palaeography and1155 findspot prevents uncritical adoption of Alhanadevi date. NMA81 cells/84 pillars distinguished; do not equate popular64 name with original scheme or surviving-image count. NMA supports Gauri-Shankar and festivals over tourism's inconsistent Durga wording. Public NMA PDF downloaded with authorisation after sandbox network failure; pypdf read despite harmless prefixed HTML warning, and actual location imagery/ASI site plan viewed. Explicit GPS23d7m47.04sN79d48m4.90sE replaces erroneous UNESCO-derived pin17.36km away. Agreeing Wikipedia point not independent acquisition, approximate under D15. UNESCO status is tentative only. No unsupported annual opening guarantee, exact original patron or images. Evidence:research/five-sites-chandi-devi-to-hirapur-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "A thick circular wall and pillared, roofed perimeter surround the open courtyard. NMA gives approximately 35.4 m inner and 39.9 m outer diameter, with 81 cells and 84 supporting pillars; these are different counts. Many stone goddess images are damaged. The Gauri-Shankar shrine sits off-centre on a raised platform and depicts Shiva and Parvati on Nandi. The enclosure's open courtyard should not be confused with its covered peripheral walkway.",
+  "significance": "This is a major surviving yogini sanctuary combining goddess imagery with Shaiva worship. Individual sculptural labels and the unusual numerical scheme are important evidence for regional religious practice. India included Bhedaghat in its serial Chausath Yogini submission to the UNESCO Tentative List on 11 February 2025; this is not World Heritage inscription.",
+  "ritualsNote": "NMA documents visits for worship at these festivals. Contemporary devotion at Gauri-Shankar does not establish that historical esoteric yogini rites continue unchanged. Use current local information for worship and access arrangements.",
+  "rebuilding": "The courtyard shrine and repairs to the perimeter belong to later phases of the sanctuary's history. The damaged sculptures, reused images and altered covered walkway make it inappropriate to describe every component as an unchanged tenth-century construction.",
+  "variants": "NMA and scholarly descriptions support Gauri-Shankar as the surviving courtyard shrine, while the tourism article also refers to a principal Durga shrine. The supported Gauri-Shankar identification is adopted. Accounts count cells, pillars, entrances and deity schemes differently; Chausath remains the conventional name without proving that exactly 64 original images survive. The 1155 Alhanadevi attribution is retained as a qualified historical interpretation."
+}

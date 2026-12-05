@@ -1,0 +1,151 @@
+{
+  "id": "thiruarimeya-vinnagaram-kudamadukoothan",
+  "slug": "thiruarimeya-vinnagaram-kudamadukoothan",
+  "name": "Kudamadu Koothan Temple, Thiruarimeya Vinnagaram",
+  "altNames": [
+    "Arimeya Vinnagaram",
+    "Thiruarimeya Vinnagaram",
+    "Kudamadukoothan Perumal Temple",
+    "Kudamudakoothan Perumal Temple",
+    "Tiruarimeya Vinnagaram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Kudamadu Koothan (Kudamudakoothan, Vishnu as Krishna, seated with a pot)",
+    "Amruthagadavalli Thayar",
+    "Chaturbuja Gopalan (utsavar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3759852561 ('Tiruarimeya Vinnagaram', amenity=place_of_worship, denomination=vaishnavism): 11.1749534, 79.7790442",
+      "TN Temples Project 11.175201, 79.778985 - about 28 m",
+      "Wikipedia/Wikidata 11.17472, 79.77861 - about 54 m"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur",
+    "district": "Mayiladuthurai",
+    "note": "The pin is the surveyed OpenStreetMap node named for this temple, with all four known points clustering within about 70 m. The Thiru Thetriambalam shrine (a separate Divya Desam record) lies about 250 m north-east along the Annankoil-Nagur road; the two are distinct.",
+    "lat": 11.17495,
+    "lng": 79.77904
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Kudamadu Koothan Temple at Thiruarimeya Vinnagaram, near Thirunangur in Sirkazhi taluk, Mayiladuthurai district, Tamil Nadu, is one of the 108 Divya Desams and one of the eleven Thirunangur Tirupathis, all sung by Thirumangai Alvar - this one in Periya Tirumozhi 3.10 (verses 1238-1247), whose verses hail the Lord as the dancer of the pot-dance. Vishnu is worshipped as Kudamadu Koothan, seated facing east with one leg resting on a pot, with Amruthagadavalli Thayar as consort and Chaturbuja Gopalan as the processional deity.",
+  "legend": [
+    {
+      "text": "After the Mahabharata war Krishna, returning to Dwarka, granted the questioning sage Uthanga a cosmic vision; later a seemingly lowly man carrying a pot - revealed as Indra with amrita - tested him, and the drops that fell formed the temple's Amrita Teertham.",
+      "attributedTo": "Sthala purana, as retold by the TN Temples Project and in the Antati tradition"
+    },
+    {
+      "text": "In another telling Garuda, bringing a pot of amrita to free his mother Vinata, halted here, and Krishna danced with the pot to keep it from Kadru's clutches - the pot-dance the name preserves, and the form the sanctum image holds.",
+      "attributedTo": "Sthala purana, as retold by the TN Temples Project"
+    },
+    {
+      "text": "The eleven Nangur shrines share the legend that after Sati's death Vishnu appeared in eleven forms to still Shiva's furious dance; Shiva is said to worship at all eleven shrines.",
+      "attributedTo": "Thirunangur sthala tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally 6th-9th century)",
+        "text": "Thirumangai Alvar sang the shrine in Periya Tirumozhi 3.10 (verses 1238-1247), read in the opened e-text - the refrain addresses the Arimeya Vinnagaram of Nangur, and verse 3.10.8 itself names the Lord as the dancer of the pot-dance.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "18th-19th century",
+        "text": "The shrine is praised in verse 32 of the 108 Tirupathi Antati of Divya Kavi Pillai Perumal Aiyangar, read in translation with the guide notes.",
+        "confidence": "certain",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "Estimated antiquity",
+        "text": "The TN Temples Project offers a 1000-2000 year age estimate; no inscriptions are published in the opened sources, so no construction dating is asserted.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Garuda Sevai, the Tirumangai Alvar Mangalasasana Utsavam on the Thai new-moon day (January-February), when all eleven Nangur Perumals assemble at Thirunangur",
+    "Vaikasi Visakam (May-June)"
+  ],
+  "visiting": {
+    "howToReach": "About 8-10 km from Sirkazhi toward Thiruvenkadu via Annankoil, which lies 2 km away; buses are infrequent, Sirkazhi is the railhead, and lodging is at Mayiladuthurai or Sirkazhi."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thiruarimeya Vinnagaram",
+      "url": "https://en.wikipedia.org/wiki/Thiruarimeya_Vinnagaram",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (its vimana name and Alvar boilerplate are contradicted by the opened sources and are not used)"
+    },
+    {
+      "title": "Kudamadu Koothan, Tirunangur",
+      "url": "https://tntemplesproject.in/2019/12/19/kudamadu-koothan-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Sri Kudamadu Koothan Temple (Dinamalar page 274)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=274",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Periya Tirumozhi 3.10 (full decad, Tamil e-text)",
+      "url": "https://vyloka.in/ta/alwars/thirumangai-alwar/periya-tirumozhi/3.10",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Vyloka (Project Madurai e-text; verses 1238-1247 read in the original)"
+    },
+    {
+      "title": "Thiru Arimeya Vinnagaram (Prabandham index)",
+      "url": "https://acharya.org/dp/dbd/thiru-arimEya-viNNagaram.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "acharya.org (scholarly e-text index: Thirumangai, Periya Tirumozhi 3.10, verses 1238-1247)"
+    },
+    {
+      "title": "108 Tirupathi Anthathi, verse 32 (translation and notes)",
+      "url": "https://www.wisdomlib.org/definition/tiruarimeya-vinnagaram/doc1876043.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdomlib (Sadagopan translation of Divya Kavi Pillai Perumal Aiyangar's Antati)"
+    },
+    {
+      "title": "OpenStreetMap node 3759852561: Tiruarimeya Vinnagaram",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3759852561",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the TN Temples Project and Dinamalar pages, the full decad of Periya Tirumozhi 3.10 in the Tamil e-text (primary: verses 1238-1247 with the refrain and the pot-dancer verse 3.10.8 read in the original), the acharya.org scholarly index confirming Thirumangai's sole authorship, and the Wisdomlib translation of the 108 Tirupathi Antati verse 32 - settling the Alvar question that the seed carried as an open item (Thirumangai only; Wikipedia's Periyalvar/Tirumalisai boilerplate refuted) and correcting the vimana name. The Pancha Krishna membership lead is rejected with the group's actual membership recorded. Coordinates: the surveyed OpenStreetMap node named for the temple, with the TN Temples Project point 28 m and the Wikipedia point 54 m away - exact; the pin moves about 27 m east. No HR&CE page could be opened (the site renders as a JS app), recorded honestly. Failed fetches recorded: three empty photon forward searches; the node was found by reverse geocoding the old pin.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple with a three-tier gopuram and the Ucchasrunga vimana over the sanctum, which holds the unusual seated pot-dance icon; a separate Thayar shrine and Alvar and Rama-Sita shrines stand in the prakara. The temple has no flag-post, its tank lies to the north, the sthala vriksham is the purasu (palasa) tree, and the teerthams are the Amrita and the Koti.",
+  "significance": "The Divya Desam where Krishna appears in the seated pot-dance form unique among the 108, and one of the eleven Thirunangur shrines; pilgrims pray here for prosperity and relief from debts and enemies, with the Sadhguru-sheela abhishekam offered for the purpose.",
+  "ritualsNote": "Pancharatra agama worship is followed; the temple is open 09:00-12:00 and 16:00-18:00.",
+  "variants": "The context lead of Pancha Krishna (Krishnaranya) membership is rejected: the opened sources place that five-temple group at Kapisthalam, Thirukkannamangai, Thirukkannapuram, Thirukkannangudi and Thirukovilur, none of them this temple; the verified grouping is the eleven Thirunangur Tirupathis. Wikipedia's Alvar boilerplate crediting Periyalvar and Tirumalisai is refuted by Dinamalar, acharya.org and the opened text: Thirumangai alone. The vimana is Ucchasrunga (Ucharoorunga) per Dinamalar and the Antati notes, against Wikipedia's 'Vedamodha'. The Thayar's name appears as Amruthagadavalli, Amritaghatavalli, Amruta Ghata Valli and Amirthavalli. District attributions to Nagapattinam on older pages predate the 2020 reorganization (current: Mayiladuthurai, Sirkazhi taluk); the distance from Sirkazhi is 8 km in one account and 10 in others, and Dinamalar's own Garuda Seva month note is corrected to Thai (January-February) by the other sources."
+}

@@ -1,0 +1,160 @@
+{
+  "id": "narmada-udgam-amarkantak",
+  "slug": "narmada-udgam-amarkantak",
+  "name": "Narmada Udgam Temple, Amarkantak",
+  "altNames": [
+    "Amarkantak Narmada",
+    "Narmada Shakti Peetha",
+    "Narmada Kund Temple",
+    "Narmada Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta",
+    "other"
+  ],
+  "deities": [
+    "Narmada",
+    "Shona (the goddess of the peetha in the text)",
+    "Bhadrasena (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 762779890 ('Narmada Udgam Kund', water=pond): the mapped kund, centre 22.672488, 81.759547 - 10 m away",
+      "District Anuppur's temple page embeds an official map point at 22.672462, 81.759636 - effectively coincident (the adopted pin)",
+      "The OSM map extract shows the river itself (alt-name Reva) rising via a culvert from the kund; the photon centroid of the kund is 3 m from its centre"
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Amarkantak, Anuppur district",
+    "lat": 22.67246,
+    "lng": 81.75964,
+    "note": "The pin is the mapped kund with the district page's own embedded temple point effectively on top of it (exact). The record's previous pin was the GeoNames town centre: the correction moves the pin 277 m south-south-east onto the shrine itself and - the record's main problem - finally separates it from the identical pin the kalmadhav-amarkantak record carries (that record's town-level area pin is untouched; the two records no longer overlap). Distinct neighbours: Mai ki Bagiya with its own Charanodak Kund and small Narmada temple lies about 1 km east (the tradition that the river first rose in the garden); Sonemuda, the Sone's source viewpoint, about 2 km south per the district text (its own map point measures 0.9 km south-east - the discrepancy flagged in variants); Kapildhara falls 8 km downstream."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Narmada Udgam temple at Amarkantak, Anuppur district, Madhya Pradesh - the district created from Shahdol in 2003 - stands at the Narmada Kund, the tank in the Maikal hills from which the Narmada, holiest of west-flowing rivers, is said to rise. The kund and the goddess-temple around it, ringed by some twenty smaller shrines, form the pilgrim heart of the town called Teerthraj, 'the king of pilgrimages'. Popular Shakti-peetha lists attach the classical Narmada (or Shona) peetha - goddess Sona or Sonaksi, Bhairava Bhadrasena - to this complex; in Sircar's critical text that peetha is the row adjacent to Kalamadhava, and this record and the atlas's separate kalmadhav-amarkantak record mirror those two rows without sharing a shrine.",
+  "legend": [
+    {
+      "text": "The Pithanirnaya corpus names a peetha at Narmada - variant manuscripts read Sona - where Sati's buttock fell, the right buttock (dakshina-nitamba) in the Sivacarita recension, with the goddess Sona or Sonaksi and the Bhairava Bhadrasena; Sircar notes there is some doubt whether the peetha lies on the Sone or on the Narmada. Local tradition further holds that the river first emerged in Mai's garden and only later at the present kund.",
+      "attributedTo": "Pithanirnaya tradition as critically edited in D. C. Sircar, The Sakta Pithas; the garden tradition per MP Tourism and the Anuppur district accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pitha-list textual tradition (late medieval)",
+        "text": "The Narmada peetha (variant Sona; nitamba; Sona; Bhadrasena) enters the fifty-one-peetha lists in the row adjacent to Kalamadhava; Sircar ties it to 'the celebrated river rising from the Amarkantak' while flagging the Sone-versus-Narmada doubt.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Kalachuri temple town, 11th-12th century onward",
+        "text": "The district account, while conceding no concrete evidence, holds the Narmada Mandir to have been built by the Kalachuris around the twelfth century within a temple town whose Karna-matha group is ASI-protected; the kund was made by a Rewa nayaka, and the elephant-and-horse idols of Lakhan and Uddal from this era were reportedly damaged in the Aurangzeb period.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "Maratha and Rewa patronage, 18th-19th century",
+        "text": "The Bhonsles of Nagpur gave the temple its shape, Maharani Devi Ahilya (Ahilyabai Holkar) renovated it, and Maharaja Gulab Singh of Rewa's Baghel dynasty built the outer boundary wall of the complex.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Narmada Jayanti - the annual birth festival, when devotees gather in abundance",
+    "Makar Sankranti",
+    "Shiv Chaturdashi"
+  ],
+  "visiting": {
+    "howToReach": "In Amarkantak town centre, about 71-75 km by road from Anuppur headquarters; railheads Pendra Road (42-43 km) and Anuppur; airports Jabalpur (about 228-240 km) and Raipur (about 230 km). Sonemuda lies about 2 km south and Kapildhara 8 km downstream.",
+    "bestSeason": "September to February.",
+    "officialUrl": "https://anuppur.nic.in/en/tourist-place/narmada-udgam-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Pithanirnaya's adjacent rows 29 Kalamadhava and 30 Narmada - v.l. Sona, nitamba, devi Sona, Bhairava Bhadrasena - the Sivacarita's dakshina-nitamba and Sonaksi readings, and the 'doubt whether the Pitha has to be located on the Sone or on the Narmada')"
+    },
+    {
+      "title": "Narmada Udgam Temple",
+      "url": "https://anuppur.nic.in/en/tourist-place/narmada-udgam-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Anuppur, Government of Madhya Pradesh (the temple history - Kalachuri founding with its no-concrete-evidence caveat, the Rewa nayaka's kund, the Bhonsle and Ahilyabai renovations, the Aurangzeb-era damage - and the embedded official map point)"
+    },
+    {
+      "title": "Tourist Places, District Anuppur",
+      "url": "https://anuppur.nic.in/en/tourist-places/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Anuppur (the Mai ki Bagiya and Sonemuda entries with their map points)"
+    },
+    {
+      "title": "Places of Interest, District Anuppur",
+      "url": "https://anuppur.nic.in/en/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Anuppur (the twenty-temple premises, Kapildhara at 8 km, the Gulab Singh boundary wall)"
+    },
+    {
+      "title": "District Profile, District Anuppur",
+      "url": "https://anuppur.nic.in/en/history/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Anuppur (the district's creation on 15 August 2003 from Shahdol, and the rivers' sources)"
+    },
+    {
+      "title": "Divine Amarkantak",
+      "url": "https://www.mptourism.com/destination-amarkantak.php",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Madhya Pradesh Tourism Board (Narmada Jayanti and the festival calendar, the Mai ki Bagiya tradition, season and distances)"
+    },
+    {
+      "title": "OpenStreetMap way 762779890: Narmada Udgam Kund",
+      "url": "https://www.openstreetmap.org/api/0.6/way/762779890",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped kund)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Amarkantak kund area",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=81.7580,22.6705,81.7620,22.6745",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the river - alternative name Reva - shown rising from the kund)"
+    },
+    {
+      "title": "GeoNames: Amarkantak",
+      "url": "https://www.geonames.org/search.html?q=amarkantak&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the town point that the record's previous pin reproduced; not re-opened this pass, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The record's twin problems are closed at once. Distinctness: the actual shrine is now located - the kund is a mapped OpenStreetMap feature, the district temple page embeds an official coordinate effectively on top of it (exact), and the pin moves 277 m off the GeoNames town centre that it previously shared, identically, with the kalmadhav record - the possible-duplicate overlap flagged in both records' notes is thereby resolved without merging anything. Grounding: Sircar opened in full supersedes the robot-blocked Green Message edition (the adjacent Kalamadhava/Narmada rows, the Sivacarita variant, his Sone-or-Narmada doubt), four District Anuppur pages and the MP Tourism page give the official layer (the Kalachuri founding with its caveat, the renovation sequence, the festival calendar), and the seed's GeoNames is retained with disclosure. Mai ki Bagiya, Sonemuda and Kapildhara are recorded as distinct neighbours. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "variants": "The classical variance is stated per the atlas's pitha convention: the Pithanirnaya row is Narmada (variant Sona) - nitamba - Sona - Bhadrasena, with the Sivacarita recension specifying the right buttock and naming the goddess Sonaksi, and Sircar himself doubting whether the seat lies on the Sone or the Narmada - so the peetha's attachment to this temple is popular tradition, not the text's own location. The district's twelfth-century Kalachuri founding carries its own 'no concrete evidence' caveat and stays probable. Geography variants: Sonemuda's distance is 2 km in the district text but its own map point measures 0.9 km south-east (both recorded); Mai ki Bagiya / Mai ka Bagiya; the river's alternative name Reva in the map data. The Sonakshi Shakti temple near the Son's source - the other modern identification of the peetha - has no record in this atlas and none is created. Distinctness: the kalmadhav-amarkantak record (Kali, Asitanga, the left part) is a separate peetha and a separate record, and the two pins no longer coincide. Failed fetches: Nominatim four times (HTTP 400), two web searches (returned empty), photon for the Mai ki Bagiya, Sonemuda and Kapildhara features (empty).",
+  "architecture": "The complex centres on the stone-lined Narmada Udgam Kund, the spring-tank at the river's stated source, with the Narmada Mandir beside it and about twenty subsidiary shrines in the premises, including a Sati temple to Parvati; the ASI-protected Kalachuri temple group stands close by, and the river leaves the kund through a culvert into its channel.",
+  "significance": "The Udgam complex anchors the whole Narmada pilgrimage from source to mouth: pilgrims begin the parikrama routes here, bathe at the kund, and worship the goddess Narmada at the spring that frames her identity as Shiva's daughter.",
+  "ritualsNote": "Pilgrims come to the temple complex and kund above all to offer prayers to the goddess Narmada; bathing at the kund is the core act."
+}

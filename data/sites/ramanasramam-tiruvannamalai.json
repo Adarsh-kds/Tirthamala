@@ -1,0 +1,161 @@
+{
+  "id": "ramanasramam-tiruvannamalai",
+  "slug": "ramanasramam-tiruvannamalai",
+  "name": "Sri Ramanasramam, Tiruvannamalai",
+  "altNames": [
+    "Ramana Ashram",
+    "Sri Ramanasramam"
+  ],
+  "kind": "site",
+  "traditions": [
+    "dattatreya"
+  ],
+  "deities": [],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 619680753 'Ramana Ashram' (landuse=religious, the mapped compound about 216 by 198 m): centroid 12.22401, 79.05677 - the adopted pin",
+      "The Wikipedia point 12.2241, 79.0568 - about 11 m away, inside the same footprint (one encyclopaedic lineage, disclosed as such)",
+      "Photon's centroid for the same way (OSM-derived, not independent - disclosed)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tiruvannamalai",
+    "district": "Tiruvannamalai",
+    "lat": 12.22401,
+    "lng": 79.05677,
+    "note": "Approximate, honestly (the Shirdi discipline): the pin is the mapped ashram compound's centroid with the encyclopaedic point 11 m away inside the same footprint - but that is one uncertain-lineage witness plus an OSM-derived geocoder, so the exact bar's second genuinely independent coordinate witness is not met; basis disclosed. THE PIN CORRECTS THE SEED'S TOWN-CENTRE GUESS BY ABOUT 6.7 KM SOUTH-SOUTH-WEST onto the mapped ashram - and the correction reveals the true separation from the verified arunachaleswarar-tiruvannamalai sibling (12.2316, 79.0677) is about 1.46 km, comfortably beyond the >1 km guard but far from the ~5.7 km the old town-value implied; the ashram's own page fixes them '2 km southwest of the Main Temple' by road - the geometry corroborated. Separations a validation script asserts: >1 km from arunachaleswarar-tiruvannamalai - the ashram and the temple of one town, never merged - and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Sri Ramanasramam is the ashram at the south-western foot of the holy hill Arunachala in Tiruvannamalai, Tamil Nadu, where the sage Ramana Maharshi (1879-1950) lived from 1922 until his death and where his samadhi shrine draws devotees from across the world. Born Venkataraman at Tiruchuzhi, he came to Arunachala on 1 September 1896 as a sixteen-year-old and spent twenty-six years in its temples and caves before the ashram grew around his mother's shrine. Its heart remains the teaching of self-enquiry - the inquiry 'Who am I?' - in an atmosphere of deliberate silence. The great Arunachaleswarar temple of the town is this atlas's separate sibling record, two kilometres east.",
+  "legend": [
+    {
+      "text": "In mid-July 1896, at Madurai, a terror of death seized the boy Venkataraman; he lay still, traced the 'I' to its source, and awoke permanently changed - the experience he himself later recounted as the first death-experience.",
+      "attributedTo": "Bhagavan's own account, as recorded in the ashram's timeline and biographies"
+    },
+    {
+      "text": "At his birth the midwife saw the room suffused with bright white light; at his death, at 8.47 p.m. on 14 April 1950, a luminous star moved slowly northward over Arunachala.",
+      "attributedTo": "The ashram's own timeline - hagiographic elements, carried as tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1879-1896",
+        "text": "Born past midnight on 29/30 December 1879 at Tiruchuzhi, son of Sundaram Aiyar; the death-experience at Madurai in mid-July 1896; home left for good on 29 August 1896.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1896-1899: the temple years",
+        "text": "Arrived at Arunachala on Tuesday 1 September 1896; the great temple's Thousand-Pillared Hall and the Pathala Linga vault; Gurumurtam from 1897 and Pavalakkunru from 1898 - the years of silence.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1899-1922: the cave years",
+        "text": "Virupaksha Cave from February 1899 for seventeen years - the name 'Ramana Maharshi' given by Ganapati Muni on 18 November 1907 - and Skandashram from 1916, with his mother joining him there.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1922-1950: the ashram",
+        "text": "After the mother's mahasamadhi on 19 May 1922 (about 8 p.m.) the ashram grew at the present site at the hill's foot, where he settled from December 1922; the Old Hall of 1928; the Veda Patasala of 1934; the Matrubhuteswara temple over the mother's shrine, foundation 1 September 1939, kumbhabhishekam 17 March 1949.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "1950 onward",
+        "text": "Brahma Nirvana on 14 April 1950 at 8.47 p.m.; the ashram has continued under the family's administration, and the centenary of 2022 was marked by a Government of India silver coin.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhagavan's Jayanti - the birth observance (the documented birth 30 December 1879; the calendar date of the observance moves with the year)",
+    "Bhagavan's Aradhana - 14 April, the mahasamadhi day",
+    "Advent - 1 September, the 1896 arrival at Arunachala",
+    "Mahapuja - 19 May, the mother's mahasamadhi",
+    "Sri Chakra Puja - Fridays, full moons and Tamil month-firsts"
+  ],
+  "visiting": {
+    "officialUrl": "https://www.gururamana.org/",
+    "howToReach": "About 200 km south-west of Chennai and 100 km west of Puduchery, on the Villupuram-Katpadi branch line; the ashram is about 3 km from Tiruvannamalai's rail and bus stations and 2 km south-west of the main temple."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Ramanasramam (the ashram's own site, home page)",
+      "url": "https://www.gururamana.org/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Sri Ramanasramam, Tiruvannamalai (opened live - confirmed the seed's official URL by its own footer: the 1896 death-enquiry and 54 years framing, the self-enquiry teaching)"
+    },
+    {
+      "title": "Timeline of Bhagavan (the ashram's own chronology)",
+      "url": "https://www.gururamana.org/Bhagavan/sri-ramana-maharshi-timeline",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Sri Ramanasramam (the documented spine: every date the record carries - the 29/30 December 1879 birth, the Madurai death-experience, the 29 August 1896 departure, the 1 September arrival, the cave years, the 19 May 1922 mahasamadhi, the Matrubhuteswara foundation and kumbhabhishekam, the 14 April 1950 Brahma Nirvana at 8.47 p.m., and the hagiographic birth-light and death-star tellings)"
+    },
+    {
+      "title": "Ashram at a Glance",
+      "url": "https://www.gururamana.org/Ashram/ashram-at-a-glance",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Sri Ramanasramam (the daily schedule, the festival calendar including the Jayanti/Aradhana/Advent observances, the Sri Chakra Puja days, the dress code, the distances - including the own-page '2 km southwest of the Main Temple')"
+    },
+    {
+      "title": "Sri Ramana Ashram",
+      "url": "https://en.wikipedia.org/wiki/Sri_Ramanasramam",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the independent corroboration of the timeline, the Old Hall of 1928, the Veda Patasala of 1934, the 2022 centenary coin, the coordinate witness)"
+    },
+    {
+      "title": "OpenStreetMap way 619680753: Ramana Ashram",
+      "url": "https://www.openstreetmap.org/api/0.6/way/619680753",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped ashram compound - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Ramana Ashram",
+      "url": "https://photon.komoot.io/api/?q=Ramana%20Ashram&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the compound's centroid - OSM-derived, disclosed; the earlier 'Ramanasramam' query forms returned nothing, the negative disclosed)"
+    },
+    {
+      "title": "Ramana Maharshi",
+      "url": "https://www.britannica.com/biography/Ramana-Maharshi",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica (retained from the seed, not re-opened - disclosed; the seed-era biographical frame)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated needs all close: the festival calendar (the ashram's own Glance page - Jayanti, Aradhana, Advent, Mahapuja, the Sri Chakra cycle), the ashram-level coordinates (the mapped compound, correcting the town guess 6.7 km), and the chronology at documentary depth (the ashram's own timeline opened - the strongest official-primary layer a modern-saint record can carry). The hagiography stays attributed within the same timeline; the sibling distinctness asserted on the ashram's own '2 km southwest' page, the guard held at 1.46 km. The traditions field carried unchanged with the owner-taxonomy note recorded.",
+    "lastChecked": "2026-11-15"
+  },
+  "significance": "The principal living centre of Ramana Maharshi's Advaita self-enquiry teaching, with around a hundred affiliated centres across some sixty-five countries. A standard member of this atlas's Places of Saints and Gurus grouping - an editorial collection of places associated with revered saints, a convenience of this atlas, not a traditional list.",
+  "architecture": "A walled compound of roughly two hundred metres square beside Chengam Road: the Samadhi Hall over Bhagavan's tomb; the Matrubhuteswara shrine of the mother with its Sri Chakra; the Old Hall of 1928 and the New Hall; the Veda Patasala, the library, the goshala and some two hundred guest rooms.",
+  "ritualsNote": "Silence-centred: the day opens at 5.30 with the Aksharamanamalai chanting at 6, the milk offering at the Samadhi Hall at 6.45, Veda chanting and pujas at both shrines morning and evening, and the Sri Chakra Puja in the Matrubhuteswara shrine every Friday, full moon and first of the Tamil month; the day closes at 8.30.",
+  "variants": "THE DOCUMENTED CHRONOLOGY IS THE ASHRAM'S OWN, opened in depth - the timeline page supplying every date, certain as the institution's record; the birth-light and death-star tellings are the same timeline's hagiographic elements, attributed as tradition (the Puttaparthi discipline applied). The establishment date varies across the accounts: the timeline's 19 May 1922 mahasamadhi (the ashram's origin-event), the mother-shrine's first Jayanti of the timeline's 3 January, and the encyclopaedic infobox's 28 December 1922 - all disclosed, none adjudicated. The Old Hall dates 1928 (text) against 1927-1950 (caption) - 1928 carried probable. The Skandashram mother-settlement varies 1916/1917 within the timeline itself - noted. The Jayanti's CALENDAR date moves with the year (the Government's 146th Jayanti fell in January 2026) - carried as observance, not date. TRADITIONS NOTE FOR THE OWNER'S TAXONOMY PASS: the record's 'dattatreya' traditions field is carried UNCHANGED per the atlas's standing rule; no opened source frames Ramana as Dattatreya-lineage - all frame him as an Advaita/self-enquiry teacher - so the field may deserve the owner-approved change Shirdi's 'other' received, but that decision is the owner's, not this pass's. sriramanamaharshi.org (a prior domain of the ashram) was unreachable this pass - two transport errors, recorded; gururamana.org carried as the opened officialUrl. Failed fetches (honest list): those two."
+}

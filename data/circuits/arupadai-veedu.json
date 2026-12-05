@@ -1,0 +1,99 @@
+{
+  "id": "arupadai-veedu",
+  "slug": "arupadai-veedu",
+  "name": "Arupadai Veedu",
+  "altNames": [
+    "Six Abodes of Murugan",
+    "Arupadaiveedu"
+  ],
+  "traditions": [
+    "kaumara"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "The six principal abodes of Murugan in Tamil Nadu: Thiruparankundram, Thiruchendur, Palani, Swamimalai, Thiruthani and Pazhamudircholai, ordered after the six-part sequence of the Sangam poem Tirumurukarrupatai.",
+  "members": [
+    {
+      "siteSlug": "thiruparankundram",
+      "order": 1,
+      "role": "standard",
+      "note": "Tirupparankunram in Tirumurukarrupatai section 1."
+    },
+    {
+      "siteSlug": "thiruchendur-murugan",
+      "order": 2,
+      "role": "standard",
+      "note": "Tirucciralaivay in Tirumurukarrupatai section 2."
+    },
+    {
+      "siteSlug": "palani-dhandayuthapani",
+      "order": 3,
+      "role": "standard",
+      "note": "Tiruvavinankudi in Tirumurukarrupatai section 3 refers strictly to the Kuzhandhai Velayudhaswamy shrine at the hill base, extended in popular pilgrimage to the hilltop Dandayuthapani temple."
+    },
+    {
+      "siteSlug": "swamimalai-murugan",
+      "order": 4,
+      "role": "standard",
+      "note": "Tiruveragam in Tirumurukarrupatai section 4."
+    },
+    {
+      "siteSlug": "thiruthani-murugan",
+      "order": 5,
+      "role": "standard",
+      "note": "Represents Kunruthoradal ('every hill where Murugan dances') from Tirumurukarrupatai section 5 in standard Arupadai Veedu pilgrimage."
+    },
+    {
+      "siteSlug": "pazhamudircholai-murugan",
+      "order": 6,
+      "role": "standard",
+      "note": "Pazhamudircholai in Tirumurukarrupatai section 6."
+    }
+  ],
+  "countInTradition": 6,
+  "sources": [
+    {
+      "title": "Tirumurukarrupatai by Nakkirar (Project Madurai Unicode e-text, pmuni0067)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tirupparankundram",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/tirupparankundram",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Arulmigu Dhandayuthapani Swamy Temple, Palani",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/arulmigu-dhandayuthapani-swamy-temple-palani",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Pazhamudhir Solai",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/pazhamudhir-solai",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Arulmigu Subramaniya Swami Temple, Tiruttani",
+      "url": "https://tiruvallur.nic.in/tourist-place/lord-arulmigu-subramaniya-swami-temple-tiruttani/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tiruvallur District, Government of Tamil Nadu"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the opened Project Madurai e-text of Nakkirar's Tirumurukarrupatai (confirming the six-section sequence: Tirupparankunram, Tirucciralaivay, Tiruvavinankudi, Tiruveragam, Kunruthoru Adal, Pazhamudircholai) and official Tamil Nadu Tourism and Tiruvallur district pages. Corrected the seed description's prose sequence (which had swapped Swamimalai, Thiruthani and Palani against the member order) so prose and member order both match Tirumurukarrupatai 1-6; documented the Kunruthoradal and Tiruvavinankudi hill-base nuances in variantsNote. All six member site records are verified.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "The grouping traces its literary framework to the Tirumurukarrupatai ('Guide to Lord Murugan'), a 317-line Sangam-era Tamil poem by Nakkirar placed at the head of the Pattuppattu anthology and also included in the eleventh Tirumurai. Its six sections celebrate Murugan in turn at Tirupparankunram, Tirucciralaivay (Thiruchendur), Tiruvavinankudi (at the foot of Palani hill), Tiruveragam (commonly identified with Swamimalai), Kunruthoradal ('dancing on every hill', represented in later pilgrimage convention by Thiruthani), and Pazhamudircholai.\n\nRock-cut and structural sanctuaries at these sites developed under Pandya, Chola, Nayak and modern Nagarathar and state-endowment patronage, with inscriptions attested across shrines such as Thiruparankundram, Swamimalai and Thiruthani. In the fifteenth century Arunagirinathar sang extensively of all six centres in his Tiruppugazh hymns, cementing the six-abode yatra in Tamil Kaumara devotion.",
+  "significance": "In Kaumara tradition each abode recalls an episode in Murugan's sacred narrative: his marriage to Devasena after vanquishing Surapadman at Thiruparankundram, his seashore victory encampment at Thiruchendur, his renunciant stance as Dandayuthapani over the fruit of wisdom at Palani, his instruction of the pranava mantra to Shiva as Swaminatha at Swamimalai, his serene repose and marriage to Valli at Thiruthani, and his forest presence with both consorts on the Alagar hills at Pazhamudircholai. All six temples are major living pilgrimage centres administered under the Tamil Nadu Hindu Religious and Charitable Endowments Department.",
+  "variantsNote": "While modern Arupadai Veedu pilgrimage fixes six specific temples, Nakkirar's fifth section, Kunruthoradal, literally celebrates Murugan's presence across hilltops in general rather than naming Thiruthani alone; Thiruthani became the standard fifth stop in devotional convention. At Palani, Tiruvavinankudi in section 3 strictly designates the older shrine at the foot of Sivagiri hill rather than the hilltop Dandayuthapani sanctuary, and early commentators also debated the ancient referents of Tiruveragam and Pazhamudircholai."
+}

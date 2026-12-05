@@ -1,0 +1,150 @@
+{
+  "id": "madhyamaheshwar-temple",
+  "slug": "madhyamaheshwar-temple",
+  "name": "Madhyamaheshwar Temple",
+  "altNames": [
+    "Madhmaheshwar",
+    "Madmaheshwar",
+    "Madhyamaheswar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Madhyamaheshwar, worshipped as the navel of the bull)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 7862921144 ('Madmameshwar Temple', amenity=place_of_worship, updated 2024-12-05): 30.6352123, 79.2215453",
+      "Wikidata Q123985749 (Madhyamaheshwar Temple): 30.635278, 79.221389 - about 17 m away"
+    ],
+    "state": "Uttarakhand",
+    "city": "Madmaheshwar, near Gaundar village",
+    "district": "Rudraprayag",
+    "lat": 30.63521,
+    "lng": 79.22155,
+    "altitudeM": 3497,
+    "note": "The pin is the mapped temple node with the temple's own Wikidata item 17 m away - exact. This resolves the record's long-standing longitude conflict: the old pin (30.6369, 79.2161, a Wikipedia import) lies about 555 m north-west, while the other reading (79.2927, carried by GeoNames and a map aggregator) sits about 6.8 km east and matches no mapped feature - the village, river and helipad all cluster at 79.221 - and is treated as erroneous data. Budha Madhyamaheshwar's ridge shrine is a further point about 2 km above the temple."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Madhyamaheshwar (also Madmaheshwar, Madhmaheshwar) is a stone Shiva temple at about 3,497 metres in a high meadow of the Garhwal Himalaya, in Rudraprayag district, Uttarakhand, reached only on foot. It enshrines the navel - the madhya or nabhi - of Shiva's bull-form as a navel-shaped black-stone lingam, and is one of the five Panch Kedar shrines, ranked second in the tradition's scriptural order though commonly visited fourth on the walking circuit. In winter the deity moves to the Omkareshwar temple at Ukhimath, a seat shared with Kedarnath.",
+  "legend": [
+    {
+      "text": "After the Kurukshetra war the Pandavas sought Shiva to be freed from the sin of kindred-slaying. Shiva avoided them as a bull in Garhwal; seized by Bhima, he sank into the earth and reappeared in parts - the hump at Kedarnath, the arms at Tungnath, the face at Rudranath, the navel and middle at Madhyamaheshwar and the hair at Kalpeshwar. The Pandavas are said to have built temples at the five places, and Bhima in particular is credited with this one.",
+      "attributedTo": "Panch Kedar tradition of the Kedarkhand (Mahabharata-linked folk legend), retold in published summaries and recorded in Atkinson's 1880s gazetteer survey of the Kedarnath system"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Origin (undated)",
+        "text": "The temple's builders and date are undocumented; the Pandava attribution is tradition only, and no inscription or architectural dating exists in the opened sources.",
+        "confidence": "traditional",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "1880s",
+        "text": "Atkinson's Himalayan Gazetteer records Madhmaheswar near Gair at the head of a stream joining the Mandakini near Guptakashi, one of the five kshetras of the Kedar-mandal supported from the endowment and revenues of Kedarnath, then drawing few pilgrims, with worship ending in mid-October when snow closed the track. It was served by Jangama priests from Chitrakali in Mysore within the Kedarnath establishment, whose chief priest, the Rawal, resided at Ukhimath - the winter-seat system already in full operation.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Present",
+        "text": "The temple is managed by the Shri Badrinath-Kedarnath Temple Committee, with free darshan and morning and evening aarti through the season; the committee's own shrine page describes the navel-shaped lingam and the seasonal worship.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Seasonal opening, set each year around Akshaya Tritiya (the 2026 opening was 21 May)",
+    "Seasonal closing and winter translation, expected around 20 November 2026, when the deity moves with religious formalities to the Omkareshwar temple at Ukhimath"
+  ],
+  "visiting": {
+    "bestSeason": "Late May to June and September to October; the July-August monsoon is best avoided.",
+    "closedSeason": "Roughly November to April, when the shrine is snowbound and worship continues at Ukhimath; the dates are set each year.",
+    "howToReach": "There is no road access. From Rishikesh or Haridwar by road via Rudraprayag and Ukhimath to Ransi, the last motorable village (Jolly Grant airport about 220-244 km; Rishikesh 227 km). The trek is about 16 km each way: Ransi to Gaundar (about 6 km), Gaundar to Bantoli (about 2 km, at the Madhyamaheshwar Ganga confluence), then a steep climb via Nanu to the temple; most pilgrims take two days. An older route from Kalimath is 196 km by road and about 31 km on foot.",
+    "officialUrl": "http://web.archive.org/web/20120225170656/http://www.badrinath-kedarnath.gov.in/content-kedar.aspx?id=36"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Madmaheshwar - Shri Badrinath-Shri Kedarnath Temple Committee (archived 2012 page)",
+      "url": "http://web.archive.org/web/20120225170656/http://www.badrinath-kedarnath.gov.in/content-kedar.aspx?id=36",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Badrinath-Shri Kedarnath Temple Committee, Government of Uttarakhand (live site transport-errors this pass; archived page opened)"
+    },
+    {
+      "title": "Atkinson, E. T., The Himalayan Gazetteer Vol. II Part II (1882), pages 770, 775-776 and temple table",
+      "url": "https://archive.org/details/in.ernet.dli.2015.96527",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government of the North-Western Provinces (via Internet Archive; full djvu text read)"
+    },
+    {
+      "title": "Atkinson, E. T., The Himalayan Gazetteer Vol. II Part I (1882), page 889",
+      "url": "https://archive.org/details/in.ernet.dli.2015.95852",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government of the North-Western Provinces (via Internet Archive)"
+    },
+    {
+      "title": "Madhyamaheshwar Temple Darshan Guide",
+      "url": "https://gokshetra.com/madhyamaheshwar-temple-darshan-guide/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Go Kshetra (pilgrimage guide: rank, 2026 dates, trek stages, winter seat)"
+    },
+    {
+      "title": "Madhyamaheshwar",
+      "url": "https://en.wikipedia.org/wiki/Madhyamaheshwar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Nandikund (Incredible India page, naming Madhmaheshwar in the Panch Kedar circuit)",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/chamoli/nandikund",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "OpenStreetMap map call: Madhmaheswar area (temple node 7862921144)",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.2130,30.6300,79.2280,30.6400",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q123985749 (Madhyamaheshwar Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q123985749.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Badarinath-Kedarnath Temple Committee's own shrine page via its 2012 archive (official: the navel-shaped lingam, the Kalimath route, the seasonal worship), both relevant volumes of Atkinson's Himalayan Gazetteer in full text (primary: the five kshetras of the Kedar-mandal, the endowment dependency on Kedarnath, the Mysore Jangama priests, the Rawal at Ukhimath, the mid-October close), the Incredible India page naming the shrine in the Panch Kedar circuit (official), and an independent pilgrimage guide for current dates and stages - the Tier A source requirement met twice over. Major coordinate resolution: the record's long-standing longitude conflict is settled against the erroneous GeoNames/aggregator reading 6.8 km east; the pin is the mapped temple node with the temple's own Wikidata item 17 m away (exact), the old Wikipedia-imported pin having been 555 m north-west. District confirmed Rudraprayag (the Panch Kedar article's Chamoli placement is wrong). The second-versus-fourth rank distinction replaces the seed's plain 'fourth'. Failed fetches recorded: uttarakhandtourism.gov.in (empty JS shell, never cited), GMVN (403), a Wayback CDX query (timeout; the availability API was used instead).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A north Indian Himalayan stone temple in the manner of Kedarnath and Tungnath, its sanctum housing the navel-shaped black-stone lingam in a meadow below a high ridge facing Chaukhamba. Two smaller shrines stand nearby - one for Parvati, one for Ardhanarishwara - and a small marble-image Saraswati temple to the right of the main shrine. On the ridge above, reached by a steep climb of about 2 km, stands Budha (Vriddh) Madhyamaheshwar, an older, tiny blackened shrine by a small lake with a panorama of Chaukhamba, Kedarnath, Neelkanth, Trishul and Kamet.",
+  "significance": "The navel member of the Panch Kedar body-of-the-bull system and, administratively, a dependency of Kedarnath for well over a century. Its winter translation to the Omkareshwar temple at Ukhimath - a seat shared with Kedarnath, whose Rawal already resided at Ukhimath in the 1880s - is the classic example of Garhwal's seasonal movement of deities between snowbound shrines and valley seats.",
+  "ritualsNote": "The temple is open through daylight hours in season with morning and evening aarti; the priests are Jangamas of the Veerashaiva tradition from Karnataka, continuing the Mysore Jangama pattern recorded in the 1880s. Darshan is free.",
+  "variants": "Elevation is given as 3,497 m in the trek and lead sources against 3,289 m in the committee's archived page; the record keeps 3,497 m. Rank: the tradition counts Madhyamaheshwar the second Kedar (Dwitiya Kedar) by scriptural order, while pilgrims usually visit it fourth on the circuit - both statements are documented and kept distinct. The trek length is given as about 16 km, 16-18 km, or about 31 km by the older Kalimath route. The Bantoli confluence is named for the Madhyamaheshwar Ganga meeting the Markanga (Morkhanda) Ganga, located slightly differently by different sources within the same river system. The priests' origin is given as Mysore in the 1880s gazetteer and Karnataka in current accounts - the same Jangama Veerashaiva tradition. The erroneous 79.2927 longitude reading carried by a GeoNames record and a map aggregator matches no mapped feature and is rejected."
+}

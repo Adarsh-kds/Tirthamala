@@ -1,0 +1,196 @@
+{
+  "id": "shatrunjaya-palitana",
+  "slug": "shatrunjaya-palitana",
+  "name": "Shatrunjaya Hill, Palitana",
+  "altNames": [
+    "Shatrunjay",
+    "Shetrunji Hill",
+    "Palitana temples",
+    "Palitana",
+    "Shatrunjaya",
+    "Satrunjaya",
+    "Shetrunja",
+    "Pundarikgiri",
+    "Siddhakshetra",
+    "Siddhachal",
+    "Shatrunjay Tirth",
+    "Palitana Jain temples"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Adinatha (Rishabhanatha)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap peak node 1496112948 'Shatrunjaya' (natural=peak, ele 610, wikidata-linked): 21.48388, 71.79463 - about 46 m north of the adopted pin, the cartographic summit",
+      "OpenStreetMap worship node 11556668869 on the 'Way to Adinath Tonk' path: 21.48319, 71.79487 - about 50 m north-east, the mapped summit worship point",
+      "The Palitana temples article's infobox value 21.483, 71.794 - about 50 m south-west, the record's existing source",
+      "OpenStreetMap way 247202825 'Main Temple of Adinath': centroid about 210 m south of the pin - the mapped principal shrine of the summit cluster"
+    ],
+    "state": "Gujarat",
+    "city": "Palitana",
+    "district": "Bhavnagar",
+    "lat": 21.48347,
+    "lng": 71.7946,
+    "note": "Approximate, per the mountain-record discipline: unlike Shikharji, whose tonk circuit spans a 27 km ridge and keeps an area pin, Shatrunjaya's entire sacred scope is the COMPACT twin-summit temple city - all summit witnesses fall within about 200 m - so the pin marks the summit temple city (the Adinatha precinct amid the tuks), not the whole hill. The enclosing OSM relation 6075373 'Shatrunjaya Hills' spans about 9 km east-west and is recorded as the hill-scale context, not the pin; the hill article's separate coordinate (21.46833, 71.8, about 1.7 km south-east) is hill-scale, not summit, and is not merged. The pin moves about 81 m north-east from the seed's infobox value - a refinement onto the witness cluster, not a relocation. Separations a validation script asserts: about 131.3 km from the verified girnar pin (21.52783, 70.52732) - the two great Saurashtra Jain hills, never conflated - and >100 m from every other record; the Palitana TOWN point (about 21.53 N) is the town below, not the hill, and stays out."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Shatrunjaya, the twin-summitted hill above Palitana in Bhavnagar district, Gujarat, is the supreme temple-city of Shvetambara Jainism - a fortified hilltop crowded with many hundreds of marble temples in nine walled enclosures (tuks), crowned by the Adinatha temple, the faith's principal shrine on earth. The counts themselves are the wonder: 863 temples by the state's official count, 865 by another, about 900 by a third, or 108 large temples and 872 small shrines with some seven thousand images by the academic tally - the range disclosed, because what counts as a temple depends on who is counting. Pilgrims reach the summit by some 3,500 to 3,750 stone steps, and no one - priest included - may remain on the sacred hill overnight.",
+  "legend": [
+    {
+      "text": "Adinatha (Rishabhanatha), the first Tirthankara, sanctified the hill - preaching and, in one telling, meditating beneath the summit's rayan tree - and his grandson Pundarika attained liberation here, giving the hill its older name Pundarikgiri; twenty-three of the twenty-four Tirthankaras are said to have sanctified it, all but Neminatha of Girnar.",
+      "attributedTo": "Jain tradition (the Saravali of the 11th century and the Vividha-tirtha-kalpa of the 14th, as carried in the opened accounts; the enlightenment variant is Gujarat Tourism's own wording, kept as the variant it is)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early sanctity (to the 11th century)",
+        "text": "The hill was already famous through Shvetambara canonical mention by the fifth century; the oldest surviving object is a Pundarika image installed in 1006 CE.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          5
+        ]
+      },
+      {
+        "era": "11th-12th century: the first temples",
+        "text": "The first temples were built under the Chaulukya (Solanki) patron Kumarapala; little of the present architecture predates the twelfth century, the earlier shrines likely having been of wood.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "1278-1315: destruction and first rebuilding",
+        "text": "The hill was restored by Pethada in 1278; sacked in 1311 (Vikram Samvat 1369) by the forces of the Delhi Sultanate under Allauddin Khilji, with the sage Jinaprabhasuri presiding over the community in the catastrophe; repairs are recorded in 1315.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "era": "1530s-1656: the great rebuilding",
+        "text": "The merchant patrons Karmashah and Tejpalsoni repaired and rebuilt the temples across 1531-1594; Hiravijaya Suri obtained the emperor Akbar's grant, and Tejpal Soni built the main Adinatha shrine in Vikram Samvat 1649 (about 1592-93), launching the centuries of proliferation that made the hill a temple city; in 1656 the prince Murad Baksh granted the hill to the merchant Shantidas Jhaveri, who walled the complex.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          5
+        ]
+      },
+      {
+        "era": "1730 to the present: the trust era",
+        "text": "Management passed to the Anandji Kalyanji trust in 1730 - the same institution this atlas's Shikharji record carries. Most of the standing temples date from the late sixteenth to the nineteenth century; a 108-foot Adinath statue rose in the town below in 2016.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          5
+        ]
+      },
+      {
+        "era": "2024: the vegetarian-city order",
+        "text": "In 2024, after protests by some two hundred Jain monks against some 250 butcher shops, Palitana was reported as the world's first city to outlaw the sale of meat and slaughter - a contested, sensitive measure carried here as dated reporting only, from the press.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kartik Purnima - the Chha Gau Teerth Yatra, with which the hill reopens after the monsoon",
+    "The Falgun Feri of the Phalguna month (February-March)",
+    "Mahavir Janma Kalyanak"
+  ],
+  "visiting": {
+    "bestSeason": "November to February; the monsoon months bring the hill's closure.",
+    "closedSeason": "The hill is closed to pilgrims for the four months of the monsoon.",
+    "howToReach": "Palitana is 51 km south-west of Bhavnagar by road; Bhavnagar is the rail and air base.",
+    "officialUrl": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Palitana and Shatrunjaya Hill",
+      "url": "https://gujarattourism.com/saurashtra/bhavnagar/palitana-and-shatrunjaya-hill.html",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Gujarat Tourism, Government of Gujarat (re-opened live: the Kumarapala first temples, the 1311 destruction, the 3,750 steps, the Chaumukh of 1618, the Kartik Purnima crowds, the Angar Pir shrine)"
+    },
+    {
+      "title": "Shatrunjaya",
+      "url": "https://en.wikipedia.org/wiki/Shatrunjaya",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (the hill article, re-opened: 865 temples, the Pundarikgiri name, the monsoon closure, the Kartik yatra; its hill-scale coordinate is not the summit and is not merged)"
+    },
+    {
+      "title": "Palitana temples",
+      "url": "https://en.wikipedia.org/wiki/Palitana_temples",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (the temple-city spine, re-opened: the nine tuks, the dated rebuildings, the yatra rules; the Burgess and Cousens surveys are known only through this lead - disclosed)"
+    },
+    {
+      "title": "World's first city where non-veg is illegal",
+      "url": "https://timesofindia.indiatimes.com/world/worlds-first-city-where-non-veg-is-illegal/amp_articleshow/111689287.cms",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Times of India, July 2024 (the dated reporting of the 2024 meat-ban decision after the monks' protest - the only press piece opened for the dispute)"
+    },
+    {
+      "title": "Palitana Temples (Collectorate Bhavnagar, archived)",
+      "url": "https://web.archive.org/web/20171226235305/https://bhavnagar.gujarat.gov.in/touristplaces/palitana-temples",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Collectorate Bhavnagar, Government of Gujarat (the archived district page: the no-overnight rule INCLUDING PRIESTS - the rule's official origin - the 863 count, the 23-of-24 sanctification, the 3,500 steps)"
+    },
+    {
+      "title": "Shatrunjaya-Palitana Tirtha",
+      "url": "https://www.cs.colostate.edu/~malaiya/shatru.html",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Yashwant Malaiya's academic page (opened directly this pass, upgrading its seed-era lead tier: the 108+872 breakdown with ~7,000 images, the Vikram Samvat datings, Tejpal Soni's VS 1649 Adinatha shrine, the 1006 CE Pundarika image, the 1730 trust assignment)"
+    },
+    {
+      "title": "OpenStreetMap node 1496112948: Shatrunjaya (peak)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1496112948",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the cartographic summit, ele 610 - a pin witness)"
+    },
+    {
+      "title": "OpenStreetMap relation 6075373: Shatrunjaya Hills",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/6075373",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the enclosing hill relation spanning about 9 km east-west - the hill-scale context, recorded not pinned)"
+    },
+    {
+      "title": "Photon geocoder: Shatrunjaya",
+      "url": "https://photon.komoot.io/api/?q=Shatrunjaya&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (resolving the summit worship nodes on the 'Way to Adinath Tonk' path)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The earlier pass's stated gaps close: the official layer is doubled (Gujarat Tourism re-opened live plus the district Collectorate page via a clean Wayback capture - the no-overnight rule's own official origin, priests included), and the academic page was opened directly, upgrading it from lead to secondary with its detailed counts and Vikram Samvat datings. The dated press piece carries the 2024 dispute neutrally. The mountain-pin decision is the Shikharji discipline applied to the opposite outcome: Shatrunjaya's compact twin-summit scope (all witnesses within ~200 m) earns a summit-precinct pin rather than the area class, with the enclosing relation recorded as context and the hill-scale article coordinate explicitly not merged. Counts, steps and datings carried as disclosed ranges; girnar separation asserted at 131.3 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A dry twin-summit hill of about 600 m, its crest covered by nine tuks across two ridges - Chaumukhji, Motisha Sheth, Bala Vasahi and Hema Vasahi among them - holding 863 to about 900 temples by most counts, or 108 large temples and 872 small shrines with some seven thousand images by the academic breakdown. The work is white-marble Maru-Gurjara: open pillared halls, ornate toranas, the four-faced Chaumukh shrine (dated 1618 by Gujarat Tourism; 1616 in the older survey carried by the lead - the variant disclosed), and the grand Adinatha temple with its crystal-eyed image, with Pundarika's shrine opposite. Near the Nav Tonk gate stands the dargah of the Muslim saint Angar Pir, revered in the local memory for protecting the temples.",
+  "significance": "With Shikharji, held the holiest of Jain tirthas, and the supreme Shvetambara one - a mountain made, in effect, into a single temple. A standard member of this atlas's Major Jain Tirthas grouping - an editorial collection that is a convenience of this atlas, not a traditional list - and of the traditional Shvetambara Pancha Tirth (attributed).",
+  "ritualsNote": "The climb is itself the rite: food is neither eaten nor carried on the way, many pilgrims fasting until the return to the trust's foothill hall; mouths are covered at worship; the descent must be completed before evening, and dolis - carried chairs - serve those who cannot walk. The hill closes for the four monsoon months; on Kartik Purnima the Chha Gau yatra circles 21.6 km, and the Navanu pilgrims repeat the climb ninety-nine times.",
+  "variants": "THE TEMPLE COUNTS ARE CARRIED AS A DISCLOSED RANGE, never flattened: 863 (the state's official pages), 865 (the hill article), about 900 (the older survey via the lead), and 108 large temples plus 872 small shrines with ~7,000 images (the academic page) - the variance is itself the finding. The steps: 3,500 (district) against 3,750 (state). The Chaumukh dating: 1618 (Gujarat Tourism) against 1616 (the older survey via the lead). The circumambulation: the temples article's 21.6 km Chha Gau against the hill article's '216' - the latter carried as a likely error, flagged. The seed's elevation variant resolved in favour of the ~600-610 m cartographic summit, with Gujarat Tourism's 2,221 m figure an evident error (omitted, recorded here). The hill article's 'nine tuks' list names ten enclosures - an inconsistency in the source, noted. The 2024 vegetarian-city measure is dated press reporting of a contested decision - carried neutrally, no endorsement either way. The Burgess, Cousens and Dundas scholarly surveys remain known only through the Wikipedia lead - the record's disclosed open item (direct scans not opened this pass). The seed's rebuilding field is folded into the dated history periods. No failed fetches this pass."
+}

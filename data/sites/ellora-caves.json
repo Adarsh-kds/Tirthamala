@@ -1,0 +1,127 @@
+{
+  "id": "ellora-caves",
+  "slug": "ellora-caves",
+  "name": "Ellora Caves",
+  "altNames": [
+    "Verul Leni",
+    "Ellora Cave Temples"
+  ],
+  "kind": "cave",
+  "traditions": [
+    "buddhist",
+    "shaiva",
+    "jain"
+  ],
+  "deities": [
+    "Buddha",
+    "Shiva",
+    "Jain Tirthankaras"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre listing (N20 01 35 E75 10 45)",
+      "Wikipedia infobox (20.0268 N, 75.1771 E; differs by about 200 m)"
+    ],
+    "state": "Maharashtra",
+    "city": "Ellora (Verul)",
+    "district": "Chhatrapati Sambhajinagar (formerly Aurangabad)",
+    "lat": 20.0266,
+    "lng": 75.1782,
+    "note": "The point marks the centre of an escarpment complex that stretches for about two kilometres."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Thirty-four rock-cut monasteries and temples along a basalt escarpment in Maharashtra, Ellora holds Buddhist, Hindu and Jain excavations side by side, and is best known for the monolithic Kailasa temple carved from the hillside.",
+  "legend": [
+    {
+      "text": "Among the sculptures of the Kailasa temple is a relief in which the demon king Ravana shakes Mount Kailasa, the abode of Shiva, with his arms. This is an episode of the Ramayana tradition that UNESCO singles out among the temple's sculptural scenes; the temple's own name recalls the mountain.",
+      "attributedTo": "Ramayana tradition, as depicted in the sculpture and noted by UNESCO"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "6th to 8th century CE: the Buddhist and early Brahmanical caves",
+        "text": "UNESCO describes an uninterrupted sequence of excavation from about 600 to 1000 CE. The twelve southern caves (Caves 1 to 12) are Buddhist, dated by UNESCO to the 5th to 8th centuries; among them Cave 10, the Vishvakarma, is a chaitya hall that Sahapedia calls the last noteworthy chaitya hall of the Deccan cave-temple series, and Caves 11 and 12 (Do Tal and Tin Tal) are multi-storeyed monasteries. Scholars discussed by Sahapedia assign the earliest work to the Vakataka and Kalachuri periods, but the chronology of individual caves is debated.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "8th century CE: Rashtrakuta patronage and the Kailasa temple",
+        "text": "The central group of seventeen Hindu (Brahmanical) caves, Caves 13 to 29, belongs to about the 7th to 10th centuries according to UNESCO. The Kailasa temple, Cave 16, is attributed by Britannica to the Rashtrakuta king Krishna I (about 756 to 773 CE). Sahapedia cites a copper-plate inscription of 742 CE of his predecessor Dantidurga as evidence of the dynasty's imperial ambitions and of the period in which monolithic building began.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "9th to 12th century CE: the Jain caves",
+        "text": "The five northern caves (Caves 30 to 34) are Jain and are dated by UNESCO to the 9th to 12th centuries. Sahapedia notes that Cave 30, the Chhota Kailasa, is a small-scale echo of the great Kailasa and that Cave 32, the Indra Sabha, is the finest Jain monument at Ellora, a two-storeyed excavation with a monolithic shrine.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ],
+    "notes": "Absolute dates for individual caves rest on style and a small number of inscriptions; scholars continue to refine them."
+  },
+  "festivals": [
+    "Ellora Festival of Classical Dance and Music, held annually in March according to Britannica"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from about October to March are generally the most comfortable for walking the escarpment; the monsoon brings green scenery and wet paths.",
+    "closedSeason": "Not seasonally closed; weekly closures are set by the site authorities and should be checked before travel.",
+    "howToReach": "The caves lie near the village of Ellora (Verul), about 29 km north-west of Chhatrapati Sambhajinagar (Aurangabad) by road, and about 100 km from the Ajanta caves; visitors normally come by road from Sambhajinagar."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ellora Caves - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/243",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Ellora Caves",
+      "url": "https://www.britannica.com/place/Ellora-Caves",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "The Architecture of Ellora Caves",
+      "url": "https://www.sahapedia.org/the-architecture-of-ellora-caves",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Sahapedia"
+    },
+    {
+      "title": "Ellora Caves",
+      "url": "https://en.wikipedia.org/wiki/Ellora_Caves",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: re-checked against UNESCO (34 monuments over 2 km, cave groups and date ranges, 600-1000 CE, Ravana relief, 'technological exploit without equal', tolerance, 1983), Britannica (Krishna I c. 756-773, 164 x 108 x 100 ft, 150,000-200,000 tons, date ranges, about 19 miles from Aurangabad) and Sahapedia (Cave 10, 33 m block, Pallava/Chalukyan, Dantidurga 742 CE, Indra Sabha, 6th-10th century span). Corrected the festival omission (Britannica lists the March Ellora festival). Could not re-check: Cave 11/12 Do Tal and Tin Tal, five sub-shrines, Chhota Kailasa in Sahapedia's text, and the roughly 100 km distance to Ajanta. Original notes otherwise stand: ASI page not fetchable; coordinates approximate.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "Ellora is cut into a long basalt cliff, and its caves fall into three broad groups running roughly south to north: Buddhist, Hindu and Jain. The Kailasa temple is the great exception to the cave idea. According to Britannica it measures about 164 feet by 108 feet and stands about 100 feet high, and its making required the removal of an estimated 150,000 to 200,000 tons of rock; Sahapedia describes it as carved from a block about 33 metres high, with a pillared mandapa, five sub-shrines and a design that draws on Pallava, Chalukyan and western Indian traditions. Britannica notes four levels of monoliths, sculptures and decorative scenes. UNESCO calls it a technological exploit without equal.",
+  "rebuilding": "Ellora has been conserved rather than rebuilt. The site is a protected monument, and UNESCO inscribed it as a World Heritage Site in 1983.",
+  "significance": "UNESCO stresses that Ellora shows the spirit of tolerance characteristic of ancient India by placing Buddhist, Brahmanical and Jain sanctuaries in one place, and it describes the whole as a unique artistic and technological achievement. For each tradition it preserves a distinct chapter: Mahayana monastic life in the south, the great Hindu rock-cut sculpture of the middle group, and the fine Jain work at the northern end.",
+  "ritualsNote": "Ellora is now chiefly a heritage monument rather than a working monastery or temple complex; Britannica notes an annual festival of classical dance and music held at the site each March, and the sources consulted do not record a regular religious festival at the caves themselves.",
+  "variants": "Sources differ on the date range of the three groups. UNESCO gives Buddhist caves as 5th to 8th century, Brahmanical 7th to 10th, and Jaina 9th to 12th; Britannica gives Buddhist roughly 200 BCE to 600 CE, Hindu about 500 to 900 CE and Jain about 800 to 1000 CE; Sahapedia proposes four phases from the 6th century (Vakataka and Kalachuri) to the Imperial Rashtrakuta period. The Kailasa temple is attributed to Krishna I (c. 756 to 773 CE) by Britannica and by general scholarly tradition, while Sahapedia stresses the earlier role of Dantidurga."
+}

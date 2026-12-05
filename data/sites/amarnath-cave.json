@@ -1,0 +1,181 @@
+{
+  "id": "amarnath-cave",
+  "slug": "amarnath-cave",
+  "name": "Amarnath Cave",
+  "altNames": [
+    "Amarnath",
+    "Amarnath Yatra",
+    "Shri Amarnath Ji",
+    "Amarnath Temple",
+    "Amareshvara",
+    "Amarnatha",
+    "Amarnath Ji",
+    "Shri Amarnathji Cave"
+  ],
+  "kind": "cave",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Shiva (Amarnath, the ice lingam)",
+    "Parvati and Ganesha (companion ice formations)",
+    "Mahamaya (Shakti of the Kashmira peetha) and Trisandhyeshwara (Bhairava), in the Shakti Peetha tradition"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "US National Geospatial-Intelligence Agency GEOnet Names Server record for Amarnath (34.2167 N 75.5 E)",
+      "Wikipedia infobox for Amarnath Temple (about 34.215 N 75.501 E)"
+    ],
+    "state": "Jammu and Kashmir",
+    "city": "Amarnath (approached from Pahalgam and Baltal)",
+    "district": "Anantnag",
+    "altitudeM": 3888,
+    "note": "The two sources agree within about 200 m, but the NGA record is a named-place point rather than a surveyed shrine, so the position is given as approximate. The NGA record also carries a Ladakh administrative code, which was not used; the shrine is described by the Anantnag district and shrine board pages as being in Anantnag district, Jammu and Kashmir. Elevation of 3,888 m is given by the shrine board, Incredible India and the district page.",
+    "lat": 34.2158,
+    "lng": 75.5005
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Amarnath is a high Himalayan cave in Anantnag district, Jammu and Kashmir, where a naturally forming ice lingam is revered as Shiva. It is reached by a seasonal pilgrimage on foot from Pahalgam or Baltal.",
+  "legend": [
+    {
+      "text": "Shiva is said to have chosen this remote cave to tell Parvati the secret of immortality, the Amar Katha. Before entering he left his belongings at successive places on the way. In the account given by the Shri Amarnathji Shrine Board he left his mount at Pahalgam, the moon at Chandanwari, his serpents at Sheshnag lake and the five elements at Panjtarni. Incredible India adds Ganesha at Mahagunas Parvat. A pair of pigeons that overheard the discourse are believed to have become immortal, and pilgrims report seeing them.",
+      "attributedTo": "Amarnath tradition, as told by the Shri Amarnathji Shrine Board and Incredible India"
+    },
+    {
+      "text": "The shrine is said to have been rediscovered by a shepherd named Buta Malik, who was given a bag of coal by a holy man; it turned to gold, and when he went back to thank the man he found the cave and the ice lingam.",
+      "attributedTo": "Local tradition, as recounted by the Shri Amarnathji Shrine Board; described as folklore without a date in Bhushan Lal Razdan's article in Greater Kashmir"
+    },
+    {
+      "text": "In the Shakti Peetha tradition, the Peetha Nirnaya Tantra edition read names a Kashmira peetha where the neck (kanthadesha) of Sati fell, with the goddess Mahamaya and the Bhairava Trisandhyeshwara, and that edition identifies Amarnath with it. The official shrine and tourism pages opened do not make this claim.",
+      "attributedTo": "Peetha Nirnaya Tantra (Shakti Peetha Stotram), as given in the Green Message online edition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early textual references",
+        "text": "A web essay on the history of the pilgrimage reports that the Nilamata Purana, a Sanskrit text on Kashmir dated by that essay to about the 6th century, already refers to the cave, and that it is described in more detail in older topographical works called the Bhringish Samhita and the Amarnatha Mahatmya, which it does not date. The same essay quotes Kalhana's chronicle the Rajatarangini, of the 12th century, as mentioning a lake of dazzling whiteness seen by people who go on pilgrimage to Amareshwara. These are secondary reports; the original verses were not read for this record, and scholars do not agree on how old some of the texts are.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          4
+        ]
+      },
+      {
+        "era": "15th century",
+        "text": "The essay and a newspaper article both report that the chronicler Jonaraja, who continued the Rajatarangini, records a visit to the tirtha by Sultan Zain-ul-Abidin, who ruled between 1420 and 1470.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          4
+        ]
+      },
+      {
+        "era": "17th century",
+        "text": "The essay also reports that the French physician Francois Bernier, travelling in Kashmir with the Mughal court in 1663, described a grotto full of wonderful ice formations some days' journey from the valley. It is a traveller's note and does not name the shrine, so the identification rests on the essay's reading.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "The shepherd story",
+        "text": "The essay treats the popular tale of a shepherd's rediscovery of the cave in the 19th century as folklore, and notes that it has no documentary proof. The shrine board retells the story as tradition, and it is kept here in the legend section.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shravan Purnima, when the pilgrimage traditionally culminates, according to the Kashmir tourism and district sites"
+  ],
+  "visiting": {
+    "bestSeason": "The cave is visited in the summer pilgrimage season, according to the government sources opened. Access outside that season was not described in them.",
+    "howToReach": "The trail begins at Pahalgam or Baltal in the Kashmir valley. Srinagar is the nearest airport and Jammu Tawi or Anantnag the nearest railheads, according to the government sources."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Amarnath Ji Shrine Board: Holy Shrine",
+      "url": "https://jksasb.nic.in/holy_shrine.html",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Amarnathji Shrine Board"
+    },
+    {
+      "title": "Anantnag Shri Amarnath Ji: Holy Pilgrimage",
+      "url": "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/anantnag/shri-amarnath-ji",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Shri Amarnath Ji",
+      "url": "https://anantnag.nic.in/tourist-place/amarnath/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "District Anantnag, Government of Jammu and Kashmir"
+    },
+    {
+      "title": "Amarnath Temple",
+      "url": "https://en.wikipedia.org/wiki/Amarnath_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Amarnath Yatra down the ages",
+      "url": "https://www.greaterkashmir.com/opinion/amarnath-yatra-down-the-ages/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Greater Kashmir (opinion piece by Bhushan Lal Razdan, 30 August 2023)"
+    },
+    {
+      "title": "Amarnath Cave",
+      "url": "https://kashmirtourismofficial.com/amarnath-cave.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Kashmir tourism site (official status not confirmed)"
+    },
+    {
+      "title": "Amarnath Yatra: historical references",
+      "url": "https://ikashmir.net/amarnath/amarnath3.html",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "ikashmir.net"
+    },
+    {
+      "title": "GEOnet Names Server: Amarnath (feature record 2537081)",
+      "url": "https://geonames.nga.mil/geon-ags/rest/services/RESEARCH/GIS_OUTPUT/MapServer/0/2537081/htmlPopup?f=html",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "US National Geospatial-Intelligence Agency"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: kashmira Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/kashmira_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified at approximate coordinate accuracy: three official sources (shrine board, Incredible India, Anantnag district) agree on the legend, the elevation and the seasonal yatra; coordinates are supported by two independent sources (NGA GEOnet Names Server and Wikipedia infobox) agreeing within about 200 m. Early history (Nilamata Purana, Rajatarangini, Jonaraja, Bernier) is reported through a secondary web essay and a newspaper article only; the original texts were not read, so confidence is capped at probable and wording is hedged. Wikipedia-only claims (Suryamati donation, Shakti Peetha membership) were removed or marked as unconfirmed. Seed name, district and Shaiva tradition confirmed; the seed city is only a route base. | Exact-data pass 2026-10-04: Exact-data pass: membership in the 51 now supported by the primary edition (Kashmira peetha identified with Amarnath, Anantnag, J&K): neck, Mahamaya, Bhairava Trisandhyeshwara. Official pages remain silent on it, so it is kept as tradition with variants. Name, place and coordinates unchanged.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "अमरनाथ गुफा",
+  "architecture": "Amarnath is a natural cave rather than a built temple. The shrine board describes the lingam as an ice stalagmite that is believed to wax and wane with the moon, accompanied by two smaller ice formations regarded as Parvati and Ganesha. Other published accounts instead explain the growth by seasonal snowmelt, with the formation building up in the early summer and shrinking afterwards. Both explanations are reported here without any attempt to reconcile them, since this record is about the shrine's place in tradition and not a geological study. The cave lies at about 3,888 metres among high ridges, and the Anantnag district page puts the height of Mount Amarnath itself at about 5,486 metres.",
+  "rebuilding": "There is no structure to rebuild. Management of the pilgrimage now rests with the Shri Amarnathji Shrine Board, which is the body that issues the official account of the shrine; its role is not described further here.",
+  "significance": "Amarnath is among the most important Shaiva pilgrimages in the Himalaya. The pilgrimage is linked in local practice to the month of Shravan, and the shrine is respected by pilgrims from across India. Amarnath is also identified in the Peetha Nirnaya Tantra edition read (Kashmira peetha, the neck of Sati, goddess Mahamaya, Bhairava Trisandhyeshwara) as a Shakti Peetha, which is why the record carries a Shakta tradition tag; none of the official pages opened makes that claim, so it is presented as tradition.",
+  "ritualsNote": "The pilgrimage is a journey on foot in summer. Sources describe two main approaches, a longer route from Pahalgam by way of Chandanwari, Sheshnag and Panjtarni, and a shorter and steeper route from Baltal. Published distances vary slightly, about 43 to 46 km from Pahalgam and 13 to 14 km from Baltal, and the arrangements for each season are set by the authorities. Dates, permits and fees are outside the scope of this record.",
+  "variants": "Ice-lingam growth is explained by the moon's cycle (shrine board, Incredible India) or by seasonal snowmelt (other published accounts). Trek distance from Pahalgam is given as 43, 45 or 46 km depending on the source, and from Baltal as 13 to 14 km. The Nilamata Purana is dated about the 6th century in one account and about the 6th or 7th century in another. A claim that Amarnath belongs to the 51 Shakti Peethas appears in an encyclopedic account and some popular lists but not in the official sources opened. An 11th-century queen's donation of tridents, reported in one encyclopedic account, was not found in any other source and is left out. Shakti Peetha identification: the Peetha Nirnaya Tantra edition read identifies the Kashmira peetha (neck, Mahamaya, Bhairava Trisandhyeshwara) with Amarnath, whereas the official pages are silent; the identification is therefore documented as tradition, not as the shrine board's position."
+}

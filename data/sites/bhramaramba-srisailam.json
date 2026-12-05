@@ -1,0 +1,166 @@
+{
+  "id": "bhramaramba-srisailam",
+  "slug": "bhramaramba-srisailam",
+  "name": "Bhramaramba Temple, Srisailam",
+  "altNames": [
+    "Bhramaramba Devi",
+    "Bhramarambika",
+    "Bhramaramba Shakti Peetham",
+    "Srisailam Bhramaramba",
+    "Brahmaramba",
+    "Bhramarambika Temple",
+    "Sri Bhramaramba Devi",
+    "Sri Bhramaramba Ammavari Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Bhramaramba",
+    "Mallikarjuna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for the Mallikarjuna Temple complex (16.07417 N, 78.86806 E)",
+      "Mapcarta, OpenStreetMap-derived Srisailam town point (16.0750 N, 78.8726 E), about 450 m away"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Srisailam",
+    "district": "Nandyal",
+    "lat": 16.07417,
+    "lng": 78.86806,
+    "note": "Both points are the temple complex or town centre; the Bhramaramba shrine within the complex was not separately pinned."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "The Bhramaramba shrine stands within the Mallikarjuna temple complex at Srisailam in the Nallamala hills, where the goddess is worshipped as the Bhramari, the deity of bees, alongside the Jyotirlinga of Shiva. Tradition counts Srisailam among the eighteen Maha Shakti Peethas.",
+  "legend": [
+    {
+      "text": "In the local devotional account, the goddess took the form of countless six-legged bees to destroy the demon Arunasura, who had a boon of protection against two-legged and four-legged beings. She stayed at Srisailam as Bhramaramba, the mother of bees.",
+      "attributedTo": "Local temple tradition, as retold in temple-affiliated and pilgrim-information sources"
+    },
+    {
+      "text": "In the Sati narrative, Vishnu divided the body of Sati and the places where parts fell became Shakti Peethas. Sources connected with the temple say the neck (one says the upper neck) fell at Srisailam. No Bhairava is named in the sources consulted.",
+      "attributedTo": "Shakti Peetha tradition as summarised by temple-affiliated sources"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early centuries CE (uncertain)",
+        "text": "Published accounts speak of a Satavahana-period inscriptional reference to the hill shrine and of Ikshvaku-period epigraphs. These claims come from summaries, not from an inscription examined here, so the dating of the Bhramaramba shrine itself is not established.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "1516 CE",
+        "text": "A temple-affiliated site credits the Vijayanagara emperor Krishnadevaraya with building the Mukha Mantapam in 1516. General accounts of the complex place major Vijayanagara additions in the 14th and 15th centuries.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri",
+    "Navaratri",
+    "Brahmotsavam",
+    "Kumbhotsavam (Kumbham festival)"
+  ],
+  "visiting": {
+    "bestSeason": "Cooler months and the festival periods of Navaratri and Maha Shivaratri are usually recommended.",
+    "howToReach": "Srisailam is reached by road through the Nallamala forest from Hyderabad and from towns in Andhra Pradesh; the shrine is a short walk or ride from the town's bus stand."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Bhramaramba Ammavari Shakti Peetham, Srisailam",
+      "url": "https://shrishailshaktipeeth.com/",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Temple-affiliated site (official status not independently confirmed)"
+    },
+    {
+      "title": "Mallikarjuna Temple, Srisailam",
+      "url": "https://en.wikipedia.org/wiki/Mallikarjuna_Temple,_Srisailam",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Bhramaramba Devi Temple Srisailam",
+      "url": "https://srisailamtourism.com/bhramaramba-devi-temple-srisailam",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Srisailam Tourism (private information site)"
+    },
+    {
+      "title": "Bhramarambika Temple in Sri Sailam",
+      "url": "https://behindeverytemple.org/hindu-temples/shakti/bhramarambika-temple/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Behind Every Temple"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Hindupedia (text attributed to Adi Shankara)"
+    },
+    {
+      "title": "Srisailam Devasthanam: temple history (Bhramaramba Devi and Mallikarjuna)",
+      "url": "https://tms.ap.gov.in/SSLBMS/cnt/History",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Andhra Pradesh Endowments (Srisailam Devasthanam)"
+    },
+    {
+      "title": "Srisailam (map feature)",
+      "url": "https://mapcarta.com/MALLIKARJUNA_SADAN_3301618",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official Devasthanam history page (tms.ap.gov.in) confirms the goddess shrine as part of the same sacred complex as Mallikarjuna and gives the neck as the body part; a temple-affiliated site and the Ashta Dasa Shakti Peetha stotra (via Hindupedia, Bhramarambika) agree. Coordinates: Wikipedia complex infobox and OSM-derived Mapcarta town point about 450 m apart (approximate). Text stays draft (below the Tier A word minimum). Caveats: Satavahana/Ikshvaku and 1516 claims rest on secondary summaries and are marked traditional/probable; the body-part attribution is from temple-affiliated sources, not the Tantrachudamani text itself. Name: Bhramaramba is the Devasthanam spelling, Bhramarambika the stotra form. Separate shrine in one complex (related link to mallikarjuna-srisailam); not a duplicate. | Exact-data pass 2026-10-04: removed altNames that belong to the combined Mallikarjuna-Devasthanam (the Jyotirlinga has its own record). Stotra verse and Peetha Nirnaya entry both read Srisailam; goddess name differs (Bhramarambika vs Mahalakshmi), recorded as variant.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The shrine lies behind the Mallikarjuna sanctum inside the walled temple complex, which has four gopurams and tall perimeter walls. The goddess is described as eight-armed and dressed in a silk sari. A Sri Yantra stands before the inner sanctum, and an image of Lopamudra, wife of the sage Agastya, is also reported within the shrine. A published account gives the walled complex as covering about two hectares, with an enclosing wall of roughly 183 by 152 m, but these figures were not checked against a survey.",
+  "rebuilding": "The complex has been repeatedly added to over the centuries; the sources consulted do not give a reliable sequence of reconstructions for the Bhramaramba shrine specifically.",
+  "significance": "Srisailam is unusual in combining a Jyotirlinga with a Shakti Peetha in one complex. The Ashta Dasa Shakti Peetha Stotram, a hymn attributed to Adi Shankara, names the goddess here as Bhramarambika. Lists of Peethas differ between texts: the Tantrachudamani and related Pithanirnaya traditions speak of 51 sites, other texts give different numbers, and the eighteen-site list is a separate tradition.",
+  "ritualsNote": "Worship follows the daily routine of the Devasthanam; consult the temple administration for current arrangements.",
+  "variants": "Peetha lists differ between texts. Srisailam appears in the eighteen-site stotra (Srishaile Bhramarambika). The Peetha Nirnaya list names Shrishaila with the neck (griva), the goddess Mahalakshmi and the Bhairava Sambarananda; sources here give the neck or upper neck as the body part and name the goddess Bhramaramba.",
+  "related": [
+    {
+      "siteSlug": "mallikarjuna-srisailam",
+      "relation": "same-complex",
+      "note": "Separate shrine of the goddess inside the same Srisailam temple complex as the Mallikarjuna Jyotirlinga."
+    }
+  ]
+}

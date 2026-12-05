@@ -1,0 +1,145 @@
+{
+  "id": "thiruputkuzhi-vijayaraghava",
+  "slug": "thiruputkuzhi-vijayaraghava",
+  "name": "Vijayaraghava Perumal Temple, Thiruputkuzhi",
+  "altNames": [
+    "Thiruputkuzhi",
+    "Thirupputkuzhi",
+    "Tiruputkuzhi",
+    "Thiruputkuli",
+    "Vijayaraghava Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vijayaraghava Perumal (Vishnu as Rama, seated with Jatayu on his lap)",
+    "Maragathavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 12699021312 (Vijayaraghava Perumal temple, Tamil name tag)",
+      "Wikipedia infobox (12.8725, 79.61889; about 15 m away)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruputkuzhi",
+    "district": "Kanchipuram",
+    "lat": 12.87242,
+    "lng": 79.61875,
+    "note": "Off the Chennai-Vellore highway about half a kilometre from Baluchetty Chattiram, 11 to 13 km west of Kanchipuram city. Accuracy approximate: the mapped OSM node's only second witness is Wikipedia-family, disclosed."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vijayaraghava Perumal temple at Thiruputkuzhi, west of Kanchipuram, is the 57th of the 108 Divya Desams, where Vishnu as Rama sits in sorrow with the dying eagle Jatayu on his lap and is said to have performed the bird's last rites.",
+  "legend": [
+    {
+      "text": "Jatayu fought Ravana to save Sita, had his wings severed, told Rama what had happened and died; Rama honoured him as a father and performed his last rites at this place. The name is explained from pul (bird) and kuzhi (pit) for the burial, and the Jatayu Theertham is said to have been created by Rama's arrow. The flagstaff and bali pitha stand outside the temple in Jatayu's honour.",
+      "attributedTo": "Temple tradition (sthala purana), as given in the HR&CE temple history and devotional accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola period, Kulottunga Chola III",
+        "text": "The HR&CE Department records more than sixty inscriptions at the temple and states that it was constructed in the time of Kulottunga Chola III, with later renovation under Pandya rulers, the Sambuvarayars and Vijayanagara-era patrons; one temple guide reads the stone structure as of the Sundara Pandyan period from the inscriptions. The inscriptions themselves were not read.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Masi Brahmotsavam (February to March)",
+    "Thai Teppotsavam float festival (January to February)",
+    "Rama Navami, Avani Pavitrotsavam, Purattasi Navaratri and Tirukkartikai"
+  ],
+  "visiting": {
+    "howToReach": "About half a kilometre from Baluchetty Chattiram off the Chennai-Vellore highway, 11 to 13 km west of Kanchipuram and about 80 km from Chennai. Darshan 07:00 to 12:00 and 16:00 to 19:00 (HR&CE).",
+    "bestSeason": "October to March.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1702"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Vijayaragava Perumal Temple, Thiruputkuzhi (HR&CE, TM001702)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1702",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "HR&CE temple history page (tid 1702)",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=1702",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt II (Periya Thirumozhi 2.7)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Periya Tirumadal)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Irandamayiram index (Periya Thirumozhi decads)",
+      "url": "http://acharya.org/dp/svDp.php?dp=2",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "OpenStreetMap node 12699021312 (Vijayaraghava Perumal temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/12699021312",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vijayaraghava Perumal temple (Dinamalar temple database)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=261",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Thiruputkuzhi (Templenet)",
+      "url": "http://www.templenet.com/Tamilnadu/df057.html",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Templenet"
+    },
+    {
+      "title": "108 Vaishnava Divya Desa Ula, 57: Thiruputkuzhi",
+      "url": "https://www.hindutamil.in/news/spirituals/900283-108-vaishnava-divya-desa-ula-57-thiruputkuzhi-vijayaragava-perumal-temple.html",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Hindu Tamil Thisai"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM001702: index and history pages opened; the history page's first section is contaminated with the adjacent Kumarakottam temple's history and was ignored; the speciality page is nearly empty) plus the Project Madurai e-texts with the acharya.org index as numbering witness. CORPUS RESOLVED: Thirumangai Alvar only, exactly two pasurams - PT 2.7.8 (named within the Tiruvidavendhai decad) and Periya Tirumadal stanza 58; full-text search of the Prabandham parts covering PT and the Madals found no other putkuzhi occurrence, and no other Alvar is credited by any opened source. POSTURE CORRECTED: the moolavar is SEATED with Jatayu on his lap (not standing). Coordinates: mapped OSM node 12699021312 agrees with Wikipedia's infobox within ~15 m; accuracy stays approximate (no non-Wikipedia witness), disclosed. TN Tourism has no page for this temple (district page opened, temple absent). Distinctness: not Thiruppullamboothangudi (Valvil Ramar, Kumbakonam). Pin 631502 per HR&CE (OSM shows 631551) - recorded, not resolved.",
+    "lastChecked": "2026-11-22"
+  },
+  "nameNative": "திருப்புட்குழி",
+  "significance": "One of the 108 Divya Desams (the 57th in HR&CE's listing), sung by Thirumangai Alvar in exactly two verses: Periya Thirumozhi 2.7.8, which names Putkuzhi within the Tiruvidavendhai decad, and Periya Tirumadal stanza 58; there is no dedicated decad. Devotional tradition also makes Thiruputkuzhi the birthplace of Yadava Prakasa, Ramanuja's first teacher, where the young Ramanuja studied. New-moon tarpan for ancestors is held specially meritorious here.",
+  "architecture": "A Dravidian temple with two enclosures and the Vijayakoti (Veerakoti) vimana over the sanctum, where the seated Vijayaraghava holds Jatayu on his lap with Sridevi and Bhudevi in reversed positions. A stone horse vahana with movable limbs is praised as a local sculpture marvel. Accounts differ on the gateway tower's tiers (three or five), so no count is given.",
+  "rebuilding": "HR&CE records Pandya, Sambuvaraya and Vijayanagara-era renovations; a modern renovation is recorded in 1955.",
+  "ritualsNote": "A fried-pulse (payaru) prasadam is associated with a fertility custom recorded by HR&CE; Amavasya pujas draw families performing ancestral rites.",
+  "variants": "Thirumangai Alvar's credit resolves to two verses inside other works (PT 2.7.8 and Periya Tirumadal 58), not a dedicated decad - devotional lists that say only 'two pasurams' are correct. The gateway tower is given as three tiers or five in different accounts. This temple is frequently confused online with Thiruppullamboothangudi (Valvil Ramar) near Kumbakonam, a different Divya Desam with its own Jatayu-related tradition; the Wikipedia article for this temple is contaminated and was not used as prose."
+}

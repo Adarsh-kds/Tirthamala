@@ -1,0 +1,145 @@
+{
+  "id": "khajuraho-yogini",
+  "slug": "khajuraho-yogini",
+  "name": "Chausath Yogini Temple, Khajuraho",
+  "altNames": [
+    "Chausath Yogini Temple, Khajuraho",
+    "Sixty-four Yogini Temple, Khajuraho"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Chausath Yoginis",
+    "Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named monument, OpenStreetMap node 7038602085 via https://mapcarta.com/N7038602085: 24.84972,79.9181; southwest of the main western temple enclosure.",
+      "UNESCO Tentative List 6804 gives Khajuraho 24d50m58.27sN,79d55m5.28sE = 24.84951944,79.91813333, about 23m away, effectively repeating the old Wikipedia 24.84952,79.91813. Independent acquisition is not documented: https://whc.unesco.org/en/tentativelists/6804/."
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Khajuraho",
+    "district": "Chhatarpur",
+    "lat": 24.84972,
+    "lng": 79.9181,
+    "note": "Approximate reference for the rectangular Yogini sanctuary, rather than the western group's ticket gate or a town centre. OSM and the published UNESCO reference agree within about 23 m, but independent coordinate acquisition is unproven. No surveyed entrance or principal cell position is claimed."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Khajuraho's Chausath Yogini Temple is a ruined granite sanctuary southwest of the Shivsagar tank in Madhya Pradesh's Chhatarpur district. Small shrine cells surround a rectangular open courtyard. Its plain stone construction and goddess dedication distinguish it from the town's more elaborate sandstone temples.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Ninth to mid-tenth century: differing stylistic datings",
+        "text": "Devangana Desai proposes about 900 CE, while national tourism assigns the ninth century. Vidya Dehejia instead argues for the mid-tenth century from sculpture style. These estimates establish an early medieval sanctuary, without securely fixing a foundation year or founder.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "era": "Nineteenth-century archaeological documentation",
+        "text": "Desai reports that Cunningham recorded three goddess images here in 1865: the principal Durga-Mahishasuramardini, labelled Hinghalaja, and the flanking Brahmani and Maheshvari. Her account places these sculptures in the site museum. This is a documented historical arrangement, not a claim that all original yoginis remain in their cells.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Protected heritage",
+        "text": "ASI lists the Chausath Jogini Temple at Khajuraho among centrally protected monuments. NMA's Jabalpur-circle inventory includes it within the Khajuraho World Heritage group and gives 30 April 1953 as the group's monument notification date. UNESCO records the group's inscription in 1986.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri: a local procession to the Yogini shrine is described in Desai's 2000 account"
+  ],
+  "visiting": {
+    "howToReach": "Reach Khajuraho and continue to the separate Yogini sanctuary southwest of Shivsagar, near Airport Road. It is outside the main concentration of western-group temples, so confirm the final approach locally. Check current ASI or government visitor information for access; historical guidebook prices and hours are not current guarantees.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/madhya-pradesh/khajuraho/chausath-yogini-temple-khajuraho-madhya-pradesh"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chausath Yogini Temple, Khajuraho",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/khajuraho/chausath-yogini-temple-khajuraho-madhya-pradesh",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Khajuraho, Devangana Desai,2000, especially pages 64-65 and 71",
+      "url": "https://ru.djvu.online/file/Hv5BonZXode36",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Oxford University Press scholarly guide; readable online transcription"
+    },
+    {
+      "title": "List of Centrally Protected Monuments, Jabalpur Circle, entry 14 at Khajuraho",
+      "url": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Archaeological Survey of India, PDF page 55"
+    },
+    {
+      "title": "Monuments of Jabalpur Circle, Category I, pages 2-3",
+      "url": "https://www.nma.gov.in/WriteReadData/RTF1984/1682932755.pdf",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "National Monuments Authority; scanned inventory read directly"
+    },
+    {
+      "title": "Khajuraho Group of Monuments, World Heritage property 240",
+      "url": "https://whc.unesco.org/en/list/240/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Serial nomination of Chausath Yogini Temples, Tentative List 6804",
+      "url": "https://whc.unesco.org/en/tentativelists/6804/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "UNESCO World Heritage Centre, India submission"
+    },
+    {
+      "title": "Chausath Yogini Temple: named monument map",
+      "url": "https://mapcarta.com/N7038602085",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap node 7038602085"
+    },
+    {
+      "title": "Yogini: Cult and Temples, Vidya Dehejia, 1986, pages 115-117",
+      "url": "https://www.scribd.com/document/768474598/1Vidya-Dehejia-Yogini-Cult-and-Temples-a-Tantric-Tradition-National-Museum-Publications-Division-1986",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "National Museum; readable book transcription"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official tourism, ASI protection inventory and independent Desai scholarly account establish identity and qualified early chronology. NMA Category I scan, pages 2-3, directly names Chausath Yogini in the inscribed Khajuraho group; distinguish this from 2025 tentative serial submission. NMA public PDF downloaded with authorised escalation after sandbox failure; embedded scans inspected. Preserve 65/67 count discrepancy and avoid unconfirmed 35-survivor or 885 precision. Desai records Navratri visits; do not claim no worship simply because ruins lack original images. OSM named monument and UNESCO point agree within 23 m but acquisition independence unproven, approximate under D 15. Commons photographic leads could not be opened; one indexed 2023 camera GPS is kilometres away and not adopted. ASI Temple Survey page 502 not counted as opened; modern AI travel summaries excluded. Stable slug, tiers, images and circuits preserved. Evidence:research/five-sites-khajuraho-yogini-to-chitrakoot-2026-11-07.md. Directly read Dehejia pages 115-117 supplies an alternative mid-tenth-century stylistic date; retained explicitly.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The sanctuary occupies a low rocky rise and uses large granite blocks. Its small cells have simple door openings and individual superstructures around an open rectangular court; the court's openness does not mean every cell was originally roofless. One cell is larger than the others. Desai records a northeast orientation, rather than the usual east-west axis of Khajuraho's principal temples. Many cells and their images have been lost.",
+  "significance": "The temple preserves an early goddess sanctuary within Khajuraho's religious landscape. Its rectangular arrangement contrasts with well-known circular yogini sanctuaries elsewhere. Its inclusion in the inscribed Khajuraho group is distinct from the separate 2025 serial Chausath Yogini Tentative List proposal, which also names it.",
+  "rebuilding": "The surviving enclosure is fragmentary. A complete original sculptural programme or dated sequence of repairs was not established, and the present ruins should not be described as an intact ninth-century sanctuary.",
+  "ritualsNote": "Desai describes village women taking pots of sprouted grain to the Yogini or Jagadamba shrine during Navratri. This dated observation supports continued local devotional associations, but does not establish a current daily worship schedule or an unchanged medieval ritual practice.",
+  "variants": "National tourism describes 65 original shrines; Desai's architectural account gives 67 cells, including a larger principal cell. The conventional name Chausath means 64 yoginis and does not resolve that architectural tally. A fresh measured inventory was not undertaken, so neither an exact original total nor the frequently repeated 35-survivor count is presented as newly confirmed. Desai proposes about 900 CE; Dehejia favours the mid-tenth century. A precise foundation year remains unestablished."
+}

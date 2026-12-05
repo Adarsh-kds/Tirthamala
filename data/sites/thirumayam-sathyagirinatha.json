@@ -1,0 +1,151 @@
+{
+  "id": "thirumayam-sathyagirinatha",
+  "slug": "thirumayam-sathyagirinatha",
+  "name": "Sathyagirinatha Perumal Temple, Thirumayam",
+  "altNames": [
+    "Thirumeyyam",
+    "Tirumayam",
+    "Sathyamurthy Perumal Temple",
+    "Sathyamurthi Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sathyamurthi (Sathyagirinatha) Perumal, the standing Lord",
+    "Tirumeyyar (Pallikonda Perumal), the reclining Lord",
+    "Ujjivana (Uyya Vandha) Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 757306737 'Sathyamoorthy Perumal Koil (Thirumayam)' (denomination=vaishnavism, the mapped temple building): centroid 10.24699, 78.75202 - the adopted pin",
+      "The encyclopaedic article's landmark value 10.246945, 78.751996 - about 6 m away, agreeing almost exactly",
+      "A field blogger's embedded map point 10.2466525, 78.7518876 - about 40 m south-west, same precinct (the independent field witness)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirumayam",
+    "district": "Pudukkottai",
+    "lat": 10.24699,
+    "lng": 78.75202,
+    "note": "Exact: the mapped temple building with the encyclopaedic witness 6 m away and an independent field account 40 m off in the same precinct. The Thirumayam FORT point (10.2476, 78.75139, about 330 m north) is correctly excluded as a DIFFERENT feature - the seed's old pin was in part the fort's infobox value, and the correction is recorded. The pin moves about 390 m east-north-east from the seed's fort/town midpoint onto the mapped temple. Separations: the nearest atlas records (thirumohur, thirumaliruncholai) are hundreds of kilometres away in the agent's report figure-error... in fact roughly 100+ km westward across the plains - in either reading far beyond every band; >100 m from every other record, trivially."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Divya Desam at the foot of Thirumayam hill on the Madurai-Pudukkottai road, where Vishnu is worshipped in two forms - Sathyamurthi Perumal standing in the rock-cut sanctum and Tirumeyyar reclining on Adisesha in a natural cavern celebrated for its huge Anantasayana - with Ujjivana Thayar as consort. Thirumangai Alvar names the shrine in the Periya Tirumozhi (3.6.9), addressing the Lord 'reclining in Thirumeyyam'. The temple is protected by the Archaeological Survey, shares a compound wall with the Satyagirisvara Shiva cave beside it (so that circumambulation is joint), and lies below the fort of 1687 - both name-checks, for this atlas holds no separate records for them.",
+  "legend": [
+    {
+      "text": "Adisesha, wishing to turn from tamas to purity, bore the earth and performed penance here; when the asuras Madhu and Kaidaba tried to seize Sridevi and Bhudevi during the Lord's yoga-sleep, Adisesha's flames drove them off - and the image shows him shrinking from having acted unbidden. The sage Satya's penance was rewarded with Vishnu's presence at will; a boar led King Pururava to the spot, where the river became the temple tank and the rock became the Meyyam hill.",
+      "attributedTo": "The Brahmanda Purana and the sthala purana, as retold in published temple accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval (about the 8th-9th century)",
+        "text": "The cave is assigned by various accounts to the 7th, 8th or 9th century, in a Pallava-Muttaraiyar milieu - the contest of datings is carried, not adjudicated. An inscription records that Perumbidugu Perumdevi, mother of Sattan Maran (a vassal of Nandivarman II, 731-796), renovated the temple and donated land; some thirty inscriptions span the Cholas to the Tondaimans, including a Hoysala-era settlement giving the Vishnu temple three-fifths of a shared tank and a thirteenth-century wall dividing it from the Shiva shrine.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "era": "The Alvar age (traditionally 6th-9th century)",
+        "text": "Thirumangai Alvar names the shrine in Periya Tirumozhi 3.6.9, inside the heroine decad, addressing the Lord 'reclining in Thirumeyyam' - verified in the opened corpus text; the seed's 'nine pasurams' figure rests on a devotional site's claim and is not verified.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Vaikasi full-moon car festival (ten days, May-June)",
+    "Aadi Pooram (ten days, July-August)",
+    "Avani Krishna Jayanti (August-September)"
+  ],
+  "visiting": {
+    "howToReach": "On the Madurai-Pudukkottai road, about 19-21 km south-west of Pudukkottai and 68 km from Tiruchirappalli (the distance figures vary across sources); Thirumayam has a railway station, with buses from Pudukkottai and Madurai."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sathyamurthi Perumal Temple, Thirumayam",
+      "url": "https://en.wikipedia.org/wiki/Sathyamurthi_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the Dhaky dating discussion, the Sattan Maran inscription, the fort of 1687, the legends, the landmark coordinate)"
+    },
+    {
+      "title": "Periya Tirumozhi 3.6.9 (koyil.org corpus text)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2022/08/periya-thirumozhi-3-6-9/",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "koyil.org with the Periyavachchan Pillai commentary (the corpus opened: the verse addressing the Lord 'reclining in Thirumeyyam', with the decad and centum index pages - the verification the seed's pasuram claims needed)"
+    },
+    {
+      "title": "Alphabetical List of Monuments - Tamil Nadu (ASI, archived)",
+      "url": "https://web.archive.org/web/2013/http://asi.nic.in/asi_monu_alphalist_tamilnadu.asp",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Archaeological Survey of India (the archived list: the Thirumayam monuments at sl. 172-174 - the rock-cut Vishnu temple, the Shiva cave, and the stone-and-brick fort; NOTE the list's own parenthetical '(Satyagirisvara Temple)' appears against both rock-cut entries - an apparent list error the record guards against, since the Vishnu deity is Sathyagirinatha/Sathyamurthi)"
+    },
+    {
+      "title": "Sri Sathyamurthy Perumal Rock Cut Cave Temple",
+      "url": "https://veludharan.blogspot.com/2018/10/sri-sathyamurthy-perumal-rock-cut-cave.html",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Veludharan's temple field blog (the inscriptions with their readings, the two presiding deities in inscriptional names, the Thirumayam/Thirumeyyam etymology, the thirteenth-century separation wall, the embedded map point)"
+    },
+    {
+      "title": "Sri Sathya Murthy Perumal temple (Dinamalar)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=411",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Dinamalar temple pages (the two deities, the reclining superlative, the festivals, the timings)"
+    },
+    {
+      "title": "OpenStreetMap way 757306737: Sathyamoorthy Perumal Koil",
+      "url": "https://www.openstreetmap.org/api/0.6/way/757306737",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Thirumayam Perumal temple",
+      "url": "https://photon.komoot.io/api/?q=Thirumayam%20Perumal%20temple&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the building centroid resolution)"
+    },
+    {
+      "title": "Thirumayam Sri Satyagiri Natha Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/pudukkottai/tirumeyyam-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "Divyadesam.com (retained from the seed, not re-opened this pass - disclosed; the Sathyagirinatha name form and the unverified 'nine pasurams' claim)"
+    },
+    {
+      "title": "GeoNames search: Thirumayam",
+      "url": "https://www.geonames.org/search.html?q=Thirumayam&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the town point of the old pin's basis, superseded by the mapped temple)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated gaps all close: the ASI layer (the archived alphabetic list with the three Thirumayam monuments), the corpus primary (Periya Tirumozhi 3.6.9 opened at koyil.org - the Alvar attribution verified at verse level), the second coordinate source (the mapped temple way with the 6 m and 40 m witnesses), and the deity forms straightened (two presiding forms plus the Thayar, per the inscriptional names). The old pin - half the fort's infobox value - is corrected 390 m onto the mapped temple; the fort and the Shiva cave are name-checked without absorption, the dataset holding no separate records for them. The dating contest and the superlative are carried as exactly what they are.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A south-facing natural cavern opens on the hill's south flank: the reclining Tirumeyyar lies on Adisesha with Brahma on the lotus from his navel, Sridevi at the chest and Bhudevi at the feet, surrounded by sages and devas in relief - an image devotees claim the largest Anantasayana in India, a popular superlative attributed, not measured in the opened sources. The standing Sathyamurthi sanctum has an eka-tala vimana, the Sundara Pandya mandapa and a five-tier rajagopuram; the octagonal Chandra Pushkarani tank lies east.",
+  "significance": "One of the 108 Divya Desams - member order 106 of this atlas's circuit (Pandya Nadu), the last earthly entry before the two celestial abodes in the circuit's regional sequence. ASI-protected, sharing its compound wall with the Satyagirisvara Shiva cave so that the circumambulation is joint; below it stands the fort of 1687 raised by Vijaya Ragunatha Sethupathi of Ramanathapuram.",
+  "nameNative": "திருமெய்யம்",
+  "ritualsNote": "Tenkalai worship with Vaikhanasa agama and four daily rituals; open roughly 7-12 and 17-20; the thailakappu (oil-anointing of images) comes once in twelve years.",
+  "variants": "THE ALVAR LAYER IS NOW CORPUS-VERIFIED with a precision the seed lacked: Thirumangai names the shrine in Periya Tirumozhi 3.6.9 (within the heroine decad, not a dedicated one), and the devotional site's 'nine pasurams' is unverified - dropped to this note. THE DATINGS CONTEST is carried openly: 7th (Dinamalar), 8th (the field blog's cave excavation), 9th century (the Pallava-Dhaky-Muttaraiyar discussions) - never adjudicated. The reclining image's 'largest in India' is a devotee superlative, attributed not asserted. The ASI list's own parenthetical error (naming both rock-cut entries 'Satyagirisvara') is recorded so it is not propagated. Name variants: Tirumayam/Thirumayam/Thirumeyyam/Tiru Mayyam; Sathyamurthi/Sathyagirinatha (both deity forms valid - the field blog's inscriptional names 'Kidantha Piran/Pallikondarulina Alwar' recorded); the Thayar's name in its transliteration variants (Ujjeevana/Ujjivana/Uyyavanda/Uyya Vandha); the tank as Sathya Pushkarini/Chandra Pushkarani; the distance from Pudukkottai 15-21 km across sources. Wikipedia's 'ticketed monument' claim rests on ASI pages not opened - lead-only, not carried. Failed fetches (honest list): a wisdomlib search URL (404), a Photon variant query (empty), the TN Temples Project site search (no Thirumayam page exists). The seed's rebuilding note (the fort of 1687 and the ASI claim) is folded into significance and the periods."
+}

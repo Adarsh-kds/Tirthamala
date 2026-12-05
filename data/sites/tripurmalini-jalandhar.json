@@ -1,0 +1,162 @@
+{
+  "id": "tripurmalini-jalandhar",
+  "slug": "tripurmalini-jalandhar",
+  "name": "Devi Talab Mandir (Tripurmalini), Jalandhar",
+  "altNames": [
+    "Devi Talab Mandir",
+    "Tripurmalini Shakti Peeth",
+    "Tripuramalini Devi Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Tripurmalini (Tripuramalini)",
+    "Bhishana (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikimedia Commons, Devi Talab Mandir category Q26258391: 31°20′37″N,75°34′59″E = 31.34361111,75.58305556; https://commons.wikimedia.org/wiki/Category:Devi_Talab_Mandir; inherited Wikimedia object coordinate, not independent of Wikipedia",
+      "Temple committee contact page Google embed names Devi Talab Mandir feature 0x391a5a650fce9077:0x3f79e0105477f0f; viewport centre 31.3435472,75.5827769 is about 28m southwest, not a surveyed shrine coordinate; https://shreedevitalabmandir.org/contact-us.php"
+    ],
+    "state": "Punjab",
+    "city": "Jalandhar",
+    "district": "Jalandhar",
+    "lat": 31.34361,
+    "lng": 75.58306,
+    "note": "Approximate reference for the Devi Talab temple complex on Tanda Road in Jalandhar. The Tripurmalini shrine is within the complex; this pin does not identify its individual sanctum or an accessible entrance. Follow local signs or ask the temple staff for that shrine."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Devi Talab Mandir is a goddess-temple complex around a sacred tank in Jalandhar, Punjab. Its Tripurmalini shrine is identified in current temple and government accounts with the Jalandhara Shakti Peetha, while the precinct is also a longstanding centre of classical music.",
+  "legend": [
+    {
+      "text": "In the Shakti Peetha tradition, Sati's body was divided by Vishnu's discus and its fallen parts became sacred places. The Pithanirnaya verses name a breast at Jalandhara, with Tripuramalini as goddess and Bhishana as Bhairava. The temple committee and national tourism account specify the right breast; other received lists differ.",
+      "attributedTo": "Pithanirnaya verses 8-9 in the Green Message edition; Devi Talab temple committee and Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "From 1875: musical tradition",
+        "text": "The district administration dates the first Harballabh Sangeet Sammelan at Devi Talab to 1875. Independent reporting describes Baba Harivallabh's gathering in memory of his teacher Swami Tuljagiri. This dates the musical tradition, rather than the foundation of every shrine in the complex.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Modern redevelopment",
+        "text": "The district records renovation of the old tank and construction of a new central temple. A 2017 Tribune feature dates that later mandir to 1973. This should be distinguished from the older sacred site and the approximate two-century age given in tourism descriptions.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri and Mata ki Chowki gatherings",
+    "Harballabh Sangeet Sammelan, traditionally held in December"
+  ],
+  "visiting": {
+    "howToReach": "The complex is on Tanda Road in Jalandhar's Shiv Nagar area. Jalandhar City railway station provides a convenient approach, followed by local road transport. Within the precinct, ask specifically for Maa Tripurmalini Mandir.",
+    "officialUrl": "https://shreedevitalabmandir.org/contact-us.php"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mandir at a glance: Shakti Peetha tradition and committee",
+      "url": "https://shreedevitalabmandir.org/mandir-at-glance.php",
+      "type": "official",
+      "publisher": "Shree Devi Talab Mandir Prabandhak Committee, Jalandhar",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devi Talab Temple, Jalandhar",
+      "url": "https://www.incredibleindia.gov.in/en/punjab/jalandhar/devi-talab-temple",
+      "type": "official",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Places of Interest: Devi Talab and the older Kali shrine",
+      "url": "https://jalandhar.nic.in/places-of-interest/",
+      "type": "official",
+      "publisher": "Jalandhar District Administration, Government of Punjab",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Culture and Heritage: Harballabh Sangeet Sammelan",
+      "url": "https://jalandhar.nic.in/culture-heritage/",
+      "type": "official",
+      "publisher": "Jalandhar District Administration, Government of Punjab",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Music at guru's feet, 17 December 2017",
+      "url": "https://www.tribuneindia.com/news/archive/kaleidoscope/music-at-guru-s-feet-514391/",
+      "type": "secondary",
+      "publisher": "Aparna Banerji, The Tribune",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Pithanirnaya: Shakti Peethas, Sanskrit text and translation, verses 8-9",
+      "url": "https://www.greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "publisher": "Green Message, online edition",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shakti-Pithas: The Sacred Sites of the Goddess in India, Appendix: Pithanirnaya and comparative catalogue",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111243979-009/pdf",
+      "type": "primary",
+      "publisher": "Friederike Grenner, De Gruyter, 2026",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Maa Tripurmalini Ji: named shrine within the precinct",
+      "url": "https://shreedevitalabmandir.org/maa-tripurmalini.php",
+      "type": "official",
+      "publisher": "Shree Devi Talab Mandir Prabandhak Committee, Jalandhar",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Navratri Chowki Schedule: October 2024 archive",
+      "url": "https://shreedevitalabmandir.org/schedule.php",
+      "type": "official",
+      "publisher": "Shree Devi Talab Mandir Prabandhak Committee, Jalandhar",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Reach Us: address and named map embed",
+      "url": "https://shreedevitalabmandir.org/contact-us.php",
+      "type": "official",
+      "publisher": "Shree Devi Talab Mandir Prabandhak Committee, Jalandhar",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devi Talab Mandir: object coordinate",
+      "url": "https://commons.wikimedia.org/wiki/Category:Devi_Talab_Mandir",
+      "type": "lead",
+      "publisher": "Wikimedia Commons",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity and shrine-versus-complex scope checked against the committee's named Tripurmalini page, archived Navratri programme, national tourism and district material. Primary Pithanirnaya verses and Grenner's 2026 scholarly appendix distinguish textual names from competing modern identifications. D25 adopted current Jalandhar identification with right/left and regional alternatives explicit. History separates the 1875 music tradition, reported 1973 later mandir and approximate older-site age; no exact original foundation or founder asserted. Unsourced banyan-vow detail and hardcoded transport services removed. Wikimedia complex point retained with committee's named map/address corroboration, but embed viewport and copied coordinates are not independent surveys: D15 approximate, no individual Tripurmalini sanctum pin claimed. Existing slug, tier, images and circuits preserved; no legacy devitalabmandir.com link used.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The tank and the temple at its centre form the complex's principal visual setting. An older Kali shrine stands beside the tank, and the precinct includes an Amarnath cave representation. The committee lists Maa Tripurmalini separately among the shrines, so a visit to the central building should not be assumed to cover every sacred space.",
+  "significance": "The living Tripurmalini identification is supported by the temple committee and national tourism material. Scholarly catalogues also preserve other identifications of Jalandhara Peetha; the present article concerns the established Jalandhar pilgrimage without claiming that one modern shrine resolves all textual geography.",
+  "variants": "The committee and Incredible India describe the right breast; the Pithanirnaya verses read specify a breast without a side. Friederike Grenner's comparative catalogue lists the left breast and several proposed Jalandhara locations, including Devi Talab in Jalandhar and sites in the Kangra region. Verification follows the present Jalandhar identification under D25 and does not establish exclusive scriptural geography.",
+  "ritualsNote": "Goddess worship and devotional singing continue alongside the precinct's classical-music tradition. The committee's published Navratri programme distinguishes gatherings outside Maa Tripurmalini Mandir from those in the main darbar. Check its current announcements for arrangements."
+}

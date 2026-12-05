@@ -1,0 +1,109 @@
+{
+  "id": "thiruvithuvakodu-abhayapradhan",
+  "slug": "thiruvithuvakodu-abhayapradhan",
+  "name": "Abhayapradhan Temple, Thiruvithuvakodu",
+  "altNames": [
+    "Thirumittakode Anchumoorthi Temple",
+    "Thirumittacode",
+    "Thiruvithuvakkodu",
+    "Thiruvithuvakkottu",
+    "Uyyavandha Perumal Temple",
+    "Uyyavantha Perumal Temple",
+    "Abhaya Pradhan"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Uyyavandha Perumal (Abhayapradhan, Vishnu)",
+    "Vithuvakkottuvalli (Padmapani Nachiyar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Thirumittakode Anchumoorthi Temple article, https://en.wikipedia.org/wiki/Thirumittakode_Anchumoorthi_Temple : 10.783112, 76.184295; coordinate publication only, not an independent survey"
+    ],
+    "state": "Kerala",
+    "city": "Thiruvithuvakodu (Thirumittakode), near Pattambi",
+    "district": "Palakkad",
+    "lat": 10.78311,
+    "lng": 76.1843,
+    "note": "Reference for the Anchumoorthi temple complex, not a surveyed Vishnu sanctum or confirmed entrance. Official sources corroborate the locality beside the Bharathappuzha, but an independently established second shrine-level coordinate is still lacking."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Abhayapradhan, also called Uyyavandha Perumal, is the Vishnu shrine of the Thirumittakode Anchumoorthi temple near Pattambi in Kerala. Identified with the Divya Desam of Thiruvithuvakkodu, it stands beside the Bharathappuzha and is celebrated in Kulasekhara Alvar's devotional poetry.",
+  "legend": [
+    {
+      "text": "Local tradition connects the four Vishnu images with worship by the Pandavas during their exile. Another devotional account associates the place with King Ambarisha and the Lord's manifestation in four forms. These stories explain the sanctuary's religious meaning; they do not establish an archaeological construction date.",
+      "attributedTo": "Temple traditions recorded by Kerala's Revenue Department and the Guide to 108 Divya Desams reproduced with the Thiruvithuvakkodu verse commentary"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early eleventh century",
+        "text": "Gopi Krishnan G.'s University of Calicut study discusses an inscription assigned to 1028 CE, in Ravi Kota's eighth regnal year. It records an endowment and preserves the name Tiruvittavakkodu. The study identifies the recipient shrine as Matevar, or Shiva, so the record supports the medieval history of the wider complex rather than dating the present Vishnu building.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ],
+    "notes": "The foundation and surviving buildings have not been securely dated. The Pandava association belongs to sacred tradition, while inscriptional evidence concerns the complex's historical activity."
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach Thirumittakode by local road from Pattambi in Palakkad district. Ask for the Anchumoorthi temple beside the Bharathappuzha; the riverbank sanctuary should not be confused with the wider village or its administrative offices. Confirm current access and observances with the temple locally.",
+    "officialUrl": "https://thirumittacodepanchayat.lsgkerala.gov.in/en/node/20"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thirumittakkode 1 village: Anchumoorthi temple",
+      "url": "https://landrevenue.kerala.gov.in/core/Office_websites/profile.php?nm=1321Thirumittakkode1villageoffice",
+      "type": "official",
+      "publisher": "Revenue Department, Government of Kerala",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "The Growth of Vaisnavism in Medieval Kerala: A Reconstruction from Archaeological and Literary Records (2012), pp. 93-94, notes p. 109",
+      "url": "https://scholar.uoc.ac.in/bitstreams/026417e6-253a-4485-83fc-a95f4f82c796/download",
+      "type": "primary",
+      "publisher": "Gopi Krishnan G., University of Calicut",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Thiruvithuvakkodu: verse 69 and attributed Divya Desam guide",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876080.html",
+      "type": "secondary",
+      "publisher": "Wisdom Library; attributed commentaries and T. Sampath Kumaran guide",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "History of Thirumittacode Grama Panchayat",
+      "url": "https://thirumittacodepanchayat.lsgkerala.gov.in/en/node/20",
+      "type": "official",
+      "publisher": "Thirumittacode Grama Panchayat, Government of Kerala",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Thirumittakode Anchumoorthi Temple: coordinate reference",
+      "url": "https://en.wikipedia.org/wiki/Thirumittakode_Anchumoorthi_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Reviewed 2026-11-06 against local-government recognition, Gopi Krishnan's 2012 scholarly thesis and attributed devotional commentary. Distinguished Vishnu's Divya Desam identity from the wider Shiva-Vishnu complex. The 1028 inscription concerns Matevar/Shiva and is not a Vishnu foundation date; no modern-building age asserted. Precise annual calendar omitted. Location remains approximate under D15: official locality corroboration plus a re-opened published temple point, but no proven independent second coordinate. Rejected the Divya Desam list's unrelated 10.36070,76.83654 point and a Commons photograph with contradictory/UAE EXIF. Panchayat map page and PDF screenshot were inaccessible; only readable thesis text used. Evidence and access limitations: research/five-sites-abhayapradhan-to-aravindalochana-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "nameNative": "திருவித்துவக்கோடு",
+  "significance": "Kulasekhara Alvar praises Thiruvithuvakkodu in the Perumal Tirumozhi. Its place in the Divya Desam tradition rests on that devotional association; local official descriptions also recognise the complex's Shaiva worship. The atlas entry follows the Vishnu shrine's identity while acknowledging the wider sanctuary.",
+  "architecture": "The name Anchumoorthi refers to five principal images: four of Vishnu and one of Shiva. Devotional descriptions present Uyyavandha Perumal standing and facing south, with the consort called Vithuvakkottuvalli or Padmapani Nachiyar. The shared complex should be distinguished from a single isolated Vishnu shrine."
+}

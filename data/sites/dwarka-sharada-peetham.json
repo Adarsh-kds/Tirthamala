@@ -1,0 +1,110 @@
+{
+  "id": "dwarka-sharada-peetham",
+  "slug": "dwarka-sharada-peetham",
+  "name": "Dwarka Sharada Peetham",
+  "altNames": [
+    "Kalika Math",
+    "Kalika Matha",
+    "Shri Dwarka Sharada Peeth",
+    "Western Amnaya Matha",
+    "Paschimamnaya Matha"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Sharada (Saraswati)",
+    "Siddheshwara",
+    "Bhadrakali"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikimedia Commons category Dwarka Sharada Peetham, Wikidata Q5317801-derived object location: 22d14m15.37sN,68d58m2.46sE =22.23760278,68.96735; https://commons.wikimedia.org/wiki/Category:Dwarka_Sharada_Peetham",
+      "Devbhumi Dwarka district Shardapith Temple page independently places the monastery adjacent to Jagat Mandir but supplies no coordinate or survey. Commons/Wikidata is one cartographic family; its photography page supplies no independent camera GPS. Old GeoNames/Wikivoyage values describe the town, not the matha."
+    ],
+    "state": "Gujarat",
+    "city": "Dwarka",
+    "district": "Devbhumi Dwarka",
+    "lat": 22.2376,
+    "lng": 68.96735,
+    "note": "Approximate reference for Sharada Peetham beside Dwarkadhish's Jagat Mandir in Dwarka. The named monastery coordinate is a community mapping reference, not a surveyed entrance. The matha and the Krishna temple are distinct religious institutions in the same pilgrimage setting."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Dwarka Sharada Peetham is an Advaita Vedanta monastery beside the Dwarkadhish temple in Gujarat. Also called Kalika Matha or Paschimamnaya Peetham, it is the western seat in the traditional four-direction scheme attributed to Adi Shankara and is associated with the Sama Veda.",
+  "legend": [
+    {
+      "text": "Advaita monastic tradition tells of Shankara establishing teaching seats in the four directions and placing disciples in charge. Dwarka represents the west, alongside Sringeri in the south, Puri in the east and Jyotirmath in the north. This sacred institutional genealogy expresses the transmission of Vedic learning and the teaching of nonduality.",
+      "attributedTo": "Advaita monastic tradition presented by Sringeri Sharada Peetham and the Amnaya Stotram"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional foundation and historical limits",
+        "text": "The monastery's foundation is attributed to Shankara, but no exact founding year is established here. Scholarly study distinguishes his surviving philosophical works from biographies written centuries later and treats the establishment of the monastic network as an attribution. A date assigned to Shankara's life cannot by itself date the present monastery buildings.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "notes": "The living monastic institution, its traditional genealogy and the age of the surviving buildings are separate historical questions. The opened evidence establishes the institution and its affiliations without a dated account of the present structure's construction."
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Reach Dwarka by road or rail, then continue to the Jagat Mandir neighbourhood. Jamnagar and Porbandar provide airport approaches followed by road travel. Ask locally for Sharada Peetham, since the monastery is a separate destination beside the Krishna temple.",
+    "officialUrl": "https://devbhumidwarka.nic.in/tourist-place/shardapith-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shardapith Temple: monastery identity, setting and access",
+      "url": "https://devbhumidwarka.nic.in/tourist-place/shardapith-temple/",
+      "type": "official",
+      "publisher": "Devbhumi Dwarka District Administration, Government of Gujarat",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "The Amnaya Peethams: institutional account of the four seats",
+      "url": "https://www.sringeri.net/history/amnaya-peethams",
+      "type": "official",
+      "publisher": "Dakshinamnaya Sri Sharada Peetham, Sringeri",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shankara, section1 Life and Works",
+      "url": "https://plato.stanford.edu/entries/shankara/",
+      "type": "primary",
+      "publisher": "Neil Dalal, Stanford Encyclopedia of Philosophy",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Amnaya Stotram, western seat verses4-7, IAST transcription",
+      "url": "https://stotranidhi.com/en/amnaya-stotram-in-english/",
+      "type": "primary",
+      "publisher": "Stotra Nidhi, traditional text transcription",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Dwarka Sharada Peetham: named monastery object location",
+      "url": "https://commons.wikimedia.org/wiki/Category:Dwarka_Sharada_Peetham",
+      "type": "lead",
+      "publisher": "Wikimedia Commons, Wikidata contributors",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District monastery page, independent Sringeri institutional account, Neil Dalal's scholarly SEP entry and actual Amnaya Stotram verses4-7 directly read. District's contradictory eighth/ninth-century,491AD and250-year assertions are not historical evidence for an exact foundation. Main matha website returned only a JavaScript shell; it is not used as substantive evidence or retained as visitor contact. Alternative dwarakasharadapeetham.org page read as discovery only; provenance not established, not adopted. Stotra transcription is evidence of a tradition, not an authenticated Shankara autograph or contemporary foundation record. Removed old claim that Hastamalaka is universally standard; actual opened Sringeri list and stotra give Padmapada. Added Sharada/Saraswati and explained deity framework. Removed unsupported four-storey/dome/mural details and placeholder visiting fields. Matha-specific Commons/Wikidata coordinate replaces town-centre point about210m north; D15 approximate with one acquired cartographic family and independent district spatial description. Photograph metadata contains no independent GPS; no second survey claimed. Stable slug, monastery kind, tradition, tier, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The monastery forms part of the pilgrimage neighbourhood immediately beside Jagat Mandir. The district describes it as a centre for Sanskrit learning and the preservation of religious culture, connected with Sharada, the goddess Saraswati.",
+  "significance": "The Amnaya Stotram's western-seat passage links Dwarka with Siddheshwara, Bhadrakali, the Gomati sacred waters, the Sama Veda and the Upanishadic statement Tattvamasi. These are associations within a traditional monastic framework, rather than a list of independently identified shrines inside the building. Advaita study seeks recognition of the nonduality of the self and ultimate reality.",
+  "variants": "The district's dedication to Sharada/Saraswati and the Amnaya Stotram's Siddheshwara-Bhadrakali associations describe different aspects of the institution's sacred framework. The opened stotra recension and Sringeri's institutional list name Padmapada for Dwarka; the first-teacher assignment is not asserted as an independently established historical fact. Published foundation chronologies also vary, so no exact year is adopted."
+}

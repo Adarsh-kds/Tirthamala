@@ -1,0 +1,172 @@
+{
+  "id": "thirukkaragam-karunakara",
+  "slug": "thirukkaragam-karunakara",
+  "name": "Thirukkaragam Temple, Kanchipuram",
+  "altNames": [
+    "Thirukkaragam",
+    "Tirukkaragam",
+    "Thirukaaragam",
+    "Thirukaragam",
+    "Karunakara Perumal Shrine"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Karunakara Perumal (Vishnu)",
+    "Padmamani Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 12741785971 'Karunagara Perumal' (12.8389366, 79.7050946; amenity=place_of_worship, inside the Ulagalantha complex, about 18 m from the complex's own OSM node)",
+      "Complex witnesses: Wikipedia infobox (12.83917, 79.70500) and the TN Tourism map point (12.838999, 79.705003)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "note": "Shrine-within-complex: the pin moves off the shared Ulagalandha placeholder onto the mapped Karunagara Perumal shrine node, deliberately de-conflicting it from the parent and sibling records; accuracy stays approximate because the witness set is shrine-level OSM plus complex-level corroboration. A devotional guide's pin ~185 m south-west is an outlier and is rejected.",
+    "lat": 12.838937,
+    "lng": 79.705095,
+    "district": "Kanchipuram"
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thirukkaragam is one of the 108 Divya Desams, enshrined today as the Karunakara Perumal sannidhi within the Ulagalantha (Trivikrama) Perumal temple complex at Kanchipuram — one of four Divya Desams sheltered in that single enclosure, alongside Thiruooragam, Thirukkarvanam and Thiruneeragam. Vishnu is worshipped as Karunakara Perumal ('abode of compassion') with Padmamani (Ramamani) Nachiyar as consort, in the third (southern) precinct of the complex. Its entire alvar inheritance is a single verse — Thirumangai Alvar's Thirunedunthandakam 8 — in which the poet strings the Lord's Kanchi abodes together: 'ulagam vettum karakaththAy', O You who stand at Karagam for all the world to praise.",
+  "legend": [
+    {
+      "text": "The sage Garga (Kaarha rishi) is said to have performed penance at this spot and, blessed with divine knowledge, given the place its name — Garagaham, worn down to Karagam. A parallel tradition explains the deity's name: as clouds rain on the whole world without expectation, the Lord here showers grace freely, asking only pure devotion — hence Karunakara, 'abode of compassion'.",
+      "attributedTo": "Sthala purana as reported by Incredible India (Ministry of Tourism), the Ulagalantha Perumal article and the traditional commentary on the 108 Tirupathi Anthathi — not attested in the alvar corpus or in inscriptions"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditional)",
+        "text": "Thirumangai Alvar names Karagam in Thirunedunthandakam 8 (pasuram 2059) — a single verse shared with Neeragam, Ooragam, Karvanam and others; whether the shrine stood on this exact spot then is undetermined (see significance).",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "9th century (complex-level)",
+        "text": "The enclosing Ulagalantha Perumal temple carries its earliest inscription, 846 CE, in the reign of Nandivarman III; the epigraphist R. Nagaswamy has called it the oldest temple in Kanchipuram.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "11th to 16th century (complex-level)",
+        "text": "An 1110 CE record of Kulothunga Chola I records a royal gift for upkeep; sixteenth-century Sambuvarayar records gift a pond and grove; some fifteen inscriptions stand overall.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Consolidation (undated)",
+        "text": "The four shrines are believed to have once been independent temples consolidated into the complex at an undocumented date, possibly after Thirumangai's time; no opened source dates or locates the original Karagam shrine. The seed's alternative placement 'near Ekambareswarar' found NO support in any opened source and is dropped (likely confusion with the Nilathingal Thundam Divya Desam, which does sit inside Ekambaranathar).",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "No Karagam-specific festival is attested; the shrine shares the complex's calendar — Brahmotsavam in Thai (January-February) and Vamana Jayanthi in Avani (August-September), with Vaikuntha Ekadasi in Margazhi celebrated grandly (Dinamalar)"
+  ],
+  "visiting": {
+    "howToReach": "Within Big (Periya) Kanchipuram on Kamakshi Amman Sannidhi Street, a few minutes' walk from the Kamakshi Amman temple; the complex is roughly 2 km from Kanchipuram railway station and about 63 km from Chennai airport. Open roughly 6-7 a.m. to 12 p.m. and 4-8 p.m. (sources split between 6 and 7 a.m.); October-February is the comfortable season. Allow time for all four Divya Desams inside one enclosure.",
+    "bestSeason": "October to February; Thai for the complex's Brahmotsavam."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, part 2 (Periya Thirumozhi + both Thandakams, 948-2081)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "thirunedunthANDakam 8 (text, transliteration and word-by-word commentary)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2018/04/thirunedunthandakam-8/",
+      "type": "primary",
+      "publisher": "divyaprabandham.koyil.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Ulagalantha Perumal Temple, Kanchipuram",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/sri-ulagalantha-perumal-temple",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Ulagalandha Perumal Temple (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/sri-ulagalandha-perumal-temple",
+      "type": "official",
+      "publisher": "Tamil Nadu Tourism",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiru Neeragam, Thiru Kaaragam, Thiru Kaarvannam (2007)",
+      "url": "https://prtraveller.blogspot.com/2007/11/108-divya-desam-kanchipuram-thiru.html",
+      "type": "secondary",
+      "publisher": "PR Traveller (temple-travel blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "108 Tirupathi Anthathi, verse 83: Tirukkarakam (with traditional notes)",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876094.html",
+      "type": "secondary",
+      "publisher": "wisdomlib.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Ulagalantha Perumal Temple, Kanchipuram",
+      "url": "https://en.wikipedia.org/wiki/Ulagalantha_Perumal_Temple,_Kanchipuram",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Ulagalanda Perumal temple (entry id 1076, keyed to the Neeragam sub-shrine)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=1076",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 12741785971 (Karunagara Perumal)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/12741785971",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). CORPUS CORRECTED, recorded against reintroduction: the alvar credit is exactly ONE verse — Thirunedunthandakam 8 (NDP pasuram 2059, 'ulagam vettum karakaththAy'), NOT a Periya Thirumozhi decad (full negative: zero 'karagam' hits across all 1084 PT verses, Tamil and English; one blog mislabels the verse 'Periya Thirumozhi' — the atlas does not inherit the error). Officials: Incredible India and TN Tourism (complex layer). IDENTIFICATION: all opened sources place Karagam inside the Ulagalantha complex, third/southern precinct; the seed's 'near Ekambareswarar' alternative found NO support and is DROPPED (likely Nilathingal Thundam confusion); the genuine open question — whether Karagam began outside Kanchi before undocumented consolidation — is carried. POSTURE/ORIENTATION split (standing-south per the guides vs seated-on-Adisesha-north per Incredible India) carried, not resolved; Padmamani/Ramamani spelling variance noted. Coordinates: approximate — the pin moves onto the mapped shrine node (found via photon; photon 'Thirukkaragam' itself is empty, recorded), de-conflicting the four-way shared complex placeholder; a devotional guide's outlier pin ~185 m away rejected. IN-BATCH GUARD HELD: distinct from thirukkarvanam-neelamega and thiruneeragam-jagadeesha — the corpus verse itself names Karagam and Karvanam separately, and every source keeps the three shrines distinct.",
+    "lastChecked": "2026-11-17"
+  },
+  "related": [
+    {
+      "siteSlug": "thirukkarvanam-neelamega",
+      "relation": "same-complex",
+      "note": "Both lie inside the Ulagalandha Perumal complex."
+    }
+  ],
+  "significance": "One of the few Divya Desams that survive as shrines inside another Divya Desam's temple rather than as independent temples — for pilgrims doing the Kanchipuram circuit, one stop of four within one gopuram, counted no. 52 in conventional enumerations. Devotional tradition explains the deity's name through monsoon imagery — as clouds rain on the whole world without expectation, Karunakara Perumal pours grace on all who approach with bare devotion — and links the shrine to the sage Garga. The Ministry of Tourism's own text concedes the four shrines are 'believed to have once been independent temples' whose unification 'remains shrouded in history'; a temple-travel researcher notes that Thirumangai's verse qualifies only Ooragam with 'Kanchi', leaving open whether Karagam originally stood elsewhere.",
+  "architecture": "A small sannidhi in the third (southern) precinct of the Ulagalantha Perumal complex — a roughly 60,000 sq ft Dravidian temple with a three-tiered rajagopuram of seven kalasas, close by the Kamakshi Amman temple. The presiding image is Karunakara Perumal with Padmamani Nachiyar; sources disagree on posture and orientation — the traditional temple guides describe him standing facing south, while Incredible India and the article's source describe him seated on Adisesha facing north (the disagreement is real at source level and is carried, not resolved). The shrine's vimana is given as the Vamana (Ramya) vimanam and its water-body as Agraya (Akraya) Tirtham.",
+  "rebuilding": "No shrine-specific construction history survives in the opened sources. The structural fact that matters is the absorption of the formerly independent(?) Karagam shrine into the Ooragam complex — accepted as fact at some undocumented point; the parent temple shows layered Pallava, Chola, Vijayanagara and Nayak phases.",
+  "ritualsNote": "Worship follows the Pancharatra Agama in the Thenkalai tradition, with the complex's six daily services (alankaram, naivedyam, deepa aradhanai to nagaswaram and tavil); the Karagam sannidhi receives the complex's darshan flow rather than an independent priestly establishment of its own scale."
+}

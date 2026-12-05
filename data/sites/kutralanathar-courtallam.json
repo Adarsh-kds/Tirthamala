@@ -1,0 +1,125 @@
+{
+  "id": "kutralanathar-courtallam",
+  "slug": "kutralanathar-courtallam",
+  "name": "Kutralanathar Temple, Courtallam",
+  "altNames": [
+    "Thirukutralam",
+    "Kuttralam",
+    "Kutralam",
+    "Courtallam Temple",
+    "Courtallanathar",
+    "Thirukkutralanathar Temple",
+    "Trikootachalam",
+    "Sangakkovil"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Kutralanathar)",
+    "Kuzhalvaimozhi Amman (Parvati)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (Thirukutralam)",
+      "TN Temples Project listing"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Courtallam (Kutralam)",
+    "district": "Tenkasi",
+    "lat": 8.9302,
+    "lng": 77.2696,
+    "note": "The two sources differ by about 300 m, so the pin marks the temple complex rather than the sanctum."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Kutralanathar Temple at Courtallam in Tenkasi district is a Shaiva shrine with a conch-shaped plan, celebrated in the Tevaram and counted as the Chitra Sabha, one of the five halls of Nataraja's dance.",
+  "legend": [
+    {
+      "text": "Local tradition says that when the gods gathered at Kailash for the wedding of Shiva and Parvati, the south tilted upward. Shiva sent the sage Agastya to restore the balance, and on reaching the Podhigai hills he is said to have pressed down a Vishnu image here until only its crown showed, which became the lingam. Agastya then beheld the wedding vision.",
+      "attributedTo": "Local temple tradition, as recorded by the Tirunelveli district administration and the TN Temples Project"
+    },
+    {
+      "text": "The nightly anointing of the lingam with a herbal paste is explained as the sage's remedy for the deity's aching head after the transformation.",
+      "attributedTo": "Local temple tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval period",
+        "text": "Structural building is attributed to the early Pandyas in the 8th to 9th centuries, with later work under the Cholas and Nayaks. The temple is also praised in a Tevaram hymn attributed to the saint Sambandar.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Inscriptions",
+        "text": "About eighty-nine inscriptions are recorded at the temple. The district page notes that the name Perumal occurs only in the inscriptions of one Chola king, and reads this as a sign that shrines of both Vishnu and Shiva once stood here, which fits the tradition of a change in dedication.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "15th century",
+        "text": "The separate Chitra Sabha hall was built in the 15th century; the district administration gives 1422 to 1483, and another account ties it to the Pandya ruler Parakrama Pandya and its completion under Udayamarthanda Varma.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chithrai Vishu",
+    "Aippasi Vishu",
+    "Margazhi Thiruvathirai (Arudra Darisanam)",
+    "Navaratri",
+    "Thai Theppa Thirunal (float festival)",
+    "Skanda Sashti",
+    "Vasanta Utsavam"
+  ],
+  "visiting": {
+    "howToReach": "The temple lies in Courtallam, a few kilometres from Tenkasi. Tenkasi railway station serves the area, there are bus links from Tirunelveli, Madurai and other towns, and Madurai is the nearest airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Thirukkutralanathasamy Temple, Courtallam",
+      "url": "https://tirunelveli.nic.in/arulmigu-thirukkutralanathasamy-templecourtallam/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tirunelveli District, Government of Tamil Nadu"
+    },
+    {
+      "title": "Kutralanathar, Kutralam, Tirunelveli",
+      "url": "https://tntemplesproject.in/2015/01/25/kutralanathar-kutralam-tirunelveli/",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Thirukutralam",
+      "url": "https://en.wikipedia.org/wiki/Thirukutralam",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: district page confirms the Agastya tradition, 64-herb evening paste, 89 inscriptions, Chitra Sabha 1422 to 1483 under Parakrama Pandya and Udayamarthanda Varman, four Tevaram poets, conch plan. TN Temples Project confirms the Agastya legend, Pandya 8th or 9th century work, Chola and Nayak additions, Sambandar, Pancha Sabhai. Wikipedia infobox coordinate 8.92917, 77.26917 confirmed; TN Temples coordinate not re-checked. Corrected the inscriptions sentence, which had claimed earlier and later inscriptions use different names; the district page says only that Perumal appears in one Chola king's inscriptions. Could not re-check: Thai Theppa Thirunal and Margazhi festival entries, the south-tilting wedding detail, the Kuzhalvaimozhi shrine details. Seed altName Chitra Sabhai is the dance hall, kept out. District is now Tenkasi. | Exact-data pass 2026-10-04: HR&CE title: 'Arulmigu Thirucourtrallanathaswamy Temple, Courtallam, Tenkasi 627802, Tenkasi District' (Courtallanathar). District Tenkasi correct (Wikipedia and HR&CE; the older district page says Tirunelveli). GeoNames Kuttalam 8.9303, 77.2695 agrees with the stored point. Chitra Sabha membership confirmed by Wikipedia's Pancha Sabhai table (Wikipedia gives the old district Tirunelveli). Names added: Courtallanathar, Trikootachalam, Sangakkovil. No change to verified status.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The main shrine follows a conch-shaped plan, which is why it is known as the Sangakkovil. The Amman shrine is placed at the bend of the conch. Shrines once given to Vishnu's consorts now house the goddess Kuzhalvaimozhi and a Shakti image. The Chitra Sabha stands apart from the main temple across the road, with painted panels in natural pigments and carved woodwork.",
+  "rebuilding": "The temple is an active place of worship managed in the Tamil Nadu temple administration system; the sources consulted give no dated account of modern renovation.",
+  "significance": "It is one of the 275 Paadal Petra Sthalams and the Chitra Sabha of the Pancha Sabhai, the five dance halls of Nataraja, alongside Chidambaram, Madurai, Tirunelveli and Tiruvalangadu. Inscriptions and the temple's own tradition point to an earlier Vaishnava dedication of the site.",
+  "ritualsNote": "A herbal paste made with many herbs is applied to the lingam in an evening rite, and the paste is given out to devotees. Nataraja is brought to the Chitra Sabha on festival days, notably at Arudra Darisanam."
+}

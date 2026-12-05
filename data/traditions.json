@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "shaiva",
+    "name": "Shaiva",
+    "summary": "Sites sacred to Shiva, from the twelve Jyotirlingas to the temples of the Tamil Shaiva saints.",
+    "accent": "--trad-shaiva",
+    "order": 1
+  },
+  {
+    "slug": "shakta",
+    "name": "Shakta",
+    "summary": "Sites of the Goddess, including the Shakti Peethas and the great Devi temples.",
+    "accent": "--trad-shakta",
+    "order": 2
+  },
+  {
+    "slug": "vaishnava",
+    "name": "Vaishnava",
+    "summary": "Sites sacred to Vishnu and his avatars, including Krishna and Rama.",
+    "accent": "--trad-vaishnava",
+    "order": 3
+  },
+  {
+    "slug": "ganapatya",
+    "name": "Ganapatya",
+    "summary": "Sites sacred to Ganesha, such as the eight Ashtavinayak shrines of Maharashtra.",
+    "accent": "--trad-ganapatya",
+    "order": 4
+  },
+  {
+    "slug": "kaumara",
+    "name": "Kaumara",
+    "summary": "Sites sacred to Kartikeya (Murugan, Subrahmanya), including the six Arupadai Veedu of Tamil Nadu.",
+    "accent": "--trad-kaumara",
+    "order": 5
+  },
+  {
+    "slug": "ayyappa",
+    "name": "Ayyappa",
+    "summary": "Sabarimala and the Sastha temples associated with Ayyappa.",
+    "accent": "--trad-ayyappa",
+    "order": 6
+  },
+  {
+    "slug": "saura",
+    "name": "Saura",
+    "summary": "Sun temples and sites sacred to Surya.",
+    "accent": "--trad-saura",
+    "order": 7
+  },
+  {
+    "slug": "navagraha",
+    "name": "Navagraha",
+    "summary": "Temples of the nine planetary deities.",
+    "accent": "--trad-navagraha",
+    "order": 8
+  },
+  {
+    "slug": "dattatreya",
+    "name": "Dattatreya and saints",
+    "summary": "Sites of Dattatreya and of revered saints and gurus.",
+    "accent": "--trad-dattatreya",
+    "order": 9
+  },
+  {
+    "slug": "jain",
+    "name": "Jain",
+    "summary": "Tirthas of the Jain tradition, including hill temples and places linked to the Tirthankaras.",
+    "accent": "--trad-jain",
+    "order": 10
+  },
+  {
+    "slug": "buddhist",
+    "name": "Buddhist",
+    "summary": "Places linked to the life of the Buddha and later monasteries and heritage sites.",
+    "accent": "--trad-buddhist",
+    "order": 11
+  },
+  {
+    "slug": "sikh",
+    "name": "Sikh",
+    "summary": "Gurdwaras and the five Takhts of the Sikh tradition.",
+    "accent": "--trad-sikh",
+    "order": 12
+  },
+  {
+    "slug": "islamic",
+    "name": "Islamic",
+    "summary": "Dargahs and mosques that draw pilgrims and visitors.",
+    "accent": "--trad-islamic",
+    "order": 13
+  },
+  {
+    "slug": "christian",
+    "name": "Christian",
+    "summary": "Churches and basilicas that are centres of pilgrimage.",
+    "accent": "--trad-christian",
+    "order": 14
+  },
+  {
+    "slug": "parsi",
+    "name": "Parsi (Zoroastrian)",
+    "summary": "Fire temples of the Parsi community.",
+    "accent": "--trad-parsi",
+    "order": 15
+  },
+  {
+    "slug": "other",
+    "name": "Other Hindu and general",
+    "summary": "Sacred rivers, lakes, towns and sampradaya centres that are not tied to a single deity tradition.",
+    "accent": "--trad-other",
+    "order": 16
+  }
+]

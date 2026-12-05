@@ -1,0 +1,122 @@
+{
+  "id": "audumbar-datta-temple",
+  "slug": "audumbar-datta-temple",
+  "name": "Audumbar Datta Temple",
+  "altNames": [
+    "Audumbar",
+    "Shri Kshetra Audumbar",
+    "Shri Datta Mandir, Audumbar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "dattatreya"
+  ],
+  "deities": [
+    "Dattatreya",
+    "Narasimha Saraswati, venerated through the padukas"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Sangli district's named Audumbar Datta Mandir page links Direction to https://www.google.com/maps/dir//17.003041,74.470498 . Temple-area reference, not surveyed sanctum or entrance."
+    ],
+    "state": "Maharashtra",
+    "city": "Audumbar (near Bhilavadi)",
+    "district": "Sangli",
+    "lat": 17.003041,
+    "lng": 74.470498,
+    "note": "Replaces the former Bhilavadi village pin. Selected reference is the destination linked by Sangli district for this shrine. A private directory's nearby point is about 275 m west and has reversed latitude/longitude labels; it is not exact corroboration."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Audumbar is a Dattatreya pilgrimage shrine on the Krishna River in Sangli district, Maharashtra. Its padukas are associated with Narasimha Saraswati and the tradition of his Chaturmas stay beneath an audumbar tree near Bhilavadi.",
+  "legend": [
+    {
+      "text": "Chapter 17 of the Guru Charitra tells of Narasimha Saraswati staying beneath an audumbar tree near Bhilavadi during Chaturmas. A distressed student is directed by Bhuvaneshwari to the guru across the river and receives knowledge through his blessing. The episode explains the site's devotional association; its miracle is presented as sacred narrative.",
+      "attributedTo": "Guru Charitra, chapter 17, in the English rendering reproduced online; also retold by Sangli district"
+    },
+    {
+      "text": "Sangli district's account says the departing saint left his padukas beneath the tree, after which a devotee from Pune built a small shrine and a pilgrims' rest house. This is the reported local origin tradition, without a securely established construction year.",
+      "attributedTo": "Audumbar tradition recorded by Sangli district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Nineteenth-century religious establishment, as reported",
+        "text": "The district account associates Brahmanand Swami with a math established in 1826. It also attributes the riverside ghat to disciples of Sahajanand Maharaj. These accounts concern later religious establishments and improvements; they do not date the original paduka shrine.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "The sources use differing chronological descriptions of Narasimha Saraswati. No precise birth year or original temple foundation date is asserted here."
+  },
+  "festivals": [
+    "Datta Jayanti",
+    "Guru Purnima",
+    "Chaturmas religious observances"
+  ],
+  "visiting": {
+    "bestSeason": "Maharashtra Tourism recommends the cooler October–March period. Confirm the current programme before travelling for a festival.",
+    "howToReach": "Approach Audumbar near Ankalkhop by road in the Bhilavadi–Palus area of Sangli district. Maharashtra Tourism identifies Bhilawadi and Kirloskarvadi as nearby railheads. River crossings depend on local conditions; check access and flood conditions before using ghats or boats, especially during the monsoon.",
+    "officialUrl": "https://sangli.nic.in/en/tourist-place/shri-datta-mandir-audumbar/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Datta Mandir, Audumbar",
+      "url": "https://sangli.nic.in/en/tourist-place/shri-datta-mandir-audumbar/",
+      "type": "official",
+      "publisher": "Sangli District Administration, Government of Maharashtra",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Audumbar",
+      "url": "https://maharashtratourism.gov.in/temple/audumbar/",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Maharashtra",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "My Audumbar: paduka darshan and pilgrim services",
+      "url": "https://www.myaudumbar.in/",
+      "type": "primary",
+      "publisher": "Shree Datta Sevabhavi Mandal, Audumbar–Ankalkhop",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Guru Charitra, English rendering: chapter 17 and transition to chapter 18",
+      "url": "https://fliphtml5.com/kwqse/kcgd/Guru-Charitra/",
+      "type": "primary",
+      "publisher": "Guru Charitra attributed to Saraswati Gangadhar; English rendering mirrored on FlipHTML5, translator not established",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Audumbar shrine-area coordinate linked by Sangli district",
+      "url": "https://www.google.com/maps/dir//17.003041,74.470498",
+      "type": "lead",
+      "publisher": "Google Maps; destination selected by Sangli district administration",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Datta Kshetra Audumbar: nearby coordinate comparison",
+      "url": "https://sannidhi.net/sannidhi/datta-kshetra-audumbar-audumbar-maharashtra/",
+      "type": "lead",
+      "publisher": "Sannidhi",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Sangli district, Maharashtra Tourism, local Mandal's own paduka/service updates and Guru Charitra chapter 17 in a mirrored English rendering. District text resembles the older gazetteer, so the two are not independent witnesses and the failed gazetteer open is not cited as read. Primary community and scriptural evidence supplement institutional descriptions. No miracle presented as history or medical fact; no precise saint birth or temple foundation year. Map replaces Bhilavadi area with district's named shrine direction endpoint 17.003041,74.470498. Sannidhi reverses labels and gives nearby 17.0030521,74.4679167 (~275 m west), not an exact match. Wikipedia's area point lies farther northeast. Approximate under D15, no independent exact entrance/sanctum claim. Evidence: research/five-sites-aryankavu-to-uraiyur-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "architecture": "The shrine's defining setting is the Krishna riverbank, with paduka worship, an outer hall and a ghat. The district account places the Bhuvaneshwari shrine on the opposite bank. These are distinct sacred sites, linked by the narrative rather than combined into a single sanctum.",
+  "significance": "Maharashtra Tourism identifies the padukas and Narasimha Saraswati's stay as central to Audumbar's importance in the Dattatreya tradition. The local Shree Datta Sevabhavi Mandal publishes paduka-darshan updates and information about pilgrim services, documenting the continuing devotional community.",
+  "ritualsNote": "Paduka darshan, aarti and devotional recitation form part of the worship described by tourism and community sources. Miraculous healing claims in older accounts are religious beliefs, not visitor health advice. Confirm current ritual arrangements directly.",
+  "variants": "An audumbar tree also figures in Guru Charitra episodes at the Panchaganga confluence. Those later episodes should not all be transferred to this Bhilavadi-area shrine. Audumbar and Narsobawadi are separate places. Modern sources differ in transport distances and the saint's dates; no precise journey distance or birth year is imposed."
+}

@@ -1,0 +1,146 @@
+{
+  "id": "pazhamudircholai-murugan",
+  "slug": "pazhamudircholai-murugan",
+  "name": "Pazhamudircholai Murugan Temple",
+  "altNames": [
+    "Solaimalai Murugan Temple",
+    "Solaimalai",
+    "Pazhamudircholai",
+    "Murugan Temple, Solaimalai Mandapam",
+    "Pazhamuthir Solai",
+    "Solaiverpu (Rishabhakiri)",
+    "Kulamalai (Kulakiri)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "kaumara"
+  ],
+  "deities": [
+    "Murugan (with Valli and Deivanai)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 589943015 'Pazhamudhircholai Murugan Temple' (the mapped temple building, wikidata-linked): 10.0943411, 78.2232579 - the adopted pin",
+      "Wikipedia/Wikidata coordinate 10.094069, 78.223445 - about 40 m north-west of the mapped feature, agreeing closely"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Alagarkovil",
+    "district": "Madurai",
+    "lat": 10.09434,
+    "lng": 78.22326,
+    "note": "Exact: the mapped hill-temple feature with an independent coordinate witness 40 m away. The record's previous pin (10.07341, 78.21483, the GeoNames Alagarkovil VILLAGE point at the hill's foot - honestly classed 'area' in the seed) moves about 2.5 km north-north-east onto the hill shrine itself, several hundred metres higher - pinning the hill temple, not the downslope town. The Kallazhagar Vishnu temple at the hill's foot (the Alagarkovil quarter) has no separate record in this atlas and is name-checked only, never merged. The HR&CE address string reads Alagarkovil 625301, Melur side, Madurai district; Tamil Nadu Tourism's own destination-page map pin is a generic Madurai city point and was not used as a witness. Separations from sibling records: thiruparankundram about 28.8 km south-west (a different hill, circuit member 1), meenakshi-sundareswarar about 22.5 km and madurai-koodal-azhagar about 23.3 km in the city - all far beyond the 2 km distinctness band the validation script asserts."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Pazhamudircholai - officially Arulmigu Murugan Temple, Solaimalai Mandapam - stands on Solaimalai in the Alagar hills about 21 km north of Madurai, roughly 1,100 feet above sea level and amid dense forest. It is revered as the sixth of the Arupadai Veedu, the six principal abodes of Murugan in Tamil devotional tradition, and is administered by the Tamil Nadu HR&CE Department. Unlike the other five abodes, the god here gives darshan together with both his consorts, Valli and Deivanai, beside the ancient vel that was long the hill's only object of worship. The hill joins Saiva and Vaishnava worship in one sacred landscape: the Kallazhagar Vishnu temple sits at its foot. A mahakumbabhishekam consecration was performed on 5 July 2026.",
+  "legend": [
+    {
+      "text": "The poetess Avvaiyar, resting weary under a tree, was tested by Murugan in the guise of a shepherd boy sitting in a naaval (jambul) tree. He asked whether she wanted cooked or uncooked fruit - sutta pazham or sudadha pazham. When she chose 'cooked' and blew the dust off the fallen fruit, he asked if it was hot - the ripe fruit was itself 'cooked' - and the boy stood revealed as the god. The hill's name is read in this tradition as pazham (fruit) + udir (disperse) + cholai (grove).",
+      "attributedTo": "Kaumara tradition, as told by Dinamalar's temple account and Tamil Nadu Tourism; the lead article carries the same episode (the seed-era caution - that only one source attached the episode here - is now closed by three substantive sources)"
+    },
+    {
+      "text": "The spring Noopura Ganga on the hill is the temple's theertham, where pilgrims bathe and worship the guardian deity Rakkayi Amman.",
+      "attributedTo": "Dinamalar's temple account (theertham listing); the 'anklet of Vishnu' origin legend sometimes told for the spring was not found in opened sources and is not carried"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sangam era onward",
+        "text": "The hill is praised in the Tirumurukarruppadai of Nakkeerar and in post-Sangam works such as the Cilappatikaram, and Arunagirinathar's Tiruppugazh includes hymns on it - literary attributions carried by the lead article's summary.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "Earlier worship on the hill",
+        "text": "Tradition holds that only the vel was worshipped at first; shrines for Ganesha and for Murugan with Valli and Deivanai were established later.",
+        "confidence": "traditional",
+        "sources": [
+          4,
+          2
+        ]
+      },
+      {
+        "era": "2026",
+        "text": "A mahakumbabhishekam consecration was performed on 5 July 2026, with holy water sprinkled atop the gopurams, attended by state ministers and HR&CE officials.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Uthiram (March)",
+    "Vaikasi Visakam (May-June)",
+    "Aadi Krithigai (July-August)",
+    "Aavani Pooram annual abhishekam (August-September)",
+    "Skanda Sashti with the wedding festival (October-November)",
+    "Tirukarthikai and Karthigai Mondays (November-December)",
+    "Tamil New Year (14 April)"
+  ],
+  "visiting": {
+    "howToReach": "Alagarkovil is about 23 km from Madurai's central bus stand; the hill temple is a further 3 km up on the Melur-road side and the ghat road, with a temple-operated bus shuttle. Madurai is the railhead and has the airport.",
+    "bestSeason": "December to February per Tamil Nadu Tourism; the Skanda Sashti and Vaikasi Visakam festival seasons draw the greatest crowds.",
+    "officialUrl": "https://solaimalaimurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=32124"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Murugan Temple, Solaimalai Mandapam (HR&CE portal)",
+      "url": "https://solaimalaimurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=32124",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu (opened live - the seed-era gap 'no official page could be opened' is closed: the official names, the sixth-abode standing, the Alagar Mountain location 21 km north of Madurai at about 1,100 feet, the alt-names Solaimalai/Solaiverpu/Rishabhakiri/Kulamalai/Kulakiri/Pazhamuthir Solai, and the timings)"
+    },
+    {
+      "title": "Pazhamudhir Solai (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/pazhamudhir-solai",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Nadu Tourism, Government of Tamil Nadu (opened live: the six-abode membership, the both-consorts arrangement, the legend, the festival list, the season)"
+    },
+    {
+      "title": "Solaimalai (Pazhamuthir cholai), Dinamalar temple page 461",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=461",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the only-abode-with-both-consorts claim, the Avvaiyar sutta/sudadha pazham episode, the Noopura Ganga theertham with Rakkayi Amman, the vel-first tradition, the access and the festivals)"
+    },
+    {
+      "title": "Thousands witness kumbabishekam at Pazhamudircholai Murugan temple",
+      "url": "https://www.thehindu.com/news/cities/Madurai/thousands-witness-kumbabishekam-at-pazhamudircholai-murugan-temple-alagarkoil-hills-in-madurai/article71185215.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the 5 July 2026 mahakumbabhishekam report)"
+    },
+    {
+      "title": "Murugan Temple, Pazhamudircholai",
+      "url": "https://en.wikipedia.org/wiki/Murugan_Temple,_Pazhamudircholai",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the retitled article - the seed-era URL now redirects here; the Sangam and post-Sangam literary attributions, the vel-first account, the etymology reading, the coordinate witness)"
+    },
+    {
+      "title": "OpenStreetMap way 589943015: Pazhamudhircholai Murugan Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/589943015",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped hill-temple building)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The two-lead seed is grounded on an official primary layer the seed could not reach: the HR&CE temple portal opened live (the official name, the sixth-abode standing, the location and elevation, the alt-names, the timings) - closing the seed-era gap 'no official page could be opened' - with Tamil Nadu Tourism's destination page live beside it, Dinamalar for the field detail, and The Hindu for the dated 2026 consecration. The Arupadai Veedu membership is stated in the circuit file's own wording (member order 6, read-only); the Kallazhagar temple at the hill's foot is name-checked with no record created or merged, and thiruparankundram, meenakshi and koodal-azhagar stand 22-29 km away (the script-asserted 2 km bands hold trivially). The Avvaiyar attribution caution from the seed era is closed; the anklet legend excluded; the vel-first account carried as tradition; the Sangam attributions carried probable on the lead, disclosed. Coordinates: the class rises honestly from 'area' to 'exact' - the mapped OSM hill-temple way with the Wikipedia/Wikidata witness 40 m away; the pin corrects 2.5 km from the Alagarkovil village point onto the hill shrine.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A hill shrine in Tamil style with a rajagopuram and maha mandapam. The sanctum holds Murugan standing with Valli and Deivanai, the Aadhi Vel with its peeta, and a Vithaga Vinayaka shrine to the side. The sthala vriksham is the naaval tree, said in the temple's tradition to fruit out of season during Skanda Sashti. The Noopura Ganga spring and the Rakkayi Amman shrine lie on the hill, and the Kallazhagar Vishnu temple sits at its foot.",
+  "significance": "The sixth and last of the Arupadai Veedu - the six abodes of Murugan (Thiruparankundram, Thiruchendur, Swamimalai, Thiruthani, Palani and Pazhamudircholai, in this atlas's circuit listing) - and the only one of the six where Murugan gives darshan together with both consorts, Valli and Deivanai.",
+  "ritualsNote": "Six daily poojas are performed; darshan hours 06:00-19:30 per the HR&CE portal (Dinamalar prints 06:00-18:00 - the official timing preferred). The wedding festival is held with Skanda Sashti.",
+  "variants": "The Avvaiyar episode - which the seed flagged as resting on a single source, and which the seed's earlier text had mixed with the Palani fruit-contest story - is now grounded in three substantive sources (Dinamalar, Tamil Nadu Tourism, the lead article), with the Palani prelude kept as background only. The Noopura Ganga 'anklet of Vishnu' origin legend and an 'Amirtha tirtham' naming appeared in no opened source and are not carried. Timings conflict slightly (HR&CE 06:00-19:30 against Dinamalar's 06:00-18:00); the official is preferred and the variance recorded. The distance to Madurai is given as 21 km (HR&CE, from the city) and 23 km (Dinamalar, from the central bus stand), with the hill temple 3 km above Alagarkovil. The seed-era alt-name forms 'Vrishabhadri' and 'Idabagiri' appear in no opened source (they are likely cognates of the HR&CE's Rishabhakiri) and are replaced by the HR&CE's own list. The Wikipedia article has been retitled 'Murugan Temple, Pazhamudircholai'; the seed URL redirects. All seven fetches this pass succeeded; no failed fetches to record."
+}

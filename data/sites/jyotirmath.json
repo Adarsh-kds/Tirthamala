@@ -1,0 +1,141 @@
+{
+  "id": "jyotirmath",
+  "slug": "jyotirmath",
+  "name": "Jyotirmath (Jyotir Matha)",
+  "altNames": [
+    "Joshimath Peetham",
+    "Jyotish Peeth",
+    "Jyotir Matha",
+    "Northern Amnaya Matha",
+    "Uttaramnaya Jyotish Pitham"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Narayana",
+    "Purnagiri Devi (Shakti)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 1323770205 (Jyotir Math, landuse=religious, linked to Wikidata Q6319448), centroid 30.55521, 79.56097",
+      "Wikipedia Jyotir Math infobox point 30.5553657, 79.560674, about 33 m north of the mapped precinct"
+    ],
+    "state": "Uttarakhand",
+    "city": "Joshimath",
+    "district": "Chamoli",
+    "altitudeM": 1875,
+    "lat": 30.55521,
+    "lng": 79.56097,
+    "note": "The pin marks the historic matha precinct in Joshimath's old bazaar quarter; rival claimant lines occupy other premises in the town, and the pin does not endorse any claimant."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Jyotirmath (Jyotir Matha) at Joshimath in Chamoli district, Uttarakhand, is traditionally the northern of the four amnaya monastic seats attributed to Adi Shankara, assigned to the Atharva Veda; its headship has been contested among rival lines for decades.",
+  "legend": [
+    {
+      "text": "Advaita tradition holds that Adi Shankara founded the northern seat at Badarikashrama, installed his disciple Totakacharya as its first head, and assigned the matha to the Atharva Veda with Narayana and Purnagiri Devi as its deities.",
+      "attributedTo": "Dashanami-Advaita monastic tradition, as presented by the lineage's own site and devotional references"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional founding",
+        "text": "The founding is attributed to Adi Shankara with Totakacharya as first acharya; no inscription or firm date is known, and the lineage's long chronologies are tradition rather than history.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "era": "Vacancy and 20th-century revival",
+        "text": "The seat is said to have lain vacant for about 165 years until 1941, when Swami Brahmananda Saraswati was installed as head with the concurrence of the other three amnaya seats, serving until 1953.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Disputed succession, 1953-present",
+        "text": "After Brahmananda's death no undisputed successor emerged; Krishnabodha Ashrama and then Swami Swaroopanand Saraswati, installed in 1973 by his line's account, claimed the seat. Litigation has continued - the matha's Seva Samiti records a Supreme Court stay since 2018 - and after Swaroopanand's death in 2022 rival claims to the title persist. This record describes the institution rather than any claimant.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "2022-2023 subsidence crisis",
+        "text": "Satellite-based analysis confirms severe town-wide subsidence at Joshimath in 2022-23, with cracks in more than 868 structures; damage specifically to the matha precinct is not established in the opened sources.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Adi Shankaracharya Jayanti"
+  ],
+  "visiting": {
+    "bestSeason": "April-June and September-October",
+    "closedSeason": "Winters are severe with snow closing the higher road; the town's subsidence and road advisories should be checked before travelling.",
+    "howToReach": "Joshimath lies on National Highway 58 from Rishikesh, about 250 km by road, served mainly by bus and taxi, with Rishikesh and Dehradun the nearest railheads."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Badari Jyotirmath Peetham (Seva Samiti site, including Atharva Veda Peetham page)",
+      "url": "https://badarijyotirmath.org/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Badari Jyotirmath Badarikashram Seva Samiti (claimant lineage organisation; partisan source, used for its own account only)"
+    },
+    {
+      "title": "Jyotir Math (Jyotirmath)",
+      "url": "https://tulasi-vanam.com/jyotir-math-jyotirmath/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Tulasi Vanam (private Hindu educational site)"
+    },
+    {
+      "title": "Analyzing Joshimath's sinking through remote sensing and field observations, Scientific Reports 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11091150/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Scientific Reports (IIT Roorkee / Uttarakhand State Disaster Management Authority study)"
+    },
+    {
+      "title": "OpenStreetMap API map extract: Jyotir Math (way 1323770205)",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.5575,30.5530,79.5645,30.5590",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Jyotir Math",
+      "url": "https://en.wikipedia.org/wiki/Jyotir_Math",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the claimant Seva Samiti's own site (primary institutional source, explicitly partisan, used only for its own account), an independent private educational site, a 2024 Scientific Reports subsidence study (scholarly), the OSM API extract identifying the matha precinct (way 1323770205, Q6319448) and Wikipedia as a lead. Failed honestly: uttarakhandtourism.gov.in renders a JS shell with no content, chamoli.nic.in and jyotirmath.org returned transport errors, so no government page is claimed. All founding chronologies are marked traditional; the succession dispute is stated neutrally with both noted claimant lines and the recorded Supreme Court stay since 2018. Removed the stale town-coordinate note: the pin is now the mapped matha precinct, with the Wikipedia infobox point 33 m away as second witness (exact, identified complex). The 2024 town-rename report and other Wikipedia-only details (Peeth Bhawan rooms, 1952 presidential visit, a second Totakacharya matha) are left out as unopened.",
+    "lastChecked": "2026-11-14"
+  },
+  "rebuilding": "Joshimath's 2022-23 subsidence, with ground deformation measured between about minus 89 and plus 94 millimetres a year, cracked or damaged more than 868 structures and prompted evacuations and demolitions across the town; the matha's own exposure was not documented in the sources opened.",
+  "significance": "Jyotirmath is the northern amnaya pitha of the Dashanami-Advaita world, charged with the Atharva Veda, while Joshimath separately serves as the winter seat of Badrinath through its Narasimha temple and as the staging town of the pilgrimage.",
+  "variants": "Headship of the northern amnaya peetham has been contested since 1953, with litigation under stay in the Supreme Court since 2018 by the Seva Samiti's account; after Swami Swaroopanand Saraswati's death in 2022 rival lines (including Avimukteshwaranand, objected to by the Puri matha, and the Samiti's promoted claimant) dispute the title. This record describes the institution at Joshimath without endorsing any claimant.",
+  "architecture": "A compact walled precinct in the old bazaar quarter on the north-west bank of the Alaknanda, its present buildings owing much to twentieth-century rebuilding under Brahmananda Saraswati; a cave associated with Totakacharya is pointed out nearby by tradition.",
+  "ritualsNote": "Worship within the complex centres on Narayana and Purnagiri Devi, with observances conducted by the lineage currently holding the premises."
+}

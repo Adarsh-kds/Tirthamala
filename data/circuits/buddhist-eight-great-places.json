@@ -1,0 +1,103 @@
+{
+  "id": "buddhist-eight-great-places",
+  "slug": "buddhist-eight-great-places",
+  "name": "The Eight Great Places",
+  "altNames": [
+    "Ashta Mahasthana",
+    "Atthamahathanani"
+  ],
+  "traditions": [
+    "buddhist"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "The Eight Great Places (Ashta Mahasthana) of Buddhist pilgrimage across Nepal, Bihar and Uttar Pradesh — pairing the Four Holy Sites of Lumbini, Bodh Gaya, Sarnath and Kushinagar with Sravasti, Sankisa, Rajgir and Vaishali.",
+  "members": [
+    {
+      "siteSlug": "lumbini",
+      "role": "standard",
+      "note": "Birth of Siddhartha Gautama — Rupandehi district, Nepal."
+    },
+    {
+      "siteSlug": "mahabodhi-bodh-gaya",
+      "role": "standard",
+      "note": "Supreme Enlightenment (Sambodhi) beneath the Bodhi Tree — Gaya district, Bihar."
+    },
+    {
+      "siteSlug": "sarnath",
+      "role": "standard",
+      "note": "First Sermon (Dhammacakkappavattana) in the Deer Park at Isipatana — Varanasi district, Uttar Pradesh."
+    },
+    {
+      "siteSlug": "kushinagar",
+      "role": "standard",
+      "note": "Mahaparinirvana (final passing) — Kushinagar district, Uttar Pradesh."
+    },
+    {
+      "siteSlug": "sravasti",
+      "role": "standard",
+      "note": "Twin Miracle (Yamaka Patihariya) and Jetavana rain retreats — Shravasti district, Uttar Pradesh."
+    },
+    {
+      "siteSlug": "sankisa",
+      "role": "standard",
+      "note": "Descent from Trayastrimsha (Tavatimsa) heaven — Farrukhabad district, Uttar Pradesh."
+    },
+    {
+      "siteSlug": "rajgir",
+      "role": "standard",
+      "note": "Taming of the elephant Nalagiri (and Gridhrakuta/Vulture Peak teachings) — Nalanda district, Bihar."
+    },
+    {
+      "siteSlug": "vaishali",
+      "role": "standard",
+      "note": "Offering of honey by the monkey (and relic stupa / Kolhua pillar) — Vaishali district, Bihar."
+    }
+  ],
+  "countInTradition": 8,
+  "sources": [
+    {
+      "title": "Maha-parinibbana Sutta: Last Days of the Buddha (Digha Nikaya 16, tr. Sister Vajira & Francis Story)",
+      "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Access to Insight"
+    },
+    {
+      "title": "Lumbini Development Trust — Official Portal",
+      "url": "https://lumbinidevtrust.gov.np/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Lumbini Development Trust, Government of Nepal"
+    },
+    {
+      "title": "Mahabodhi Temple Complex at Bodh Gaya (World Heritage)",
+      "url": "https://asi.nic.in/pages/WorldHeritageMahabodhiTemple",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Sarnath",
+      "url": "https://varanasi.nic.in/tourist-place/sarnath/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Varanasi District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Vaishali",
+      "url": "https://tourism.bihar.gov.in/en/destinations/vaishali",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Bihar"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the opened Mahaparinibbana Sutta (Digha Nikaya 16, primary), the Lumbini Development Trust official portal, Archaeological Survey of India (Mahabodhi World Heritage), Varanasi District (Sarnath), and Bihar Tourism (Vaishali), together with all eight verified member records (which also incorporate Faxian's chapter XVII account for Sankisa and Shravasti/Kushinagar/Nalanda district sources).",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Building upon the four life-horizon places commended in the Pali Mahaparinibbana Sutta, early Buddhist art, Sanskrit stotras (such as the Ashtamahasthana-chaitya-vandana) and Chinese pilgrimage accounts by Faxian (early fifth century) and Xuanzang (seventh century) codified an eight-scene sacred geography across the middle Gangetic plain and Nepalese Terai. Alongside birth at Lumbini, enlightenment at Bodh Gaya, the first turning of the wheel at Sarnath and parinirvana at Kushinagar, the canon adds four sites famed for great miracles and monastic events: Jetavana at Sravasti (the twin miracle and twenty-five rain retreats), Sankisa/Sankissa (the descent from Trayastrimsha heaven after teaching the Abhidharma to Maya), Rajgir/Rajagriha (the taming of the elephant Nalagiri and Vulture Peak discourses), and Vaishali (the monkey's honey offering, the first bhikkhuni ordination and the Buddha's announcement of approaching parinirvana).\n\nMarked from the third century BCE by Ashokan pillars, stupas and Pala-era sculptural steles depicting all eight episodes around a central Buddha, these sites were archaeologically re-identified in the nineteenth century through inscriptions, pillars and the itineraries of Faxian and Xuanzang.",
+  "significance": "Revered across Theravada, Mahayana and Vajrayana traditions worldwide, the Eight Great Places anchor contemporary international monasteries, stupa circumambulation and winter Dharma assemblies across Bihar, Uttar Pradesh and Lumbini.",
+  "variantsNote": "The eight-place Ashta Mahasthana canon is consistent across Indian, Tibetan and East Asian Buddhist iconography and liturgy; only transliterations between Pali and Sanskrit vary (Kusinara/Kushinagar, Savatthi/Sravasti, Sankassa/Sankisa, Rajagaha/Rajagriha, Vesali/Vaishali)."
+}

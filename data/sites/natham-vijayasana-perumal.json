@@ -1,0 +1,136 @@
+{
+  "id": "natham-vijayasana-perumal",
+  "slug": "natham-vijayasana-perumal",
+  "name": "Vijayasana Perumal Temple, Natham",
+  "altNames": [
+    "Thiruvaragunamangai",
+    "Tiruvaragunamangai",
+    "Varagunamangai",
+    "Natham Vijayasana Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vijayasana Perumal (Vishnu, seated in victory, flanked by both consorts)",
+    "Varagunavalli (Varagunamangai) Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 755079404 (Sri Vijayasana Perumal Temple)",
+      "Wikipedia infobox (within about 20 m)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Natham",
+    "district": "Thoothukudi",
+    "lat": 8.63706,
+    "lng": 77.92414,
+    "note": "Natham (Thiruvaragunamangai) beside the Thamirabarani, about 2 km from Srivaikuntam. The TN Temples Project point (8.6231, 77.9327) is about 1.7 km away and does not match the mapped temple; it is judged erroneous and rejected."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vijayasana Perumal temple at Natham (Thiruvaragunamangai) on the Thamirabarani is the second of the Nava Tirupati temples and their station of the moon, where Nammalvar's single verse praises the Lord seated at Varagunamangai.",
+  "legend": [
+    {
+      "text": "The HR&CE temple history tells of the sage Vedavit of Punniyakosham on the Reva, freed from his debts to parents and guru and directed by Vishnu, appearing as an old Brahmin, to seek the Asana mantra at Varagunamangai; his penance here won darshan and the state called Vijayasanar, and the same tradition gives darshan to Romesa rishi, Savitri and Agni.",
+      "attributedTo": "HR&CE temple history page"
+    },
+    {
+      "text": "The TN Temples Project carries a second telling in which Romaharshana, a despised fisherman reborn as the king of Vidharba, died of snakebite here and his soul was seen ascending as light.",
+      "attributedTo": "Local tradition as recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pandya name-tradition",
+        "text": "The village name is linked by tradition to Varaguna Pandya, an etymology both the TN Temples Project and encyclopedic accounts give with open uncertainty; no inscription or dated record was opened for the shrine.",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Garuda Sevai of the Nava Tirupati, when all nine utsava images ride Garuda vahanas and Nammalvar follows on the anna vahanam, with pasurams recited at each shrine and the procession passing through the paddy fields"
+  ],
+  "visiting": {
+    "howToReach": "About 2 km from Srivaikundam bus stand (HR&CE location page) and some 24 km from Tirunelveli; Srivaikuntam station on the Tirunelveli-Tiruchendur line is the railhead."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Vijayaasana Perumal Thirukkoil, Natham (HR&CE, TM038198)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38198",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "HR&CE temple history page (tid 38198)",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=38198",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "HR&CE location page (tid 38198)",
+      "url": "https://hrce.tn.gov.in/hrcehome/location.php?tid=38198",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Vijayasanar, Natham, Thoothukudi",
+      "url": "https://tntemplesproject.in/2016/12/23/vijayasanar-natham-thoothukudi/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt V (Tiruvaymozhi 9.2)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tiruvaymozhi 9.2 (decad text, numbered for Thiruppulingudi)",
+      "url": "https://www.uveda.org/divya-prabandam/TVM/9/2/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Uveda.org"
+    },
+    {
+      "title": "OpenStreetMap way 755079404 (Sri Vijayasana Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/755079404",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Thiruvaragunamangai Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Thiruvaragunamangai_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM038198: index, history and location pages opened; the festival subpage 404s - recorded), the TN Temples Project page, and the Tiruvaymozhi e-text with uveda.org's decad as independent witness. COORDINATE RESOLUTION: the mapped OSM building (way 755079404) agrees with Wikipedia's infobox within ~20 m; the TN Temples Project point is ~1.7 km away and rejected as erroneous - accuracy stays approximate because the only second witness is Wikipedia-family, disclosed. CORPUS RESOLUTION: Nammalvar's whole Tiruvaymozhi was searched on the raguna stem; TVM 9.2.4 is the single occurrence, a verse that itself distinguishes the reclining, seated and standing forms of the three neighbouring Nava Tirupati shrines - a striking internal correction to any 'dedicated decad' assumption. The Pandya name-link stays traditional. Distinctness guards: this is not Dindigul's Natham town and not Nanguneri's Vanamamalai; no source conflation found.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "A Dravidian temple within a granite enclosure wall, described with a five-tiered gateway tower and a sixteen-pillared granite hall before it; the sanctum holds Vijayasana Perumal seated with both consorts, and the tower is called Vijaykotti with the Agni theertham beside (the Deva Pushkarini is added in one account).",
+  "significance": "One of the 108 Divya Desams and second of the Nava Tirupati, their Chandran (moon) station, the nine shrines carrying no separate navagraha images. Nammalvar's Tiruvaymozhi 9.2.4 is the temple's verse, naming in one line the Lord reclining at Pulinkudi, seated (irundhu) at Varagunamangai and standing at Vaikuntam; the host decad belongs to Thiruppulinkudi, and no dedicated decad exists for this shrine.",
+  "variants": "The corpus credit resolves to a single verse, Tiruvaymozhi 9.2.4, within Thiruppulinkudi's decad - not a dedicated decad as the Nava Tirupati pattern might suggest. The legend survives in two complementary tellings (Vedavit's Asana mantra; the fisherman reborn as king), attributed separately. The five-tier gopuram and sixteen-pillar hall rest on encyclopedic description alone. This is the Srivaikuntam-taluk Natham, not the Dindigul-district town, and Varagunamangai is not Thiruchiravaramangai (Vanamamalai, Nanguneri).",
+  "nameNative": "திருவரகுணமங்கை",
+  "rebuilding": "No rebuilding records were opened; the temple is administered by the HR&CE Department.",
+  "ritualsNote": "Worship follows the Vaikhanasa system by the temple's account."
+}

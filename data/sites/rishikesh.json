@@ -1,0 +1,187 @@
+{
+  "id": "rishikesh",
+  "slug": "rishikesh",
+  "name": "Rishikesh",
+  "altNames": [
+    "Hrishikesh"
+  ],
+  "kind": "town",
+  "traditions": [
+    "other",
+    "shaiva"
+  ],
+  "deities": [
+    "Vishnu (Hrishikesha)",
+    "Ganga",
+    "Shiva"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 3735821429 (place=town, alt_name Hrishikesh, the surveyed town node): 30.10865, 78.29162 - the adopted pin",
+      "The Wikipedia infobox value 30.10833, 78.29722 and the seed's GeoNames point 30.10778, 78.29255 - town-scale values agreeing within about 0.6 km",
+      "The Triveni Ghat mapped way (centroid 30.10361, 78.30486, about 1.4 km south-east) - the sacred-core ALTERNATIVE, documented and not adopted (see note)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Rishikesh",
+    "district": "Dehradun",
+    "lat": 30.10865,
+    "lng": 78.29162,
+    "altitudeM": 340,
+    "note": "Approximate by design, per this atlas's town-hub convention: the pin marks the surveyed OSM town node - a neutral town reference following the haridwar sibling's convention - rather than any single shrine, because Rishikesh's sacred geography is polycentric along the river (the prayagraj Sangam-core precedent was considered and rejected: Triveni Ghat is one station among several, not the single heart the Sangam is for Prayagraj). The pin moves about 540 m west-south-west from the seed's infobox-lineage value onto the surveyed node. Separation a validation script asserts: about 21.9 km from the verified haridwar pin (29.94791, 78.16025) - two distinct hubs, Haridwar owning the Har-ki-Pauri gateway framing and this record the mountains-leaving, yoga-and-Char-Dham framing; the nearest other records (the Haridwar hill temples, devprayag) are all beyond 20 km."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Rishikesh is a Ganga pilgrimage town in Dehradun district, Uttarakhand, where the river leaves the Himalayan foothills at the Shivaliks - named for Vishnu as Hrishikesha, 'lord of the senses', whose apparition to the sage Raibhya the tradition places here. An old bathing-and-temple identity combines with a twentieth-century role as India's best-known yoga centre and the usual starting point of the Char Dham circuit, the whole sacred geography strung polycentrically along some four kilometres of river: Triveni Ghat, Bharat Mandir, the Lakshman Jhula and Ram Jhula bridges, and the Swargashram belt of ashrams. The sibling hub of Haridwar, downriver, owns the plains-gateway framing of its own record.",
+  "legend": [
+    {
+      "text": "The sage Raibhya is said to have undergone penance here on the Ganga, and Vishnu appeared to him as Hrishikesha, 'lord of the senses', giving the town its name; a folk reading derives the name instead from a rishi's matted hair.",
+      "attributedTo": "Puranic and local name traditions, as recorded by Encyclopaedia Britannica and the Ministry of Tourism's account"
+    },
+    {
+      "text": "Lakshmana, Rama's brother, is said to have crossed the Ganga here on jute ropes, at the site of the Lakshman Jhula; tradition also places Rama's expiation of brahmahatya after killing Ravana at Triveni Ghat.",
+      "attributedTo": "Local epic traditions, as recorded by the Ministry of Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Puranic background",
+        "text": "The Skanda Purana's Kedarkhand covers present-day Garhwal, within which Rishikesh lies; specific local identifications (the Kubjamraka gloss, the temple foundings attributed to Adi Shankara) rest on tradition rather than inscription and are carried as such.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          0
+        ]
+      },
+      {
+        "era": "Garhwal kingdom to British rule",
+        "text": "Rishikesh belonged to the Garhwal kingdom through the Mughal period, then passed under Gorkha and British control.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Bridges and the pilgrim town",
+        "text": "The jute-rope crossing tradition gave way to an iron suspension bridge at Lakshman Jhula in the late 1920s (dated 1929 by Britannica; the lead account reports 1927 after a 1924 flood), closed as unsafe in 2022; the town grew as a pilgrim rest stop en route to the Himalayan shrines.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          0
+        ]
+      },
+      {
+        "era": "The ashram era",
+        "text": "Swami Sivananda established the Divine Life Society at Shivanandanagar (Muni Ki Reti) in 1936, anchoring the modern yoga-institutional layer - the town's own organization being the primary witness.",
+        "confidence": "certain",
+        "sources": [
+          6,
+          1
+        ]
+      },
+      {
+        "era": "1968 and after",
+        "text": "The Beatles stayed at Maharishi Mahesh Yogi's Chaurasi Kutia ashram from February to April 1968, writing much of the White Album there; the ashram, built in 1963 on forest land leased in 1961 and absorbed into Rajaji National Park in the 1980s, is now a forest-department heritage and street-art site. The town is vegetarian and alcohol-free by civic rule, and its yoga-capital fame draws the International Yoga Festival each March (the 1999 founding figure is lead-level).",
+        "confidence": "certain",
+        "sources": [
+          4,
+          5,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The International Yoga Festival, held in March (the annual-since-1999 figure is lead-level)"
+  ],
+  "visiting": {
+    "howToReach": "Rishikesh railway station (RKSH) and road links connect via Haridwar and Dehradun; the nearest airport is Jolly Grant (DED), with Delhi's IGI as the long-haul option. Plan for the specific ghat, bridge or ashram rather than a town-centre pin - the sacred geography stretches along the river.",
+    "bestSeason": "September to November and February to April, per the Ministry of Tourism.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Rishikesh",
+      "url": "https://en.wikipedia.org/wiki/Rishikesh",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the bridge datings - 1889 iron bridge, 1924 flood, 1927 replacement - and the Adi Shankara, Kubjamraka, Ram Jhula 1986 and 1956 meat-ban details; used only where flagged. The article carries a promotional-content flag, noted)"
+    },
+    {
+      "title": "Rishikesh (Britannica)",
+      "url": "https://www.britannica.com/place/Rishikesh",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Encyclopaedia Britannica, updated November 2026 (opened live: the Hrishikesha etymology and folk reading, the Kedarkhand/Skanda Purana framing, the Garhwal-to-British political line, Triveni Ghat as the primary bathing ghat, the 1929 bridge date and 2022 closure, the Sivananda 1936 founding)"
+    },
+    {
+      "title": "Rishikesh (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (opened live: the yoga-capital and Char Dham gateway framing, the attractions, the vegetarian-and-alcohol-free civic character, the Beatles visit, the access and seasons)"
+    },
+    {
+      "title": "Triveni Ghat (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh/triveni-ghat",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism (the ghat's confluence naming, the Rama brahmahatya tradition, the evening aarti timing)"
+    },
+    {
+      "title": "Beatles Ashram (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh/beatles-ashram",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism (the Chaurasi Kutia ashram: the February-April 1968 Beatles stay, the present art-and-heritage character under the forest department)"
+    },
+    {
+      "title": "Remains of Yesterday",
+      "url": "https://frontline.thehindu.com/arts-and-culture/remains-of-yesterday/article5085673.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Frontline, The Hindu Group (the ashram's documented layer: the 1961 forest lease, the 1963 construction, the 1980s absorption into Rajaji National Park, the Beatles' White Album period)"
+    },
+    {
+      "title": "About Us, The Divine Life Society",
+      "url": "https://www.sivanandaonline.org/?cmd=displaysection&section_id=1055&format=html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "The Divine Life Society (the organization's own account: Swami Sivananda established the society in 1936, headquartered at Shivanandanagar, Muni Ki Reti)"
+    },
+    {
+      "title": "OpenStreetMap node 3735821429: Rishikesh (town)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3735821429",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the surveyed place=town node with alt_name Hrishikesh - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Rishikesh",
+      "url": "https://photon.komoot.io/api/?q=Rishikesh&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot/OSM (resolving the town node and the Triveni Ghat way - the documented alternative)"
+    },
+    {
+      "title": "GeoNames search: Rishikesh",
+      "url": "https://www.geonames.org/search.html?q=Rishikesh&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (retained from the seed, not re-opened this pass - disclosed; the town-scale coordinate agreement within about 0.6 km)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated needs - a Puranic or government source and a second coordinate source - are met: three Incredible India pages live (the town, Triveni Ghat, the Beatles Ashram), the Divine Life Society's own account as the primary for the 1936 ashram era, Britannica opened live for the etymology and historical line, and Frontline for the ashram's documented layer; the town node plus the infobox/GeoNames agreements close the coordinate question. The hub pin is a deliberate, documented choice: the neutral town node over the Triveni-Ghat sacred core (the polycentric geography argument), with the ghat way recorded as the rejected alternative; the haridwar separation asserted at 21.9 km. The deities correction closes the seed's own flagged check; the traditions enum is preserved with its disclosure.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "The hub where the Ganga emerges from the mountains into the plains - a bathing tirtha, a historic seat of ascetic and yoga institutions, and the practical gateway to Yamunotri, Gangotri, Kedarnath and Badrinath. A member of this atlas's major-tirthas grouping - an editorial collection that is a convenience of this atlas, not a traditional list - and distinct from the haridwar hub's downriver gateway framing.",
+  "architecture": "A dispersed riverfront sacred geography rather than one shrine: Triveni Ghat, the great bathing ghat with its evening Ganga Aarti, anchors the old town; Bharat Mandir, revered as a Vishnu shrine, stands inland; the Lakshman Jhula and Ram Jhula suspension bridges cross to the east-bank Swargashram and Muni Ki Reti belt of ashrams - among them Parmarth Niketan, Gita Bhawan and the Sivananda Ashram - with the thirteen-storey Trayambakeshwar ('Tera Manzil') temple near Lakshman Jhula and, some 28 km up the forested valley, Neelkanth Mahadev (a name-check for orientation; this atlas holds no separate record for it).",
+  "ritualsNote": "Bathing at Triveni Ghat and the dusk Ganga Aarti (about 6 to 7 in the evening, roughly 45 minutes) are the town's central river rituals; offerings to ancestors are made at the ghat.",
+  "variants": "DEITIES CORRECTED per the seed's own flagged need: the list was Shiva alone, which mismatches the town's name tradition itself - the name is Vishnu as Hrishikesha (Britannica and the Ministry of Tourism), with Ganga (the ghat rituals) and Shiva (Trayambakeshwar, Neelkanth) joining the hub's deities. The traditions field ('other', 'shaiva') is PRESERVED per this atlas's rules, with the disclosure that the name's own Vaishnava layer is carried in prose - an owner decision on the enum pending, as with Puttaparthi's case. Name variants: Hrishikesh (the Sanskrit form, also the OSM alt_name), 'Yoga Capital of the World'/Yoganagari (nicknames, carried in prose only), the Skanda Purana's Kubjamraka (lead-level, not carried as an altName). The Lakshman Jhula datings conflict (1889/1924/1927 per the lead against 1929 per Britannica) - 'late 1920s' is the carried framing with both dates disclosed. Altitude variants: 340 m (the record's retained value) against about 372 m in Britannica. Lead-only details not asserted: Ram Jhula 1986, the 1956 meat-ban date, the International Yoga Festival's 1999 founding, the Adi Shankara temple foundings. The Dehradun district site's Rishikesh page opened but carries only generic Dehradun-city text (no Rishikesh content - an honest negative, not cited). Uttarakhand Tourism not attempted per the standing JS-shell caution. Failed fetches: one DLS URL form (404)."
+}

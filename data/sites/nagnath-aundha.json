@@ -1,0 +1,143 @@
+{
+  "id": "nagnath-aundha",
+  "slug": "nagnath-aundha",
+  "name": "Aundha Nagnath Temple",
+  "altNames": [
+    "Aundha Nagnath",
+    "Nagnath Temple, Aundha",
+    "Aundha Naganatha",
+    "Aundh Nagnath",
+    "Aundha Nagnath Jyotirlinga",
+    "Nagnath Jyotirlinga, Aundha",
+    "Amardaka",
+    "Amardakapura"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Nagnath)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox",
+      "Mapcarta (OpenStreetMap-derived)"
+    ],
+    "state": "Maharashtra",
+    "city": "Aundha Nagnath",
+    "district": "Hingoli",
+    "lat": 19.5373,
+    "lng": 77.041
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "A Shiva temple in the village of Aundha Nagnath in Hingoli district, Maharashtra, revered locally as a jyotirlinga and known for its medieval stonework and a sanctum set below ground level.",
+  "legend": [
+    {
+      "text": "Local tradition credits the founding of the shrine to Yudhishthira, eldest of the Pandavas, during the brothers' years of exile described in the Mahabharata.",
+      "attributedTo": "Local Maharashtrian tradition, as reported by Maharashtra Tourism"
+    },
+    {
+      "text": "The saint-poet Namdev is said to have been turned away from the temple and to have sung devotional hymns outside; the temple is then believed to have turned so that its main face looked toward him. Devotees cite this to explain why the Nandi pavilion stands behind the temple.",
+      "attributedTo": "Warkari and local tradition about Sant Namdev"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "13th century",
+        "text": "The surviving stone temple is attributed to the Seuna (Yadava) period and is built in the Hemadpanti manner, with large dressed blocks laid without mortar.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "18th century",
+        "text": "Published accounts report that the superstructure was renewed in the Maratha period, with the Holkar rulers, and in particular Ahilyabai Holkar, named as patrons.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, with night-long vigils and abhishekam",
+    "Shravan month, when devotees fast and offer water and bilva leaves",
+    "Magha fair in January-February"
+  ],
+  "visiting": {
+    "bestSeason": "Maha Shivaratri and the month of Shravan are the busiest festival periods.",
+    "howToReach": "Aundha Nagnath lies in the Marathwada region of Maharashtra and is reached by road; published accounts name Hingoli as the nearest railhead and Nanded as the nearest airport.",
+    "officialUrl": "https://maharashtratourism.gov.in/temple/aundha-nagnath/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Aundha Nagnath",
+      "url": "https://maharashtratourism.gov.in/temple/aundha-nagnath/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Maharashtra Tourism"
+    },
+    {
+      "title": "Aundha Nagnath Temple: Ancient Jyotirlinga in Maharashtra",
+      "url": "https://www.outlooktraveller.com/explore-maharashtra/inside-aundha-nagnath-temple-maharashtras-ancient-jyotirlinga",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Outlook Traveller"
+    },
+    {
+      "title": "Aundha Nagnath Temple",
+      "url": "https://en.wikipedia.org/wiki/Aundha_Nagnath_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Nageshwar Jyotirling (Aundha Nagnath)",
+      "url": "https://mapcarta.com/W1041724468",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Aundha Naganatha - Patalalinga Jyotirlinga (discussion of Darukavana candidates)",
+      "url": "https://puratattva.in/aundha-naganatha-patalalinga-jyotirlinga/",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Puratattva"
+    },
+    {
+      "title": "Dvadasha Jyotirlinga stotra text and Shiva Purana list of the twelve (web transcription)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/puranas/shiva_purana/jyotirlingas.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Name, district and Shaiva tradition confirmed by Maharashtra Tourism and Outlook Traveller, which agree on the 13th-century Yadava/Hemadpanti build, underground sanctum and Namdev legend. Coordinates: Wikipedia 19.5372, 77.0414 vs Mapcarta 19.5374, 77.0404 (about 100 m apart). The Ahilyabai Holkar renovation rests on a lead source only and is marked traditional. Circuit note: membership of the Twelve Jyotirlingas list is a claim contested with Nageshwar (Dwarka) and Jageshwar; consider labelling it 'claimed' in the circuit description. Chariot/fair details and the '12 mini shrines, 108 temples' counts were left out as single-source. Audit 2026-09-30: re-opened Maharashtra Tourism, Outlook Traveller, Wikipedia. Softened: Namdev story now follows sources (turned away, sang outside); 'five jyotirlinga shrines claimed by the state', 'Mondays of Shravan', abhishekam/Rudra recitation, Parbhani railhead and the October-March season were unsupported and removed or narrowed. Could not re-check: the Gujarat/Uttarakhand alternatives in variants. NAMES/IDENTITY 2026-10-04: Name: 'Aundha Nagnath' kept (Maharashtra Tourism); 'Aundha Naganatha' is the scholarly transliteration and Amardaka/Amardakapura are ancient names per a scholarly summary. Aundha's claim to be the Nageshvara Jyotirlinga rests, per that summary, on the order of enumeration in the Shiva Purana and a few epigraphical references; it competes with Dwarka and the western Himalaya (Jageshwar). Distinct claimant, not a duplicate. 4A-1 EXACT-DATA PASS 2026-10-04: removed altName Nageshwar (Aundha claim) because Nageshwar names the Dwarka shrine. Replaced the significance sentence calling it one of the jyotirlinga shrines claimed by the state (the earlier audit had marked that unsupported but it remained). Wikipedia re-read: coordinates 19 32 14 N 77 02 29 E, Namdev legend belongs here.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "औंढा नागनाथ मंदिर",
+  "architecture": "The temple stands in a walled complex of roughly 60,000 square feet, built of dark basalt blocks fitted together without binding mortar. Its carving shows celestial figures and scenes from the Puranas. A distinctive feature is the garbhagriha, which lies below the level of the surrounding halls and is reached by descending steps, unusual among the shrines that are counted as jyotirlingas. Interconnected halls and courtyards lead toward the sanctum.",
+  "rebuilding": "Regional accounts describe a major Yadava-period rebuilding in the 13th century and later repairs under Maratha patronage. Sources disagree on the exact extent of each phase, and no construction inscription has been cited here.",
+  "significance": "In Maharashtra the shrine is honoured as the jyotirlinga called Nagnath, and devotees there identify it with the Nageshvara of the Shiva Purana list; Dwarka and Jageshwar make rival identifications, so it is not counted among the twelve in this atlas. Its link with Sant Namdev makes it a place of memory for the Bhakti movement as well as for Shaiva worship.",
+  "ritualsNote": "Regular Shaiva worship is offered, with the largest gatherings at Maha Shivaratri and in the month of Shravan.",
+  "variants": "Which shrine is the Nageshvara jyotirlinga of the Shiva Purana list is itself debated: Maharashtra devotees identify it with Aundha Nagnath (the Darukavana of the text), while other traditions point to a site in Gujarat and another in Uttarakhand. This record only describes the Aundha shrine and its local claim.",
+  "related": [
+    {
+      "siteSlug": "jageshwar-dham",
+      "relation": "claimant",
+      "note": "Also named as a candidate for the Nageshvara Jyotirlinga of Darukavana."
+    }
+  ]
+}

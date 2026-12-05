@@ -1,0 +1,143 @@
+{
+  "id": "shivani-ramgiri-chitrakoot",
+  "slug": "shivani-ramgiri-chitrakoot",
+  "name": "Shivani Devi Peetha, Ramgiri, Chitrakoot",
+  "altNames": [
+    "Ramagiri",
+    "Shivani Devi Mandir, Chitrakoot"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Shivani",
+    "Canda (Chanda), the Bhairava"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "The retained GeoNames Chitrakoot Dham (Karwi) town point - the record's existing area basis, disclosed for what it is: a district-town reference, NOT the shrine",
+      "The Photon/OSM negative sweep of the Chitrakoot box (80.60-81.10 E, 25.00-25.40 N): no Shivani, Phoolmati, Shakti Peetha or even Ramgiri feature is mapped anywhere in the region - the recorded map-layer negative"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Chitrakoot",
+    "lat": 25.2147,
+    "lng": 80.9165,
+    "district": "Chitrakoot",
+    "note": "AREA, deliberately and honestly: the shrine is unresolvable on the map layer - no OSM feature, no coordinate in any opened source, the directories' prose (Ramgiri, the UP side, the Mandakini banks) not mappable to a point - so the pin stays at the disclosed town-area basis rather than inventing precision. Moving toward Ramghat on guesswork would also violate the >1 km separation from the chitrakoot sibling without evidence. Separation a validation script asserts: about 6.20 km from the verified chitrakoot pin (25.17764, 80.87041) - distinct records of one sacred landscape, the sibling owning the Rama narrative and this record the Devi peetha claim; >100 m from every other record. Old-pin movement: none - the honesty here is the disclosure, not a relocation."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Shivani Devi Peetha at Ramgiri, in the Chitrakoot pilgrimage landscape of Uttar Pradesh's Chitrakoot district, is the living shrine attached to the Ramagiri of the Shakti Peetha corpus - the place where a breast (stana) of Sati is said to have fallen, the goddess honoured as Shivani with Canda as her Bhairava. Devotional directories know the temple as the Shivani Shaktipeeth (Phoolmati Devi) temple on the banks of the Mandakini. The equation with the corpus Ramagiri is a living tradition rather than settled scholarship: D. C. Sircar's critical survey prefers Ramtek near Nagpur while recording 'a tradition identifying Ramagiri with the Chitrakuta in Bundelkhand', and a popular list edition read in an earlier pass offers Maihar's Sharada temple instead - a name Maihar's own official telling does not claim. The shrine belongs to the wider Rama landscape covered by this atlas's separate Chitrakoot record.",
+  "legend": [
+    {
+      "text": "A breast (stana) of Sati fell at Ramagiri, where the goddess is worshipped as Shivani and Shiva as the Bhairava Canda; the popular lists specify the right breast, and one recorded opinion transfers the part to the nala.",
+      "attributedTo": "The Pithanirnaya (Mahapithanirupana) corpus as tabulated by Sircar; the popular tellings per the devotional directories"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The medieval peetha corpus (traditional)",
+        "text": "The Ramagiri row - the breast-part, the goddess Shivani, the Bhairava Canda - circulates in the Pithanirnaya-based lists, with manuscript variants (Rajagiri; the body-part readings stana/nasa/nala); no historical foundation of the shrine is documented anywhere.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "The scholarly survey, 1948",
+        "text": "Sircar's critical survey, opened in full text, tabulates the row and identifies the corpus Ramagiri as 'possibly modern Ramtek near Nagpur' - his first preference - 'or Chitrakuta in the Banda District', recording the Chitrakuta equation as a tradition; Maihar appears nowhere in his index. The survey's date and preference are certain; the identification itself remains open.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "The living shrine (modern)",
+        "text": "Devotional directories describe a functioning Shivani Shaktipeeth (Phoolmati Devi) temple at Ramgiri on the UP side of the Chitrakoot landscape, on the Mandakini, open daily with Navratri observances and an idol of Shiva as Chanda within it; no official district listing or construction date was found.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri",
+    "Ram Navami",
+    "Makar Sankranti",
+    "Deepavali"
+  ],
+  "visiting": {
+    "howToReach": "Chitrakoot Dham Karwi railway station about 10 km and the bus stand 12 km by the directory's reckoning; the Chitrakoot airport at Dewangna is operational, 12 km from the city centre per the district page.",
+    "bestSeason": "October to March, with Navratri the busiest."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar), full text",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Motilal Banarsidass reprint of the JRASB edition, via the Internet Archive (the corpus opened in full: the Mahapithanirupana row 31 'Ramagiri - Stana - Canda' with the Rajagiri variant, the index row 'Dakshinastana - Shivani - Canda', and the identification 'possibly modern Ramtek near Nagpur in C.P., or Chitrakuta in the Banda District, U.P.' with the Chitrakuta equation recorded as tradition - and no Maihar entry anywhere)"
+    },
+    {
+      "title": "Chitrakoot Darshan (district page)",
+      "url": "https://chitrakoot.nic.in/chitrakoot_tourism-2/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Chitrakoot District, Government of Uttar Pradesh (opened live: the Kalidasa-Meghaduta-Ramgiri literary tradition in the administration's own words; the Maihar section with the necklace telling and the Phoolmati shrine placed in the MAIHAR Sharada complex 120 km away - the basis for flagging 'Phoolmati' here as probable bleed-through; the access)"
+    },
+    {
+      "title": "Shivani Saktipeeth Phoolmati Devi Temple",
+      "url": "https://temple.yatradham.org/temple/sivani-saktipeeth-phoolmati-devi-temple",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "YatraDham temple directory (the living shrine's reality in directory terms: Uttar Pradesh, Ramgiri, the Mandakini banks, the Chanda idol, the timings, the distances - a directory, not an official or scholarly source, typed accordingly)"
+    },
+    {
+      "title": "Chitrakoot Shakti Peeth",
+      "url": "https://templepurohit.com/hindu-temple/chitrakoot-shakti-peeth-uttar-pradesh/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "TemplePurohit devotional portal (the right-breast telling with its nala variant, the Shivani/Chanda pair, and the Rajgir confusion the record guards against)"
+    },
+    {
+      "title": "Maa Shivani (Shrivedant Foundation)",
+      "url": "https://www.hinduscriptures.in/sacred-places/shakti-peethas/maa-shivani",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Hindu Scriptures devotional compendium (the popular blend 'Shivani or Sharada' and 'Chand Bhairav' - the Maihar-bleed evidence in the wild)"
+    },
+    {
+      "title": "Photon geocoder: Shivani (Chitrakoot bbox)",
+      "url": "https://photon.komoot.io/api/?q=Shivani&limit=8&bbox=80.60,25.00,81.10,25.40",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the negative sweep: no Shivani, Phoolmati, Shakti Peetha or Ramgiri feature mapped anywhere in the region - the map-layer basis of the area class)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The earlier pass's three gaps close as follows: the corpus primary - Sircar's full text now opened, replacing the robot-blocked edition as the record's primary (the row verified, the identification contest documented from the survey's own words); the living shrine - verified in directory terms with the directory tier stated honestly (no official listing found - the gap disclosed); and the coordinates - genuinely unresolvable on the map layer, a RECORDED NEGATIVE, so the pin stays at the disclosed town-area basis (the janakpur-shakti-peetha honesty pattern: an unsettled anchor disclosed, never invented). The verified status rests on the record's claims being now accurately sourced at every tier: the corpus row certain from Sircar, the identification carried as contest, the living shrine probable from the directories. The chitrakoot separation asserted and held at 6.20 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "variants": "THE IDENTIFICATION CONTEST IS THE RECORD'S HEADLINE, now grounded in the opened corpus: Ramtek near Nagpur (Sircar's FIRST preference), Chitrakuta of Banda-Bundelkhand (the tradition Sircar records, and all three living directories, UP side), and Maihar's Sharada (one popular-list edition read in the blocked earlier pass - appearing NOWHERE in Sircar, and disowned even by Maihar's own official telling, which claims the necklace). The corpus row's manuscript variants: Rajagiri for Ramagiri (with Sircar's own note it may be a form of Rajagrha), and the body-part readings stana (Sircar) / right breast (popular) / nala (one opinion). The goddess blend 'Shivani or Sharada' and the temple name 'Phoolmati Devi' are carried as probable Maihar bleed-through, per the official UP page's placement of Phoolmati in the Maihar complex 120 km away. The Rajgir confusion (a directory aside equating the peetha with Vulture's Peak) is recorded as the hazard it is. The Kalidasa-Meghaduta Ramgiri=Chitrakoot equation is the official district page's literary tradition, absent from Sircar - carried exactly so. Failed fetches (honest list): an indiatemple.net article (empty), the MP Chitrakoot tourism page (transport error) and its Wayback lookup (404); Green Message remains robot-blocked and is never cited. A future Maihar Sharada record remains the natural companion - the official UP page's Maihar section is a ready anchor.",
+  "related": [
+    {
+      "siteSlug": "chitrakoot",
+      "relation": "part-of",
+      "note": "Peetha within the Chitrakoot region record."
+    }
+  ],
+  "architecture": "A riverbank Devi temple described only in directory terms - a Shivani shrine with an idol of Shiva as Chanda within it; no architectural survey or construction date was opened, and none is invented here.",
+  "significance": "The Devi pole of the Chitrakoot landscape and this atlas's claimant for the corpus Ramagiri - the shakti-peethas circuit's own wording records the contest ('the edition read lists both Maihar and Chitrakoot'), and the record now carries the fuller contest the opened corpus gives: Ramtek in scholarship, Chitrakoot in the recorded tradition, Maihar in one popular edition. The Kalidasa resonance - the official district page's literary tradition that the Meghaduta's Ramgiri, the Yaksha's banishment hill, is this Chitrakoot - is carried as that official literary tradition, absent from Sircar.",
+  "ritualsNote": "Directory timings run morning and evening darshan (roughly 7.30 to 11 and 1 to 7.30); pilgrims combine the shrine with the Kamadgiri parikrama and the Ram Ghat aarti of the wider landscape."
+}

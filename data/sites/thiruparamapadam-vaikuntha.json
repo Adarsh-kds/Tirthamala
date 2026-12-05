@@ -1,0 +1,129 @@
+{
+  "id": "thiruparamapadam-vaikuntha",
+  "slug": "thiruparamapadam-vaikuntha",
+  "name": "Thiruparamapadam (Vaikuntha)",
+  "altNames": [
+    "Paramapadam",
+    "Vaikuntha",
+    "Paramapadha Nathan"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Paramapadanatha Perumal",
+    "Periya Piratti (Sri Devi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "unverified",
+    "coordinateSources": [],
+    "note": "Celestial abode with no earthly location; country is a schema placeholder."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "draft",
+  "summary": "Thiruparamapadam — Paramapadam, or Vaikuntha, the supreme abode of Vishnu — is one of the 108 Divya Desams and, with Thiruppaarkadal (the Ocean of Milk), one of the two conventionally counted as lying beyond the earth: list traditions describe both as celestial, with no temple, precinct or location on earth. The name 'Paramapadam' itself never occurs in the alvar corpus — in the hymns the abode is 'Vaikuntham'. Its presence in the atlas rests on Nammalvar's Thiruvaimozhi, whose final two decads — 10.9 and 10.10, the work's finale — narrate the liberated soul's journey to Vaikuntha and its blissful service there, and on a web of passing Vaikuntha references by the other alvars. There is nothing to visit and nothing to pin on a map; the record exists to carry the corpus and the doctrine.",
+  "legend": [
+    {
+      "text": "The hymns and their commentators describe the liberated soul's arrival at Vaikuntha: carried along the archiradi path, the soul is met by hosts who show the way ('this is the way to Vaikuntha', Thiruvaimozhi 10.9.3); at the gate the devas call it their own kin (10.9.9); and it is seated with the endlessly blissful devotees in the great jewelled hall, the mA-mANi maNdapam (10.9.11), joining the eternal attendants in service. The concluding decad is the alvar's own reaching of that state — its phalashruti says Satakopa of Kurugur has attained the state of desirelessness, and that those who know this final decad are truly raised. Later devotional tradition adds the traditional imagery: no day or night, no hunger or sleep there, and the Lord amid Sri (Periya Piratti), Bhoomi and Neela devis on Ananta, under the Ananthaga vimana, with the Viraja and Ayiramatha theerthams.",
+      "attributedTo": "Sri Vaishnava tradition — the hymns of Nammalvar (Thiruvaimozhi 10.9-10.10, Project Madurai e-text) as read by the medieval commentary tradition (Nanjeeyar, Nampillai and others, presented in English at divyaprabandham.koyil.org); the theertham and vimana details per divyadesam.com. Doctrine and poetic vision, not history"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar layer (conventional dating circa 5th to 9th century CE; the dates are hagiographic)",
+        "text": "Nammalvar's Thiruvaimozhi closes with decads 10.9 and 10.10 on celestial Vaikuntha, and other alvars make passing references — the corpus never uses the word 'paramapadam'; the hymns' name for the abode is 'Vaikuntham'.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "List formation (medieval)",
+        "text": "The 108-entry Divya Desam lists classify this entry and Thiruppaarkadal as the two non-earthly desams — divyadesam.com's own category page pairs them and states plainly that this Divya Desam 'doesnt exist in Earth'.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          2
+        ]
+      },
+      {
+        "era": "Commentary layer (traditionally 12th to 14th century CE)",
+        "text": "The Sri Vaishnava vyakhyana tradition reads 10.9-10.10 as the archiradi journey to Paramapadam and entry into the thirumAmaNi maNdapam — the reading presented in English at the koyil.org corpus pages.",
+        "confidence": "traditional",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Not visitable — by design. Thiruparamapadam has no earthly shrine, location, hours or access route; the devotional lists state that only the soul, not the body, enters it. The honest pilgrimage is through the hymns — Thiruvaimozhi 10.9-10.10 and the alvars' Vaikuntha verses — and through Vaikuntha Ekadasi observances in earthly temples.",
+    "bestSeason": "Vaikuntha Ekadasi (Margazhi, December-January), when earthly Divya Desams open their paramapada-vasal gateways."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, part V (Thiruvaimozhi 3343-4000, Tamil)",
+      "url": "http://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 2 English (Periya Thirumozhi 948-2081; negative checks)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Divya Desam (list of the 108 temples)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "ThirupParamapadham - Sri Paramapadha Nathan",
+      "url": "https://www.divyadesam.com/hindu/temples/paramapadham.shtml",
+      "type": "secondary",
+      "publisher": "Divyadesam.com",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "thiruvAimozhi 10.10 'muniyE' (decad page with commentary introductions) and the 10th-centum index",
+      "url": "https://divyaprabandham.koyil.org/index.php/2020/03/thiruvaimozhi-10-10-muniye",
+      "type": "primary",
+      "publisher": "divyaprabandham.koyil.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "navathiruppathi - vaikuNta EkAdhasi",
+      "url": "https://granthams.koyil.org/2014/01/11/navathiruppathi-vaikunta-ekadhasi",
+      "type": "primary",
+      "publisher": "granthams.koyil.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Vaikuntha",
+      "url": "https://en.wikipedia.org/wiki/Vaikuntha",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "notes": "Batch 2026-11-17 (seventeenth) — THE BATCH'S ONE HONEST EXCEPTION, with its condition stated. CORPUS FULLY VERIFIED at verse level: Thiruvaimozhi 10.9 ('sUzh visumbu', running 3871-3881) and 10.10 ('muniyE nAnmuganE', 3882-3892, the finale) — correcting the batch brief's tentative 'ambarame' opening (that sound belongs to 10.10.4's 'ambara nARcOdi'); the word 'paramapadam' occurs ZERO times in the whole corpus (the hymns say 'Vaikuntham' — the Divya Desam's list-name is post-corpus); no PT decad exists (Thirumangai's Vaikuntha verses are phala blessings plus the distinct Nangur Vaikuntavinnagaram decad 3.9); negatives held against Srivaikuntam (TVM 7.9's 'lord of SrIvaikuNtam', the earthly Nava Tirupati temple — gloss verified on koyil.org), Nangur and Thirupparameswaram; divyadesam.com's '8 alvars / 34 pasurams' corpus-contradicted and flagged. THE CONDITION: the record stays needs-review BY HONEST DESIGN because the apply tooling requires coordinates for 'verified' status and a celestial abode admits no earthly coordinate — any pin would falsify the record. Upgrade path for the owner: a schema/policy decision permitting verification of non-earthly desams without coordinates (the same question will recur for the thiruppaarkadal sibling, still needs-review). Content upgraded to draft (the dataset's rule bars published status while needs-review) with the corpus and doctrine layers complete. No coordinates are asserted; kind remains 'site'.",
+    "lastChecked": "2026-11-17"
+  },
+  "nameNative": "திருப்பரமபதம்",
+  "significance": "Among the 108 Divya Desams this is the destination rather than a station: the abode itself. Corpus-verified hymnody: Thiruvaimozhi 10.9 ('sUzh visumbu', 11 verses — 'this is the way to Vaikuntha', the gate where the devas call the soul their kin, the seating in the great jewelled hall, the mA-mANi maNdapam) and 10.10 ('muniyE nAnmuganE', 11 verses including the phalashruti, an end-linked decad per the commentary tradition) — every verse confirmed in the Project Madurai e-text and matched 1:1 against the koyil.org corpus index. Documented passing references (phalashruti blessings, epithets and place-lists, not dedicated hymns): Thirumazhisai (Naanmugan Thiruvanthathi), Periyalvar Thirumozhi, Andal (Thiruppavai; Nachiyar Thirumozhi 4, the kuyil decad that calls Vaikuntha the boat of the sea of suffering), Kulasekhara (Thirumozhi 4.2-4.3 on Vaikuntha's gate), Madhurakavi's closing verse ('the abode of those who trust him is Vaikuntha'), Thirumangai's phala verses and Nammalvar's other works. A widely repeated devotional-site claim of 'eight alvars with 34 pasurams' is NOT supported at decad level by the corpus and is retained only as a flagged secondary claim. The Periya Thirumozhi contains no Paramapadam decad — Thirumangai's 'Vaikuntha' verses are reciter-blessings plus the Nangur Vaikuntavinnagaram temple decad, a different place.",
+  "ritualsNote": "No shrine, hence no temple ritual. The abode is approached textually and observantly: during the Adhyayana Utsavam the ten nights of ra pathu — the recital of Thiruvaimozhi, which begins on Vaikuntha Ekadasi — celebrate, in koyil.org's traditional account, Nammalvar's ascending to Paramapadam; in Vishnu temples the paramapada-vasal (gateway) is opened on those days and the inner sanctum is considered as Paramapadam."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "ambaji-temple",
+  "slug": "ambaji-temple",
+  "name": "Ambaji Temple",
+  "altNames": [
+    "Arasuri Ambaji",
+    "Ambaji Mata Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Amba (Ambaji)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Mapcarta / OpenStreetMap temple way 304771443: 24.33574, 72.84941",
+      "Sannidhi field listing gives 24.335821, 72.8479227 with latitude/longitude headings reversed; around 150 m west of OSM temple centre"
+    ],
+    "state": "Gujarat",
+    "city": "Ambaji",
+    "district": "Banaskantha",
+    "lat": 24.33574,
+    "lng": 72.84941,
+    "note": "Main town temple, not Gabbar Hill or the 51-shrine replica circuit. Corroborating listing is offset and mislabels axes, so accuracy remains approximate; no surveyed entrance or sanctum."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Arasuri Ambaji in Gujarat’s Banaskantha district is a major goddess temple where the sacred Visa Yantra is worshipped instead of a sculpted image. The main temple in Ambaji town is distinct from the associated pilgrimage on Gabbar Hill.",
+  "legend": [
+    {
+      "text": "Gujarat’s temple tradition identifies Ambaji with the place where Sati’s heart fell. Gabbar Hill is associated with the goddess’s original seat and remains part of the pilgrimage. These are sacred traditions, not archaeological dates for the town temple.",
+      "attributedTo": "Shakti Peetha tradition recorded by Gujarat Tourism and Banaskantha district"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Foundation date unknown",
+        "text": "The shrine’s early origin is not securely dated by the sources used here. Descriptions of its ancient sanctity should be distinguished from the dates of the visible marble building and its modern renewal.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhadarvi Poonam fair",
+    "Navratri, with garba and bhavai performances",
+    "Diwali"
+  ],
+  "visiting": {
+    "bestSeason": "Cooler months are comfortable for travel. Bhadarvi Poonam and Navratri bring heavy pilgrimage crowds.",
+    "howToReach": "Ambaji is reached by road from Abu Road, Palanpur and Ahmedabad. Abu Road is a useful railway approach. Arrange the main temple and Gabbar visits separately, allowing for the additional hill journey.",
+    "officialUrl": "https://ambajitemple.in/ambaji-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ambaji Temple",
+      "url": "https://gujarattourism.com/north-zone/banaskantha/ambaji-temple.html",
+      "type": "official",
+      "publisher": "Gujarat Tourism",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Ambaji Temple",
+      "url": "https://banaskantha.nic.in/tourist-place/ambaji-temple/",
+      "type": "official",
+      "publisher": "District Banaskantha",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Bhadarvi Poonam Maha Mela 2025: renovation history",
+      "url": "https://banaskantha.nic.in/event/bhadrvi-poonam-mela-2025/",
+      "type": "official",
+      "publisher": "Information Bureau Palanpur / District Banaskantha",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Ambaji Temple: architecture and pilgrimage",
+      "url": "https://ambajitemple.in/ambaji-temple",
+      "type": "official",
+      "publisher": "Shri Arasuri Ambaji Mata Devasthan Trust",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Ambaji Mata Temple map",
+      "url": "https://mapcarta.com/W304771443",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Sri Ambaji Shaktipeeth: mapped place listing",
+      "url": "https://sannidhi.net/sannidhi/sri-ambaji-shaktipeeth-heart-ambaji-gujarat/",
+      "type": "lead",
+      "publisher": "Sannidhi",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Corrected hill-temple conflation: this record is the main town temple, not Gabbar. Banaskantha current district confirmed by district and trust pages. District 2025 renovation account supplies qualified modern chronology. Removed uncorroborated pre-Vedic foundation and precise altitude. OSM main-temple point independently corroborated at vicinity scale by Sannidhi, whose coordinate headings are swapped and point lies about 150 m west; approximate retained. Sannidhi ritual prose reproduces old trust text and is not independent narrative testimony. State/district sources may share devotional wording; trust corroborates architecture. No unsupported exact foundation or world-largest-yantra claim adopted.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The present temple is built in white marble, with a gilded superstructure. The sanctum’s sacred focus is the Visa Yantra rather than an anthropomorphic goddess image. Chachar Chowk forms part of its surroundings. The main town shrine and the shrine on Gabbar are separate destinations; a description of one should not be used to locate the other.",
+  "significance": "Ambaji is a principal centre of goddess pilgrimage in northern Gujarat. Its sacred landscape includes the town temple, Gabbar and nearby pilgrimage water sites.",
+  "rebuilding": "A Banaskantha district account published for the 2025 fair records the formation of the Ambaji Vikas Samiti in 1972 and the start of renovation in 1975. It places most work between 1975 and 1988, with work on the spire continuing from 1986 to 1989. These dates describe modern rebuilding, not the foundation of Ambaji worship.",
+  "ritualsNote": "Pilgrims come for goddess worship and especially for the full-moon fair; many approach on foot. The sanctum’s sacred diagram is subject to temple restrictions, including restrictions on photography. Follow the trust’s current instructions.",
+  "variants": "The heart-fall identification is the prevailing local tradition. Peetha enumerations and body-part associations vary; the main town temple should also be distinguished from Gabbar and from other temples named Ambaji."
+}

@@ -1,0 +1,131 @@
+{
+  "id": "kulathupuzha-sastha",
+  "slug": "kulathupuzha-sastha",
+  "name": "Kulathupuzha Sastha Temple",
+  "altNames": [
+    "Kulathupuzha Balakan",
+    "Kulathupuzha Sree Dharma Sastha Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ayyappa"
+  ],
+  "deities": [
+    "Sastha (Balasastha)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 893881099 (named 'Kulathupuzha Sastha Temple' in English and Malayalam, tagged to the temple's Wikidata item, footprint about 24 by 19 m): centroid 8.900944, 77.059102",
+      "Wikidata Q20576785 coordinate 8.900947, 77.059125 - about 3 m from the OSM centroid"
+    ],
+    "state": "Kerala",
+    "city": "Kulathupuzha",
+    "district": "Kollam",
+    "lat": 8.90094,
+    "lng": 77.0591,
+    "note": "The pin is the mapped shrine building, with two witnesses 3 m apart. The previous pin was the rounded Wikipedia infobox coordinate about 27 m south-west, just outside the building; altitude is dropped from the record as no opened source gives it."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Sree Dharma Sastha Temple at Kulathupuzha stands beside the river of the same name, a tributary of the Kallada, in the reserve forest of eastern Kollam district, Kerala. Administered by the Travancore Devaswom Board, it enshrines Sastha (Ayyappa) as Bala Sastha, the divine child, affectionately called Kulathupuzha Balakan. Official accounts count it among the 108 Sastha shrines of Kerala, and devotional tradition further counts it among the five great Sastha temples of the Western Ghats. The temple is best known for Meenoottu, the feeding of the sacred fish of its river pool.",
+  "legend": [
+    {
+      "text": "Parashurama is believed to have installed the idol after the Raja of Pandalam built the temple, and a Brahmin is said to have rediscovered the image years later.",
+      "attributedTo": "Temple tradition, as recorded by Kerala Tourism and the Travancore Devaswom Board's archived temple history"
+    },
+    {
+      "text": "An elderly Brahmin returning from Rameshwaram camped on the riverbank; when his servants struck a mysterious stone to make a hearth it bled, and on being sprinkled with tirtha the child Ayyappa appeared, after which the local chief built a shrine.",
+      "attributedTo": "Devotional accounts of the temple"
+    },
+    {
+      "text": "Sastha is said to have allowed a water-nymph, a Jala Kanyaka, to dwell in the pool as a fish - the origin given for treating the pool's fish as sacred and feeding them as an offering.",
+      "attributedTo": "Popular temple tradition, reported in encyclopedic summaries; the official pages assert the practice but not this tale"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Undated",
+        "text": "Tradition holds that the Raja of Pandalam founded the temple and a Brahmin from Kottarakkara installed the idol; the shrine was later held by the Kottarakkara raja before passing to the Travancore Devaswom Board, which lists it among its major temples. No dates are documented.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vishu Mahotsavam (April-May), the principal festival, with an annual procession",
+    "Tiruvutsavam, Medam 5th to 14th"
+  ],
+  "visiting": {
+    "howToReach": "On the Thiruvananthapuram-Shenkottai highway through Kulathupuzha village, about 61 km from Kollam with frequent buses and about 74 km from Thiruvananthapuram airport; from Tamil Nadu via Tenkasi, Shenkottai, Aryankavu and Thenmala. The nearest railway station is Thenmala, about 10 km.",
+    "officialUrl": "https://www.dtpckollam.com/destination/kulathupuzha-sastha-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kulathupuzha, Kollam (destination page)",
+      "url": "https://www.keralatourism.org/destination/kulathupuzha-kollam/307",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Kerala"
+    },
+    {
+      "title": "Kulathupuzha Sastha Temple",
+      "url": "https://www.dtpckollam.com/destination/kulathupuzha-sastha-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Tourism Promotion Council, Kollam"
+    },
+    {
+      "title": "Kulathupuzha Sastha Temple (archived Sabarimala portal page)",
+      "url": "https://web.archive.org/web/20241217192819/https://sabarimala.kerala.gov.in/node/545",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Travancore Devaswom Board via sabarimala.kerala.gov.in (live page 404; archived copy opened)"
+    },
+    {
+      "title": "List of Devaswoms under the Travancore Devaswom Board",
+      "url": "https://490kdbtemples.org/about/tdb-temples",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Travancore Devaswom Archives (lists Kulathupuzha Sastha among TDB major temples)"
+    },
+    {
+      "title": "Pancha Sastha Temple",
+      "url": "http://prardhana.weebly.com/pancha-sastha-temple.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Prardhana (devotional compilation; source of the five-shrine scheme and the child-Brahmin legend)"
+    },
+    {
+      "title": "OpenStreetMap way 893881099: Kulathupuzha Sastha Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/893881099",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q20576785 (Kulathupuzha Sastha Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q20576785.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened four official sources: Kerala Tourism's destination page, the Kollam DTPC temple page, the Travancore Devaswom Board's temple history via an archived sabarimala.kerala.gov.in page (live URL 404, disclosed), and the TDB archives' devaswom list confirming administration - replacing the seed's single Wikipedia lead. The child-Bala-Sastha identity, Meenoottu with its wart-healing belief, the fishing ban, the sub-shrine list, the Kokkalathu madom tantric rights, the Pandalam/Kottarakkara/TDB traditional history and the festival calendar are all now officially sourced; the pancha-Sastha scheme and the hearth-stone legend are kept devotional with their actual sources named. Wikipedia-only details (eight-piece idol, fish species, altitude) are dropped rather than asserted, and the altitude field is deleted. Coordinates: the OSM building named for the temple with the Wikidata point 3 m away - exact; the old rounded infobox pin was 27 m south-west. Failed fetches recorded: the live Sabarimala page (404), two scholarly PDFs (unsupported content type), academia.edu (403); no scholarly source opened, but four officials satisfy the requirement.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A traditional Kerala-style shrine in a forest clearing, with sub-shrines for Shiva, Yakshi, Vishnu, Ganapathi, Boothathan, Naga and Karuppaswami; the temple's tantric rights are held by Kokkalathu madom.",
+  "significance": "Kulathupuzha marks the childhood stage in the devotional pancha-Sastha scheme that runs through Aryankavu, Achankovil and Sabarimala to Kanthamala, and official accounts count it among the 108 Sastha shrines of Kerala. The protected pool functions as a de facto fish sanctuary, with fishing strictly prohibited.",
+  "ritualsNote": "Devotees offer Meenoottu, feeding the pool's fish puffed rice or peanuts, believed in local belief to cure skin warts; the fish are regarded as dear to the deity. The temple is open 05:00-12:00 and 17:00-20:00.",
+  "variants": "Taluk attribution differs between official pages: the tourism destination page says Pathanapuram taluk, while the TDB archives and OpenStreetMap group the temple under Punalur; district Kollam is undisputed. In the traditional pancha-Sastha scheme the fifth member is Kanthamala (Ponnambalamedu), not Erumeli, and Kulathupuzha is the childhood stage of the deity; official pages assert only the 108-shrine count, so the pancha membership stays devotional-traditional. The deity is described in the TDB history as appearing in a fierce mood (ugramoorthi) as well as an auspicious one. Claims found only in the lead article - the idol of eight stone pieces, the fish species of the pool, the east-facing orientation and the altitude figure - are unconfirmed in opened sources and are not asserted."
+}

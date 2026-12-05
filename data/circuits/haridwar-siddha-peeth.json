@@ -1,0 +1,63 @@
+{
+  "id": "haridwar-siddha-peeth",
+  "slug": "haridwar-siddha-peeth",
+  "name": "Haridwar Siddha Peeth",
+  "altNames": [
+    "Haridwar Three Siddh Peeths",
+    "Siddha Peeth Trio of Haridwar"
+  ],
+  "traditions": [
+    "shakta"
+  ],
+  "kind": "regional",
+  "ordered": false,
+  "description": "The traditional triad of Devi sanctuaries at Haridwar in Uttarakhand: Maya Devi on the valley floor and the twin Shivalik hilltop shrines of Mansa Devi and Chandi Devi.",
+  "members": [
+    {
+      "siteSlug": "mansa-devi-haridwar",
+      "role": "standard",
+      "note": "Hilltop shrine on Bilwa Parvat west of the Ganga."
+    },
+    {
+      "siteSlug": "chandi-devi-haridwar",
+      "role": "standard",
+      "note": "Hilltop shrine on Neel Parvat east of the Ganga."
+    },
+    {
+      "siteSlug": "maya-devi-haridwar",
+      "role": "standard",
+      "note": "Valley-floor shrine in old Haridwar (Mayapuri), revered locally as a Shakti Peetha."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Explore the Mansa Devi Temple in Haridwar",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/mansa-devi-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Discover the Maya Devi Temple in Haridwar",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/maya-devi-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Chandi Devi Temple",
+      "url": "https://haridwar.nic.in/tourist-place/chandi-devi-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Haridwar District, Government of Uttarakhand"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against Incredible India's opened Mansa Devi page (explicitly stating 'Together with the hallowed Maya Devi Temple and the sacred Chandi Devi shrine, these three sanctums form the triad of Pithas that bless the holy city'), Incredible India's Maya Devi page, and Haridwar District's Chandi Devi page, alongside the three verified member records. Distinguished Maya Devi's local Sati-limb tradition from the wish-fulfilling Siddha Peeth framing of the triad.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Haridwar's ancient name Mayapuri honours Maya Devi, whose shrine in the old city stands beside Narayana-shila and Bhairava sanctuaries and preserves the city's oldest Shakta stratum (linked in D. C. Sircar's critical study of Shakta pithas with the Rudrayamala's pre-1052 CE Mayavati and later Puranic Mayapuri entries). Flanking the Ganga gorge above the town stand Mansa Devi atop Bilwa Parvat on the western Shivalik ridge and Chandi Devi atop Neel Parvat on the eastern bank, both reached today by steep pedestrian trails as well as aerial ropeways.",
+  "significance": "Official tourism and district accounts group Maya Devi, Mansa Devi and Chandi Devi together as the three Siddha (or Siddh) Peethas that bless Haridwar, where vows and wishes are believed to be fulfilled. Pilgrims visiting Haridwar for Ganga bathing or the Kumbh Mela customarily pair Har Ki Pauri darshan with a circuit of all three goddess shrines.",
+  "variantsNote": "Spellings alternate between Siddh Peeth and Siddha Peetha. Within the triad, local and official accounts identify Maya Devi specifically as a Sati body-part Shakti Peetha (associating it with Sati's heart and navel, though classical Sanskrit pitha lists vary or omit Haridwar from the 51-pitha Pithanirnaya), whereas Mansa Devi and Chandi Devi are venerated as wish-fulfilling Siddha Peethas rather than Sati-limb pithas."
+}

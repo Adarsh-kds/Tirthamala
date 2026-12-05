@@ -1,0 +1,141 @@
+{
+  "id": "udvada-atash-behram",
+  "slug": "udvada-atash-behram",
+  "name": "Iranshah Atash Behram, Udvada",
+  "altNames": [
+    "Udvada Atash Behram",
+    "Udwada Atash Behram",
+    "Iranshah",
+    "Iran Shah"
+  ],
+  "kind": "fire-temple",
+  "traditions": [
+    "parsi"
+  ],
+  "deities": [],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named temple photograph from Iranshah A Legacy Restored, Commons location annotation 20°29′15″N 72°52′14″E = 20.487500,72.870556; https://commons.wikimedia.org/wiki/File:Iranshah_Atash_Behram_front_fa%C3%A7ade.jpg (no original GPS provenance established)",
+      "Gujarat Tourism actual map embed names Iranshah Fire Temple, Google place identifier 0x3be0db14be359c73:0x2ab0b3fffac9350; https://gujarattourism.com/south-zone/valsad/udvada-parsi-pilgrims.html (viewport centre is not a surveyed temple target)"
+    ],
+    "state": "Gujarat",
+    "city": "Udvada",
+    "district": "Valsad",
+    "lat": 20.4875,
+    "lng": 72.87056,
+    "note": "Approximate reference for the identified fire-temple compound. Published location annotation is not independently surveyed; the tourism map's viewport centre is not used as the temple position. This pin implies no visitor-entry permission."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Iranshah Atash Behram in Udvada, Valsad district, houses the Parsi community's oldest consecrated sacred fire. The fire's history reaches back to Sanjan; its arrival at Udvada in 1742 and the present building's consecration in 1894 are separate events.",
+  "legend": [
+    {
+      "text": "The Qissa-ye Sanjan links the consecration of a Bahram fire with Zoroastrian refugees' safe arrival in India. Scholars treat this late-sixteenth-century poem as an important expression of community memory, while warning that its rounded intervals and oral sources do not establish one exact migration year. The fire was consecrated at Sanjan, rather than simply being a flame transported unchanged from Iran.",
+      "attributedTo": "Qissa-ye Sanjan tradition as discussed by John R. Hinnells in Encyclopaedia Iranica"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sanjan and later places of refuge",
+        "text": "Scholarly accounts describe the fire's removal from Sanjan to the Bahrot hills during danger, followed by residence at Bansda and Navsari. This history concerns the protection and movement of a consecrated fire across different settlements, not the continuous survival of one temple building. The earliest stages depend heavily on the community chronicle and should not be assigned an unqualified eighth-century date.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Eighteenth-century relocation",
+        "text": "Hinnells records a temporary refuge in Surat in 1733–1736, a move from Navsari to Bulsar in 1740, and transfer to Udvada in 1742. Disagreements over priestly jurisdiction as well as insecurity formed part of this later journey. Udvada already had a Parsi community before the fire arrived.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1894",
+        "text": "The present Atash Behram building was consecrated on 31 October 1894. It was funded by Bai Motlibai Manockjee Wadia in memory of her husband, Manockjee Naorojee Wadia. This patronage belongs to the nineteenth-century building, not the fire's eighteenth-century arrival at Udvada.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ],
+    "notes": "The antiquity of the sacred fire, the dates of its successive homes and the age of the surviving fabric answer different historical questions. Older migration dates remain debated; they do not date the present sanctuary."
+  },
+  "festivals": [
+    "Salgiri observance in Adar month",
+    "Bahram roj observances"
+  ],
+  "visiting": {
+    "howToReach": "Udvada is reached by road in southern Gujarat, with onward local transport from Udvada railway station. The Ministry of Tourism states that the temple itself is closed to non-Zoroastrians. Other visitors can explore the town's heritage streets and coastal setting, but should not expect access to the sanctuary. Eligible worshippers should follow custodial instructions; access to the sacred fire chamber is distinct from entering other parts of the complex.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/gujarat/valsad/udvada-parsi-fire-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Iranshah",
+      "url": "https://www.iranicaonline.org/articles/iransah/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Firoze M. P. Kotwal and Mary Boyce, Encyclopaedia Iranica"
+    },
+    {
+      "title": "Parsi Communities i. Early History",
+      "url": "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "John R. Hinnells, Encyclopaedia Iranica"
+    },
+    {
+      "title": "Iranshah: A Legacy Restored — project press note, 25 October 2023",
+      "url": "https://www.shapoorjipallonji.com/pdfs/press-releases/Iranshah-A-Legacy-Restored-Press-Note.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shapoorji Pallonji, restoration project team"
+    },
+    {
+      "title": "Iranshah Atash Behram Restoration Project brochure, 2021",
+      "url": "https://zoroastrians.net/wp-content/uploads/2021/12/1-12-21_Iranshah-Brochure_9.25X7-inch-copy.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shapoorji Pallonji project team; hosted by Zoroastrians.net"
+    },
+    {
+      "title": "Udvada Parsi Fire Temple",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/valsad/udvada-parsi-fire-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Udvada Parsi Fire Temple: location and named map embed",
+      "url": "https://gujarattourism.com/south-zone/valsad/udvada-parsi-pilgrims.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Gujarat Tourism"
+    },
+    {
+      "title": "Iranshah Atash Behram front facade: project-book photograph and location annotation",
+      "url": "https://commons.wikimedia.org/wiki/File:Iranshah_Atash_Behram_front_fa%C3%A7ade.jpg",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Divya Cowasji / Zarin Amrolia / Shapoorji Pallonji / Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened named scholarly studies, primary restoration publications and official tourism account. Corrected conflation of 1742 relocation with Motlibai Wadia's 1894 building; earliest migration/consecration dates remain qualified. Fire described as a consecrated ritual fire in narrative, not assigned to deities array. Two Iranica authorships share some historical references; two restoration publications are one project family. Actual temple photograph/annotation and official named map embed inspected; no independent survey provenance or shrine-level numeric target in embed, so approximate under D15. No claim to reading full restoration book or original Qissa manuscript. Evidence: research/five-sites-hinglaj-to-jageshwar-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The restoration team's account describes a composite structure of stone, brick and lime mortar, with timber elements, a stone facade and carved pillars. A ribbed lime-mortar dome covers the sacred fire chamber. The verandah and approach stair form part of the building's public-facing composition, while the compound includes spaces serving priestly purification and residence. These features belong to a working religious complex: an architectural description should not be read as permission to enter its restricted spaces.",
+  "significance": "Udvada is a major focus of Parsi pilgrimage and community identity. Kotwal and Boyce explain that the use of Iranshah as the fire's established proper name became widespread in the twentieth century, although related royal expressions occur in earlier religious verse. This distinction helps separate the history of a name from the older history of the consecrated fire. The temple remains part of a living tradition rather than solely a heritage monument.",
+  "ritualsNote": "Kotwal and Boyce describe service of the fire by nine hereditary priestly families. The Salgiri is observed on Adar day in Adar month because the original consecration's exact day and month are unknown; Bahram days also draw pilgrims. These are Zoroastrian calendar observances. Confirm arrangements locally rather than converting them into a permanent Gregorian-date visitor schedule.",
+  "rebuilding": "The recent conservation programme strengthened masonry, repaired deteriorated timber and roofs, addressed water penetration and recovered stone surfaces concealed by later paint. The team also restored religious objects and paintings. Shapoorji Pallonji's project account says decisions were made in consultation with the Udvada Anjuman Association and the nine priestly families, with religious requirements governing the work. On 14 December 2021 the fire returned to its place in the restored building. The account documents that restoration campaign rather than suggesting the fire itself originated in 2021.",
+  "variants": "Scholarly dates proposed for the early Parsi migration vary because the Qissa-ye Sanjan is a much later narrative with rounded intervals. The supported 1742 move to Udvada is distinct from the 1894 consecration of the surviving building. No exact original consecration year or uninterrupted age in years is asserted here."
+}

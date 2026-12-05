@@ -1,0 +1,143 @@
+{
+  "id": "dwarka",
+  "slug": "dwarka",
+  "name": "Dwarka",
+  "altNames": [
+    "Dwaravati",
+    "Dvaraka",
+    "Dwarawati",
+    "Dwarkapuri",
+    "Thirudwarakai"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna (Dwarkadhish)",
+    "Rukmini"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia town infobox (22°14′47″N 68°58′00″E)",
+      "GeoNames populated place Dwarka (22°14′22″N 68°58′04″E)",
+      "Mapcarta, OpenStreetMap-derived town entry (22.2425, 68.9671)",
+      "Wikivoyage page header (22.24, 68.97)"
+    ],
+    "state": "Gujarat",
+    "city": "Dwarka",
+    "district": "Devbhumi Dwarka",
+    "lat": 22.2464,
+    "lng": 68.9667,
+    "altitudeM": 15,
+    "note": "Town centre; sources spread under 1 km."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Dwarka is a small coastal town on the Okhamandal peninsula of Saurashtra, Gujarat, where the Gomti creek meets the Arabian Sea. Tradition places Krishna's capital Dvaraka here, and the town is one of the Sapta Puri, a seat of the Char Dham and home to the Dwarkadhish temple.",
+  "legend": [
+    {
+      "text": "According to Hindu tradition Krishna founded the city himself. He is said to have asked the ocean god for a stretch of land and to have built his kingdom there with the help of the divine architect Vishvakarma.",
+      "attributedTo": "Mahabharata and Harivamsa tradition, as retold on the Incredible India portal of the Ministry of Tourism"
+    },
+    {
+      "text": "The name is explained in Sanskrit as the city of gates, from dvara, a door. A popular reading gives it the sense of a gateway to heaven or liberation.",
+      "attributedTo": "Sanskrit etymology given in published accounts; the Incredible India portal gives a popular reading as a gateway to heaven"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Literary references",
+        "text": "Dvaraka appears in the Mahabharata and the Harivamsa as a fortified coastal city with many gates. Whether these texts describe a historical place at the present site is a question that the sources treat as tradition rather than established fact.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Archaeology",
+        "text": "Published accounts report marine archaeological investigations off Dwarka and at Bet Dwarka island that recorded submerged remains, stone jetties, triangular anchors and Late Harappan artefacts. Sources differ on how these finds should be dated and interpreted, and one notes that coastal erosion probably destroyed an ancient port. The atlas does not treat them as settling the identity of the epic city.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Medieval and later",
+        "text": "The Dwarkadhish temple was destroyed by the Gujarat sultan Mahmud Begada in the later 15th century and rebuilt. In the 19th century the area came under the Gaekwad of Baroda, and published accounts record that fighting with the local Vaghers in 1858 and 1859 damaged temples that were later restored.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Janmashtami, the birth of Krishna, celebrated in August or September",
+    "Diwali, which the state tourism portal presents as a major festival season in the town"
+  ],
+  "visiting": {
+    "bestSeason": "November to February is the cooler and most comfortable period; Janmashtami is the busiest festival.",
+    "howToReach": "Dwarka has a railway station and lies on the highway network. Official tourism sources name Jamnagar as the nearest major airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Dwarka, Gujarat (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Dwarkadhish Temple Devbhoomi Dwarka (Gujarat Tourism)",
+      "url": "https://gujarattourism.com/saurashtra/devbhoomi-dwarka/dwarkadhish-temple.html",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tourism Corporation of Gujarat Limited"
+    },
+    {
+      "title": "Dwarka",
+      "url": "https://en.wikipedia.org/wiki/Dwarka",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Dwarka (town, map feature)",
+      "url": "https://mapcarta.com/Dwarka",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "GeoNames search: Dwarka",
+      "url": "https://www.geonames.org/advanced-search.html?q=Dwarka",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Wikivoyage: Dwarka",
+      "url": "https://en.wikivoyage.org/wiki/Dwarka",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikivoyage"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official pages opened (Incredible India town page and Gujarat Tourism). Coordinates: Wikipedia infobox and an OSM-derived Mapcarta town entry differ by about 430 m, so accuracy is approximate (town centre). Legend attributed to tradition. Marine-archaeology dating is contested in the sources and is stated neutrally without dates beyond those in the source; an independent scholarly source (for example ASI or NIO marine archaeology reports) was not reached, so no conclusions are drawn. Rukmini temple 12th-century date and the 1858 to 1859 Vagher conflict come from Wikipedia only and are marked as published accounts. Sapta Puri and Char Dham membership follow the seed and the sources. Audit 2026-09-30: re-opened Incredible India, Gujarat Tourism and Wikipedia. Removed unsupported detail: 'twelve yojanas', the sea taking back the city, the local-belief legend of repeated submersion attributed to Gujarat Tourism (not found on the page opened), Porbandar airport and 'few hours', and the 'chief place of Krishna worship' claim. Rukmini temple date conflict (12th century vs 2,500 years) now stated. Diwali wording reduced to what the portal says. Could not re-check the variants statement on marine archaeology dating or the altitude. | Names/identity pass 2026-10-04: Naming: 'Dwarka' kept as the common name; Dwaravati and Dvaraka are Sanskrit forms. Bet Dwarka is a separate island record and not linked as part-of or duplicate. | Exact-data pass 2026-10-04: Name, state (Gujarat) and district (Devbhumi Dwarka) confirmed. altNames kept (Thirudwarakai is the Divya Desam name of this town). Wikipedia also lists Mokshapuri and Dwarkavati as historical names (not added, unconfirmed elsewhere). Note: GeoNames search for 'Dwarka' also returns Najafgarh/Dwarka in Delhi, a different place. Sapta Puri membership confirmed (Wikipedia's Varanasi article quotes the standard verse listing Ayodhya, Mathura, Haridwar, Kashi, Kanchi, Avanti and Dvaraka; Garuda Purana cited there). ",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The town is dominated by the Dwarkadhish temple beside the Gomti, with a ghat where the creek meets the sea and a footbridge, the Sudama Setu, linking the temple area to the beach. The Rukmini Devi temple, in a separate location, is dated to the 12th century in one published account, while the national tourism portal describes it as about 2,500 years old; the two do not agree. The Nageshwar Jyotirlinga, a Shiva shrine, lies about 16 km away, and Bet Dwarka, an island reached by boat, has its own temples.",
+  "rebuilding": "Temples in the town have been rebuilt after destruction and damage, most notably the Dwarkadhish temple in the 15th and 16th centuries. See the separate record for that temple.",
+  "significance": "Dwarka is one of the Sapta Puri, the seven cities traditionally held to grant liberation, and one of the four Char Dham. According to a published account, the Dvaraka pitha, the western seat of the Shankara tradition, is located here next to the temple.",
+  "ritualsNote": "The town's worship centres on the Dwarkadhish temple; see its record for the daily routine.",
+  "variants": "The Incredible India portal presents offshore finds as supporting the tradition of an ancient city; a published account says the dating and extent of the submerged remains are not definitively established. Both views are noted."
+}

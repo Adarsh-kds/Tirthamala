@@ -1,0 +1,114 @@
+{
+  "id": "ganagapur-datta-temple",
+  "slug": "ganagapur-datta-temple",
+  "name": "Ganagapur Datta Temple",
+  "altNames": [
+    "Gangapur",
+    "Ganagapura",
+    "Nirgun Math, Ganagapur",
+    "Datta Nirguna Math",
+    "Deval Ganagapur Datta Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "dattatreya"
+  ],
+  "deities": [
+    "Dattatreya",
+    "Narasimha Saraswati (venerated through the Nirguna Padukas)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap named Ganagapura Dattatreya Temple Sri Kshetra node11233196037: 17.17885,76.53466, acquired through https://mapcarta.com/N11233196037 . This is a place-of-worship feature, distinct from village node1143023654 at17.18093,76.53445.",
+      "Waze named Ganagapur Dattatreya Temple Sri Kshetra address listing, Google place ID ChIJr-lU3jqfyDsRMfXbI1YLCf4, https://www.waze.com/live-map/directions?from=place.ChIJr-lU3jqfyDsRMfXbI1YLCf4 . It confirms Deval Ganagapur/Afzalpur but supplies no numeric coordinate in the opened body, so it is not a second survey."
+    ],
+    "state": "Karnataka",
+    "city": "Ganagapur",
+    "district": "Kalaburagi",
+    "lat": 17.17885,
+    "lng": 76.53466,
+    "note": "Approximate reference for the main Datta temple, Nirgun Math, within Deval Ganagapur. The Bhima-Amarja sangam is a separate destination outside the village; this point is not the confluence, a village centre or a surveyed darshan entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Ganagapur's Datta temple, known as Nirgun Math, is a Dattatreya pilgrimage centre in Afzalpur taluk of Kalaburagi district. Worship centres on the Nirguna Padukas associated with Narasimha Saraswati; the nearby Bhima-Amarja confluence is a separate sacred stop.",
+  "legend": [
+    {
+      "text": "The Dattatreya tradition reveres Narasimha Saraswati as an incarnation of Dattatreya. In the Guru Charitra's departure narrative, the guru promises to remain spiritually present at Ganagapur, linking bathing at the sangam with worship at the village math. This belief underlies devotion to his continuing presence at the shrine.",
+      "attributedTo": "Guru Charitra, chapter51 in the English abridgement consulted, and the Dattatreya sampradaya"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional association with Narasimha Saraswati",
+        "text": "The Guru Charitra preserves Ganagapur's association with the guru and his disciples. Its devotional narrative is distinct from evidence for the date or patron of the present building; those construction details are not established here.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "March 2014",
+        "text": "Sringeri's dated account records worship at the Nirguna Padukas on 19 March 2014 and subsequent visits to Kalleshwara and the Narasimha Saraswati shrine at the river confluence. It independently documents the distinction between the village math and its associated riverside sites.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Travel by road from Kalaburagi, or use Ganagapur Road railway station and continue by local road transport. The district gives about 22 km between that station and Deval Ganagapur. Ask separately for Nirgun Math and the sangam when arranging local travel.",
+    "officialUrl": "https://kalaburagi.nic.in/en/places-of-interest/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Places of Interest: Deval Ganagapur",
+      "url": "https://kalaburagi.nic.in/en/places-of-interest/",
+      "type": "official",
+      "publisher": "Kalaburagi District Administration, Government of Karnataka",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Jagadguru graces Ganagapura, North Karnataka, 19March2014",
+      "url": "https://www.sringeri.net/events/jagadguru-graces-ganagapura-north-karnataka",
+      "type": "official",
+      "publisher": "Dakshinamnaya Sri Sharada Peetham, Sringeri",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Guru Charitra: English free rendering/abridgement, introduction and chapter51, printed p60",
+      "url": "https://www.sdssc.in/pdf/Guru-Charitra.pdf",
+      "type": "primary",
+      "publisher": "Saraswati Gangadhar's devotional work; English abridgement hosted by SDSSC, with S.N.Huddar/L.N.Joshi introductory material",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ganagapura Dattatreya Temple Sri Kshetra, OSM node11233196037",
+      "url": "https://mapcarta.com/N11233196037",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ganagapur Dattatreya Temple Sri Kshetra: named address listing",
+      "url": "https://www.waze.com/live-map/directions?from=place.ChIJr-lU3jqfyDsRMfXbI1YLCf4",
+      "type": "secondary",
+      "publisher": "Waze",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District's actual Deval Ganagapur body and independent Sringeri2014 event account directly read, with Guru Charitra introduction/chapter51 (printed60/PDF60). English work explicitly describes itself as free rendering/abridgement, not a critical full Marathi edition; used only for attributed tradition. No exact birth/departure years or building foundation inferred from hagiography. Main Nirgun Math temple and Bhima-Amarja confluence clearly separated. Ashwattha in the math follows district; the seed's generic audumbar penance detail is not substituted for it. Temple-specific OSM node replaces GeoNames village point about230m northwest; Waze address corroborates locality without coordinates. D15 approximate with one acquired named feature, no independent exact survey. Old state-tourism page returned502; private priest-service website was read for discovery but not treated as an official board or adopted as visitor contact. No unverified temple construction style, volatile transport schedules, fees or claimed healing. Stable slug, temple kind, tier, tradition, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The principal sacred objects are the Nirguna Padukas, revered representations of the guru's feet. The district also identifies an Ashwattha tree within the math. The wider pilgrimage landscape includes other temples and sacred waters; these should be distinguished from the main shrine.",
+  "significance": "Ganagapur brings together devotion to Dattatreya, remembrance of Narasimha Saraswati and the sacred geography described in the Guru Charitra. Paduka worship at the math and visits to the Bhima-Amarja sangam are related parts of that pilgrimage."
+}

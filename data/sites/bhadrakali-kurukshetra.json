@@ -1,0 +1,133 @@
+{
+  "id": "bhadrakali-kurukshetra",
+  "slug": "bhadrakali-kurukshetra",
+  "name": "Bhadrakali Temple, Kurukshetra",
+  "altNames": [
+    "Devi Kup",
+    "Devikoop Bhadrakali",
+    "Savitri Peeth",
+    "Devikupa"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Bhadrakali (Savitri)",
+    "Sthanu (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Bhakti Bharat's named Jhansa Road temple listing opposite Jindal Park: 29.9792189, 76.8314966 (https://www.bhaktibharat.com/en/mandir/bhadrakali-mandir-kurukshetra)",
+      "OpenStreetMap temple node 5314988632, via Mapcarta: 29.9795, 76.83246 (https://mapcarta.com/N5314988632), about 98m east-northeast; precise footprint/entrance not reconciled"
+    ],
+    "state": "Haryana",
+    "city": "Kurukshetra (Thanesar)",
+    "district": "Kurukshetra",
+    "lat": 29.979219,
+    "lng": 76.831497,
+    "note": "Approximate reference for the identified Jhansa Road shrine, replacing a Thanesar town-centre pin. The two named temple points are about 98 metres apart, so an exact entrance or sanctum position is not claimed. The Development Board page's unrelated map embed is excluded."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Bhadrakali Temple, also called Shri Devikoop, is an active goddess shrine on Jhansa Road in Thanesar, Kurukshetra. It is identified with the Kurukshetra Shakti Peetha and is known for its sacred well and miniature horse offerings.",
+  "legend": [
+    {
+      "text": "Verses 31–32 of the Peetha Nirnaya transcription give the ankle at Kurukshetra, with Savitri and Bhairava Sthanu. The Kurukshetra Development Board identifies the present Bhadrakali shrine with that peetha and relates Sati's right ankle to the Devikupa well. The Sanskrit body-part reference does not itself specify a right side or date this building.",
+      "attributedTo": "Peetha Nirnaya / Shakti Peetha Stotram, Green Message transcription, and Kurukshetra Development Board's local identification"
+    },
+    {
+      "text": "The Board recounts that the Pandavas worshipped here before battle and returned to offer horses after victory. It also preserves a tradition of Krishna and Balarama's tonsure at the shrine. These associations explain living devotional customs; they are not contemporary records of the Mahabharata period.",
+      "attributedTo": "Local traditions recorded by Kurukshetra Development Board"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early history not securely dated",
+        "text": "The textual Kurukshetra peetha and the shrine's sacred traditions establish religious associations, rather than a known construction year. No securely dated foundation inscription or archaeological building sequence was established in the sources reviewed. The antiquity of the wider Thanesar landscape should not be assigned automatically to the present temple fabric.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "January 2025",
+        "text": "The Tribune reported a foundation-stone ceremony at the temple for a proposed 51-foot Virat Swaroop dedicated to maternal power. This is a dated modern development, not evidence that the proposed work was subsequently completed or that the whole shrine was founded then.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navaratri",
+    "Raksha Bandhan",
+    "Durga Puja"
+  ],
+  "visiting": {
+    "bestSeason": "Cooler months are generally more comfortable; Navaratri is a prominent worship period. Check local arrangements for festival crowds and services.",
+    "howToReach": "Use Jhansa Road in Thanesar, opposite the Jindal Park area, as the local address. Kurukshetra Junction is a regional rail gateway, with local road transport to the shrine. Nearby pilgrimage sites are separate destinations, not sections of this temple.",
+    "officialUrl": "https://48koskurukshetra.com/maa-bhadrakali-shaktipitha/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Maa Bhadrakali Shaktipitha, 4 June 2019",
+      "url": "https://48koskurukshetra.com/maa-bhadrakali-shaktipitha/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Kurukshetra Development Board"
+    },
+    {
+      "title": "Bhadrakali Temple, Kurukshetra",
+      "url": "https://www.incredibleindia.gov.in/en/haryana/kurukshetra/bhadrakali-temple",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Shakti Peetha Stotram: Sanskrit text and translation, verses 31–32",
+      "url": "https://greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Green Message, devotional transcription"
+    },
+    {
+      "title": "CM lays foundation stone of 51-foot Virat Swaroop at Bhadrakali temple, 5 January 2025",
+      "url": "https://www.tribuneindia.com/news/haryana/cm-lays-foundation-stone-of-51-foot-virat-swaroop-at-bhadrakali-temple/",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "The Tribune"
+    },
+    {
+      "title": "Bhadrakali Mandir, Kurukshetra: address and coordinates",
+      "url": "https://www.bhaktibharat.com/en/mandir/bhadrakali-mandir-kurukshetra",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Bhakti Bharat"
+    },
+    {
+      "title": "Maa Bhadrakali Mandir: OSM node 5314988632",
+      "url": "https://mapcarta.com/N5314988632",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity supported by Development Board, Ministry of Tourism, original peetha verses in a devotional transcription, and independent dated Tribune reporting. Foundation/building age remains unestablished and explicitly qualified. Sanskrit reference spans verses 31–32; modern shrine identification is commentary, not part of the original verse. Haryana Tourism timed out twice, so earlier ankle/anklet wording was not newly verified or promoted into the current source list. INTACH inventory returned redirect loop; no claim it was read. Temple-branded domain timed out; use the opened Board visitor page. The Board's Google embed actually centres 29.6953346419,76.9929773154, far from Thanesar; reject it. Two named local temple references are about 98m apart; retain approximate pin under D15, not a town point and not an exact surveyed doorway. No inferred prehistoric foundation, miracle guarantee or completed 2025 project. Evidence: research/five-sites-mount-mary-to-thirukannamangai-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The well called Devikupa is a focus of the complex. The Development Board describes a marble representation of Sati's right ankle placed above it, while national tourism describes the white marble lotus associated with the ankle. These are commemorative sacred features within a functioning shrine, not an excavated relic authenticated by this review. Jhansa Road and the nearby Jindal Park help distinguish this temple from other Bhadrakali shrines.",
+  "significance": "The Development Board and Ministry of Tourism recognise Bhadrakali as a Shakti Peetha within Kurukshetra's pilgrimage landscape. The goddess is associated with the peetha name Savitri and Bhairava Sthanu; these textual associations should be distinguished from an independently documented inventory of every present subsidiary shrine.",
+  "ritualsNote": "Devotees offer small terracotta or metal horses in thanksgiving after a wish is believed fulfilled. Tonsure ceremonies are also associated with the temple. The horse custom is described by the Development Board and national tourism; neither constitutes a guarantee that a request will be granted.",
+  "variants": "The Sanskrit transcription mentions the ankle without a side; the Development Board's local account specifies the right ankle and the well. Peetha totals vary between lists, including 51 and 52. The shrine's identity does not depend on imposing a single count on all traditions. The online transcription is not a critical manuscript edition.",
+  "rebuilding": "Modern additions and proposals form part of the shrine's continuing use. The reported 2025 foundation ceremony does not establish a completion date. A detailed chronology of earlier rebuilding remains unavailable in the opened evidence."
+}

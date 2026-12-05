@@ -1,0 +1,174 @@
+{
+  "id": "ayodhya",
+  "slug": "ayodhya",
+  "name": "Ayodhya",
+  "altNames": [
+    "Saketa",
+    "Saket",
+    "Thiruvayodhi",
+    "Tiruayoddhi",
+    "Thiru Ayodhi"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Rama"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames populated place Ayodhya (26°47′56″N 82°12′16″E)",
+      "Wikipedia town infobox (26°47′57″N 82°12′16″E)",
+      "Wikivoyage page header (26.8082 N, 82.20 E, about 1.2 km away)",
+      "Mapcarta, OpenStreetMap-derived town entry (26.7991, 82.2052)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Ayodhya",
+    "district": "Ayodhya",
+    "lat": 26.7992,
+    "lng": 82.2048,
+    "altitudeM": 93
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Ayodhya, on the Sarayu river in Uttar Pradesh, is one of the Sapta Puri and, in Hindu tradition, the birthplace of Rama and capital of the Kosala kingdom. It is also a city with Buddhist and Jain associations under its older name Saketa, and it is the site of the Ram Mandir opened in January 2024.",
+  "legend": [
+    {
+      "text": "According to the Ramayana tradition, Ayodhya was the capital of the ancient kingdom of Kosala and the birthplace of Rama, the seventh avatar of Vishnu. The Incredible India portal adds that the city was founded by the legendary king Manu. Rama's fourteen years of exile and his return are celebrated in the city, and the Uttar Pradesh government's district site calls it the birthplace of Rama and the setting of the Ramayana.",
+      "attributedTo": "Ramayana tradition, as stated on the Ayodhya district site and the Incredible India portal"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early historical period",
+        "text": "Buddhist Pali texts speak of Saketa as an important city of Kosala where the Buddha stayed at times. A published account says archaeology points to urban settlement here by about the 5th or 6th century BCE. The Ayodhya district site also names Saket as the older name and notes its role as the capital of the ancient Kosala kingdom.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "Jain tradition",
+        "text": "Jain tradition names Ayodhya as the birthplace of five tirthankaras, Rishabhanatha, Ajitanatha, Abhinandananatha, Sumatinatha and Anantanatha.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "Gupta period to 1856",
+        "text": "A published account says the settlement was renamed Ayodhya in the Gupta period, and that in the 18th century it lay within the Awadh territories, which the East India Company annexed in 1856.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "2019 to 2024",
+        "text": "A long-running dispute over a site in the city was decided by a five-judge bench of the Supreme Court of India on 9 November 2019. According to a summary of the judgment prepared by a state judicial academy, the Court dealt with a disputed 1,500-square-yard property, declined to recognise the birthplace itself as a juristic person, and rejected the claim of the Nirmohi Akhara to be the shebait. Published accounts add that the Court directed the land to a government-formed trust for a temple and allotted separate land for a mosque. The Ram Mandir was consecrated on 22 January 2024, according to published accounts.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ram Navami, marking the birth of Rama, in the month of Chaitra (March to April)",
+    "Diwali",
+    "Kartik Purnima"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from October to March are the most comfortable. Ram Navami brings very large crowds.",
+    "howToReach": "Ayodhya has its own airport, Maharishi Valmiki International Airport, and Ayodhya Junction railway station; Lucknow's airport is the other main gateway."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ayodhya District (Government of Uttar Pradesh)",
+      "url": "https://ayodhya.nic.in",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ayodhya District Administration"
+    },
+    {
+      "title": "Ayodhya (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/ayodhya",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Summary of the Ayodhya Verdict (Judicial Academy Jharkhand)",
+      "url": "https://jajharkhand.in/wp/wp-content/uploads/2019/12/Summary-of-the-Ayodhya-Verdict.pdf",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Judicial Academy Jharkhand"
+    },
+    {
+      "title": "Ayodhya",
+      "url": "https://en.wikipedia.org/wiki/Ayodhya",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ayodhya (town, map feature)",
+      "url": "https://mapcarta.com/Ayodhya",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "108 Divya Desams",
+      "url": "https://en.wikipedia.org/wiki/108_Divya_Desams",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Divya Desam (Wikipedia, Vada Nadu list)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Vada Naadu Divya Desams (srivaishnavan.com)",
+      "url": "https://srivaishnavan.com/category/gallery/divya-deshams/vada-naadu/",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "srivaishnavan.com"
+    },
+    {
+      "title": "GeoNames search: Ayodhya",
+      "url": "https://www.geonames.org/advanced-search.html?q=Ayodhya",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Wikivoyage: Ayodhya",
+      "url": "https://en.wikivoyage.org/wiki/Ayodhya",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikivoyage"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official sources opened (Ayodhya district site and Incredible India) and a judicial-academy summary of the 2019 Supreme Court judgment (secondary; the judgment itself was not opened). Coordinates: Wikipedia and an OSM-derived Mapcarta entry agree within about 100 m for the town centre. Content about the contested site is limited to what the district portal and the judgment summary establish; the summary did not mention the alternate-land direction, which is attributed to published accounts only, and the ASI report was not consulted. Buddhist, Jain, Gupta and 1856 material rests on Wikipedia only. This record is for the town; a separate record for the Ram Mandir is recommended if the atlas covers it. Audit 2026-09-30: re-opened all four non-map sources. Softened: the judgment summary says the Court declined to treat the birthplace as a juristic person and rejected the Nirmohi Akhara shebait claim, but does not say title lay with the deity, so that claim was removed; Hanuman Garhi 'fort-like with long steps' replaced by the portal's 'towering statue' wording. Could not re-check: 2018 district renaming (not in opened pages), Sapta Puri (Wikipedia only), seasonal advice, the alternate-land direction (published accounts only). | Merged 2026-10-04: the separate record 'Ramachandra Perumal Temple, Ayodhya' (a Divya Desam listed under the town) was folded into this town record, since the Divya Desam designation attaches to the town and no separate temple source was found. Its earlier notes: Kept as a stub. The Divya Desam identification of Ayodhya could not be confirmed from an opened primary source: the Zenodo record of Kulasekara Alvar's hymns was blocked by rate limiting, and the Wikipedia list gave no entry detail. The seed's own note says the specific shrine is unverified, and no temple in Ayodhya was found described as the Divya Desam shrine. Recommend either keeping this as a conceptual entry tied to the Ayodhya town record or merging it into it. Needs: the hymn reference (Alvar, decad), a scholarly or HR&CE list naming the shrine, and a temple coordinate. | Names/identity pass 2026-10-04: Identity: the Divya Desam list (Wikipedia lead; srivaishnavan.com) names Thiruvayodhi, deity Ramachandra Perumal, as Ayodhya itself. No separate temple has been identified, so this record is a Divya Desam entry for the town. Recommend merging into the ayodhya record (or keeping only as a Divya Desam list entry). | Exact-data pass 2026-10-04: Removed altNames 'Awadh' (the historical province/region, not the city; Awadh is only related to the name) and 'Ramachandra Perumal' / 'Ramachandra Perumal Temple, Ayodhya' (a deity/temple name from the Divya Desam hymns, not an alias of the town). Saketa confirmed as the earlier name (Wikipedia). District Ayodhya, Uttar Pradesh confirmed by GeoNames/Wikipedia (GeoNames still lists the older admin name Faizabad). Sapta Puri membership confirmed (Wikipedia's Varanasi article quotes the standard verse listing Ayodhya, Mathura, Haridwar, Kashi, Kanchi, Avanti and Dvaraka; Garuda Purana cited there). Town-centre coordinates; GeoNames and Wikipedia agree to the second.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The city stands on the Sarayu with a series of bathing ghats, of which Ram Ki Paidi is one of the best known. Hanuman Garhi is a temple to Hanuman known for its towering statue and views over the city, and Kanak Bhawan is an ornate temple to Rama and Sita. The Incredible India portal describes the new Ram temple as built in the Nagara style. The Nageshwarnath temple is presented as an ancient Shiva shrine associated with Kusha, Rama's son.",
+  "rebuilding": "The district was renamed Ayodhya in 2018, taking over from Faizabad, according to published accounts. The Incredible India portal lists Maharishi Valmiki International Airport among the city's gateways.",
+  "significance": "Ayodhya is one of the Sapta Puri, the seven cities traditionally held to grant liberation, and the seat of Rama worship, which gives the Ramayana Circuit its focus. It also holds a place in Buddhist and Jain memory.",
+  "ritualsNote": "Worship at the major temples follows their own daily schedules, and arrangements at the Ram Mandir are set by its trust and change often; check current notices before travelling."
+}

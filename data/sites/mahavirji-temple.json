@@ -1,0 +1,141 @@
+{
+  "id": "mahavirji-temple",
+  "slug": "mahavirji-temple",
+  "name": "Shri Mahavirji Temple",
+  "altNames": [
+    "Shri Mahaveerji",
+    "Shri Digambar Jain Atishaya Kshetra Shri Mahaveer Ji"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Mahavira"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 169516705 'Shri Mahaveerji Main temple' (the mapped temple, about 0.9 ha footprint): centroid 26.69591, 76.91096 - the adopted pin",
+      "Photon's centroid for the same way, about 8 m off (OSM-derived, not independent - disclosed)",
+      "The mapped OSM town way 169516785 centroid about 140 m north - town-scale corroboration",
+      "The railway-station node 7 km east, matching the Devasthan register's 'Nearest Rly. Station: Shri Mahveer Ji (7 Kms)' - the geometry cross-check"
+    ],
+    "state": "Rajasthan",
+    "city": "Chandan Gaon, Karauli district",
+    "lat": 26.69591,
+    "lng": 76.91096,
+    "note": "Approximate in the strong disclosed form (the salasar pattern again): the pin is the mapped main temple itself, but the second temple-level INDEPENDENT witness is missing - the encyclopaedic article's coordinate lies about 1.9 km east, outside even the mapped town, and is flagged DISCORDANT rather than adopted - so the exact bar is not met; basis disclosed. NEW PIN: the record previously carried no coordinates at all (the earlier pass found none). Separations: ranakpur-jain-temple about 384 km, and the nearest record of any kind (mehandipur-balaji) about 30 km - all far beyond the 100 m guard.",
+    "district": "Karauli"
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Shri Digambar Jain Atishaya Kshetra Shri Mahaveer Ji, on the Gambhir river in Hindaun block of Karauli district, Rajasthan, is among the most celebrated Digambara miracle-tirthas of North India. Its heart is a coral-tinted image of Mahavira in the padmasana posture, unearthed - so the tradition runs - from a mound where a cow daily poured its milk. Around the vast marble-and-red-stone temple, with its 52-foot manastambha, grew the town of Shri Mahaveerji, whose railway station on the Mathura route carries the shrine's name; millions of Jains and Hindus visit each year by the officials' reckoning.",
+  "legend": [
+    {
+      "text": "About 450 years ago a leather-worker noticed his cow returning dry: each day it poured its milk over a mound by the Gambhir. A dream revealed a wondrous image beneath; the dig brought forth the coral-hued padmasana Mahavira, which no effort could move to Hindaun - so Amar Chand Bilala of Basawa raised the temple on the spot divinely chosen.",
+      "attributedTo": "The temple trust's own account (shreemahaveerji.com)"
+    },
+    {
+      "text": "In the scholarly telling the cow belonged to Krapa Ram, a Meena dairyman; a Jaipur king's attempt on the merchant's life was defeated by the idol's power, and the dug spot became the chharan chhatri footprint-shrine, tended still by Krapa Ram's family.",
+      "attributedTo": "As reported in the encyclopaedic article, citing Carrithers and Humphrey, The Assembly of Listeners (1991) - the scholarly variant, kept distinct from the trust's"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "17th-18th century (traditional)",
+        "text": "The discovery of the idol and the construction of the main temple by the Digambar merchant Amar Chand Bilala; the datings vary - 1714 AD (the Devasthan register), the 17th century (the lead account), about 450 years ago (the trust) - and are carried as tradition, not documented history.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "era": "19th century onward",
+        "text": "Successive reconstruction and enlargement produced the present marble campus - the tourism department dates the structure to the nineteenth century; the trust developed the Katla of dharmashalas around it.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Contemporary",
+        "text": "Run by the Shree Mahaveerji Trust with its committee, dharmashalas, dispensary-hospital, schools, library and museum; a Mahamastakabhisheka with a 24-foot statue was held in 2022 after twenty-four years.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The great annual fair, from the thirteenth of Chaitra's bright half into Vaishakh's dark half around Mahavir Jayanti - five days per the lead account, closing with a bullock-cart ratha yatra (the end day differs across the officials: the first against the third of the dark half)",
+    "Deepawali as Mahavir Nirvan day (Kartik amavasya)"
+  ],
+  "visiting": {
+    "howToReach": "Jaipur airport about 140 km; the shrine's own railway station, Shri Mahaveer Ji on the Mathura route, is 7 km away, with buses and taxis from Hindaun and Karauli.",
+    "bestSeason": "Year-round; the Chaitra fair is the peak.",
+    "officialUrl": "https://www.shreemahaveerji.com"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Karauli (destination page, Shri Mahaveer Ji sections)",
+      "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/karauli.html",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Rajasthan (opened live: the nineteenth-century build, the Chaitra-fair dates, the temple-town pattern with the railway station on the Mathura route named for the shrine)"
+    },
+    {
+      "title": "Temple Profile: Mandir Shri Mahaveer Ji (Devasthan register)",
+      "url": "https://devasthan.rajasthan.gov.in/images/Karauli/shreemahaveerji.htm",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Devasthan, Government of Rajasthan (the 2001-02 static register - its core content coherent and its injected spam footer noted: the 1714 AD founding by Amar Chand Bilala, the 52-foot manastambha, the fair, the Deepawali observance, the 7-km station)"
+    },
+    {
+      "title": "Shree Mahaveerji Trust (the trust's own site)",
+      "url": "https://www.shreemahaveerji.com/",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "The temple trust (opened live - the primary voice: the leather-worker's-cow founding telling of about 450 years ago, the Chaubisi and Charan Chhatri, the timings, the committee and institutions)"
+    },
+    {
+      "title": "Shri Mahaveer Ji temple",
+      "url": "https://en.wikipedia.org/wiki/Shri_Mahaveer_Ji_temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (the Krapa Ram scholarly variant via Carrithers and Humphrey 1991, the architecture, the campus temples, the five-day fair - and the DISCORDANT coordinate flagged in the location note)"
+    },
+    {
+      "title": "Photon geocoder: Mahavirji Karauli",
+      "url": "https://photon.komoot.io/api/?q=Mahavirji%20Karauli&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (resolving the temple way, the town and the station together - the geometry cross-check)"
+    },
+    {
+      "title": "OpenStreetMap way 169516705: Shri Mahaveerji Main temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/169516705",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped main temple - the pin basis)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The zero-source, zero-coordinate stub is rebuilt on the full Rajasthan stack: the tourism department's destination page live, the Devasthan register with the 1714 founding (its 2001-02 static-register character disclosed), and the trust's own site opened LIVE (the primary) - with the encyclopaedic lead carrying the scholarly variant telling. The founding stays traditional with every dating variant disclosed; the two cow-tellings stay distinct and attributed. Coordinates: NEW pin on the mapped main temple, approximate in the strong disclosed form (the encyclopaedic coordinate 1.9 km discordant and flagged rather than adopted); the temple-town-station geometry cross-checked. The Chaitra fair and the Deepawali observance grounded on both officials.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A large marble-and-red-sandstone edifice in the Jain (Maru-Gurjara-influenced) manner: three pinnacles with golden kalash, richly carved walls with golden paintings of the lives of Mahavira and Parshvanatha, seven gates to the mahamandapa, and in the garbhagriha the coral padmasana Mahavira flanked by Pushpadanta and Adinatha. Before the gate stands the 52-foot marble manastambha bearing four Tirthankara statuettes. The wider campus holds the Charan Chhatri with its Chaubisi (24-Tirthankara) temple and 24-foot statue, the Dhyan Mandir, the Kamal Mandir, the Kanch-ka-mandir and a Jain museum.",
+  "significance": "A premier Digambara Atishaya Kshetra - the miracle of the unearthed idol remains its defining devotion. A standard member of this atlas's Major Jain Tirthas grouping - an editorial collection that is a convenience of this atlas, not a traditional list.",
+  "ritualsNote": "The main temple is open 5 am to 10 pm; abhishek and shantidhara at 6 am, aarti at 6.45 pm; the trust runs dharmashalas, a dispensary and schools for pilgrims.",
+  "variants": "THE DATE VARIANCE IS CARRIED, never flattened: 1714 AD (the Devasthan register) / the 17th century (the lead) / about 450 years ago (the trust) / the nineteenth-century present structure (the tourism department - a different layer: the building, not the founding). The idol's material: the trust's coral-tinted (mungavarni) sandstone per the trust and the lead, against the Devasthan register's isolated 'emerald stone' - an outlier, noted. The fair's end day differs across the officials (the first against the third of Vaishakh's dark half). The fair-attendee 'millions' are both officials' figure. NOT CONFIRMED in any opened source and dropped: the seed-brief's 'Dashlakshanaparva' (appears nowhere - recorded so it is not reintroduced) and any best-season claim beyond the fair. The two founding tellings (the leather-worker's cow against Krapa Ram the Meena dairyman) are kept DISTINCT, attributed to the trust and to the scholarship respectively - never merged. Failed fetches (honest list): a guessed new-pattern tourism URL (404) and an old-style Devasthan URL form (bounced to homepage navigation, superseded by the register page)."
+}

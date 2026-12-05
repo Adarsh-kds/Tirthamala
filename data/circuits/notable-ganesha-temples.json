@@ -1,0 +1,76 @@
+{
+  "id": "notable-ganesha-temples",
+  "slug": "notable-ganesha-temples",
+  "name": "Notable Ganesha Temples",
+  "altNames": [],
+  "traditions": [
+    "ganapatya"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of prominent Ganesha sanctuaries in Maharashtra, Andhra Pradesh and Tamil Nadu outside the Ashtavinayak circuit.",
+  "members": [
+    {
+      "siteSlug": "siddhivinayak-mumbai",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dagdusheth-ganpati-pune",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kanipakam-vinayaka",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ganpatipule-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "pillayarpatti-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ucchi-pillayar-rockfort",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "About the Temple — Shree Siddhivinayak Ganapati Mandir Trust",
+      "url": "https://siddhivinayak.org/about-the-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shree Siddhivinayak Ganapati Mandir Trust, Mumbai"
+    },
+    {
+      "title": "History of Bappa — Shreemant Dagdusheth Halwai Ganpati Trust",
+      "url": "https://www.dagdushethganpati.com/history-of-bappa",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shreemant Dagdusheth Halwai Sarvajanik Ganpati Trust, Pune"
+    },
+    {
+      "title": "Religious Tourism (Kanipakam Varasiddhi Vinayaka)",
+      "url": "https://chittoor.ap.gov.in/religious-tourism/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chittoor District, Government of Andhra Pradesh"
+    },
+    {
+      "title": "Rockfort Temple, Tiruchirappalli",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/tiruchirappalli-rockfort-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tamil Nadu Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official pages from the Siddhivinayak Mandir Trust (Mumbai), Dagdusheth Ganpati Trust (Pune), Chittoor District (Kanipakam), and Tamil Nadu Tourism (Tiruchirappalli Rockfort / Ucchi Pillayar), alongside all six verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Alongside Maharashtra's eight-stop Ashtavinayak yatra, independent Ganapatya and Shaiva-linked Ganesha sanctuaries across western and southern India command major regional and national devotion. In Tamil Nadu, the early rock-cut Karpaga Vinayagar sanctuary at Pillayarpatti (celebrated for its early Pandya cave-cut relief and inscription and maintained by the Nagarathar community) and the summit Ucchi Pillayar shrine crowning Tiruchirappalli's 83-metre Rockfort above the Pallava-to-Nayak Thayumanaswamy complex preserve over a millennium of southern Vinayaka worship. In Andhra Pradesh's Chittoor district, Kanipakam's Varasiddhi Vinayaka temple centres on a water-fed sanctum with Chola-to-Vijayanagara roots.\n\nIn Maharashtra outside the Ashtavinayak, the coastal svayambhu shrine at Ganpatipule on the Konkan shore, Mumbai's Siddhivinayak Mandir at Prabhadevi (founded in 1801), and Pune's Shreemant Dagdusheth Halwai Ganpati (established in the 1890s and central to Pune's public Ganeshotsav tradition) draw millions of urban and coastal pilgrims.",
+  "significance": "From the ten-day Bhadrapada Ganesh Chaturthi (Vinayaka Chavithi) and Magh Ganesh Jayanti festivals to Tuesday darshan crowds and Sankashti Chaturthi fasts, these six temples illustrate diverse architectural settings — cave-cut, rock-summit, coastal, spring-sanctum and modern urban — of Ganesha devotion.",
+  "variantsNote": "This page is an editorial convenience of this atlas, not a traditional circuit. The eight canonical svayambhu Ganesha shrines around Pune, Raigad and Ahilyanagar are covered separately under Ashtavinayak, and many other regional Vinayaka shrines (such as Moti Dungri in Jaipur, Khajrana in Indore, Manakula Vinayagar in Puducherry and Madhur in Kerala) exist beyond this six-site selection."
+}

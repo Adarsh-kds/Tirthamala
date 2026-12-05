@@ -1,0 +1,148 @@
+{
+  "id": "grishneshwar-temple",
+  "slug": "grishneshwar-temple",
+  "name": "Grishneshwar Temple",
+  "altNames": [
+    "Ghushmeshwar",
+    "Grushneshwar",
+    "Ghrishneshwar",
+    "Ghushmeshwar Mahadev",
+    "Ghushmesha",
+    "Ghrushneshwar",
+    "Grushmeshwar",
+    "Ghushmeshwar Jyotirlinga",
+    "Grishneshwar Jyotirlinga",
+    "Ghrishneshwara",
+    "Verul Jyotirlinga"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Grishneshwar, Ghushmeshwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (20.024972, 75.169917)",
+      "Temple website grishneshwarjyotirling.org (20.024904, 75.1698997)"
+    ],
+    "state": "Maharashtra",
+    "city": "Verul",
+    "district": "Chhatrapati Sambhajinagar (formerly Aurangabad)",
+    "lat": 20.02495,
+    "lng": 75.16992
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Grishneshwar is a Shiva temple at Verul, close to the Ellora caves in Maharashtra, and is counted as the twelfth of the twelve Jyotirlingas. Its present form is the result of eighteenth-century rebuilding under the Holkars of Indore.",
+  "legend": [
+    {
+      "text": "The best-known story tells of Ghushma, a devout woman who made and worshipped earthen lingas every day and immersed them in a pond. When her son was killed through the jealousy of a co-wife, she kept up her worship without complaint. Pleased by her faith, Shiva restored the boy to life and agreed to stay at the place as a Jyotirlinga, known as Ghushmeshwar. The Maharashtra tourism department links the temple's origins to the Shiva Purana and the Skanda Purana.",
+      "attributedTo": "Shiva Purana tradition, as retold by the temple website; textual attribution as stated by the Maharashtra Tourism department"
+    },
+    {
+      "text": "A second account, told on Shaivam.org, says that Parvati mixed water from the local Shivalaya with vermilion and that the mixture became a luminous linga. She installed it and named it Grishneshwar in reference to the friction of her thumb. The same page notes that many such stories come from temple-specific sthala puranas rather than the major texts.",
+      "attributedTo": "Sthala purana tradition, as summarised on Shaivam.org, which also cites the Kashikhand"
+    },
+    {
+      "text": "Incredible India records a local story of a woman named Kusuma who worshipped a linga beneath a tamarind tree. When a bee deposited honey on it, the linga is said to have taken on the form of Shiva, and a temple was raised.",
+      "attributedTo": "Local tradition, as recorded by Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "13th and 14th centuries",
+        "text": "The Maharashtra Tourism department and other published accounts say that the temple was destroyed in the thirteenth and fourteenth centuries under the Delhi Sultanate. No inscription or excavation report was seen in the sources opened here, so this is recorded as probable rather than certain.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "16th century",
+        "text": "Maloji Bhosale, grandfather of Shivaji, is credited by the Maharashtra Tourism department, the temple website and other published accounts with restoring the temple in the sixteenth century.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "18th century",
+        "text": "The present temple is generally attributed to the Holkar house of Indore. Maharashtra Tourism and the temple website credit Ahilyabai Holkar. another published account instead says the temple took its current form in 1729 under the queen Gautama Bai Holkar, and Shaivam.org names both Ahilyadevi Holkar and Gautamibai. The sources therefore agree on the Holkars and the eighteenth century but not on the individual or the exact year.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mahashivratri, with night-long vigils",
+    "Shravan month, with water offerings to the linga",
+    "Kartik Purnima, associated in the temple's account with Shiva's victory over Tripurasura",
+    "Ganesh Chaturthi"
+  ],
+  "visiting": {
+    "howToReach": "Verul lies about 30 km north-west of the city of Chhatrapati Sambhajinagar (Aurangabad), which has the nearest airport and railway station, and is reached by road from there. The temple is a short distance from the Ellora caves."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ghrishneshwar",
+      "url": "https://maharashtratourism.gov.in/temple/ghrishneshwar/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Department of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Grishneshwar Temple, Chhatrapati Sambhaji Nagar",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/grishneshwar-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Grishneshwar Jyotirlinga Temple",
+      "url": "https://grishneshwarjyotirling.org/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Grishneshwar Jyotirlinga Temple website (official status not confirmed)"
+    },
+    {
+      "title": "12 Jyotirlingas: Shri Girishneshwar Temple, Ellora",
+      "url": "https://shaivam.org/temples-special/12-jyothirlingas-12-shri-girishneshwar-temple-ellora/",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Shaivam.org"
+    },
+    {
+      "title": "Ghrishneshwar Temple",
+      "url": "https://en.wikipedia.org/wiki/Ghrishneshwar_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, location near Ellora, Jyotirlinga status, legend and rebuilding tradition confirmed by two government tourism sources plus the temple website, Shaivam.org and Wikipedia. Coordinates come from Wikipedia and the temple website and agree within about 10 m, but their near-identical values suggest a shared origin, so a third independent map source would be better. Disagreements recorded in variants. No primary inscription or ASI source was found for the history. Audit 2026-09-30: re-opened Maharashtra Tourism, Incredible India, Shaivam.org, temple website and Wikipedia; legends, Maloji Bhosale, Holkar rebuilding, 1729, stone colour, pillars, festivals confirmed. Removed '1.5 km from Ellora' (temple site itself gives 1.5 and 2 km). Could not re-check: Shaivam's Kashikhand citation; the temple website's coordinates (page only embeds a map), so the two coordinate sources may not be independent; 'exact' left in place but should be confirmed by a map source. Wikipedia named in prose was replaced. NAMES/IDENTITY 2026-10-04: Name: 'Grishneshwar' is the Maharashtra Tourism and Incredible India form; Ghushmeshwar/Ghrishneshwar are the Sanskrit/Marathi forms (stotra: 'Ghushmesham ca shivalaye'). No rival record exists in the atlas; no duplicate. 4A-1 PASS 2026-10-04: altNames re-checked, all spellings of this Verul shrine; stotra Ghushmesham ca Shivalaye. Note: other places (for example a Shivad site in Rajasthan) are sometimes proposed for Ghushmesha; not recorded in the atlas and not verified here.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "घृष्णेश्वर मंदिर",
+  "architecture": "Maharashtra Tourism describes a red volcanic-stone building in the Hemadpanti style, with a five-tiered shikhara carrying sculpted figures of deities, a court hall on twenty-four carved pillars that illustrate stories of Shiva, and a Nandi in the courtyard. The east-facing sanctum holds the linga. Shaivam.org gives the temple's plan as roughly 240 by 185 feet with a sanctum of about 17 feet square and mentions Dashavatara scenes carved in red stone. another published account describes the stone as black and the area as 44,000 square feet, so the stone colour is reported differently by different sources. Incredible India notes a sacred tank, the Shivalaya Teerth, and an old audumbar tree where devotees tie threads. The complex stands close to the Ellora caves, which are a UNESCO World Heritage Site; published distances vary.",
+  "rebuilding": "After the sixteenth-century restoration credited to Maloji Bhosale, the Holkar rebuilding of the eighteenth century gave the temple its present appearance, as set out above. The sources opened here record no later reconstruction and describe the shrine as an active place of worship.",
+  "significance": "Grishneshwar is reckoned as the twelfth and last of the Jyotirlingas in the traditional list, the group of twelve sites where Shiva is held to have appeared as a column of light. Incredible India calls it the smallest of the twelve. Its location beside the Ellora caves makes it part of one of the great pilgrimage and heritage landscapes of the Deccan.",
+  "ritualsNote": "Both Maharashtra Tourism and Incredible India report a custom that men enter the inner sanctum bare-chested as a mark of humility. Incredible India adds that devotees may touch the linga directly. Practices can change and visitors should follow the temple's own instructions.",
+  "variants": "The rebuilding is credited to Ahilyabai Holkar (Maharashtra Tourism, temple website), to Gautama Bai Holkar in 1729 (Wikipedia) or to both (Shaivam.org). Stone is described as red volcanic (Maharashtra Tourism) or black (Wikipedia). Three different origin legends are in circulation: Ghushma, Parvati's vermilion linga, and Kusuma with the bee. Incredible India also states the temple's origins reach to the Rashtrakuta period in the sixth century, which no other opened source supports and which is not adopted here."
+}

@@ -1,0 +1,166 @@
+{
+  "id": "mehandipur-balaji",
+  "slug": "mehandipur-balaji",
+  "name": "Mehandipur Balaji Temple",
+  "altNames": [
+    "Ghata Mehandipur Balaji",
+    "Shri Balaji Maharaj",
+    "Shri Balaji Maharaj Temple, Ghata Mehandipur",
+    "Mehndipur Balaji Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Hanuman (Balaji)",
+    "Pret Raj Sarkar",
+    "Kotwal Bhairav"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 4255626889 (amenity=place_of_worship, 'Mehandipur Balaji', street address 'Hanuman Ji Mandir'): 26.9500814, 76.7917578",
+      "OpenStreetMap node 6174772620 (place=village, 'Mehandipur Balaji', population 2100, Sikrai tehsil, PIN 321610) about 300 m south-east, matching the trust's postal address"
+    ],
+    "state": "Rajasthan",
+    "city": "Mehandipur",
+    "district": "Dausa",
+    "lat": 26.95008,
+    "lng": 76.79176,
+    "note": "Approximate: the pin is the OpenStreetMap node named for the temple itself, but the only corroborating point is the village node 300 m away, so no second temple-level witness exists (disclosed). The previous pin was a two-decimal Wikipedia point about 1.13 km south-west. The village lies near the Dausa-Karauli border; the tehsil is Sikrai - Bandikui, 35-40 km away, is merely the nearest rail junction, correcting the seed's Bandikui-tehsil framing."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Mehandipur Balaji - officially the Shri Balaji Maharaj Temple at Ghata Mehandipur village in Sikrai tehsil, Dausa district, Rajasthan - is a Hanuman shrine set between two hills on the Jaipur-Agra corridor. Unusually for a Hanuman temple, the complex unites three divine courts: Balaji in the main sanctum, Bhairav Baba beside him, and Pret Raj Sarkar, the king of spirits, holding his own court. The temple draws pilgrims from across north India seeking relief from afflictions attributed to spirits or sorcery, a phenomenon documented in psychiatric and anthropological literature since 1981. It is managed by the Shri Ghata Mehandipur Balaji Mandir Trust.",
+  "legend": [
+    {
+      "text": "Hanuman, in his child form as Balaji, is believed to have self-manifested between two rocky hills long ago. The ancestor of the present mahant family, revered as Gosain ji Maharaj, was led to the spot by a recurrent divine dream in which a great army saluted the three deities; the idol briefly vanished when onlookers doubted it and reappeared when they apologised. His descendants have served the shrine for some fifteen generations.",
+      "attributedTo": "Temple tradition, as narrated on the temple trust's official site and summarised (manifestation 'centuries ago') by Incredible India; the trust itself varies between 'hundreds of years' and 'a thousand years', so no date is asserted"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional (undated)",
+        "text": "The self-manifestation of the idol and the beginning of the Gosain-mahant family's service rest on temple tradition; no independent date exists, and the founder name 'Shri Radha Krishna Tantrik' sometimes given in popular accounts appears in no opened source.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "20th century",
+        "text": "Mahant Ganesh Puri led the reconstruction of the present temple structure and founded a Sanskrit school; in 1965 he entrusted the temple's charge to Mahant Kishor Puri, under whom schools, a women's college and a 150-bed hospital were built around the shrine.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Contemporary",
+        "text": "Mahant Dr. Naresh Puri became trust chairman on 21 August 2021, overseeing queue systems, a Radha Krishna temple and the renovation of the Sita Ram temple.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Hanuman Janmotsav (Chaitra Purnima)",
+    "Holi",
+    "Dussehra"
+  ],
+  "visiting": {
+    "bestSeason": "October to March for comfortable weather; Tuesdays and Saturdays are the busiest days.",
+    "howToReach": "On the Jaipur-Agra national highway about 100-110 km from Jaipur and 250-265 km from Delhi; the nearest railheads are Bandikui Junction (35-40 km) and Hindaun City (about 40 km), and the nearest airport Jaipur. Tuesdays and Saturdays draw the largest crowds.",
+    "officialUrl": "https://shribalajimehandipur.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mehndipur Balaji, Dausa",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/dausa/mehndipur-balaji",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Shri Balaji Maharaj Temple: description and history (trust site)",
+      "url": "https://shribalajimehandipur.org/description/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Ghata Mehandipur Balaji Mandir Trust (founding legend, mahant lineage with the 1965 handover, institutions)"
+    },
+    {
+      "title": "Shradhalu (darshan) page (trust site)",
+      "url": "https://shribalajimehandipur.org/devotee/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Ghata Mehandipur Balaji Mandir Trust (the official darshan sequence)"
+    },
+    {
+      "title": "Bhog-Prasad (offerings) page (trust site)",
+      "url": "https://shribalajimehandipur.org/offering/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Ghata Mehandipur Balaji Mandir Trust (daily bhog; Tuesday and Saturday crowds)"
+    },
+    {
+      "title": "Frequently asked questions (trust site)",
+      "url": "https://shribalajimehandipur.org/faqs/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Ghata Mehandipur Balaji Mandir Trust (rules, festivals, address, Sawamani, the no-treatment statement)"
+    },
+    {
+      "title": "A psychiatric study of patients attending Mehandipur Balaji Temple (Indian Journal of Psychiatry 23(3), 1981)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3012952/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Indian Journal of Psychiatry via PubMed Central (100-patient study)"
+    },
+    {
+      "title": "International team searching source of magical healing power (Daily Bhaskar, 26 June 2013)",
+      "url": "https://web.archive.org/web/20150709230023/http://daily.bhaskar.com/news/RAJ-JPR-mehandipur-balaji-temple-of-rajasthan-international-team-searching-source-of-mag-4303103-NOR.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Daily Bhaskar (archived copy; the original URL is dead - the India-Germany research project and Pret Raj court description)"
+    },
+    {
+      "title": "Mehandipur Balaji Temple",
+      "url": "https://en.wikipedia.org/wiki/Mehandipur_Balaji_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "OpenStreetMap node 4255626889: Mehandipur Balaji (temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/4255626889",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "OpenStreetMap node 6174772620: Mehandipur Balaji (village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/6174772620",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; village node matching the trust's tehsil and PIN)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Incredible India's page (official), four pages of the temple trust's own site (primary - the seed's note that the site did not load is now outdated: it opens; the founding legend, the mahant lineage with dated handovers of 1965 and 2021, the official darshan sequence, Sawamani, the bans, the no-treatment statement and the postal address), the 1981 Indian Journal of Psychiatry study on PubMed Central (scholarly primary for the healing-shrine documentation), an archived 2013 Daily Bhaskar report (original dead, disclosed) and two OSM nodes. The exorcism practices are described neutrally as the temple's living tradition and as a documented subject of study, without endorsement. Coordinates: the pin moves about 1.13 km north-east from the old two-decimal Wikipedia point onto the OSM node named for the temple, with the village node 300 m away as the only corroboration - honestly approximate. Failed fetches: none beyond the already-dead Daily Bhaskar original (Wayback used with disclosure).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A traditional Rajasthani stone temple with towers, set in a defile between two hills. The sanctum holds Balaji's idol above a kund whose sacred water, with a thin stream flowing near the idol's heart, is distributed to devotees; the three courts are laid along one darshan path, with the trust-run Balaji kitchen (rasoi), the samadhi shrines of past mahants, and subsidiary Radha-Krishna and Sita-Ram shrines completing the complex.",
+  "significance": "One of north India's best-known healing shrines, where the afflictions brought to Pret Raj Sarkar's court are addressed through darshan and offering rather than treatment. Since a 1981 Indian Journal of Psychiatry study of one hundred attendees it has also been a subject of scholarly study, including an India-Germany joint research project reported in 2013.",
+  "ritualsNote": "The trust prescribes a darshan sequence: Balaji in the main sanctum first, then Bhairav Maharaj, completing at Pret Raj Sarkar's court (some visitor accounts reorder the last two). Devotees offer laddus, coconuts and fruit, and book Sawamani - 1.25 quintals of cooked food offered at 12:30. The trust states plainly that its priests provide no treatment of the sick and that darshan itself suffices; photography, video and mobile phones are banned inside.",
+  "variants": "The tehsil is corrected to Sikrai (trust footer and OSM agree; Bandikui is the rail junction, 35-40 km away, not the tehsil). Distance figures vary between the trust's own pages and Incredible India (Bandikui 35 vs 40 km; Agra 140 vs 200-221 km) and are given as ranges. The trust is internally inconsistent on the shrine's age ('hundreds of years' vs '1000 years'), so the founding stays undated tradition; the popular founder name 'Shri Radha Krishna Tantrik' was not found in any opened source (the trust names only Gosain ji Maharaj) and is not asserted. Kakar (1982), Gold (1990) and Dwyer (2003) exist as cited literature but were not opened; the 1981 psychiatric study covers the scholarly requirement. The seed's vaishnava tradition is debatable for a Hanuman shrine with Bhairav and Pret Raj courts, but traditions are preserved unchanged per atlas policy - flagged for owner review."
+}

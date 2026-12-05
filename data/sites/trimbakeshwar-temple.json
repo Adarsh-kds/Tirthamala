@@ -1,0 +1,141 @@
+{
+  "id": "trimbakeshwar-temple",
+  "slug": "trimbakeshwar-temple",
+  "name": "Trimbakeshwar Shiva Temple",
+  "altNames": [
+    "Trimbakeshwar",
+    "Trimbak Shiva Temple",
+    "Tryambakeshwar",
+    "Tryambakeshwar Temple",
+    "Trimbakeshwar Jyotirlinga",
+    "Trimbak Mahadev",
+    "Tryambakeshvara",
+    "Shri Trimbakeshwar Mandir",
+    "Trimbakeshwar Temple, Nashik"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Trimbakeshwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Mapcarta / OpenStreetMap way (19.93213, 73.53075)",
+      "Wikipedia article on Trimbak town (19.93 N, 73.53 E, about 750 m)"
+    ],
+    "state": "Maharashtra",
+    "city": "Trimbak",
+    "district": "Nashik",
+    "lat": 19.9321,
+    "lng": 73.5308,
+    "altitudeM": 750
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Trimbakeshwar is a black-stone Shiva temple at the foot of Brahmagiri hill in Trimbak, Nashik district, counted among the twelve Jyotirlingas and traditionally linked with the source of the Godavari. Its linga is unusual in being described as three-faced, standing for Brahma, Vishnu and Shiva.",
+  "legend": [
+    {
+      "text": "According to the tradition told at Trimbak, the sage Gautama did penance on Brahmagiri during a severe drought. Shiva, pleased, is said to have directed the Ganga to flow in the region, and the river that resulted is the Godavari. The Kushavarta tank in the town is held to mark its source.",
+      "attributedTo": "Local Trimbak tradition, as summarised in published accounts of the temple"
+    },
+    {
+      "text": "The temple's central image is described as a three-faced linga in which Brahma, Vishnu and Shiva are worshipped together, which devotees regard as a distinctive feature among the Jyotirlinga shrines.",
+      "attributedTo": "Ministry of Culture (Utsav) description of the temple and temple tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before the 18th century",
+        "text": "An older shrine stood at the site before the present building. Published accounts give differing reasons for its replacement, with one attributing damage to the Mughal period, and the details are not established from the sources consulted.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "1740 to 1760 (Peshwa period)",
+        "text": "The present temple was raised by the Peshwa Balaji Bajirao, known as Nanasaheb, on the foundation of the earlier one. The temple trust states that it was opened on a Friday in February 1756 during Mahashivaratri, and the Ministry of Culture page gives the same Peshwa attribution and construction period.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "1789",
+        "text": "Trimbak was originally the sole site of the Nashik and Trimbak Simhastha (Kumbh) bathing, until a clash between Shaiva and Vaishnava ascetics over precedence led the Peshwa administration to move the Vaishnava bathing place to Ramkund in Nashik. Shaiva groups continue to regard Trimbak as the proper site.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri",
+    "Simhastha Kumbh Mela (every twelve years; the most recent was in 2015 and the next is expected in 2027)",
+    "Annual Varkari pilgrimage on the death anniversary of Sant Nivruttinath"
+  ],
+  "visiting": {
+    "bestSeason": "October to February is generally cool; the town is busiest at Shivaratri and in Kumbh years, so quieter periods suit those who prefer fewer crowds.",
+    "closedSeason": "Open throughout the year.",
+    "howToReach": "Trimbak lies about 28 to 30 km from Nashik city, reached by road; the nearest railway station is Nashik Road, roughly 39 km away, and the nearest airport is at Nashik."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History of Trimbakeshwar Mandir",
+      "url": "https://trimbakeshwartrust.com/history",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Trimbakeshwar Devasthan Trust"
+    },
+    {
+      "title": "Trimbakeshwar Temple (Utsav)",
+      "url": "https://utsav.gov.in/view-darshan/trimbakeshwar-temple-1",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Culture, Government of India"
+    },
+    {
+      "title": "Trimbakeshwar Shiva Temple",
+      "url": "https://en.wikipedia.org/wiki/Trimbakeshwar_Shiva_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Nashik-Trimbakeshwar Simhastha and Trimbak town",
+      "url": "https://en.wikipedia.org/wiki/Trimbak",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Trimbakeshwar Shiva Temple Map (OpenStreetMap-based)",
+      "url": "https://mapcarta.com/W431774966",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: re-read trust history page (Balaji Bajirao 1740-1760, Friday 16 February 1756 Mahashivaratri opening, 1954 registration, 1995 board, Nivruttinath samadhi, about 28 km from Nashik), Utsav (three-faced linga, black stone, Peshwa 1740-1760, older temple replaced, Monday crown display, Nilagiri/Kalagiri, Kushavarta, Brahmagiri fort, Gangadwar, Nashik Road 39 km, bus stand 30 km), Wikipedia temple page (Aurangzeb damage account, Parnerkar, Narayan Nagbali) and Wikipedia Trimbak (1789 clash, 28-30 km). Claims supported; no text changes needed. Could not re-check: the Varkari pilgrimage on Nivruttinath's death anniversary, the Simhastha 2015/2027 dates, Jupiter-in-Leo alignment, and Mapcarta coordinates. Note the Trimbak article gives 720 m as average elevation and 750 m in the infobox. NAMES/IDENTITY 2026-10-04: Name: 'Trimbakeshwar' is the trust's spelling; Tryambakeshvara is the Sanskrit form (Shiva Purana: 'Tryambakam Gautami tate'). The shrine is in Trimbak town, about 28 km from Nashik per the trust; it is not part of the Nashik city record and is not the same as the Bhramari/Janasthana peetha shrines discussed under Bhadrakali, Nashik. 4A-1 PASS 2026-10-04: altNames re-checked, all spellings of this shrine; stotra Tryambakam Gautamitate; no change.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is built entirely of dark basalt and stands on the lower slope of Brahmagiri, with Nilagiri and Kalagiri hills on either side. The linga is adorned with a jewelled crown over a gold mask, which the Ministry of Culture page says is displayed weekly. Published descriptions praise the fine stone carving of the walls and porches. Within the town are the Kushavarta kund, a stepped tank associated with the Godavari's source, and, on the hills nearby, Brahmagiri fort and Gangadwar, which the Ministry of Culture page lists as nearby sights.",
+  "rebuilding": "The present temple dates from the Peshwa rebuilding of the eighteenth century, and no earlier structure survives in the sources consulted. The Kushavarta tank was later rebuilt by Sardar Raosaheb Parnerkar, a former Fadnavis of Indore State, according to published accounts. The temple is managed today by a public trust, registered in 1954, whose current board of trustees was formed in 1995, according to the trust's own history page.",
+  "significance": "Trimbakeshwar is one of the twelve Jyotirlingas of the Shiva tradition and stands beside the source of the Godavari, which gives it a place in the pilgrim geography of the river. The temple is known for rituals performed for ancestors, such as Narayan Nagbali, Kalsarpa Shanti and Tripindi Vidhi, which are said to be performed here in particular. It is also associated with the saint Nivruttinath, elder brother of Dnyaneshwar and a founding figure of the Varkari tradition, who is said to have taken samadhi at Trimbak.",
+  "ritualsNote": "Ancestral rites such as Narayan Nagbali, Kalsarpa Shanti and Tripindi Vidhi are performed at Trimbak, which published accounts describe as the place where Narayan Nagbali in particular is done. The Simhastha bathing at Trimbak and Nashik is tied to the Jupiter-in-Leo alignment and recurs roughly every twelve years.",
+  "nameDevanagari": "त्र्यंबकेश्वर मंदिर"
+}

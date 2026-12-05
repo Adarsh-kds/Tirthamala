@@ -1,0 +1,163 @@
+{
+  "id": "manimahesh-kailash",
+  "slug": "manimahesh-kailash",
+  "name": "Manimahesh Kailash and Lake",
+  "altNames": [
+    "Manimahesh",
+    "Manimahesh Lake",
+    "Chamba Kailash"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 62067190 (the lake polygon itself, wikidata-tagged): centroid 32.39491, 76.63723",
+      "Wikipedia infobox 32.39500, 76.63722 - about 10 m from the polygon centroid",
+      "OpenStreetMap node 773635680 ('Manimahesh Temple') on the shore at 32.39456, 76.63709, about 55 m; the lakeside sarai shelters cluster within 70 m"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Bharmour",
+    "district": "Chamba",
+    "lat": 32.39495,
+    "lng": 76.63722,
+    "altitudeM": 4100,
+    "note": "The pin marks the lake - the mapped pilgrimage destination whose shore holds the shrine, shelters and helipad trails - with the OSM water polygon and the Wikipedia point 10 m apart (exact). The peak rises about 5.1 km south-south-east (OSM peak node 3944714181 at 32.35104, 76.65244); the Wikipedia infobox's peak coordinate, 3.1 km east-north-east of the lake, conflicts with the OSM peak by about 5.6 km, and the OSM position is the one consistent with the north-flowing drainage, so the conflict is recorded rather than resolved. Lake altitude is given between 3,950 and 4,190 m in the opened sources; the record keeps 4,100 m as the mid-range figure."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Manimahesh is the great Shiva tirtha of Chamba: a sacred glacial lake - locally Manimahesh Dal, at roughly 3,950 to 4,190 m - beneath the Manimahesh Kailash peak (about 5,653 m), called Chamba Kailash, in the Budhil valley above Hadsar in Bharmour subdivision of Chamba district, Himachal Pradesh. The lake is the source of the Manimahesh Ganga stream, and the snowfield at the peak's base is known as Shiva's Chaugan. Pilgrims reach the lake, not the peak - which by strong local tradition has never been climbed - and the annual Manimahesh Yatra to it is a state-level pilgrimage organised by the Himachal government.",
+  "legend": [
+    {
+      "text": "Shiva created Manimahesh after his marriage to Parvati; the lake's waters are said to have sprung from his matted hair after long penance, and the name is explained as the jewel on Shiva's crown.",
+      "attributedTo": "Gaddi tradition, as retold in the standard summaries"
+    },
+    {
+      "text": "A Gaddi shepherd who tried to climb the peak on Shiva's orders looked back and was turned to stone together with his flock - the minor peaks below are held to be his remains - and a serpent that followed was petrified likewise.",
+      "attributedTo": "Chamba district administration's yatra page"
+    },
+    {
+      "text": "Devotees believe the summit is seen only when Shiva is pleased, and that a clouded peak signals divine displeasure.",
+      "attributedTo": "Chamba district administration's yatra page"
+    },
+    {
+      "text": "Shiva is said to dwell on the peak for six months and then hand the valley to Vishnu at Janmashtami, and the goddess Bharmani Devi must receive worship first - her pool above Bharmour is the yatra's prescribed starting darshan.",
+      "attributedTo": "Gaddi tradition, as retold on the official yatra site"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early 20th century (1904 gazetteer)",
+        "text": "The Gazetteer of the Chamba State records the Gaddis' pilgrimage 'in Bhadon only, as a rule, to Mani Mahesha', names Mani-Mahesha in the sacred-thread ablutions of the tract, and notes the rough track ascending from Hadsar to the lake - the tirtha's documented standing a century ago.",
+        "confidence": "certain",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "1968",
+        "text": "An Indo-Japanese expedition's summit attempt failed - Himachal Tourism records the peak as virgin and the attempt as unsuccessful - while mountaineering literature carries a disputed claim of a 1968 ascent; devotees credit the failure to the mountain's divinity. The record keeps the official 'unclimbed' statement with the disputed claim noted.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          4
+        ]
+      },
+      {
+        "era": "Present",
+        "text": "The yatra is a state-organised pilgrimage: the chhari leaves Chamba's Laxmi Narayan temple, registration is mandatory (the 2026 journey window ran 25 August to 20 September), a helicopter shuttle serves Bharmour in season, and roughly a lakh of pilgrims attends yearly.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Manimahesh Yatra in Bhadon (August-September), from Janmashtami to Radhashtami - the 2026 fair days fell 4-19 September"
+  ],
+  "visiting": {
+    "bestSeason": "Mid-August to September for the Bhadon yatra; the trek season runs June to October and the lake is frozen from roughly October to June. The route is unsafe in heavy snow or rain.",
+    "howToReach": "Buses run from Chamba to Bharmour (65 km) and on to Hadsar, the roadhead; from Hadsar a trek of 13-14 km leads to the lake, with Dhanchho the usual halt (older routes by the Kugti and Jalsu passes). A helicopter shuttle operates from Bharmour in the yatra season, for which the official site handles registration.",
+    "officialUrl": "https://manimaheshyatra.hp.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Manimahesh Yatra",
+      "url": "https://hpchamba.nic.in/manimahesh-yatra/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Chamba, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Shri Manimahesh Yatra (registration and yatra site)",
+      "url": "https://manimaheshyatra.hp.gov.in/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Sub-Divisional Magistrate, Bharmour, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Manimahesh (HP Tourism page, archived 1 July 2010)",
+      "url": "https://web.archive.org/web/20100701194057/http://himachaltourism.gov.in/post/Manimahesh.aspx",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Himachal Pradesh Tourism (archived copy; the live site was not used - the 1968 attempt, the virgin-peak statement, the chaumukha and the route)"
+    },
+    {
+      "title": "Manimahesh Lake",
+      "url": "https://en.wikipedia.org/wiki/Manimahesh_Lake",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Manimahesh Kailash Peak",
+      "url": "https://en.wikipedia.org/wiki/Manimahesh_Kailash_Peak",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (elevation and the disputed 1968 first-ascent claim)"
+    },
+    {
+      "title": "Gazetteer of the Chamba State (1904, full text)",
+      "url": "https://archive.org/details/ChambaState",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Punjab States Agency (via Internet Archive; the Gaddi Bhadon pilgrimage and the Hadsar track)"
+    },
+    {
+      "title": "OpenStreetMap: Manimahesh lake way 62067190 and shore features",
+      "url": "https://www.openstreetmap.org/api/0.6/way/62067190/full.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q6749755 (Manimahesh Kailash)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6749755.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Chamba district yatra page and the SDM Bharmour yatra-registration site (both official and live), Himachal Tourism's page via its 2010 archive (live site not used, disclosed), the full text of the 1904 Gazetteer of the Chamba State (primary), the lake and peak articles as leads, and the OSM lake polygon with shore features plus Wikidata. The kind/scope question is answered: a mountain record with the lake in scope is right - pilgrims reach the lake, the peak is darshan-only, and the sources themselves merge the two. The pin convention is settled on the lake, the mapped destination, with the OSM water polygon and the Wikipedia point 10 m apart (exact, upgraded from area; the old pin was already on the lake and moves 5 m); the peak's conflicting coordinates are recorded in the note. The seed's 'attempts in the 1970s' is corrected to the documented 1968 attempt. Failed fetches recorded: Peakbagger (403), a GSI glacier PDF via Wayback (no text), an archive.org cover-only item.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "The chief tirtha of Chamba and the great tribal pilgrimage of the Gaddi shepherds, ranked by Himachal Tourism with Amarnath and declared a state-level pilgrimage; it is counted fifth among the Panch Kailash shrines of Himachal in the common orderings. The peak's unclimbed tradition - asserted by both the district administration and the state tourism department - is itself part of the shrine's standing.",
+  "variants": "Elevations vary by source: the peak 5,653 m, 5,656 m or 18,564 ft (about 5,659 m); the lake 4,080 m or 4,190 m (infobox figures), 3,950 m, or the 13,000-13,500 ft of the official pages - the record keeps the 4,100 m mid-range. The unclimbed tradition is asserted by the district and tourism pages, while mountaineering literature (cited in the lead article, not opened) carries a disputed 1968 first-ascent claim; the leader name 'Nandini Patel' for the 1968 attempt appears only in HP-Tourism-derived text and is treated cautiously. The peak's own coordinates conflict: the OSM peak node and the Wikipedia infobox differ by about 5.6 km, with the OSM position the one consistent with the drainage; recorded, not resolved. The fair date is given as Bhadon sudi 8 by the district page and as Janmashtami-to-Radhashtami by the lead (compatible - the great dip falls on Radhashtami). Bharmaour's distance is 26 km in one official account and 35 km in another. No Bharmaur Chaurasi record exists in the atlas, so no conflation risk arises; 'Jalamadassi', a name in earlier notes, was unverified in opened sources and is dropped.",
+  "architecture": "There is no built temple complex at the lake. On the shore stand a marble chaumukha (four-faced) Shivaling and a small shikhara-style temple housing a brass image of Mahishasuramardini; below the lake lie Gauri Kund, the women's bathing pool, and Shiv Karotri for men, about 1.5 km down the trail. A rock formation in the shape of a Shivling on the Kailash peak itself is the object of darshan from the shore.",
+  "ritualsNote": "The yatra's discipline is prescribed: Bharmani Devi's pool above Bharmour first, then the climb from Hadsar via Dhanchho; at the lake a night vigil, the holy dip (naun) - especially on Janmashtami and Radhashtami - and three circumambulations of the shore."
+}

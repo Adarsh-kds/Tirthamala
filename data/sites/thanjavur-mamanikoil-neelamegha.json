@@ -1,0 +1,193 @@
+{
+  "id": "thanjavur-mamanikoil-neelamegha",
+  "slug": "thanjavur-mamanikoil-neelamegha",
+  "name": "Thanjai Mamani Koil (Neelamegha Perumal Temple), Thanjavur",
+  "altNames": [
+    "Thanjai Mamanikoil",
+    "Thanjai Mamani Koil",
+    "Thanjai Mamanikkoyil",
+    "Mamanikoil",
+    "Neelamegha Perumal Temple, Thanjavur",
+    "Manikundra Perumal Temple, Thanjavur",
+    "Veera Narasimha Perumal Temple, Thanjavur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Neelamegha Perumal (Senkamalavalli / Raktapankajavalli)",
+    "Manikundra Perumal (Ambujavalli)",
+    "Veera Narasimha Perumal (Thanjai Nayagi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 757306739 (vaishnava place_of_worship; the Neelamegha shrine footprint, centroid 10.8178679, 79.1356196)",
+      "TN Temples Project map pin (10.817795, 79.136129), about 56 m apart"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thanjavur",
+    "district": "Thanjavur",
+    "note": "The pin is the principal Neelamegha/Mamanikoil shrine. Sibling shrines of the same cluster: Manikundram at 10.81690, 79.13726 (OSM way 757306738 + TNTP + a Google place, three witnesses within 10 m) and Veera Narasimha at 10.81569, 79.13861 (OSM way 104110382 + TNTP + Wikipedia's group point). The seed's use of the Wikipedia infobox as a Neelamegha witness was wrong — that point is the eastern Narasimha shrine.",
+    "lat": 10.8178,
+    "lng": 79.1359
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thanjai Mamani Koil is the only Divya Desam counted as one holy place across a cluster of three small Vishnu shrines on the north edge of Thanjavur town, by the Vennar river at Vennatrankarai, some 3.5-5 km from the Brihadisvara temple. The principal shrine, the Mamanikoil, enshrines seated Neelamegha Perumal with Sengamalavalli Thayar; the second, Manikundram, enshrines Manikundra Perumal with Ambujavalli Thayar; the third, Thanjai Yali Nagar, enshrines Veera Narasimha Perumal with Thanjai Nayagi. Five pasurams of the Nalayira Divya Prabandham name the place — three by Thirumangai Alvar, one decad by Nammalvar, one verse by Bhoothathalvar — and tradition reads the verses as referring to the three shrines together.",
+  "legend": [
+    {
+      "text": "The demon Thanjakan with Thandakan and Tharakasuran oppressed the sage Parasara, whose hermitage lay by the Manimuthar (now the Vennar). Shiva, who had blessed the demons, deputed Mahakali, who killed Tharakasuran; Vishnu came as Narasimha and killed elephant-formed Thanjakan at Thanjai Yali Nagar, and as Varaha pursued Thandakan. The forgiving Thanjakan asked that the city be named for him — Thanjakapuri, later Thanjavur — and Vishnu then appeared to Parasara as Neelamegha Perumal. Because the Lord is fierce at the Narasimha shrine, Lakshmi sits beside him there rather than on his lap. Manikundra Perumal and Narasimha are said to have given darshan to Markandeya; Neelamegha and Sengamalavalli to Parasara.",
+      "attributedTo": "Sthala puranam linked to the Brahmanda Purana, as retold by TN Temples Project, veludharan, PR Traveller and temple guides; the Thanjakan-Neelamegha etiology also appears on the Thanjavur Corporation's official history page as local legend"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (conventional dating circa 6th to 9th century CE)",
+        "text": "Verse-level map of the mangalasasana, verified in the Project Madurai e-texts: Thirumangai Alvar three verses — PT 953 ('mAmadiL thanjai mAmaNik koyil', label 1.1.5 in the PM numbering), PT 1090 ('thanjai koyil') and PT 1576 ('thanjai yAli' and 'maNik kunRu' together) — each a single-verse mention inside decads devoted to other sthalams (Kudanthai, Kadalmallai, Thiruvali-Nannaraiyur); Nammalvar one full decad, Thiruvaimozhi 5.2 (pasurams 3245-3255, opening 'kaNDom kaNDom', naming Manikundram at 5.2.11); Bhoothathalvar one verse, Irantam Thiruvandhati 2251 ('thamaruLLam thanjai', in a list-verse with Srirangam and Mamallai). Traditional per-shrine assignments of the Alvars vary between sources and are carried as tradition, not fact.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          8
+        ]
+      },
+      {
+        "era": "Chola period",
+        "text": "No epigraphic evidence for these three shrines was found: Balasubrahmanyam's Later Chola Temples, searched in full text, contains no entry for them (the town's Shiva temple and a 'Tirunaraiyur nadu' are all it attests of the belt). Any Chola-era foundation remains unverified.",
+        "confidence": "traditional",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "16th to 17th century (Nayaka)",
+        "text": "Sevappa Nayaka (r. 1532-80) rebuilt the Mamanikoil and Manikundram Koil on the bank of the Vennar, per a journal article citing South Indian Inscriptions Vol. II no. 22; veludharan records a 16th-17th-century inscription fragment at Manikundram.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "18th to 19th century (Maratha)",
+        "text": "Tradition that the three shrines were brought together at Vennatrankarai in the eighteenth century under the Maratha king Tulaja (1763-87, 'it is said'); an alternative tradition places the move under the Nayakas from three separate old sites (Neelamegha near Manimutharu, Manikundram at Kalimedu, Narasimha near Singa Perumal Kulam) — both carried. Sarabhoji's contributions are recorded by inscription reference at the Yali shrine; 19th-century Maratha inscriptions stand at Manikundram, and an 1892 CE tablet there records paving, balipeedam, Garuda sannidhi, doors and compound wall.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "era": "1960 to 2022",
+        "text": "Thirupani begun 27 November 1960 under M. Bhakthavatchalam; samprokshanams at Manikundram on 16 March 2000 and 21 March 2022, and at Neelamegha on 1 November 2009.",
+        "confidence": "certain",
+        "sources": [
+          8
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Successive Brahmotsavams of the three Perumals in Panguni, Chithirai and Vaikasi (March-June)",
+    "Vaikasi Garuda Sevai — the Mamani Koil lords join some eighteen-22 Garuda-mounted deities of Thanjavur processing the four Raja Streets",
+    "Unjal utsavam on Aadi and Thai Fridays; Thailakappu utsavam on Aadi Ekadasi; Desigar utsavam at Neelamegha on Puratasi Thiruvonam; Narasimha Jayanthi at the Yali shrine"
+  ],
+  "visiting": {
+    "howToReach": "At Vennatrankarai on the Vennar bank, on the Thanjavur-Thiruvaiyaru/Kumbakonam road (NH 45C), roughly 3-5 km north of Thanjavur town centre and about 3.7 km from the Brihadisvara temple; the easternmost shrine is Veera Narasimha, Manikundram about 100 yards west, Neelamegha further west. City buses run every 10-15 minutes on the Thanjavur-Thiruvaiyaru route; the smaller shrines often need the priest, whose numbers are published. Address: Palli Agraharam, Thanjavur 613 003.",
+    "bestSeason": "Year-round; Panguni-Vaikasi (March-June) for the successive Brahmotsavams and the Garuda Sevai."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, part II (Periya Thirumozhi 948-2032, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, parts IV-V (Thiruvaimozhi 2791-4000, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 4 (2032-2790 incl. the three Thiruvandhathis, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thanjavur Smart City — History",
+      "url": "https://thanjavurcorporation.org/tanjavur/history",
+      "type": "official",
+      "publisher": "Thanjavur City Municipal Corporation",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Patronage of the Nayaka Rulers to Temples in Thanjavur Region (1532-1675 AD)",
+      "url": "https://oldisrj.lbp.world/UploadedBData/6477.pdf",
+      "type": "secondary",
+      "publisher": "Indian Streams Research Journal (P. Selvamani)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Later Chola Temples (S. R. Balasubrahmanyam, full text)",
+      "url": "https://archive.org/stream/LaterCholaTemples/Later-Chola-Temples_djvu.txt",
+      "type": "primary",
+      "publisher": "Mudgala Trust / archive.org scan",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Three forms of Vishnu in this historic city (24 February 2026)",
+      "url": "https://www.newindianexpress.com/cities/chennai/2026/Feb/24/three-forms-of-vishnu-in-this-historic-city",
+      "type": "secondary",
+      "publisher": "The New Indian Express (Chithra Madhavan)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Neelamegha Perumal / Manikundra Perumal / Narasimhar, Thanjavur (three shrine pages)",
+      "url": "https://tntemplesproject.in/2020/02/29/neelamegha-perumal-thanjavur-thanjavur/",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thanjai Manikundra Perumal (28 May 2019) and Sri Neelamega Perumal, Thanjavur (29 May 2019)",
+      "url": "https://veludharan.blogspot.com/2019/05/sri-thanjai-manikundra-perumal-temple.html",
+      "type": "secondary",
+      "publisher": "Veludharan (heritage blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thanjai Maa Mani Koil (11 January 2009)",
+      "url": "https://prtraveller.blogspot.com/2009/01/thanjai-maa-mani-koil-divya-desam.html",
+      "type": "secondary",
+      "publisher": "PR Traveller (temple-travel blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap ways 757306739 / 757306738 / 104110382 (the three shrine footprints)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/757306739",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). Corpus verified at verse level for ALL THREE credited Alvars, with the listing CORRECTED and quantified: Thirumangai three verses (PT 953/1090/1576 — single-verse mentions inside other sthalams' decads, so 'one hymn each' formulations are wrong), Nammalvar one decad (TVM 5.2 = 3245-3255, Manikundram named at 5.2.11 — veludharan's '3139' is a mis-number, 3139 being TVM 4.2.5), Bhoothathalvar one verse (ITA 2251); every other occurrence of 'thanj-' in the corpus is the common noun (refuge/deceit), checked occurrence by occurrence; 'mathamil' — 0 hits, the seed's hypothesis unsupported. PM labels 953 as 1.1.5 (the verified sibling Thiruvellakulam's note said 1.1.6 — an edition variance in phala counting; the global number 953 is stable). SEED ERROR FIXED: 'Manikundra Perumal as consort' — Manikundra Perumal is a separate Vishnu shrine; the consorts are the three Thayars. EXCLUSION RECORDED: the 'vyaghra (tiger-devotee) legend of Manikundram' was found in NO opened source (the tiger/lion element is the yazhi of the Narasimha legend) — not asserted. Negative: Later Chola Temples has no entry for these shrines (full-text search). Relocation variance carried (Tulaja 18th c. 'it is said' vs Nayaka-era tradition). Coordinates: exact for the principal shrine — OSM footprint and TNTP about 56 m apart; the seed's Wikipedia witness belonged to the Narasimha shrine and is corrected; the sibling pins are carried in the note. EPITHET GUARD HELD in-batch: no conflation with thirukkarvanam-neelamega (Kanchipuram, Kalvar) or Thirukkannapuram's Neelamegha — veludharan's own index lists those as separate desams with the same epithet.",
+    "lastChecked": "2026-11-17"
+  },
+  "related": [],
+  "significance": "Unique among the 108 Divya Desams as a three-shrine single desam, with the kshetra's Sanskrit and purana names (Parasara Kshetram, Vambulancholai, Garuda Puri, Thanjai Yazhi Nagar) attaching to the cluster as a whole — Thirumangai's 'vambulAN cOlai' (PT 953) among them. The site also carries Thanjavur's own city-etiology legend of the asura Thanjakan. The three utsava images are all named Sriman Narayana, and the shrines are administered by the Thanjavur Palace Devasthanam, one of its 88 managed temples.",
+  "architecture": "Three small east-facing Dravidian shrines standing 100-300 m apart along the Thanjavur-Thiruvaiyaru road. The Mamanikoil (Neelamegha) has a three-tiered rajagopuram and a large seated moolavar — upper hands sankha and chakra, lower right abhaya — with Sridevi and Bhudevi, a separate Sengamalavalli Thayar sannidhi, Lakshmi Hayagriva and Alvar mandapa near the entrance, Thiruvikrama, Varaha, Lakshmi Narasimha, Andal and Vishvaksena in the ardha mandapa, and the Soundarya Vimanam above. Manikundram is built like a madakoil on a raised platform (traditionally 'on a small hill, kundru', whence the name), pada-bandha adhishthana with vesara sikhara and the Manikooda Vimanam, Garuda and Anjaneya reliefs at the ardha-mandapa entrance and a separate Ambujavalli sannidhi. Thanjai Yali Nagar holds seated Veera Narasimha with Thanjai Nayagi (Lakshmi beside, not on the lap), a Yoga Narasimha in the front mandapa and the Chakrathazhvar shrine, under the Veda Sundara Vimanam. The tirthams are Amrita Tirtham and Kannika Pushkarini (Neelamegha), Srirama Tirtham (shared) and Surya Pushkarini (Yali).",
+  "rebuilding": "Nayaka rebuild under Sevappa (SII II.22); Vijayanagara-period reconstruction claimed for Neelamegha by one site account; the 18th-century consolidation at the present site attributed to Tulaja or, in another tradition, to the Nayakas — both carried; the 1892 works tablet, 1960 thirupani and the 2000/2009/2022 samprokshanams are dated.",
+  "ritualsNote": "Worship follows the Vaikhanasa agama, and all three presiding deities receive thalaikappu (oil-vesting) rather than abhishekam; the utsava-murtis of all three temples are identically named Sriman Narayana, and the Neelamegha utsava holds a sengol. Administered by the Thanjavur Palace Devasthanam with HR&CE involvement."
+}

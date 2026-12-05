@@ -1,0 +1,177 @@
+{
+  "id": "srikalahasti-temple",
+  "slug": "srikalahasti-temple",
+  "name": "Srikalahasti Temple",
+  "altNames": [
+    "Kalahasti",
+    "Sri Kalahasteeswara",
+    "Srikalahasteeswara Temple",
+    "Kailas of the South"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Srikalahasteeswara, Vayu Linga)",
+    "Parvati (Gnanaprasunambika)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 170707989 'Srikalahasthiswara SwamyTemple' (the mapped temple building): extent 13.74843-13.75035 N, 79.69772-79.69879 E, centroid about 12 m from the pin, which lies inside the footprint - the grounded basis",
+      "The Wikipedia infobox value 13.74944, 79.69833 - about 6 m from the pin, agreeing",
+      "The LatLong.net value 13.749371, 79.698257 - about 6 m from the pin, the second independent witness; the witnesses agree with each other within about 11 m, all inside the temple footprint"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Srikalahasti",
+    "district": "Tirupati",
+    "lat": 13.7494,
+    "lng": 79.6983,
+    "note": "Exact, now honestly EARNED: the seed's 'exact' rested on two directory values with no mapped feature; this pass grounds it on the mapped temple way with the two witnesses 6 m away inside the same footprint. The pin does not move. Separations a validation script asserts: about 89 km from kanipakam-vinayaka (13.27701, 79.03356) and about 272 km from both srisailam records - distinct Andhra shrines - and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Srikalahasteeswara temple at Srikalahasti, in Tirupati district of Andhra Pradesh, is a great Shaiva shrine on the bank of the Swarnamukhi river, where Shiva is worshipped as the Vayu linga - the air shrine of the five Pancha Bhoota Sthalams - with the goddess Gnanaprasunambika beside him. Called Dakshina Kailasam, the Kailash of the South, it draws pilgrims for its hunter-saint's story and its Rahu-Ketu rites, and its great Rajagopuram of 1516 - collapsed in 2010 and rebuilt - stands again over the gate.",
+  "legend": [
+    {
+      "text": "The place is named for three devotees who, across the ages in the temple's telling, worshipped Shiva here: a spider that wove a web-temple over the linga in the Krita age, a serpent that laid gems before it in the Tretha, and an elephant that bathed it with river water and bilva leaves in the Dwapara. Serpent and elephant, each undoing the other's offering, destroyed one another at the linga; Shiva granted all three liberation, and the spider, the tusks and the five-hooded serpent are shown on the linga itself.",
+      "attributedTo": "The temple devasthanam's own history (the yuga-layered telling); the shorter form carried by Incredible India"
+    },
+    {
+      "text": "The hunter Thinnadu, born in the Boya caste of Udumooru, offered Shiva meat and water carried in his own mouth. When the linga's eye bled, he cut out his own left eye and set it on the Lord; told to give the second, he first placed his foot where the Lord's right eye was, so he could find the spot after blinding himself. Shiva stopped him, restored his sight and received him among the Nayanars as Kannappa - the giver of eyes. The Kannappar hill south of the temple keeps his shrine, the devasthanam's Sivanandaika Nilayam, the Dakshina Kailasam mount.",
+      "attributedTo": "The temple devasthanam's own history - the full telling of the Periya Puranam story located here"
+    },
+    {
+      "text": "Parvati, cursed to lose her divine form, did penance here and received a heavenly body a hundredfold her old one; she is worshipped as Gnanaprasunambika.",
+      "attributedTo": "The sthala purana, as summarised by Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th-11th centuries",
+        "text": "The devasthanam traces worship to the visits of the Tamil Nayanar poets (the dating of those visits varies across the accounts - the second to third centuries in the devasthanam's own framing, a scholarly anachronism carried as the tradition it is); Rajendra Chola I is credited with the main structure and Kulottunga Chola I with the entrance gopurams (the eleventh century by the tourism and encyclopaedic accounts, the twelfth by the devasthanam's - carried as the variant). Inscriptions of several Chola kings remain in the fabric. The earlier fifth-century inner-sanctum date of the tourism page is unconfirmed and carried as the variant it is.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "era": "16th century",
+        "text": "Krishnadevaraya raised the great Rajagopuram in 1516 after his Gajapati victory, with a hundred-pillared hall; his brother Achyutadevaraya was crowned in the new mandapam in 1529.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "era": "2010-2017: the collapse and the rebuild",
+        "text": "The five-hundred-year-old Rajagopuram, cracked for a generation, collapsed on the night of 26-27 May 2010 (the press differs on the day - the Hindu's 'Wednesday night' against the Express's 'May 27' - carried as the variance it is) without loss of life, after thirty-six families had been moved out of its shadow. A 144-foot, 22-storey tower was rebuilt and reconsecrated on 18 January 2017.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, with a thirteen-day Brahmotsavam and vahana processions",
+    "The Kannappa observances at the hill shrine"
+  ],
+  "visiting": {
+    "bestSeason": "October to March; Maha Shivaratri is the main festival.",
+    "howToReach": "36 km east of Tirupati by road and rail, with Tirupati's airport the nearest; the town's own station is about 3 km from the temple.",
+    "officialUrl": "https://srikalahasthitemple.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Srikalahasti Temple (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/tirupati/srikalahasti-temple",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Ministry of Tourism, Government of India (re-opened: the three-devotee telling in its short form, the Vayu-linga framing, the Rahu-Ketu kshetra standing with the abhishekam rites, the fifth-century variant, the Kannappa summary)"
+    },
+    {
+      "title": "Sri Kalahastheeswara Swamy Vari Devasthanam (the temple's own site)",
+      "url": "https://srikalahasthitemple.org/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "The temple devasthanam (opened live this pass - the seed's unreachable site now opened and authenticated by its links to AP's tms.ap.gov.in, code SRIKHT: the hill-as-wall setting, the three hills, the daily Rahu-kalam puja with its ticket structure, the distances and schedule)"
+    },
+    {
+      "title": "Temple History (the devasthanam's history page)",
+      "url": "https://srikalahasthitemple.org/history.html",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "The temple devasthanam (the full official history: the yuga-layered three-devotee telling, the complete Kannappa story with the Boya-caste hunter and the foot on the linga, the dynastic layers, Achyutadevaraya's 1529 coronation in the mandapam)"
+    },
+    {
+      "title": "Rajagopuram at Srikalahasti temple to be opened on January 18",
+      "url": "https://www.newindianexpress.com/states/andhra-pradesh/2017/Jan/13/rajagopuram-at-srikalahasti-temple-to-be-opened-on-january-18-1559179.html",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The New Indian Express, January 2017 (the dated press: the 1516 Krishnadevaraya attribution, the 2010 collapse, the 144-ft 22-storey rebuild with its 18 January 2017 consecration)"
+    },
+    {
+      "title": "15th century rajagopuram collapses",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/15th-century-rajagopuram-collapses/article16304062.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu, 28 May 2010 (the collapse reporting: the Wednesday-night timing, the thirty-six families moved out, the '15th century' headline dating against the press's own 1516)"
+    },
+    {
+      "title": "Srikalahasteeswara temple",
+      "url": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the Chola inscriptions and Paadal Petra framing, the 120-ft old-tower figure, the infobox coordinate, the eclipse-open claim)"
+    },
+    {
+      "title": "Srikalahasti Temple coordinates (LatLong.net)",
+      "url": "https://www.latlong.net/place/srikalahasti-temple-srikalahasti-andhra-pradesh-india-10881.html",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "LatLong.net (retained from the seed and now the second independent coordinate witness, 6 m from the pin)"
+    },
+    {
+      "title": "OpenStreetMap way 170707989: Srikalahasthiswara SwamyTemple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/170707989",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building - the exact-class basis this pass supplies)"
+    },
+    {
+      "title": "Photon geocoder: Srikalahasteeswara temple",
+      "url": "https://photon.komoot.io/api/?q=Srikalahasteeswara%20temple",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the way's centroid - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Explore the Ancient Town of Srikalahasti (Utsav portal)",
+      "url": "https://utsav.gov.in/view-darshan/srikalahasti-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Culture, Government of India (retained from the seed, not re-opened this pass - a transport error; disclosed. The Kailas-of-the-South naming and access)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated need - one more independent history source, the devasthanam's own - closes exactly: the temple's own site opened live and authenticated (two pages, including the full history with the complete Kannappa telling), the national tourism portal re-opened, and two dated press pieces carrying the 2010 collapse and the 2017 reconsecration. The Chola and 1516 layers rise from lead-only to official-and-press corroborated; the three-devotee and Kannappa legends now carry the devasthanam's own fuller tellings; the Rahu-Ketu framing rests on both officials. Coordinates: exact earned - the mapped temple way supplied as the basis with the two 6 m witnesses inside the footprint. The kanipakam and srisailam separations asserted at 89 and ~272 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "Dravidian, built against the hill so that the rock itself serves as the temple wall, the plan irregular, following the hill's contour; the west-facing sanctum holds the white Vayu linga (the 'south-facing' reading of the encyclopaedic account is carried in variants). The Kannappar hill rises south of the temple, the Durgambika hill north and the Kumaraswamy hill east; two pushkarini tanks and the Swarnamukhi ghats complete the setting.",
+  "significance": "The air shrine of the Pancha Bhoota Sthalams - this atlas's circuit of the five element shrines, whose own wording lists 'earth, water, fire, air and space' without itself assigning them (the Vayu role rests on the site sources, all three opened accounts concurring); a Paadal Petra Sthalam sung by the Tevaram saints; and the foremost Rahu-Ketu parihara centre of the region, in the officials' own framing.",
+  "ritualsNote": "The Rahu-Ketu sarpa-dosha puja is held daily, timed to Rahu kalam, with milk, ghee and panchamrita abhishekam; the temple is also said to remain open during eclipses, though that claim rests on lead sources and is carried as such.",
+  "variants": "THE DATED SPINE NOW RESTS ON TWO OFFICIALS PLUS DATED PRESS - the seed's own stated gap (history from lead sources alone, the devasthanam site unreachable) closes: the temple's own site opened and authenticated this pass (its tms.ap.gov.in links, code SRIKHT), carrying the full official history. The variants are carried, never flattened: the collapse date (26 May, the Hindu's 'Wednesday night', against 27 May, the Express); the old tower's height (120 ft the encyclopaedic account, 135-136 ft the press, Incredible India's '120m' an evident error); the Krishnadevaraya bronze at the gate ('stood unscathed' per the Hindu against 'too collapsed' per the Express); the Kulottunga gopurams (11th c. the tourism-and-encyclopaedic accounts against the devasthanam's 12th); the sanctum's facing (west per the devasthanam against south per the encyclopaedic account); the fifth-century foundation (tourism pages only, unconfirmed). The Nayanar-visit datings of the devasthanam's own framing (second-to-third centuries) are a scholarly anachronism carried as the tradition they are. The eclipse-open claim is lead-only, attributed. The Tevaram/Paadal Petra standing rests on the lead corroborated by the devasthanam's Nayanar tradition. The seed's rebuilding field is folded into the dated 2010-2017 history period. Failed fetches (honest list): the Utsav portal re-open (transport error)."
+}

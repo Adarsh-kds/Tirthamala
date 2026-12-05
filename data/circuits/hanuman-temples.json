@@ -1,0 +1,83 @@
+{
+  "id": "hanuman-temples",
+  "slug": "hanuman-temples",
+  "name": "Notable Hanuman Temples",
+  "altNames": [],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of prominent Hanuman shrines and sacred hills across northern and western India, gathered as a convenience of this atlas.",
+  "members": [
+    {
+      "siteSlug": "hanuman-garhi-ayodhya",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sankat-mochan-varanasi",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "salasar-balaji",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mehandipur-balaji",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "anjaneri",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "jakhu-temple-shimla",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hanuman Garhi",
+      "url": "https://ayodhya.nic.in/tourist-place/hanuman-garhi/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Ayodhya District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Salasar Balaji Temple",
+      "url": "https://tourism.rajasthan.gov.in/salasar-balaji-temple.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Rajasthan"
+    },
+    {
+      "title": "Mehandipur Balaji, Dausa",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/dausa/mehndipur-balaji",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Jakhoo Temple, Shimla",
+      "url": "https://hpshimla.nic.in/tourist-place/jakhoo-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shimla District, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Anjaneri Hills, Nashik",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/nashik/anjaneri-hills",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official pages from Ayodhya District (Hanuman Garhi), Rajasthan Tourism (Salasar Balaji), Incredible India (Mehandipur Balaji and Anjaneri Hills), and Shimla District (Jakhoo Temple), alongside all six verified member records. Noted competing Hanuman-birthplace traditions neutrally in variantsNote.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Independent temples dedicated to Hanuman — venerated for strength, Ram-bhakti and protection from affliction — proliferated especially from the sixteenth to eighteenth centuries alongside Ramanandi monasticism and Tulsidas's Ramcharitmanas. In Uttar Pradesh, Ayodhya's fortress-like Hanuman Garhi (shaped under Ramanandi akharas and eighteenth-century Awadh nawabi land grants) guards the approach to Ramkot, while Varanasi's Sankat Mochan Mandir traces its devotional lineage to Tulsidas. In Rajasthan, two distinct 'Balaji' traditions draw vast crowds: Salasar Balaji in Churu district (venerating a bearded and moustached image attributed to an eighteenth-century discovery) and Mehandipur Balaji in Dausa district, famed for ritual relief from spirit and affliction troubles.\n\nComplementing these plains sanctuaries are two highland sites tied to Ramayana legend: Anjaneri Hill near Trimbakeshwar in Maharashtra, revered in regional tradition as Hanuman's birthplace associated with Anjana, and Jakhoo Hill at 2,455 metres above Shimla in Himachal Pradesh, linked in local tradition to Hanuman's pause during his Himalayan search for the sanjeevani herb.",
+  "significance": "Tuesday and Saturday worship, Chaitra and Kartika Hanuman Jayanti celebrations, Sundarkand and Hanuman Chalisa recitations, and major seasonal fairs (such as the Sharad Purnima and Chaitra Purnima melas at Salasar) anchor devotion across these six centres.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not a traditional circuit. With respect to Hanuman's birthplace, regional traditions identify Anjaneri Hill in Nashik district alongside other claimants such as Anjanadri at Kishkindha (Hampi) in Karnataka and Anjan Dham in Gumla, Jharkhand; the individual site record presents Anjaneri's regional tradition without adjudicating exclusive claims."
+}

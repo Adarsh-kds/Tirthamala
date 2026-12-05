@@ -1,0 +1,198 @@
+{
+  "id": "ekaveera-mahur",
+  "slug": "ekaveera-mahur",
+  "name": "Renuka Devi (Ekaveera) Temple, Mahur",
+  "altNames": [
+    "Mahur Renuka Devi",
+    "Renuka Mata Mandir, Mahurgad",
+    "Matapur Niwasini",
+    "Ekaveerika",
+    "Matripura (ancient name)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Renuka",
+    "Ekaveera"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 4507863165 'Renuka Mata Mandir, Mahur' (the mapped named temple, hindu place_of_worship): 19.8328835, 77.9232709 - the adopted pin",
+      "The seed's Mappls place listing for the same temple (coordinates encoded in the page address, agreeing within about 27 m) - a temple-level witness retained from the earlier pass, not re-opened this pass, disclosed"
+    ],
+    "state": "Maharashtra",
+    "city": "Mahur",
+    "district": "Nanded",
+    "lat": 19.83288,
+    "lng": 77.92327,
+    "note": "Approximate, honestly: the pin sits on the mapped named temple node, with one temple-level witness (Mappls, from the seed) agreeing 27 m away - that is the mapped feature plus one independent witness, short of the exact bar's two; the search for further embedded official coordinates failed (both government pages expose only prose descriptions; the Wikipedia value is the village point 1.7 km north - the town, not the temple, and rejected as a temple witness). The pin moves about 27 m north from the seed's Mappls-derived value onto the named node. Separation a validation script asserts: about 1.98 km from the verified mahur-dattatreya-shikhar pin (19.81623, 77.93011) - inside the 100 m-5 km band, the two records owning distinct hills of one Mahur complex (the sibling the Datta summit, this record the Renuka hill); the geometry matches the sibling's own note placing the Renuka temple north of the Datta node."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Renuka Devi temple at Mahur (Mahurgad), Nanded district, Maharashtra - anciently Matripura or Matapur - stands on a hill about 2.4 km from Mahur village in the Sahyadri foothills near the Telangana border. The goddess is honoured as Renuka, wife of the sage Jamadagni and mother of Parashurama, and popular tradition identifies her with Ekaveera, whom the eighteen-site hymn attributed to Adi Shankara names at Mahur - the eighth name in the hymn, matching this shrine's place in the atlas's ashtadasha listing. Neighbouring hills carry the separate Dattatreya and Anasuya shrines (this atlas's own dattatreya-shikhar record) and the Mahurgad fort lies nearby. A great Dasara fair and Chaitra Navratri draw pilgrims from across the Deccan.",
+  "legend": [
+    {
+      "text": "Renuka, wife of Jamadagni and mother of Parashurama, was beheaded by her son at his father's command; her head is sacred at Mahur, and the sanctum image is described as self-manifested, only the head visible above ground.",
+      "attributedTo": "Local tradition, as reported by the travel feature and encyclopaedic summaries"
+    },
+    {
+      "text": "The body-part traditions conflict and are carried as their tellings: state tourism places Mahur in the Sati narrative with Sati's HEAD falling here; a devotional table of the eighteen-site hymn gives Sati's RIGHT HAND; the local legend above speaks of Renuka's head rather than a part of Sati. The sources do not name a Bhairava.",
+      "attributedTo": "Maharashtra Tourism; the Hindupedia stotra table (prior pass); local tradition - three separate tellings, none endorsed"
+    },
+    {
+      "text": "Mahur is also held to be the birthplace of Dattatreya, whose parents Atri and Anasuya are said to have lived here; their shrines stand on the neighbouring hills, with the Anasuya summit among the complex's three hills.",
+      "attributedTo": "Local tradition, as reported by Maharashtra Tourism and the travel feature"
+    },
+    {
+      "text": "The equation of Renuka with the hymn's Ekaveerika - 'at Mahur, Ekaveerika' - is devotional tradition; Sircar's critical survey of the peetha literature has NO Mahur entry anywhere, and glosses an Ekavira pitha of the Jnanarnava list as the Sahyadri (the Western Ghats) - an alternative scholarly identification, carried as the counterpoint.",
+      "attributedTo": "Popular stotra tradition; scholarly counterpoint D. C. Sircar, The Sakta Pithas (full text opened)"
+    },
+    {
+      "text": "The temple authorities are reported to hold that Adi Shankaracharya visited the shrine on his travels, that his prayers softened the goddess's fierce aspect, and that a footprint stone (paduka) in the south-east of the compound is his.",
+      "attributedTo": "Temple tradition as reported on a Vedanta Bharati regional guide (a lead source; not independently verified)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "About the 12th to 13th century (traditional)",
+        "text": "Officials attribute the temple to a Yadava king of Devagiri 'about eight or nine hundred years ago'; state tourism says the 12th century, the district page the Yadava attribution, Incredible India about 800 years, and the travel feature the 13th. No inscription is cited in any opened source - the whole dating layer rests on official and popular assertion, carried as tradition.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          5,
+          4
+        ]
+      },
+      {
+        "era": "Later centuries",
+        "text": "Mahurgad fort passed among Gond, Bahmani, Mughal and Maratha hands per one travel feature; state tourism credits Yadava and Bahmani rulers with the temple's upkeep. These details are single-source and traditional.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Dasara fair",
+    "Chaitra Navratri (March or April)",
+    "Datta Jayanti (chiefly at the neighbouring dattatreya-shikhar record's summit)"
+  ],
+  "visiting": {
+    "bestSeason": "October to March; the Dasara fair and Chaitra Navratri are the busiest times.",
+    "howToReach": "Nanded airport is 100 km by the district page's reckoning (130 km by the state page's); Kinwat railway station is about 50 km away with frequent buses from Nanded, the approach via NH161/SH224.",
+    "officialUrl": "https://maharashtratourism.gov.in/temple/mahur/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar), full text",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Motilal Banarsidass reprint of the JRASB edition, via the Internet Archive (the critical survey of the peetha literature with its full index - searched end to end: NO Mahur entry anywhere; the single Ekavira row glossed as the Sahyadri; Kolhapur's Karavira present - the scholarly counterpoint this record now carries)"
+    },
+    {
+      "title": "Mahur (temple page)",
+      "url": "https://maharashtratourism.gov.in/temple/mahur/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Maharashtra (re-opened live: the Shakti Peetha framing with Sati's head, the 12th-century and Yadava/Bahmani attributions, the Chaitra Navratri, the three hills, the Matripura/Matapur ancient name, the access)"
+    },
+    {
+      "title": "Mahur Gadh, District Nanded (tourist place)",
+      "url": "https://web.archive.org/web/20251216061534/https://nanded.gov.in/en/tourist-place/mahur-gadh/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Nanded, Government of Maharashtra (the live page transport-errored this pass; the Wayback capture of 16 December 2025 used: the Shaktipith framing, the hillock at 2.415 km from the village, the Yadava-of-Devgiri attribution, the Dasara fair, the distances)"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Sanskrit Documents (the stotra text re-opened: the verse 'mahurye ekaveerika' - the eighth name in the hymn, matching the circuit's member order)"
+    },
+    {
+      "title": "Shree Kshetra Mahur (Incredible India)",
+      "url": "https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nanded/shree-kshetra-mahur.html",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (retained from the prior pass, not re-opened this pass - disclosed; the 800-years figure, the Dev Deveshwari temple and Sarvateerth, the betel-nut offering, the concrete steps)"
+    },
+    {
+      "title": "Exploring Mahurgad: Sacred Hill Town",
+      "url": "https://www.outlooktraveller.com/explore-maharashtra/mahurgad-maharashtras-sacred-hill-town-of-shakti-datta-and-living-heritage",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Outlook Traveller (a sponsored travel feature, flagged as such: the Renuka beheading telling, the swayambhu head-only image, the three hills with Atri-Anasuya shikhar, the 200-250 steps, the fort's succession of rulers, the 13th-century dating)"
+    },
+    {
+      "title": "Vani (Saptashrungi) temple page",
+      "url": "https://maharashtratourism.gov.in/temple/vani/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Maharashtra (the state's own official use of the 'three-and-a-half Shakti Peethas in Maharashtra' phrasing - cited for the phrase, with the roster unnamed in any opened page)"
+    },
+    {
+      "title": "Mahur, Maharashtra",
+      "url": "https://en.wikipedia.org/wiki/Mahur,_Maharashtra",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened this pass - disclosed; the village point used only to reject it as a temple witness, being 1.7 km north in the town)"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram (table)",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Hindupedia (retained from the prior pass, not re-opened - disclosed; the devotional table giving the right hand as the body part - one of the three conflicting tellings)"
+    },
+    {
+      "title": "Renukadevi Mandir - Mahurgad (Vedanta Bharati guide)",
+      "url": "https://www.vedantabharati.org/shaankara-jyoti-prakasha/locations/loc-renukadevi-mahurgad",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Vedanta Bharati (retained from the prior pass, not re-opened - disclosed; the Shankara-visit and paduka legend, carried as the temple's own reported tradition, unverified)"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: list of 51 peethas",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (retained from the prior pass - the site is robot-blocked to this atlas and was read then, disclosed; the 51-list in which Mahur does not appear - the corpus-absence half of the significance framing, now independently confirmed by the opened Sircar survey)"
+    },
+    {
+      "title": "OpenStreetMap node 4507863165: Renuka Mata Mandir, Mahur",
+      "url": "https://www.openstreetmap.org/api/0.6/node/4507863165",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped named temple - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Mahur Renuka Devi",
+      "url": "https://photon.komoot.io/api/?q=Mahur%20Renuka%20Devi&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot/OSM (resolving the same temple node as the top hit)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The earlier pass's three stated gaps close as follows: the Ekaveera identification resolves NEGATIVELY in scholarship (the full Sircar survey opened - no Mahur entry; the equation stays devotional tradition with the counterpoint carried, exactly the discipline the shakti records require); the coordinate gap closes with the mapped named temple node plus the retained Mappls temple-level witness 27 m away - approximate honestly, one independent witness short of exact, the failed search for embedded official coordinates disclosed; and the gazetteer/inscription backing for the Yadava date remains UNRESOLVED (no opened source cites an inscription - the whole dating layer carried as tradition, disclosed). The official layer is now three strong (state tourism re-opened live, the district page via Wayback, Incredible India retained with disclosure) with the stotra text re-opened confirming the eighth-name/order-8 match. Tier A depth reached; the three-hill complex and the dattatreya sibling's scope kept distinct with the band asserted and held at 1.98 km.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The shrine crowns a hillock recorded at 2.415 km from Mahur village, reached by roughly 200-250 stone steps (newer concrete steps added beside them). State tourism describes carved stone walls and pillars and a sanctum idol; the travel feature describes the swayambhu image with only the deity's head above ground. The complex spreads across three hills - this Renuka shrine, the Dattatreya summit (this atlas's separate dattatreya-shikhar record) and the Anasuya shikhar - with the Dev Deveshwari temple and the Sarvateerth water point named nearby and the Mahurgad fort remains close by. No architectural survey was opened.",
+  "rebuilding": "Sources speak in general terms of the temple being preserved and enhanced by successive rulers, including the Yadavas; no specific reconstruction is documented in the sources opened.",
+  "significance": "One of the principal goddess centres of Maharashtra - the district page calls it 'one of the Shaktipith of Maharashtra' - and a member of this atlas's ashtadasha-maha-shakti-peethas grouping at order 8, exactly the hymn's own eighth name ('at Mahur, Ekaveerika'). The state's 'three-and-a-half Shakti Peethas of Maharashtra' phrasing appears officially on its own Vani page, though no opened page names the full roster. The scholarly standing is carried honestly: Mahur appears in the eighteen-site stotra but in NONE of the Pithanirnaya-based 51-lists, and Sircar's index has no Mahur entry - the peetha status is the living tradition's, not the corpus's.",
+  "ritualsNote": "A very big fair honours Renuka on the day of Dasara; Chaitra Navratri (March-April) is the second great observance, and pilgrims combine the Renuka hill with the Dattatreya and Anasuya hills. The traditional offering to the goddess is betel nut, which Incredible India calls unusual.",
+  "variants": "THE SIRCAR CORRECTION IS THIS RECORD'S HEADLINE: the scholarly survey of the peetha corpus was opened in full text and contains NO Mahur entry anywhere - the earlier pass's open question ('no scholarly identification was opened') resolves NEGATIVELY, with Sircar's single Ekavira row glossed as the Sahyadri; the Renuka=Ekaveerika equation is carried as the stotra-and-officials' tradition with Sircar as counterpoint, never asserted as scholarship. The body-part tellings conflict three ways (Sati's head per the state page; Renuka's head per local legend; Sati's right hand per the devotional table) - all attributed, none endorsed. The dating layer conflicts mildly (12th century per state tourism against 13th per the travel feature against 'eight or nine hundred years' per the district) and rests on official assertion with no inscription cited by anyone - traditional, disclosed. The airport distance varies (100 km district against 130 km state). The 'three-and-a-half peethas' phrasing is the state's own (on the Vani page) but no opened page names the roster - the seed's 'count not consistent' caveat stands. The swayambhu head-only image rests on the sponsored travel feature (flagged). The seed's second Wikipedia lead (Raval, Mathura) belongs to another record and was never part of this one - a transcription slip in the seed notes, recorded. Failed fetches (honest list): the nanded.gov.in live page (transport error; the Wayback capture used), an archive fulltext-inside.php call (transport error)."
+}

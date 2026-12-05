@@ -1,0 +1,113 @@
+{
+  "id": "thirumanikkoodam-varadharaja",
+  "slug": "thirumanikkoodam-varadharaja",
+  "name": "Varadharaja Perumal Temple, Thirumanikkoodam",
+  "altNames": [
+    "Thirumanikoodam",
+    "Manikkoodam",
+    "Manikooda Nayakan Temple",
+    "Gajendra Varadaraja Perumal Temple",
+    "Thirumenikkoodam",
+    "Senkanmal"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Varadharaja Perumal (Manikkooda Nayakan, Gajendra Varadaraja; standing, east-facing, on the lotus)",
+    "Thirumamagal (Sridevi) and Bhudevi, standing in the sanctum with no separate Thayar shrine"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3759880292 (Thiru Mani Koodam)",
+      "TN Temples Project (about 5 m)",
+      "Wikipedia infobox (about 45 m)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thirumanikkoodam)",
+    "district": "Mayiladuthurai",
+    "note": "About 800 m outside Thirunangur towards Kavalampadi, some 10-12 km east of Sirkazhi; roughly 5.3 km west of the Thirunagari temple pin.",
+    "lat": 11.1798,
+    "lng": 79.78824
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Varadharaja Perumal temple at Thirumanikkoodam is one of the eleven Thirunangur Divya Desams, where Thirumangai Alvar sang a decad ending each verse at 'holy Thirumanikkoodam' and its opening verse sings Gajendra's deliverance.",
+  "legend": [
+    {
+      "text": "The moon, wasting under Daksha's curse, was freed by worship here; a variant telling has Chandra and Surya hiding in the temple's tanks after the Mohini and Rahu-Ketu episode. The eleven Thirunangur shrines are themselves held to have sprung from Shiva's rage-dance after Daksha's sacrifice, Vishnu following in eleven forms. A local tradition, weakly sourced, adds that Krishna appeared as Parthasarathy to instruct Arjuna here and that Arjuna dug the temple tank.",
+      "attributedTo": "Local tradition as recorded by secondary temple sources; the Arjuna tradition from encyclopedic lead"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola patronage of the group (reported)",
+        "text": "No site-specific inscription is published, as the temple's chroniclers themselves state; the Thirunangur group is linked to Parantaka I-era Chola patronage and the TN Temples Project gives the shrine an age of 1000-2000 years.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Thai Garudasevai of the Thirunangur eleven",
+    "Thirumangai Alvar Mangalasasana Utsavam"
+  ],
+  "visiting": {
+    "howToReach": "About 10-12 km east of Sirkazhi by road and 800 m outside Thirunangur towards Kavalampadi; Sirkazhi or Mayiladuthurai are the bases."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Periya Thirumozhi 4.5)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Varadaraja Perumal, Tirunangur",
+      "url": "https://tntemplesproject.in/2019/12/19/varadaraja-perumal-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Thirumanikkoodam (temple page)",
+      "url": "https://nammacalendar.com/en/temples/thirunangur-thirumanikkoodam",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Namma Calendar"
+    },
+    {
+      "title": "OpenStreetMap node 3759880292 (Thiru Mani Koodam)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3759880292",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Manikkoodam",
+      "url": "https://en.wikipedia.org/wiki/Manikkoodam",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Periya Thirumozhi e-text (decad 4.5 with the Nangur refrain; Prapatti's 1288-1297 count confirmed), the TN Temples Project page and Namma Calendar. CORPUS DISPUTE RESOLVED: Thirumangai alone; the Wikipedia credits to Periyalvar and Thirumalisai were swept verse-level in pmuni0005_01, pmuni0005_02 and pmuni0007 with zero matches (split-word and line-end checks included) - refuted and recorded. Coordinates: the mapped OSM node with TNTP about 5 m away - exact. Honest negatives: no HR&CE tid found (the search form is captcha-gated; tid 18065 explored and identified as Vilanagar's different Varadaraja temple - hazard noted); no dedicated Tamil Nadu Tourism or Incredible India page; the The Hindu article behind the Arjuna legend 404s, so that tradition is carried as weakly sourced. Not the Varadaraja Perumal temple of Kanchipuram - the names coincide, the shrines do not.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "A small Dravidian temple of a single prakaram and a single shrine: bali peetam and Garuda shrine before the maha and ardha mandapas, the Kanaka vimana over the sanctum, a vahana hall and the Nammalvar shrine north of the ardha mandapa. The Chandra Pushkarini is the temple's tank.",
+  "significance": "One of the eleven Thirunangur Divya Desams (the lists give no fixed position within the eleven from opened sources). Thirumangai Alvar's Periya Thirumozhi decad 4.5 (pasurams 1288-1297) is its hymn, every verse ending at 'holy Thirumanikkoodam of Nangur'; the opening verse sings Gajendra's deliverance from the crocodile and Govardhana's lifting, the source of the Gajendra Varadaraja name. The encyclopedic credits to Periyalvar and Thirumalisai are refuted at verse level - their works contain no Manikkoodam verse.",
+  "rebuilding": "No rebuilding records were opened; the temple is administered under HR&CE.",
+  "ritualsNote": "On the day after Thai Amavasai the eleven Thirunangur Perumals assemble on Garuda vahanas at the Manimadakoil for the Garudasevai, and in the Thirumangai Mangalasasana Utsavam the Alvar's verses are sung at each shrine of the eleven.",
+  "variants": "The goddess name appears as Bhoonayagi and as Thirumamagal for the same Sridevi standing in the sanctum. The seed's Alvar dispute resolves against Wikipedia: Thirumangai alone (Prapatti's 1288-1297 confirmed in the e-text), with Periyalvar and Thirumalisai verse-level negatives."
+}

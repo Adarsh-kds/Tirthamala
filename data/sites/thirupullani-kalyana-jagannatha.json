@@ -1,0 +1,150 @@
+{
+  "id": "thirupullani-kalyana-jagannatha",
+  "slug": "thirupullani-kalyana-jagannatha",
+  "name": "Kalyana Jagannatha Perumal Temple, Thirupullani",
+  "altNames": [
+    "Thiruppullani",
+    "Tirupullani",
+    "Thiruppullanai",
+    "Adi Jagannatha Perumal Temple",
+    "Darbhasayanam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Adi Jagannatha Perumal (moolavar)",
+    "Kalyana Jagannathar (utsavar)",
+    "Padmasani Thayar",
+    "Kalyanavalli Thayar",
+    "Darbha Sayana Rama"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 366113792 (Sri Adhi Jagannatha Perumal Temple, 31-node building outline about 90 m across): centroid 9.28295, 78.82468",
+      "Wikipedia temple article point 9.282745, 78.824445, about 34 m away"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirupullani",
+    "district": "Ramanathapuram",
+    "lat": 9.28295,
+    "lng": 78.82468,
+    "note": "The pin is the mapped temple building; the previous pin, a Wikipedia-GeoNames village-layer point about 1.24 km north-east, did not mark the temple. The Setu seashore shrines about 3 km east are separate from this record."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Adi Jagannatha Perumal Temple at Thirupullani in Ramanathapuram district, ten kilometres south of Ramanathapuram town on the way to the coast, is counted the forty-fourth of the 108 Divya Desams; its popular name Kalyana Jagannatha Perumal Temple comes from the processional deity. Within one complex stand the seated Adi Jagannatha, the reclining Darbha Sayana Rama and the Santana Krishna shrine, making it both a Divya Desam and a major Ramayana tirtha near the Setu coast.",
+  "legend": [
+    {
+      "text": "The sthala purana tells that Rama lay on darbha grass here for three days in penance, urging Samudra-raja, the ocean king, to yield a passage to Lanka; the ocean's surrender after Rama's wrath, and Vibhishana's surrender at this place, make Thirupullani a sharanagati kshetram, a place of refuge.",
+      "attributedTo": "Ramayana tradition as told in the temple's sthala purana"
+    },
+    {
+      "text": "Three sages - Pullavar, Kalavar and Kanvar - are said to have performed tapas in a darbha forest here, and Vishnu appeared to them as Adi Jagannatha, first in the form of an ancient pipal tree.",
+      "attributedTo": "Temple sthala purana, as retold in published accounts"
+    },
+    {
+      "text": "Childless Dasharatha is said to have worshipped at Thirupullani and received the boon of four sons, the origin of the temple's child-granting worship.",
+      "attributedTo": "Temple sthala purana, as retold by the HR&CE temple history"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally 6th-9th century)",
+        "text": "Thirumangai Alvar sang the temple in two decads of his Periya Thirumozhi (9.3 and 9.4, twenty pasurams, many in nayaki-bhava), read in the opened translation; the HR&CE history also records references by Yamunacharya and Vedanta Desika.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Sethupathi era to present",
+        "text": "The temple was administered under the Ramnad Sethupathi samasthanam and is now administered by the HR&CE Department as temple TM035899.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Brahmotsavam of Adi Jagannathar, ending on Panguni Hastham",
+    "Chithirai Rama brahmotsavam beginning on Chithirai Punarpusam (Rama Navami)",
+    "Vaikuntha Ekadasi",
+    "Krishna Jayanti"
+  ],
+  "visiting": {
+    "howToReach": "About 10 km south of Ramanathapuram on the Rameswaram road, with Ramanathapuram railway station the nearest railhead and Madurai airport about 129 km; darshan 07:30-12:15 and 15:30-20:00.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=35899"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Aadhijeganathaperumal Temple, Thiruppullani [TM035899]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=35899",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Sri Adi Jagannatha Perumal Temple, Thirupullani (temple page 837)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=837",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Thiruppullani (mangalasasanam page)",
+      "url": "https://koyil.org/index.php/thiruppullani/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Koyil.org (traditional Srivaishnava reference site)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham Part 2: Periya Thirumozhi (Kausalya Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the two Thiruppullani decads read in translation, pasurams 1768-1787)"
+    },
+    {
+      "title": "Sri Adhi Jagannatha Perumal Temple, Thirupullani",
+      "url": "https://www.visittemples.com/hindu/sriadhijagannathaperumaltemplethiruppullaniramanathapuramdistricttamilnadu",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "VisitTemples"
+    },
+    {
+      "title": "Adi Jagannatha Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Adi_Jagannatha_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "OpenStreetMap way 366113792: Sri Adhi Jagannatha Perumal Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/366113792",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the HR&CE temple pages (official, TM035899: 44th Divya Desam, 20 pasurams by Thirumangai Alvar, timings, distances), Dinamalar, koyil.org, the Project Madurai e-text of the Periya Thirumozhi in Kausalya Hart's translation (the two Thirupullani decads, pasurams 1768-1787, read directly), VisitTemples and Wikipedia as lead. Key correction: the moolavar is Adi Jagannatha Perumal with Kalyana Jagannathar as the utsavar, so the deities field is reordered accordingly while the record keeps its established popular name; the Alvar attribution (Thirumangai only, Periya Thirumozhi 9.3-9.4) is now text-verified. Coordinates: the OSM building outline and Wikipedia's temple point agree within 34 m, supporting an exact identified-temple reference; the old single-source village-layer pin 1.24 km north-east is rejected. Dinamalar's 21-pasuram count is recorded as a variant; Wikipedia-only inscription claims are excluded. Failed fetches recorded: a wrong Dinamalar id rendered empty (id 837 used instead) and a photon query for Darbha Sayana Ramar returned no results.",
+    "lastChecked": "2026-11-14"
+  },
+  "nameNative": "திருப்புல்லாணி",
+  "significance": "A Divya Desam and a sharanagati kshetram honoured as the Dakshina Jagannatha (with Puri as the Uttara Jagannatha), the temple is famed for child-boon worship: childless couples offer paalpayasam, circumambulate the pipal tree and perform nagapratishta, with a forty-eight-day kumkuma archana recorded by local guides.",
+  "architecture": "A five-tiered east-facing rajagopuram opens on pillared mandapas whose dvarapalakas are famed for their moustached, inviting gestures, and the Chakra Theertham tank lies in the complex. The sanctum holds the seated Adi Jagannatha with Sri Devi and Bhu Devi; separate shrines hold Padmasani Thayar, the Darbha Sayana Rama reclining on grass with Lakshmana as Adisesha, a Pattabhisheka Rama with its own flagpole, and the Santana Krishna seated on Adisesha over a tortoise.",
+  "ritualsNote": "On the fourth day of each brahmotsavam the Garuda sevai and the tirthavari at the Sethu seashore Hanuman sannidhi are conducted jointly for Jagannatha and Rama.",
+  "variants": "Pasuram counts differ - twenty in the HR&CE history and exactly twenty in the two opened decads of the Hart translation, against Dinamalar's twenty-one; twenty is preferred. The moolavar is Adi Jagannatha with Kalyana Jagannathar as utsavar per Dinamalar and the HR&CE name, though koyil.org's tradition addresses the presiding deity as Kalyana Jagannatha. Wikipedia-only inscription leads (a 1305 Pandyan record and 16th-century Nayak records) are not verified in opened sources and are not asserted."
+}

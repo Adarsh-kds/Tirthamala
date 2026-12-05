@@ -1,0 +1,131 @@
+{
+  "id": "lepakshi-veerabhadra",
+  "slug": "lepakshi-veerabhadra",
+  "name": "Veerabhadra Temple, Lepakshi",
+  "altNames": [
+    "Lepakshi Temple",
+    "Veerabhadra Swamy Temple, Lepakshi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Veerabhadra)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "UNESCO tentative list 6607 (13 deg 48 min 6.6 sec N, 77 deg 36 min 33.9 sec E)",
+      "OpenStreetMap way 168016998 (temple)"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Lepakshi",
+    "district": "Sri Sathya Sai",
+    "lat": 13.8018,
+    "lng": 77.6094,
+    "note": "On the Kurmasaila granite hill at Lepakshi; the monolithic Nandi stands separately about 500 m north-east (13.80317, 77.61239 per the UNESCO submission)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Veerabhadra temple at Lepakshi in Sri Sathya Sai district, Andhra Pradesh, is the leading surviving monument of Vijayanagara painting and sculpture, an ASI-protected monument of national importance on India's UNESCO tentative list, bound to the Ramayana through the fall of Jatayu.",
+  "legend": [
+    {
+      "text": "The place name is read as Telugu for 'rise, bird': in the Ramayana tradition Rama spoke the words to the wounded Jatayu, who fell here after fighting Ravana; a companion etymology reads 'lepa-akshi', the embalmed eye, into the same story.",
+      "attributedTo": "Ramayana-based local tradition, as stated by Incredible India and the UNESCO submission"
+    },
+    {
+      "text": "A cave chamber is held to shelter the linga installed by the sage Agastya, and the site is called a divyakshetra of the Skanda Purana tradition.",
+      "attributedTo": "Skanda Purana tradition as reported by Incredible India"
+    },
+    {
+      "text": "Local folklore says the builder Virupanna spent state funds on the temple and, punished with blinding, left the kalyana mandapa unfinished, the rust stains on its stones shown as his blood; sculptors waiting for their meal are said to have carved the great Nagalinga.",
+      "attributedTo": "Local folklore as reported by Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "16th century (Vijayanagara)",
+        "text": "The temple is credited to the brothers Virupanna and Viranna, officers under Achyuta Deva Raya. The dating conflict is recorded, not settled: older accounts say around 1530 or 1540; Incredible India gives 1583 for the earliest inscription; UNESCO's submission prints the majority prakara inscriptions of Achyutaraya's reign as both 1529-42 and 1539-42 on the same page; a local site's Saka 1459 (1537 CE) inscription was not opened.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "UNESCO phases",
+        "text": "The submission's comparative analysis places early features 1100-1350, the major building 1350-1600 in the mature Vijayanagara phase, and only minor shrines 1600-1800; about twenty prakara inscriptions exist, the majority from Achyutaraya's reign.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Lepakshi Utsavam, around March"
+  ],
+  "visiting": {
+    "bestSeason": "Year-round; the milder months are the more comfortable.",
+    "howToReach": "Lepakshi lies near the Karnataka border in Sri Sathya Sai district; the nearest major airport is Bengaluru, with road links from Hindupur and Anantapur."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Veerabhadra Temple and Monolithic Bull (Nandi), Lepakshi (tentative list 6607)",
+      "url": "https://whc.unesco.org/en/tentativelists/6607",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Lepakshi Temple",
+      "url": "https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Alphabetical List of Monuments of National Importance - Andhra Pradesh (archived ASI list)",
+      "url": "https://web.archive.org/web/20141231084020/http://asi.nic.in/asi_monu_alphalist_andhra.asp",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Archaeological Survey of India (via Wayback)"
+    },
+    {
+      "title": "About District - Sri Sathya Sai",
+      "url": "https://srisathyasai.ap.gov.in/about-district/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Government of Andhra Pradesh"
+    },
+    {
+      "title": "OpenStreetMap way 168016998 (Virabhadra Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/168016998",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Veerabhadra Temple, Lepakshi",
+      "url": "https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the UNESCO tentative-list dossier 6607 (opened; the seed's 'tentative status unconfirmed' is now resolved - submitted 17 February 2022), Incredible India, the archived ASI alphabetical list (Virabhadra temple and Basavannah temple entries), and the official district page confirming Sri Sathya Sai district. Coordinates: UNESCO's official coordinate and the mapped OSM way 168016998 agree within ~30 m - exact, upgrading the single-Wikipedia pin. The dating conflict is recorded rather than settled, and UNESCO's own internally inconsistent reign-dates printing is noted. Honest negatives: the current ASI site search failed on response size (the archived list used instead); AP Tourism's destination page failed twice (its Virupanna and mural-size claims uncited); the Saka 1459 inscription edition was not opened; no Nandi dimensions are adopted. The Jatayu, Agastya and Virupanna stories are carried as attributed legend only.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "A trikuta on the tortoise-shaped Kurmasaila hill: shrines of Veerabhadra and Papanaseswara on a common platform with Raghunatha added to the west, set in three prakaras, the Natya Mandapa the most ornate hall. Its ceilings carry fresco-secco murals of Ramayana, Mahabharata and Puranic themes that UNESCO and Incredible India call the only surviving frescoes of the mid-Vijayanagara period; the great Veerabhadra panel is called possibly the largest in Asia. The hanging pillar of the mandapa does not reach the floor; a monolithic Naga with seven hoods shelters a linga on a boulder; the monolithic west-facing Nandi wears a necklace and bell-garland (its dimensions conflict even within Incredible India, so none is adopted); and a rock-cut cistern lies west of the prakara.",
+  "significance": "A centrally protected monument of national importance (ASI alphabetical list, Andhra Pradesh), inscribed on India's UNESCO tentative list on 17 February 2022 as 'Sri Veerabhadra Temple and Monolithic Bull (Nandi), Lepakshi' under criteria (i), (ii) and (vi), and the leading example of Vijayanagara temple painting.",
+  "variants": "Construction dates conflict across sources (c. 1530/1540; 1583; UNESCO's internally inconsistent 1529-42 and 1539-42 printings); the Nandi's dimensions conflict between 15 x 27 ft and '70-foot' within the same official page, so no size is adopted; the district is Sri Sathya Sai since the February 2022 gazette, while the older UNESCO and Incredible India submissions still say Anantapur.",
+  "rebuilding": "No significant structures were added after 1600 per UNESCO; the paintings suffered long neglect after Vijayanagara's fall, and the monument is now protected by the Archaeological Survey of India, which lists both the Veerabhadra temple and the monolithic bull.",
+  "ritualsNote": "Worship continues in the temple, and the Lepakshi Utsavam is held around March."
+}

@@ -1,0 +1,79 @@
+{
+  "id": "dattatreya-sites",
+  "slug": "dattatreya-sites",
+  "name": "Dattatreya Sites",
+  "altNames": [],
+  "traditions": [
+    "dattatreya"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of prominent pilgrimage centres sacred to Dattatreya across Maharashtra, Karnataka and Gujarat.",
+  "members": [
+    {
+      "siteSlug": "ganagapur-datta-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "audumbar-datta-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "narsobawadi-datta-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "girnar",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mahur-dattatreya-shikhar",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shri Datta Mandir, Audumbar",
+      "url": "https://sangli.nic.in/en/tourist-place/shri-datta-mandir-audumbar/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Sangli District, Government of Maharashtra"
+    },
+    {
+      "title": "Explore the Narsobawadi Temple near Kolhapur",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/kolhapur/narsobawadi-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Places of Interest: Deval Ganagapur",
+      "url": "https://kalaburagi.nic.in/en/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kalaburagi District, Government of Karnataka"
+    },
+    {
+      "title": "Mahur",
+      "url": "https://maharashtratourism.gov.in/temple/mahur/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Girnar",
+      "url": "https://junagadh.nic.in/tourist-place/girnar/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Junagadh District, Government of Gujarat"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official pages from Sangli District (Audumbar and Saraswati Gangadhar's Guru Charitra), Incredible India (Narsobawadi), Kalaburagi District (Deval Ganagapur), Maharashtra Tourism (Mahur), and Junagadh District (Girnar), together with the five already-verified member records. Explicitly noted as an editorial selection alongside other Datta sampradaya seats such as Pithapuram and Kuravapur.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Devotion to Dattatreya — revered in Puranic and Nath-bhakti traditions as an ascetic teacher uniting Brahma, Vishnu and Shiva — crystallized into a major pilgrimage network across the Deccan and western India between the medieval period and the sixteenth century. Saraswati Gangadhar's Marathi hagiography Shri Guru Charitra (c. mid-sixteenth century) recounts the lives of Sripada Srivallabha and Narasimha Saraswati, regarded by devotees as incarnations of Dattatreya, establishing riverside paduka sanctuaries along the Krishna, Panchganga and Bhima-Amarja basins at Audumbar, Narsobawadi (Narasimhawadi) and Deval Ganagapur.\n\nAlongside those Guru-sampradaya seats, Mahur (Mahurgad) in Nanded district is revered in regional tradition as the forested residence and birthplace setting of Dattatreya near the shrines of Renuka and Anasuya, while the summit of Mount Girnar in Gujarat's Junagadh district preserves a high rock-cut paduka shrine visited by Dattatreya devotees, Nath yogis and Jain pilgrims (whose Tirthankara Neminatha temples stand on the lower ridges).",
+  "significance": "Centred on paduka (sacred footprint) worship, udumbara (cluster-fig) trees, river confluences and recitation of the Guru Charitra, these five centres anchor Dattatreya pilgrimage in western and southern India, particularly during Datta Jayanti and Guru Purnima.",
+  "variantsNote": "This page is an editorial grouping of this atlas rather than a fixed numbered canon. Within the Datta sampradaya, devotees also venerate additional seats named in the Guru Charitra and related traditions — such as Pithapuram in Andhra Pradesh and Kuravapur on the Krishna river — which are not yet separate records in this atlas."
+}

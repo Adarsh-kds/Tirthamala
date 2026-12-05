@@ -1,0 +1,112 @@
+{
+  "id": "notable-shiva-temples",
+  "slug": "notable-shiva-temples",
+  "name": "Notable Shiva Temples",
+  "altNames": [],
+  "traditions": [
+    "shaiva"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of major Shiva sanctuaries across India and Nepal — spanning Himalayan, Kalinga, Chola, Nayak, Vijayanagara and Bengal traditions, alongside historic temples linked with contested Jyotirlinga claims.",
+  "members": [
+    {
+      "siteSlug": "amarnath-cave",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "pashupatinath-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "lingaraj-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "brihadeeswara-thanjavur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "meenakshi-sundareswarar-madurai",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "baidyanath-deoghar",
+      "role": "standard",
+      "note": "Also included in this atlas's Twelve Jyotirlingas circuit as one of the principal shrines identified with Vaidyanatha."
+    },
+    {
+      "siteSlug": "tarakeswar-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "lepakshi-veerabhadra",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "vaidyanath-parli",
+      "role": "standard",
+      "note": "Revered in Maharashtra and stotra tradition ('Paralyam Vaidyanatham') as a claimant to the Vaidyanatha Jyotirlinga alongside Deoghar and Baijnath."
+    },
+    {
+      "siteSlug": "baijnath-himachal",
+      "role": "standard",
+      "note": "Dated by inscription to 1204 CE; honoured in regional and tourism accounts as a Vaidyanatha Jyotirlinga claimant."
+    },
+    {
+      "siteSlug": "nagnath-aundha",
+      "role": "standard",
+      "note": "Revered in Maharashtra tradition as a claimant to the Nageshvara Jyotirlinga alongside Nageshwar near Dwarka and Jageshwar."
+    },
+    {
+      "siteSlug": "jageshwar-dham",
+      "role": "standard",
+      "note": "Protected Kumaon temple cluster associated in regional tradition with the Nageshvara ('Darukavane') Jyotirlinga claim."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Holy Shrine — Shri Amarnathji Shrine Board",
+      "url": "https://jksasb.nic.in/holy_shrine.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shri Amarnathji Shrine Board"
+    },
+    {
+      "title": "Great Living Chola Temples (World Heritage)",
+      "url": "https://asi.nic.in/pages/WorldHeritageCholaTemples",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Visit the Lingaraj Temple in Bhubaneswar",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/lingaraj-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "History — Baidyanath Dham, Deoghar",
+      "url": "https://deoghar.nic.in/history/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Deoghar District, Government of Jharkhand"
+    },
+    {
+      "title": "Jageshwar Dham Temples, Almora",
+      "url": "https://almora.nic.in/tourist-place/jageshwar-dham-temples-almora/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Almora District, Government of Uttarakhand"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official and primary pages from the Shri Amarnathji Shrine Board, Archaeological Survey of India (Great Living Chola Temples), Incredible India (Lingaraj), Deoghar District (Baidyanath Dham), and Almora District (Jageshwar), alongside the twelve member records (eleven verified, one disputed: Parli Vaijnath). Updated description so it accurately reflects Baidyanath Deoghar's dual presence in Twelve Jyotirlingas and cross-referenced the Vaidyanatha and Nageshvara claimant traditions.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Shaiva temple architecture and pilgrimage across South Asia extend far beyond any single numbered circuit. In the Himalaya and Kathmandu Valley, pilgrims trek to the seasonal high-altitude ice-lingam cave of Amarnath in Jammu and Kashmir, worship at the pagoda-roofed Pashupatinath complex on the Bagmati in Nepal, and visit the early medieval Nagara stone-shrine cluster of Jageshwar in Kumaon and the inscribed 1204 CE Vaidyanath temple at Baijnath in Kangra.\n\nAcross eastern and peninsular India, the eleventh-century Somavamsi tower of Lingaraj at Bhubaneswar, Rajaraja Chola I's early eleventh-century granite Brihadeeswara at Thanjavur, Madurai's Meenakshi-Sundareswarar complex, Vijayanagara-era Lepakshi Veerabhadra in Andhra Pradesh, and Bengal's eighteenth-century Tarakeswar shrine illustrate regional architectural and ritual lineages, while Deoghar's Baba Baidyanath Dham, Parli Vaijnath and Aundha Nagnath represent major Shravan-month and Jyotirlinga pilgrimage centres.",
+  "significance": "From Maha Shivaratri vigils and month-long Shravani kanwar yatras (notably to Deoghar and Tarakeswar) to the summer Amarnath Yatra and Chithirai festivities at Madurai, these twelve centres gather prominent Shaiva monuments and living shrines for readers browsing by deity tradition.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not a traditional Shaiva circuit. Canonical Shaiva sets are maintained on their own pages — Twelve Jyotirlingas, Panch Bhoota Sthalams, Pancha Sabhai, Sapta Vidanga Sthalams, Panch Kedar and Panch Kailash. Four shrines here (Parli Vaijnath, Baijnath in Kangra, Aundha Nagnath and Jageshwar) carry longstanding regional identifications with the Vaidyanatha or Nageshvara Jyotirlingas alongside the entries carried on the Jyotirlingas page (where Deoghar is also listed)."
+}

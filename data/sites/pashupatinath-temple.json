@@ -1,0 +1,159 @@
+{
+  "id": "pashupatinath-temple",
+  "slug": "pashupatinath-temple",
+  "name": "Pashupatinath Temple",
+  "altNames": [
+    "Pashupati",
+    "Pashupatinath",
+    "Pashupati Nath Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Pashupati)"
+  ],
+  "location": {
+    "country": "Nepal",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Mapcarta entry for Pashupatinath Temple (27.7107, 85.34807; elevation 1,313 m)",
+      "findlatitudeandlongitude.com listing for Pashupatinath Temple (27.70993, 85.34868)"
+    ],
+    "state": "Bagmati Province",
+    "city": "Kathmandu",
+    "district": "Kathmandu",
+    "lat": 27.7103,
+    "lng": 85.3484,
+    "altitudeM": 1313,
+    "note": "The two listings differ by about 100 m; the point given lies between them, on the main temple."
+  },
+  "outsideIndia": true,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Pashupatinath is the great Shiva temple complex on the Bagmati river on the eastern side of Kathmandu, Nepal, where Shiva is worshipped as Pashupati, Lord of Animals. It is the centre of a wide precinct of shrines, ghats and monuments that forms one of the seven monument zones of the Kathmandu Valley World Heritage Site.",
+  "legend": [
+    {
+      "text": "The Pashupati Area Development Trust traces the earliest references to the shrine to the Skanda Purana, and describes legendary accounts in which a divine cow discovered the sacred site. In this tradition the site is regarded as the abode of Shiva in the Kathmandu Valley.",
+      "attributedTo": "Skanda Purana tradition, as summarised by the Pashupati Area Development Trust"
+    },
+    {
+      "text": "The Trust also describes the deity of the temple as having five faces, named Tatpurusha, Aghora, Sadyojata, Vamadeva and Ishana, which stand for the all-pervading nature of Shiva. The sanctum houses a multi-faced stone linga (mukhalinga).",
+      "attributedTo": "Shaiva tradition, as described by the Pashupati Area Development Trust and in general reference works"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early period (Licchavi, about 5th century CE)",
+        "text": "Reference works describe a religious foundation here from very early times and give about 400 CE as the earliest documented date for the temple. The Trust credits the Licchavi king Supushpa Deva with the original pagoda-style temple. Other accounts name a Licchavi king Prachanda Deva as the builder, so the founder is not settled in the sources consulted.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Medieval period (Malla dynasty, 13th to 18th centuries)",
+        "text": "The wooden structure suffered from termites and earthquakes and was renewed several times. Published accounts mention work by Shivadeva in the late 11th and early 12th centuries and a roof added under Ananta Malla, and the Trust says the Malla rulers greatly expanded the precinct. Britannica dates a rebuilding in stone and metal to the 15th century, while another general account dates the present form of the main temple to a renovation in 1692. These dates do not agree and are best read as stages of a long series of renewals.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "20th century",
+        "text": "Pashupatinath was inscribed with the Kathmandu Valley on the UNESCO World Heritage List in 1979. A statutory body, the Pashupati Area Development Trust, now manages the precinct, and the Nepal Tourism Board and Kathmandu Metropolitan City present the site as a living heritage centre.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mahashivaratri (February or early March, the main festival)",
+    "Teej",
+    "Bagmati evening aarati"
+  ],
+  "visiting": {
+    "bestSeason": "Mahashivaratri brings the largest crowds, in February or early March. Autumn and spring are generally the clearer months in the Kathmandu Valley.",
+    "howToReach": "The temple is on the eastern side of Kathmandu, a short distance from Tribhuvan International Airport, and is reached by road from the city centre. Bagmati riverside ghats lie beside the main temple."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "About, Pashupati Area Development Trust",
+      "url": "https://www.pashupati.gov.np/about/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Pashupati Area Development Trust, Government of Nepal"
+    },
+    {
+      "title": "Kathmandu Valley, UNESCO World Heritage List (property 121)",
+      "url": "https://whc.unesco.org/en/list/121",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Pashupatinath Tour",
+      "url": "https://ntb.gov.np/things-to-do/pashupatinath-tour",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Nepal Tourism Board"
+    },
+    {
+      "title": "Pashupatinath Temple, heritage entry",
+      "url": "https://kathmandu.gov.np/en/heritages/019e5d13-702e-7dd9-9fbf-fb33dc8f7369",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kathmandu Metropolitan City"
+    },
+    {
+      "title": "Pashupatinath Temple",
+      "url": "https://www.britannica.com/place/Pashupatinath-Temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Pashupatinath Temple",
+      "url": "https://en.wikipedia.org/wiki/Pashupatinath_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Pashupatinath Temple, Mapcarta",
+      "url": "https://mapcarta.com/14911542",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Pashupatinath Temple Kathmandu, coordinates",
+      "url": "https://www.findlatitudeandlongitude.com/l/pashupatinath+temple+kathmandu/1100556/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "findlatitudeandlongitude.com"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked the Pashupati Area Development Trust, UNESCO, Nepal Tourism Board and Kathmandu Metropolitan City pages plus Britannica. Coordinates from two listings within about 100 m (also consistent with a third encyclopedia value). The date of the earliest temple and the present structure differ between sources and the prose gives both. The Trust's statement of a Skanda Purana date of about 400 BCE was not repeated, as it is not supported by a dated text. Seed location and name confirmed. Nepal is labelled by country only, without comment on borders. Audit 2026-09-30: Trust, UNESCO, NTB, Kathmandu city and Britannica pages re-opened and match; legend reworded because the Trust page says a cow discovered the site and does not mention milk. Silver doors, Teej, Prachanda Deva, Shivadeva/Ananta Malla, 1692 and 246 ha rest on the Wikipedia lead only (the Trust gives 264 ha, the city 240 ha); the evening aarati is from NTB. | Owner-feedback exact-data pass 2026-10-04: Identity pass: name, Kathmandu, Bagmati Province and coordinates (two sources) unchanged.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "पशुपतिनाथ मन्दिर",
+  "architecture": "The main temple is in the Newar pagoda style, with two tiers of roof covered in gilt copper and four principal doorways faced with silver sheet. The architecture of the Valley is built largely of fired brick with mud mortar, timber structures and gilded brass ornament, according to UNESCO. The wider precinct is far more varied than the main temple. The Nepal Tourism Board notes dome, pagoda and shikhara forms among its many temples and describes carved pillars and images in stone, metal and wood. Beside the river is a paved ghat area used for cremation, and a small wooded hill, Shleshmantak, lies nearby. Sources give differing figures for the size of the precinct, from about 240 to about 264 hectares.",
+  "rebuilding": "Like most old Kathmandu monuments, the complex has been repaired and rebuilt many times after decay and earthquakes, and the exact sequence is not settled in the sources opened. The precinct is now managed for conservation and pilgrim use by the Pashupati Area Development Trust, and the Nepal Tourism Board notes a programme of caring for the site's heritage, forest and water.",
+  "significance": "Pashupatinath is widely regarded as Nepal's most important Shaiva shrine. Kathmandu Metropolitan City describes it as the oldest religious site in the Kathmandu Valley and a shared centre of worship for Shaiva, Shakta, Vaishnava, Buddhist, Jain and other communities, and UNESCO points to the meeting of Hindu and Buddhist traditions with older animist and tantric practice in the Valley. The Bagmati riverbank at the site is used for rites of the dead, and the place is a pilgrimage centre for devotees from Nepal and India.",
+  "ritualsNote": "The Nepal Tourism Board notes hundreds of rituals performed at the complex every day, and mentions the evening Bagmati Aarati. According to Britannica, entry to the inner sanctum of the main temple is limited to Hindus, although visitors can see the precinct and the ghats.",
+  "variants": "Sources differ on who built the first temple (Supushpa Deva or Prachanda Deva), on the date of the present main temple (a 15th-century rebuilding in one account, a renovation of 1692 in another), and on the size of the precinct (about 240, 246 or 264 hectares)."
+}

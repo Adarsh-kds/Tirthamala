@@ -1,0 +1,134 @@
+{
+  "id": "chengannur-thrichittatt-imayavarappan",
+  "slug": "chengannur-thrichittatt-imayavarappan",
+  "name": "Thrichittatt Mahavishnu Temple, Chengannur",
+  "altNames": [
+    "Thiruchenkunroor",
+    "Thirucchenkundroor",
+    "Thiruchittatt Mahavishnu Temple",
+    "Thrichittattu",
+    "Imayavarappa Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Imayavarappan (Devadhideva Perumal)",
+    "Sengamalavalli Nachiyar (Rakthapankajavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 480146479 (Thrichitatu Temple)",
+      "Wikipedia infobox (~20 m)"
+    ],
+    "state": "Kerala",
+    "city": "Chengannur",
+    "district": "Alappuzha",
+    "lat": 9.32653,
+    "lng": 76.60433,
+    "note": "Mundancavu/Kallissery on the MC road, about 1.5 km south of Chengannur town; the old GeoNames town-point note is superseded."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thrichittatt at Chengannur is the Divya Desam of Thiruchchengunroor, where Nammalvar sang eleven verses and Vishnu is honoured as Imayavarappan; tradition ascribes the shrine to Yudhishthira, first of the five Pandava temples of the belt.",
+  "legend": [
+    {
+      "text": "After crowning Parikshit, each Pandava brother raised a Vishnu shrine on the Pamba, and Yudhishthira's is this temple, built, the story goes, to atone for the half-truth spoken over Aswathama at Kurukshetra. Another local legend has Mohini saving Shiva from the demon Padmasura, and a third says the devas built the shrine before mankind.",
+      "attributedTo": "Mahabharata-linked local tradition of the Chengannur belt"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval",
+        "text": "The shrine enters record through Nammalvar's decad (Tiruvaymozhi 8.4). A site-visit account describes Chera-era origins with later Chera, Pandya, Venad and Travancore patronage, while Second-Chera inscriptions remain encyclopedia-reported.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          4,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ten-day Thiru Uthsavam in Meenam (March-April), listed in Kerala Tourism's festival directory",
+    "Vaikuntha Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "On the MC road at Mundancavu junction about 1.5 km from Chengannur town, Alappuzha district; Chengannur is the railhead."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thrichittatt Mahavishnu Temple - Thiru Uthsavam (festival entry)",
+      "url": "https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=411",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt V (Tiruvaymozhi 8.4)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "ThiruvAimozhi 8.4 vArkadA (decad commentary)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2019/03/thiruvaimozhi-8-4-varkada",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "koyil.org"
+    },
+    {
+      "title": "OpenStreetMap way 480146479 (Thrichitatu Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/480146479",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Thrichittatt Maha Vishnu Temple",
+      "url": "https://en.wikipedia.org/wiki/Thrichittatt_Maha_Vishnu_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sri Imayavarappa Perumal Temple, Thirucchenkundroor",
+      "url": "https://divyadesam.com/hindu/temples/kerala/chenkundroor-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Divyadesam.com"
+    },
+    {
+      "title": "Thrichittattu Mahavishnu temple",
+      "url": "https://templesofkerala.org/alappuzha/thrichittattmahavishnutemple.html",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Temples of Kerala"
+    },
+    {
+      "title": "Thrichittatt Maha Vishnu Temple (site visit account)",
+      "url": "https://veludharan.blogspot.com/2025/08/thrichittatt-maha-vishnu-temple-thiru_15.html",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Veludharan"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from Kerala Tourism's official festival entry (fest_id=411, which names the temple and the Meenam ten-day utsavam), the Tiruvaymozhi e-text (decad 8.4 with its refrain; koyil.org's decad page as independent witness) and three secondary pages including a 2025 site-visit account. SEED CORRECTIONS: 'Travancore Devaswom Board since 1957' was a misreading of an encyclopedia sentence about a festival linkage with Thiruvanvandoor's shrine, and the date is dropped; the corpus is now verse-pinned to TVM 8.4 (eleven verses); Imayavarappan and Sengamalavalli are kept as the temple's own names, with 'Devadhideva' and 'Rakthapankajavalli' recorded as list-only variants. Coordinates: OSM way 480146479 and Wikipedia agree within about 20 m; the second witness is Wikipedia-family, so approximate, disclosed. An earlier agent's failed Kerala Tourism fetch did not recur (the festival-system page opened).",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Kerala-style temple without a gateway tower: circular sreekovil on a granite base with a laterite wall and the two-tala Jagajyothi vimana, dvajasthambam, balipeedam, open namaskara mandapam and nalambalam, with the Chittar stream beside. Subsidiary shrines serve Sastha, Balarama, Bhagavathy (Erangavil), Nagaraja and Yakshi.",
+  "significance": "One of the 108 Divya Desams: Nammalvar's Tiruvaymozhi 8.4 ('vArkadA') holds the temple's eleven verses, with the refrain naming 'Thiruchchengunroor on the Chittar stream' as the Alvar's refuge, verified in the Project Madurai text with koyil.org's decad commentary concurring. The temple is the customary first stop of the Pancha Pandava circuit of the Chengannur belt.",
+  "ritualsNote": "Worship follows the Kerala temple system; the ten-day utsavam runs from Atham to Thiruvonam in Meenam.",
+  "nameNative": "திருச்செங்குன்றூர்",
+  "rebuilding": "No rebuilding records were opened; Travancore Devaswom Board administration is stated by all consulted accounts, though no Board page was opened."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "yamunotri-temple",
+  "slug": "yamunotri-temple",
+  "name": "Yamunotri Temple",
+  "altNames": [
+    "Yamunotri Dham",
+    "Jamnotri",
+    "Yamnotri"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Yamuna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Uttarakhand Tourism (UTDB) dham page 'Get Direction' Google Maps embed for Yamunotri Temple (30.9997312, 78.4629156)",
+      "OpenStreetMap node 4771548080 (Yamunotri hot spring, place of worship; 30.999972, 78.4628898) and node 342112741 (Yamunotri hamlet, ele 3291; both within about 70 m of the embed)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Yamunotri",
+    "district": "Uttarkashi",
+    "lat": 30.99973,
+    "lng": 78.46292,
+    "altitudeM": 3293,
+    "note": "The pin is the temple at the head of the valley above Janki Chatti. The seed's point (31.0167, 78.45, from the Wikipedia/Wikidata infobox and repeated by copycat sites) is about 2.3 km away and is judged wrong, as is Mapcarta's locality figure about 5 km west; the official tourism embed and two OSM nodes agree within about 70 m. Janki Chatti, the road head at 30.96 N, is a different point and was not used."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Yamunotri temple in Uttarkashi district, Uttarakhand, is the seat of the goddess Yamuna near the source of her river at about 3,293 m, and the first stop of the Chota Char Dham circuit in the traditional west-to-east order. A Nagara shrine in local granite with a conical spire, it holds the black marble image of the goddess with a silver idol alongside, stands near the Surya Kund hot spring and the Divya Shila rock, and is reached by a trek of about 6 km from the road head at Janki Chatti, opening on Akshaya Tritiya each spring and closing at Yama Dwitiya after Diwali when the image moves to its winter seat at Kharsali.",
+  "legend": [
+    {
+      "text": "Yamuna is held to be the daughter of the Sun and the twin sister of Yama, god of death; bathing in her waters is believed to spare the devotee an untimely death. The sage Asita is said to have kept his hermitage here, bathing in both the Yamuna and the Ganga in his old age, a stream of the Ganga being said to have flowed beside the Yamuna for him; the river is also called Kalindi from the Kalind mountain.",
+      "attributedTo": "Hindu tradition, as recorded on the CPREEC eco-heritage portal and the temple committee's page"
+    },
+    {
+      "text": "A local story says Hanuman cooled his burning tail in the river here after his return from Lanka, the nearby peak Bandarpunch, 'the monkey's tail', preserving the memory.",
+      "attributedTo": "Local tradition, as recorded on the CPREEC eco-heritage portal"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "19th century",
+        "text": "The building traditions divide: the state tourism portal names Maharaja Pratap Shah of Tehri Garhwal as the builder; CPREEC gives 1839 under Sudarshan Shah, the king of Tehri, with a small shrine standing there before; and the temple committee's overview also carries a telling in which a Maharani Guleria (Gularia) of Jaipur built the shrine in the 19th century and Pratap Shah reconstructed it. No source cites an inscription, and the disagreement is recorded rather than resolved.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Opening on Akshaya Tritiya in April or May, the date announced on Basant Panchami",
+    "Closing on Yama Dwitiya, two days after Diwali, when the image descends to Kharsali"
+  ],
+  "visiting": {
+    "bestSeason": "Open from Akshaya Tritiya (19 April in 2026 per the official portal) to about mid-November; May-June and September-October are the best months (the committee's window runs April-June and September-November).",
+    "closedSeason": "Closed through winter from Yama Dwitiya after Diwali until the following spring, worship continuing at the winter seat in Kharsali.",
+    "howToReach": "Road access ends at Janki Chatti, from which the temple is a trek of about 6 km by the official account (5 km in one committee passage; figures vary), served by pony, palki and doli; the railheads are Dehradun, Haridwar and Rishikesh, the airport Jolly Grant at Dehradun, with helicopter services on the Char Dham route.",
+    "officialUrl": "https://registrationandtouristcare.uk.gov.in/dham_detail.php?dham=MQ%3D%3D"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Yamunotri Dham (Char Dham registration and tourist care portal)",
+      "url": "https://registrationandtouristcare.uk.gov.in/dham_detail.php?dham=MQ%3D%3D",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Uttarakhand Tourism Development Board"
+    },
+    {
+      "title": "Yamunotri Dham (Shri Badarinath Kedarnath Temple Committee)",
+      "url": "https://badrinath-kedarnath.gov.in/AboutUs/Yamunotri.aspx",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Shri Badarinath Kedarnath Temple Committee, Government of Uttarakhand"
+    },
+    {
+      "title": "Yamunotri (eco-heritage account)",
+      "url": "https://ecoheritage.cpreec.org/?p=6441",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "CPREEC Eco-Heritage portal (Centre for Environment Education programme)"
+    },
+    {
+      "title": "OpenStreetMap node 4771548080 (Yamunotri hot spring, place of worship) and node 342112741 (Yamunotri hamlet, ele 3291)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/4771548080",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Yamunotri Temple / Yamunotri",
+      "url": "https://en.wikipedia.org/wiki/Yamunotri_Temple",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Tier A deepened to the 600-word class. COORDINATE RESOLUTION (the record's standing open question): the official UTDB dham page's 'Get Direction' embed was opened in its raw HTML and carries the Google place-card pin 30.9997312/78.4629156 for Yamunotri Temple (both numbers grepped in the main session); two OSM nodes opened, the hot-spring place_of_worship node (about 25 m from the embed) and the hamlet node with ele=3291 (about 70 m), so accuracy upgrades area -> exact and the Wikipedia/Wikidata-derived seed point (about 2.3 km off, repeated by copycat sites) and Mapcarta's locality figure are rejected in the note. OFFICIALS: the UTDB registration portal re-opened (also confirms Kharsali as the winter seat, the Chota Char Dham four, and the 3,293 m elevation) and the Shri Badarinath Kedarnath Temple Committee page opened (priests from Kharsali; the 4,421 m source figure; Janki Chatti road head), with CPREEC as the opened secondary. The builder three-way disagreement (Pratap Shah / Sudarshan Shah 1839 / Maharani Guleria of Jaipur) is kept as a probable period with variants, no inscription anywhere; the 1817-earthquake claim found no opened source and is excluded; snow/flood rebuild stories marked lead-only. Uttarakhand tourism board's live pages render as JS shells (twice), the chardhaam committee subpage redirect-loops, and photon returned empty for the temple name (nodes found by ID) - all recorded.",
+    "lastChecked": "2026-11-23"
+  },
+  "architecture": "A Nagara-style shrine in local granite with a medium conical spire coloured pale yellow with a vermilion border and a porch before the entrance, in the CPREEC description. The sanctum holds the black marble image of Yamuna with a silver idol decked in garlands alongside, and a white stone image of Ganga Devi; the two descriptions current in accounts belong to the same ensemble rather than conflicting.",
+  "rebuilding": "The temple closes each winter and the image is carried to Kharsali, the goddess's winter seat with its old Shani temple, where worship continues for the closed months (stated by the tourism board and CPREEC). Accounts of rebuildings after snow and flood damage circulate in lead-family sources only and are not asserted here.",
+  "significance": "The origin shrine of the Yamuna: the river's actual source lies about 1 km further up at the frozen Champasar lake below the Kalind Parbat (given as 4,421 m by the temple committee and as the glacier at 6,315 m with the Saptarishi Kund in the CPREEC account, the figures attributed, not reconciled). Yamunotri is one of the four Chota Char Dham with Gangotri, Kedarnath and Badrinath, named together on the official portal, and the circuit's traditional first stop from the west.",
+  "ritualsNote": "Pilgrims cook rice and potatoes tied in muslin in the Surya Kund hot spring as prasad and worship the Divya Shila rock before entering the shrine, a touch the CPREEC account ties to the Skanda Purana's promise of liberation. The priests are of the Uniyal family, drawn from Kharsali in the committee's account, and the opening and closing dates are fixed by the priest community on Basant Panchami.",
+  "variants": "The builder is given as Maharaja Pratap Shah of Tehri (state portal; the committee's main text) or as Sudarshan Shah in 1839 over an older small shrine (CPREEC), with a third telling crediting a Maharani Guleria of Jaipur; the trek is 6 km or 5 km; the source figures differ (4,421 m frozen lake versus the 6,315 m glacier with Saptarishi Kund); the seed's old coordinate (31.0167, 78.45) was about 2.3 km off and is superseded; an 1817-earthquake rebuilding claim found in no opened source is omitted. The sanctum's black marble image and the silver idol are both described in the opened accounts and belong to one ensemble."
+}

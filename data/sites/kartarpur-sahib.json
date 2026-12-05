@@ -1,0 +1,127 @@
+{
+  "id": "kartarpur-sahib",
+  "slug": "kartarpur-sahib",
+  "name": "Gurdwara Darbar Sahib, Kartarpur",
+  "altNames": [
+    "Kartarpur Sahib"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Nanak"
+  ],
+  "location": {
+    "country": "Pakistan",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "ETPB functional-gurdwaras directory, Darbar Sahib Kartarpur row: https://www.google.com/maps?q=32.0870,75.0167 (32.0870,75.0167)",
+      "Independent OpenStreetMap named shrine building way 743532013 via https://mapcarta.com/W743532013: 32.08717,75.01657; approximately 23 metres from ETPB target"
+    ],
+    "state": "Punjab",
+    "city": "Kartarpur",
+    "district": "Narowal",
+    "lat": 32.08717,
+    "lng": 75.01657,
+    "note": "Identified gurdwara building reference corroborated by ETPB and the named OSM feature. Exact denotes the shrine site, not a surveyed entrance or the corridor terminal."
+  },
+  "outsideIndia": true,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Gurdwara Darbar Sahib at Kartarpur in Narowal district, Punjab, Pakistan, commemorates the community Guru Nanak established beside the Ravi and the place of his death in 1539.",
+  "legend": [
+    {
+      "text": "The shrine’s samadh and grave are associated with the tradition that Hindu and Muslim followers each commemorated Guru Nanak according to their own funeral customs.",
+      "attributedTo": "Sikh devotional tradition as presented by the Evacuee Trust Property Board"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Guru Nanak’s final community",
+        "text": "The Encyclopaedia of Sikhism describes Kartarpur as the principal seat of Guru Nanak’s later life, where Bhai Lahina received instruction and was appointed his successor as Guru Angad. It distinguishes this settlement on the Ravi from Kartarpur in Jalandhar.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Floods and twentieth-century restoration",
+        "text": "The settlement and shrine suffered from Ravi floods. Tejpaul Singh Bainiwal’s historical study records restoration funded by Maharaja Bhupinder Singh of Patiala in the 1920s. This later rebuilding is distinguished from the religious community’s sixteenth-century beginnings.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "2019 corridor",
+        "text": "The cross-border corridor opened in November 2019, creating a regulated pilgrimage connection from the Indian side. It links places associated with Guru Nanak but does not remove the international boundary or make access unconditional.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Consult the Kartarpur Project Management Unit and the relevant government pilgrimage authorities before travelling. Corridor operation, permission and entry arrangements must be confirmed for the intended visit; the shrine pin is not the border crossing.",
+    "officialUrl": "https://www.pmukartarpur.com.pk/travel-guide"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kartarpur: Ravi settlement",
+      "url": "https://eos.learnpunjabi.org/KARTARPUR.html",
+      "type": "primary",
+      "publisher": "Encyclopaedia of Sikhism / Punjabi University, Patiala",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Religious and Political Dimensions of the Kartarpur Corridor (2020)",
+      "url": "https://www.mdpi.com/2077-1444/11/11/560",
+      "type": "primary",
+      "publisher": "Tejpaul Singh Bainiwal / Religions",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Kartarpur Corridor",
+      "url": "https://etpb.gov.pk/kartarpur-corridor/",
+      "type": "official",
+      "publisher": "Evacuee Trust Property Board, Pakistan",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Travel Guide",
+      "url": "https://www.pmukartarpur.com.pk/travel-guide",
+      "type": "official",
+      "publisher": "Kartarpur Project Management Unit",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Functional gurdwaras: Darbar Sahib Kartarpur location",
+      "url": "https://etpb.gov.pk/shrines/gurdwaras/functional/",
+      "type": "official",
+      "publisher": "Evacuee Trust Property Board, Pakistan",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Gurdwara Sri Darbar Sahib: OSM way 743532013",
+      "url": "https://mapcarta.com/W743532013",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap",
+      "accessed": "2026-11-10"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "University encyclopaedia and Bainiwal historical study establish identity and distinguish Patiala restoration from earlier site history. Official ETPB differences retained without numerical majority claims. Older encyclopaedia district/access descriptions are historical, superseded by current Narowal PMU/ETPB identification. Exact identified building reference: ETPB numerical shrine query and independently mapped OSM building agree within about 23m. PMU iframe viewport centre rejected. Current corridor operation not promised. See dated report.",
+    "lastChecked": "2026-11-10"
+  },
+  "significance": "Kartarpur recalls Guru Nanak’s settled community and the transmission of spiritual leadership to Guru Angad. It is distinct from the shrines at Dera Baba Nanak across the Ravi.",
+  "variants": "The ETPB summary attributes the present building to Ranjit Singh, whereas Bainiwal documents Patiala-funded restoration in the 1920s. Sources also differ on the settlement’s foundation year and the calendar date of Guru Nanak’s death. The year 1539 is retained without forcing a day or founding year into agreement.",
+  "architecture": "The historic shrine building stands within a substantially enlarged pilgrimage complex. Its mapped building is distinct from the corridor terminal and the broader town."
+}

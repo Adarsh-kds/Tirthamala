@@ -1,0 +1,161 @@
+{
+  "id": "jambukeswarar-thiruvanaikaval",
+  "slug": "jambukeswarar-thiruvanaikaval",
+  "name": "Jambukeswarar Temple, Thiruvanaikaval",
+  "altNames": [
+    "Thiruvanaikaval",
+    "Thiruvanaikka",
+    "Thiruvanaikal",
+    "Jambukeswaram",
+    "Jambukeshwara",
+    "Tiruvanaikkaval",
+    "Thiru Aanai Ka",
+    "Arulmigu Jambukeswarar Akilandeswari Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Jambukeswarar)",
+    "Akilandeswari (Parvati)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap relation 5121600 (Sri Jambukeshwara Akilandeswari Temple, Tamil name, linked to Wikidata Q3519381), centroid 10.85322, 78.70488",
+      "Wikipedia article point 10.85333, 78.70556, about 75 m northeast of the mapped temple relation"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvanaikaval",
+    "district": "Tiruchirappalli",
+    "lat": 10.85322,
+    "lng": 78.70488,
+    "note": "The pin is an identified temple-complex reference at the centre of the mapped compound; it is not a surveyed sanctum position."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "A major Shiva temple at Thiruvanaikaval on Srirangam island near Tiruchirappalli, regarded as the water (appu) shrine among the five Pancha Bhoota Sthalams, where Shiva is worshipped as Jambukeswarar with the goddess Akilandeswari.",
+  "legend": [
+    {
+      "text": "Temple tradition holds that Parvati, directed by Shiva to worship on earth, made a lingam from Kaveri water beneath a white jambu tree on the island between the Cauvery and Kollidam rivers. Shiva appeared and taught her sacred knowledge, so the deities are installed as guru and disciple, the goddess facing east and Shiva facing west, and no divine wedding festival is celebrated for the pair here.",
+      "attributedTo": "Temple sthala purana, as recorded in the HR&CE temple history"
+    },
+    {
+      "text": "The same tradition tells of two attendants of Shiva cursed to rebirth as a spider and a white elephant, who both worshipped the lingam, quarrelled over their worship and died; the elephant gained release and the spider was reborn as the Chola king Kochengannan, who is credited with raising the first mada temple here with an entrance too low for an elephant. This is the traditional origin of the name Thiru Aanai Kaa, the sacred elephant forest.",
+      "attributedTo": "Temple sthala purana and Periya Puranam tradition, as recorded in the HR&CE temple history"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tevaram period (7th-9th century)",
+        "text": "The shrine is a Paadal Petra Sthalam sung by all three Tevaram saints. The temple's own history records three pathigams by Tirugnana Sambandar, three by Appar (Tirunavukkarasar) and one by Sundarar, a song by Manikkavasagar naming the Lord of Ten Anaikka, and a venba by Aiyadigal Kadavarkon; Sekkizhar's Periya Puranam devotes eighteen verses to Kochengat Chola Nayanar, the king of the spider tradition.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "11th-12th century",
+        "text": "Inscriptions of several Chola kings on the temple's walls record grants to the shrine.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "13th century",
+        "text": "Published accounts attribute major additions of 1236-37 to the Hoysala ruler Someshwara, including shrines named for his family, with the seven-tiered rajagopuram also credited to the Hoysalas; the date rests on published accounts rather than an inscription read here.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "1751-1755",
+        "text": "The temple and its towers suffered in the fighting between French and English forces around Tiruchirappalli during the Carnatic wars.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "19th century-present",
+        "text": "The temple was maintained by local patrons including the Nattukottai Nagarathars in the 19th and early 20th centuries and is administered today by the Hindu Religious and Charitable Endowments Department of Tamil Nadu.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Brahmotsavam",
+    "Maha Shivaratri",
+    "Navaratri",
+    "Aadi Pooram"
+  ],
+  "visiting": {
+    "howToReach": "The temple stands on Srirangam island between the Cauvery and Kollidam rivers about 5 km from Tiruchirappalli city, reached by road from the city, its railway junction and its airport. The city corporation notes that entry is restricted to Hindus, and traditional attire is expected.",
+    "officialUrl": "https://thiruvanaikavaljambukeswarar.hrce.tn.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Jambukeswarar Akilandeswari Temple, Thiruchirappalli [TM025706]",
+      "url": "https://thiruvanaikavaljambukeswarar.hrce.tn.gov.in/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple History (Thala Varalaru), Arulmigu Jambukeswarar Akilandeswari Temple",
+      "url": "https://thiruvanaikavaljambukeswarar.hrce.tn.gov.in/hrcehome/history.php?tid=25706",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu (Tamil page, read in full)"
+    },
+    {
+      "title": "Places of Interest: Thiruvanaikkaval (Jambu)",
+      "url": "https://www.tnurbantree.tn.gov.in/trichy/en/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Tiruchirappalli City Municipal Corporation"
+    },
+    {
+      "title": "Jambukeswarar Akilandeswari Temple, Thiruvanaikaval",
+      "url": "https://www.tamilnadutourism.com/attractions/temples/jambukeswarar-akilandeswari-temple",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Nadu Tourism-branded site operated by Cholan Tours Private Limited"
+    },
+    {
+      "title": "OpenStreetMap relation 5121600: Sri Jambukeshwara Akilandeswari Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/5121600",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Jambukeswarar Temple, Thiruvanaikaval",
+      "url": "https://en.wikipedia.org/wiki/Jambukeswarar_Temple,_Thiruvanaikaval",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity and location confirmed from the HR&CE temple site (official, TM025706, main and Tamil history pages read in full), the Tiruchirappalli City Municipal Corporation page (official) and the mapped OpenStreetMap temple relation. The hymn counts (Sambandar 3, Appar 3, Sundarar 1, Manikkavasagar 1, Aiyadigal Kadavarkon 1 venba) and the 78 mada temples of Kochengannan follow the HR&CE Tamil history; the earlier record's 'Chola period 11th-12th century', Hoysala 1236-37 and 1751-55 Carnatic-war damage follow Wikipedia and published accounts, with no inscription read here, and are marked probable. The previous record's Nagarathar renovation note is retained with the Wikipedia lead as its opened source. The tamilnadutourism.com site is operated by a private company (Cholan Tours Pvt Ltd), so it is used as a secondary source for festivals and access, not as government evidence. Non-Hindu entry restriction per the city corporation. Coordinates: OSM relation (Q3519381) and the Wikipedia point agree within about 75 m, supporting an identified-complex exact reference; the old Wikipedia-based pin moved about 75 m southwest to the mapped compound centre.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Set in about 18 acres with five concentric enclosures and seven gopurams, the complex centres on a small square sanctum open on three sides and surrounded by a shallow moat. The self-manifested linga sits below ground level with a perennial spring in the sanctum that keeps it wet, and the nine apertures of the stone window before the sanctum are read as the navagraha; the white jambu (naval) tree by the sanctum is the sacred tree.",
+  "rebuilding": "The Hoysala-era shrines and gopuram additions of the 13th century and later Pandya and Nayak work were followed by Nagarathar renovations in the 19th and early 20th centuries; the temple is kept in worship and repair by the HR&CE Department.",
+  "significance": "The temple is the appu (water) seat of the Pancha Bhoota Sthalams, a Paadal Petra Sthalam of the Tevaram tradition, and a Shakta centre for the shrine of Akilandeswari, whose worship as the goddess who received teaching from Shiva gives the place its epithet of a seat of wisdom.",
+  "ritualsNote": "In the celebrated noon service the priest, dressed in a sari, worships Jambukeswarar as the goddess herself is believed to have done, then honours the temple cow before returning to her shrine; this daily worship is a specialty of the temple."
+}

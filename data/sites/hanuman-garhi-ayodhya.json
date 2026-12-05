@@ -1,0 +1,120 @@
+{
+  "id": "hanuman-garhi-ayodhya",
+  "slug": "hanuman-garhi-ayodhya",
+  "name": "Hanuman Garhi, Ayodhya",
+  "altNames": [
+    "Hanuman Garhi Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Hanuman",
+    "Anjani"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames populated-place record 'Hanuman Garhi', Ayodhya",
+      "Wikipedia Ayodhya town infobox (26.7992 N 82.2044 E), about 0.5 km from the GeoNames point"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Ayodhya",
+    "district": "Ayodhya",
+    "lat": 26.7956,
+    "lng": 82.2081,
+    "note": "Not a surveyed shrine coordinate; the temple is about 1 km from Ayodhya railway station."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Hanuman Garhi is a fort-like hilltop temple of Hanuman in Ayodhya, reached by a steep flight of steps and traditionally visited before the Rama temples of the city.",
+  "legend": [
+    {
+      "text": "According to tradition Hanuman was stationed here to guard Ayodhya. A local story, reported by Incredible India, tells of monkeys finding a small image of Hanuman in a cave on this spot, which became the focus of the temple.",
+      "attributedTo": "Local tradition as reported by the Ayodhya district administration and Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Origins (accounts differ)",
+        "text": "Sources disagree on who first built the shrine: the district account says King Vikramaditya had a temple built that later became known as Hanuman Garhi, while another account gives a tradition naming Jagat Singh in the 10th century and a folk tradition naming the saint Baba Bhagwan Das; a further account credits Tulsidas. These are traditions rather than dated records.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "18th and 19th centuries",
+        "text": "The Nawabs of Awadh are reported to have supported the temple with land revenue, and Nawab Wajid Ali Shah is credited by one official account with renovation. Only the fact of Nawabi patronage is treated as established here; details are reported differently by different authors.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Hanuman Jayanti",
+    "Ram Navami",
+    "Dussehra",
+    "Diwali",
+    "Bada Mangal"
+  ],
+  "visiting": {
+    "bestSeason": "Ram Navami and Hanuman Jayanti bring large crowds; winter months are more comfortable for the climb.",
+    "howToReach": "The temple is in central Ayodhya about 1 km from Ayodhya Junction railway station; Ayodhya and Lucknow have the nearest airports."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Hanuman Garhi, District Ayodhya",
+      "url": "https://ayodhya.nic.in/tourist-place/hanuman-garhi/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "District Ayodhya, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Hanuman Garhi, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/ayodhya/hanuman-garhi",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Hanuman Garhi Temple",
+      "url": "https://en.wikipedia.org/wiki/Hanuman_Garhi_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "GeoNames: Hanuman Garhi",
+      "url": "https://www.geonames.org/search.html?q=Hanuman+Garhi&country=IN",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: district page confirms Vikramaditya, Hanuman as guardian, about 1 km from the railway station and the child Hanuman with Anjani image; Incredible India gives Jagat Singh (10th century), Baba Bhagwan Das, Tulsidas, the cave image story, renovation under Wajid Ali Shah, Ram Navami and Hanuman Jayanti crowds. Corrected: the 10th century belongs to Jagat Singh, not Baba Bhagwan Das; removed the unsupported Jagat Singh as Vikramaditya's brother and the meditation and post-Lanka cave claims. Wikipedia only: 76 steps, Ramanandi management, fort plan, full festival list, land-revenue grant. Could not re-check the GeoNames point. Claims about earlier mosques or conflicts were deliberately left out. Coordinates approximate. | Names/identity pass 2026-10-04: Naming checked 2026-10-04: 'Hanuman Garhi' is the common name; it is a separate temple from the Divya Desam entry for Ayodhya. | Owner-feedback exact-data pass 2026-10-04: Identity pass: unchanged.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is built like a four-sided fort with circular bastions at the corners, on a raised site reached by a flight of 76 steps. The sanctum holds an image of the child Hanuman seated on the lap of his mother Anjani.",
+  "rebuilding": "Sources give differing accounts of rebuilding and patronage in the 18th and 19th centuries; the main complex seen today is a later construction on an older sacred site.",
+  "significance": "Pilgrims to Ayodhya traditionally pay respects at Hanuman Garhi before visiting Rama's shrines, in keeping with Hanuman's role as guardian of the city. The temple is managed by ascetics of the Ramanandi tradition.",
+  "ritualsNote": "Devotees offer prasad and climb the steps for darshan, and recitation of the Hanuman Chalisa is common within the complex.",
+  "related": [
+    {
+      "siteSlug": "ayodhya",
+      "relation": "part-of",
+      "note": "Temple within the Ayodhya town record."
+    }
+  ]
+}

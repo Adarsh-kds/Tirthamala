@@ -1,0 +1,180 @@
+{
+  "id": "chamundeshwari-mysuru",
+  "slug": "chamundeshwari-mysuru",
+  "name": "Chamundeshwari Temple, Mysuru",
+  "altNames": [
+    "Chamundi",
+    "Nada Devi",
+    "Sri Chamundeshwari Temple, Chamundi Hill",
+    "Chamundi Hills temple",
+    "Mahabalachala",
+    "Mahabaladri"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Chamundeshwari"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for Chamundeshwari Temple",
+      "GeoNames record for Chamundi Hill (12 16 29 N, 76 40 07 E, hill summit, about 0.3 km away)"
+    ],
+    "state": "Karnataka",
+    "city": "Chamundi Hills, Mysuru",
+    "district": "Mysuru",
+    "lat": 12.2725,
+    "lng": 76.6706
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Chamundeshwari Temple crowns Chamundi Hill above Mysuru and is dedicated to Chamundi, the fierce form of Durga who is said to have slain Mahishasura. She was the family deity of the Wodeyar rulers of Mysore and is the presiding goddess of the city.",
+  "legend": [
+    {
+      "text": "The goddess is said to have killed the buffalo demon Mahishasura on this hill, and the name of the city, from Mahishuru, the place of Mahisha, is traditionally derived from this story.",
+      "attributedTo": "Local tradition, repeated by Karnataka Tourism and the Mysuru district administration"
+    },
+    {
+      "text": "The temple authority notes that the hill was anciently called Mahabalachala after Shiva, and an old Mahabaleshwara shrine on the hill is described as its oldest structure.",
+      "attributedTo": "Sri Chamundeshwari Development Authority"
+    },
+    {
+      "text": "In the Shakti Peetha tradition the temple is listed as the Krouncha Peetha, with the hair of Sati said to have fallen here. The Krouncha of the eighteen-site hymn attributed to Shankara is identified with this hill by tradition, and the identification is not the same in every list.",
+      "attributedTo": "Eighteen-site Ashta Dasa Shakti Peetha Stotram, attributed to Adi Shankara, with later identification"
+    },
+    {
+      "text": "Temple lore recorded by the state endowments department holds that the eight-armed stone image of the goddess in the sanctum was installed by the sage Markandeya, and the department gives the older name of the hill as Mahabaladri.",
+      "attributedTo": "Temple tradition as given by the Department of Religious Endowments, Government of Karnataka"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Hoysala period (about 12th century)",
+        "text": "Tourism sources say worship on the hill goes back more than a thousand years and attribute the temple to the Hoysala era, and an encyclopaedic account places the original shrine in the 12th century. The state endowments department takes a more cautious line, calling it a temple of the 16th century or earlier with more than five hundred years of recorded history. No inscription is cited in any of the pages opened, so the earliest date is unresolved.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "era": "17th century",
+        "text": "The stone stairway of about a thousand steps and the large granite Nandi halfway up were made under Dodda Devaraja Wodeyar. One account gives 1659 for both; another gives 1664 for the Nandi.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1827",
+        "text": "The temple was renovated under Krishnaraja Wodeyar III, and the gopura is credited to the Vijayanagara or later period by different accounts.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navaratri and Mysuru Dasara",
+    "Ashada Fridays",
+    "Chamundi Jayanti"
+  ],
+  "visiting": {
+    "bestSeason": "Navaratri is the busiest period; the cooler months from October to February are generally comfortable.",
+    "howToReach": "The hill is about 13 km from Mysuru city, reached by a motor road, city buses, or the long stone stairway. Pilgrims who climb on foot use the stone stairway of roughly a thousand steps.",
+    "officialUrl": "https://chamundeshwaritemple.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chamundeshwari Temple Mysore",
+      "url": "https://karnatakatourism.org/en/attractions/chamundeshwari-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Karnataka Tourism"
+    },
+    {
+      "title": "Chamundi Hill Temple Mysuru",
+      "url": "https://www.incredibleindia.gov.in/en/karnataka/mysuru/chamundi-hill-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Sri Chamundeshwari Temple",
+      "url": "https://chamundeshwaritemple.in/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Sri Chamundeshwari Development Authority"
+    },
+    {
+      "title": "Chamundeshwari Temple",
+      "url": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Chamundi Hills",
+      "url": "https://en.wikipedia.org/wiki/Chamundi_Hills",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Hindupedia (text attributed to Adi Shankara)"
+    },
+    {
+      "title": "Sri Chamundeshwari Temple (history page)",
+      "url": "https://itms.kar.nic.in/hrcehome/history.php?tid=58",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Department of Religious Endowments, Government of Karnataka"
+    },
+    {
+      "title": "GeoNames, Chamundi Hill (hill, Mysuru)",
+      "url": "https://www.geonames.org/search.html?q=Chamundi+Hill&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Four official pages read: Karnataka Tourism, Incredible India, the temple authority and the Karnataka Department of Religious Endowments history page. They agree on deity, hill, Navaratri and Ashada Fridays, but disagree or are silent on dating (Hoysala vs 16th century or earlier); no inscription found, so dating confidence is probable at most and the disagreement is recorded in variants. Coordinates: Wikipedia infobox and GeoNames hill record agree within about 0.3 km (hill summit vs temple), kept approximate. Krouncha identification and the hair attribution remain tradition only; no Tantrachudamani or Pithanirnaya verse checked. The Nandi dates (1659 vs 1664) come from lead sources and are hedged. | Exact-data pass 2026-10-04: stotra reads 'Chamunda Krouncha pattane'; Mysuru is the traditional identification, not stated in the verse. Hair is from the Hindupedia table only; no Bhairava is named in the sources opened. Name, district and state confirmed by four official pages.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is in the Dravidian tradition, with a seven-tiered gopura carrying sculpted figures and a sanctum holding the goddess, described as eight-armed. A large monolithic Nandi stands beside the stairway. The hill also carries other shrines within the same precinct. The state endowments department describes the main gopura as having seven storeys topped by seven golden finials, and the approach as a flight of about a thousand steps, along which the large Nandi stands. The same department puts the summit at about 3,489 feet above sea level.",
+  "rebuilding": "The Wodeyar rulers patronised the temple over centuries and it is now run by a state-constituted development authority.",
+  "significance": "Chamundi is the tutelary goddess of the Mysuru royal house and of the city, and the temple is the focus of the Mysuru Dasara festival. It appears in the eighteen-site tradition as Krouncha. Lists of Peethas differ between texts (the Tantrachudamani and Pithanirnaya traditions speak of 51 sites, other texts give other numbers), so the body part and site identification vary with the list used.",
+  "ritualsNote": "The temple authority lists daily abhisheka and darshan sessions and a free meal offering; check the official site for current arrangements. The endowments department notes that the busiest periods are the Fridays of the month of Ashada, the goddess's birthday and the nine nights of Navaratri, when very large numbers of devotees climb the hill. It also stresses that the temple does not sell charms or talismans, and it describes processions with silver and lion-shaped vehicles and fire offerings among the regular rites.",
+  "variants": "The hymn names Krouncha (Krauncha-pattana) as the place of Chamunda; identification with Chamundi Hill, Mysuru, is traditional (the owner's list reads 'Mysore'). The Peetha Nirnaya list of 51 as transcribed at Green Message has no Mysuru entry. The stotra table at Hindupedia gives the hair as the body part. Sources give 1659 or 1664 for the Nandi, and the gopura is attributed to different periods. The age of the temple is given as Hoysala-era (tourism pages) or 16th century or earlier (state endowments department)."
+}

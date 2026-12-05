@@ -1,0 +1,110 @@
+{
+  "id": "dhanushkodi",
+  "slug": "dhanushkodi",
+  "name": "Dhanushkodi",
+  "altNames": [
+    "Danushkodi"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Rama"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Ramanathapuram district Dhanushkodi page, actual Direction destination 9.1794,79.4183: https://www.google.com/maps/dir//9.1794%C2%B0%20N,79.4183%C2%B0%20E",
+      "OpenStreetMap railway-station ruin node 4692047333, 9.17938,79.41567, acquired through https://mapcarta.com/N4692047333; about 290m west of the district destination. Chapel ruin node 4015584676, 9.17822,79.41586, acquired through https://mapcarta.com/N4015584676. Both are one OSM cartographic family, not independent surveys."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Dhanushkodi",
+    "district": "Ramanathapuram",
+    "lat": 9.1794,
+    "lng": 79.4183,
+    "note": "Area reference for the ruined Dhanushkodi settlement near the old station, church and modern lighthouse. It is not the farther southeastern headland at Arichal Munai, a temple entrance or a bathing point. Use current local directions for access along the coast."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Dhanushkodi is a ruined coastal settlement on the southeastern arm of Pamban Island in Tamil Nadu. Visited from Rameswaram, it brings together local Rama traditions, the remains of a former railway and port town, and the memory of the devastating 1964 cyclone.",
+  "legend": [
+    {
+      "text": "The district's pilgrimage account associates this coastal region and the Kothandaramaswamy temple with Vibhishana's surrender to Rama. This is a Ramayana tradition of the Rameswaram peninsula; the temple is a separate stop from the ruined settlement marked here.",
+      "attributedTo": "Local Ramayana tradition recorded by Ramanathapuram district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "December 1964 cyclone",
+        "text": "The cyclone of 22-23 December 1964 devastated this coast. A contemporary meteorological study describes destructive storm waves around Rameswaram Island. Later reporting from Dhanushkodi documents the loss of a passenger train near the station and interviews people whose families survived the disaster.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Travel by road from Rameswaram on Pamban Island. The settlement ruins and the farther coastal tip at Arichal Munai are different stops. Check local directions and any current coastal access restrictions before continuing along the peninsula.",
+    "officialUrl": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Dhanushkodi: pilgrimage tradition and access",
+      "url": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+      "type": "official",
+      "publisher": "Ramanathapuram District Administration, Government of Tamil Nadu",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "A synoptic study of Rameswaram Cyclone of December 1964 and the storm wave caused by it, MAUSAM 17.2 (1966), pp171-178",
+      "url": "https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/5813/5470",
+      "type": "primary",
+      "publisher": "N. S. Bhaskara Rao and S. Mazumdar, India Meteorological Department",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "The Big Picture: After the waves pulled back, Dhanushkodi section, 21 December 2014",
+      "url": "https://indianexpress.com/article/india/india-others/the-big-picture-after-the-waves-pulled-back/",
+      "type": "secondary",
+      "publisher": "Arun Janardhanan, The Indian Express",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Dhanushkodi Lighthouse",
+      "url": "https://dgll.nic.in/DGLL-light-house-location/about-chennai/dhanushkodi-lighthouse",
+      "type": "official",
+      "publisher": "Directorate General of Lighthouses and Lightships, Government of India",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Dhanushkodi railway station: mapped ruin, OSM node 4692047333",
+      "url": "https://mapcarta.com/N4692047333",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Abandoned chapel: mapped ruin, OSM node 4015584676",
+      "url": "https://mapcarta.com/N4015584676",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District account, IMD 1966 study (PDF first page and journal metadata), independent original reporting and DGLL lighthouse account directly read. Removed unsupported local toll of 1800, the false assertion of no permanent residents since 1964, and an unconfirmed road completion year. Reporting's resident count belongs to 2014 and is not presented as a current census. Kothandaramaswamy is distinguished from the ruins. Old 9.1519,79.4458 point lies about 4.3km southeast of the adopted official district destination toward the farther headland; replaced with 9.1794,79.4183. Named OSM station/church ruins corroborate the settlement area, not a surveyed same point; D15 area retained. No precise shrine, headland or swimming coordinate claimed. DGLL ledger PDF opened initially but repeat access failed, and its position table was not read or used. Stable identity, kind, tier, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "rebuilding": "Dhanushkodi has not been restored as its former railway and port town, but the coast has continued to support fishing families. A modern lighthouse near the old station and church was commissioned on 14 May 2022.",
+  "significance": "The place is both a coastal heritage site and a destination within the wider Rameswaram pilgrimage landscape. Describing it simply as an empty ghost town overlooks the fishing community documented in reporting from the settlement.",
+  "architecture": "The roofless church and remains of the railway station and other civic buildings preserve fragments of the former town. These ruins are distinct from the surviving pilgrimage temples elsewhere on the peninsula."
+}

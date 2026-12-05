@@ -1,0 +1,87 @@
+{
+  "id": "major-dargahs-and-mosques",
+  "slug": "major-dargahs-and-mosques",
+  "name": "Major Dargahs and Mosques",
+  "altNames": [],
+  "traditions": [
+    "islamic"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of prominent Sufi dargahs, relic shrines and congregational mosques in India, gathered as an illustrative convenience of this atlas.",
+  "members": [
+    {
+      "siteSlug": "ajmer-sharif-dargah",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nizamuddin-dargah",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "haji-ali-dargah",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "hazratbal-shrine",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "jama-masjid-delhi",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "rauza-sharif-sirhind",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kaliyar-sharif",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Durgah Committee, Ajmer and Another vs Syed Hussain Ali and Others (Supreme Court of India, 17 March 1961)",
+      "url": "https://indiankanoon.org/doc/1262157/",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Supreme Court of India (Indian Kanoon)"
+    },
+    {
+      "title": "History of Pir Haji Ali Shah Bukhari",
+      "url": "https://www.hajialidargah.in/hajiali_history1.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Haji Ali Dargah Trust, Mumbai"
+    },
+    {
+      "title": "Visit the Jama Masjid Delhi",
+      "url": "https://www.incredibleindia.gov.in/en/delhi/delhi/jama-masjid",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Piran Kaliyar",
+      "url": "https://haridwar.nic.in/tourist-place/piran-kalier/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Haridwar District, Government of Uttarakhand"
+    },
+    {
+      "title": "Sri Rauza Sharif, Fatehgarh Sahib",
+      "url": "https://fatehgarhsahib.nic.in/tourist-place/rauza-sharif",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Fatehgarh Sahib District, Government of Punjab"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against the opened 1961 Supreme Court judgment on Ajmer Dargah (primary), Haji Ali Dargah Trust's history page, Incredible India's Jama Masjid Delhi page, Haridwar District's Piran Kaliyar page, and Fatehgarh Sahib District's Rauza Sharif page, alongside all seven verified member records. Explicitly labelled as an illustrative editorial selection rather than a canonical circuit.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Islamic sacred architecture and pilgrimage (ziyarat) across the subcontinent developed through intertwined Sufi silsilas and sultanate-to-Mughal patronage from the twelfth century onward. The Chishti order anchors three major dargahs represented here: Khwaja Moinuddin Chishti at Ajmer in Rajasthan, Hazrat Nizamuddin Auliya in Delhi, and the Sabiri Chishti seat of Alauddin Ali Ahmad Sabir at Piran Kaliyar near Roorkee in Uttarakhand. In Punjab, Rauza Sharif at Sirhind (Fatehgarh Sahib) is the principal Naqshbandi shrine of Shaikh Ahmad Sirhindi (Mujaddid Alf-i Sani), while Mumbai's coastal islet tomb of Pir Haji Ali Shah Bukhari has drawn maritime and urban pilgrims for centuries.\n\nAlongside these Sufi tomb shrines, Hazratbal on Dal Lake in Srinagar venerates the Moi-e-Muqaddas relic associated with the Prophet Muhammad, and Shah Jahan's mid-seventeenth-century Jama Masjid in Old Delhi stands among South Asia's largest historic congregational mosques.",
+  "significance": "Drawing visitors for daily prayer, Thursday qawwali gatherings, annual urs commemorations of Sufi saints, and major Islamic feasts (Eid al-Fitr, Eid al-Adha and Milad-un-Nabi), these seven centres illustrate distinct strands of South Asian Muslim devotional life without forming a single prescribed circuit.",
+  "variantsNote": "This page is an illustrative editorial selection of this atlas, not an official or traditional Islamic pilgrimage list. Numerous other major dargahs and historic mosques across India — such as Nagore Dargah in Tamil Nadu, Bande Nawaz Gesudaraz at Kalaburagi, Charar-e-Sharief in Kashmir, Dewa Sharif and Fatehpur Sikri's Salim Chishti Dargah in Uttar Pradesh, and Mecca Masjid in Hyderabad — lie outside the seven records currently maintained here."
+}

@@ -1,0 +1,161 @@
+{
+  "id": "thiruooragam-ulagalandha",
+  "slug": "thiruooragam-ulagalandha",
+  "name": "Ulagalandha Perumal Temple (Thiruooragam), Kanchipuram",
+  "altNames": [
+    "Thiruooragam",
+    "Thiru Ooragam",
+    "Tiruooragam",
+    "Ulagalantha Perumal Temple",
+    "Ulagalandha Perumal Kovil",
+    "Uragam",
+    "Peragam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Ulagalandha Perumal (Trivikrama; colossal standing moolavar facing west)",
+    "Adisesha (Ooragathan) sannidhi beside the sanctum, the shrine of the Thiruooragam name",
+    "Amudavalli (Aaranavali) Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 1157063806 (Ulagalantha Perumal Temple)",
+      "Tamil Nadu Tourism map point (about 15 m)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.8391,
+    "lng": 79.70515,
+    "note": "Periya (Big) Kanchipuram on Kamakshi Amman Sanadhi Street. PARENT COMPLEX of four Divya Desams: the pins of the same-complex records Thiruneeragam, Thirukkaragam and Thirukkarvanam stand 0-18 m away by design. Distinct from Thirukkalvanur's Adi Varaha sannidhi inside the Kamakshi complex nearby."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Ulagalandha Perumal temple of Thiruooragam in Kanchipuram enshrines one of the great colossi of Tamil Vaishnavism, the striding Trivikrama, and houses four Divya Desams - Thiruooragam itself with Adisesha's shrine, Thiruneeragam, Thirukkaragam and Thirukkarvanam - in one complex believed to have once been separate temples.",
+  "legend": [
+    {
+      "text": "Vishnu came as the dwarf to Mahabali's sacrifice, grew into Trivikrama and covered the worlds in two strides; the third fell on the king's head. Bali, unable to bear the sight of the cosmic form, was granted the serpent Adisesha beside Trivikrama - the origin, the temple's tradition says, of the Adisesha shrine beside the colossus. Childless couples offer payasam at the Adisesha shrine.",
+      "attributedTo": "Bhagavata Purana tradition and the temple's own account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th century (Pallava record)",
+        "text": "About fifteen inscriptions are reported; the earliest, a trade grant of Nandivarman III Tellarrerinda, is dated 864 CE in the temple's account and 846 CE in the tourism department's - the conflict is recorded. Gifts of Kulothunga I's reign followed, including the renaming of a village as Kampadevinallur at the queen's request around 1110 CE.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "1337 CE (Sambuvaraya record)",
+        "text": "A record of the Sambuvaraya chieftains dated 1337 CE stands among the inscriptions (the 'sixteenth-century Sambuvarayar patronage' of older accounts corrected by the temple's own dating); a weaver's grant of 200 kasu for a tank and an agreement of the 48,000 merchants supervising the temple's charity are also reported.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Thai Brahmotsavam",
+    "Avani Vamana Jayanthi"
+  ],
+  "visiting": {
+    "howToReach": "In Periya (Big) Kanchipuram near the Kamakshi Amman temple, close to the bus stand; the Chengalpattu-Arakkonam line serves Kanchipuram.",
+    "bestSeason": "October to February; the festival months add their own colour."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Ulagalandha Perumal Temple (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/sri-ulagalandha-perumal-temple",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Sri Ulagalantha Perumal Temple (destination page)",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/sri-ulagalantha-perumal-temple",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Thiruooragam Ulagalantha Perumar Temple (temple site)",
+      "url": "https://thiruooragam.in/about",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Temple administration (thiruooragam.in)"
+    },
+    {
+      "title": "thiru-Uragam (Divya Desam pages)",
+      "url": "https://www.acharya.org/dd/u/thiru-Uragam.html",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Thiruchchanda Viruttam 63-64)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Thirunedunthandakam 8 and 13; Thirumadal)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "OpenStreetMap node 1157063806 (Ulagalantha Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1157063806",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from Tamil Nadu Tourism and Incredible India (both reopened), the temple's own information site (thiruooragam.in), acharya.org, and the Divya Prabandham e-texts. STRUCTURE CONFIRMED: four Divya Desams in one complex, the three sibling records' pins lying 0-18 m from the new parent pin exactly as the co-location framework anticipates. CORPUS CORRECTED: the seed's 'Thirumangai sang the four shrines in a single verse (Periya Thirumozhi)' is right in substance and wrong in work - the four-shrines verse is Thirunedunthandakam 8; the fuller count is six pasurams including Thirumazhisai's sandhi-hidden TCV 63-64, with the Periya Thirumozhi honestly negative. The Sambuvarayar record is 1337 CE, not sixteenth-century. Coordinates: OSM node 1157063806 with the tourism department's map point ~15 m away - exact, replacing the shared placeholder. No HR&CE tid found (three approaches; a suggested tid resolved to a Dindigul temple and was discarded). The Chittirai chariot festival of the seed found no opened confirmation and is dropped.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "A complex of about 60,000 square feet: a three-tiered rajagopuram of seven kalasam, an elevated sanctum built to hold the colossal standing Trivikrama - over 30 feet in the temple's account, over 35 in the tourism department's - facing west with the left foot raised, the right on Mahabali's head, the left hand's two fingers counting the two strides and the right palm open in asking where the third may fall. The Adisesha (Ooragathan) sannidhi stands beside; the vimana is Srikara; the Naga Tirtha tank lies outside the walls.",
+  "significance": "The only Divya Desam complex housing four Divya Desams, 'believed to have once been independent temples' per Tamil Nadu Tourism, Incredible India and the temple's own pages. The corpus: Thirumangai Alvar's Thirunedunthandakam 8 names all four shrines in a single verse - Neeragam, the filled Kanchi's Ooragam, Karagam and Karvanam - with Thirunedunthandakam 13, two Thirumadal verses and Periya Thirumadal 64 (the eight-armed one at Ooragam); and Thirumazhisai Alvar's Thiruchchanda Viruttam 63-64 hide the shrine's name in sandhi forms. An honest negative: the Periya Thirumozhi contains no verse for these shrines.",
+  "related": [
+    {
+      "siteSlug": "kanchipuram",
+      "relation": "part-of",
+      "note": "Temple complex within the Kanchipuram town record."
+    },
+    {
+      "siteSlug": "thiruneeragam-jagadeesha",
+      "relation": "same-complex",
+      "note": "Thiruneeragam is one of four Divya Desam shrines inside the Ulagalandha Perumal complex."
+    },
+    {
+      "siteSlug": "thirukkaragam-karunakara",
+      "relation": "same-complex",
+      "note": "Thirukkaragam is one of four Divya Desam shrines inside the Ulagalandha Perumal complex."
+    },
+    {
+      "siteSlug": "thirukkarvanam-neelamega",
+      "relation": "same-complex",
+      "note": "Thirukkarvanam is one of four Divya Desam shrines inside the Ulagalandha Perumal complex."
+    }
+  ],
+  "rebuilding": "Pallava in origin with Chola, Vijayanagara and Madurai Nayak modifications per the tourism department; the Karagam, Karvanam and Neeragam deities were relocated into this complex, their original sites unknown, per the temple's own account.",
+  "ritualsNote": "Six daily pujas follow the Pancharatra agama.",
+  "variants": "The Nandivarman III grant is dated 846 and 864 CE in different accounts; the colossus is 'over 30' and 'over 35' feet; the temple's pages call the central sannidhi Peragam and the Adisesha sannidhi Ooragam (the utsavar Peragaththan), against the simpler identifications of the lists - and Thirunedunthandakam 8's 'Peragam by the Kaveri' is Thiruppernagar, a different shrine. The seed's 'Periya Thirumozhi single verse' was wrong: the verse is Thirumangai's Thirunedunthandakam 8, one of six."
+}

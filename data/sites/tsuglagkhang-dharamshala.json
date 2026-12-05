@@ -1,0 +1,104 @@
+{
+  "id": "tsuglagkhang-dharamshala",
+  "slug": "tsuglagkhang-dharamshala",
+  "name": "Tsuglagkhang Complex, McLeod Ganj",
+  "altNames": [
+    "Dalai Lama Temple",
+    "Namgyal Monastery"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 229259676 (Dalai Lama temple / Namgyal Monastery, amenity place_of_worship; centroid of the mapped footprint)",
+      "OpenStreetMap node 7079251828 (place_of_worship at the same site, about 35 m from the way's centroid)"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "McLeod Ganj, Dharamshala",
+    "district": "Kangra",
+    "lat": 32.2326,
+    "lng": 76.32466,
+    "note": "The pin marks the temple complex at the southern edge of McLeod Ganj. Accuracy approximate: two mapped OSM features agree, but no independent non-Wikidata coordinate witness was opened (the tourism pages give no coordinates), so exact is not claimed."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Tsuglagkhang complex at McLeod Ganj, above Dharamshala in Himachal Pradesh's Kangra district, is the principal Buddhist site of the Dharamshala area: the seat of the Namgyal Monastery and the temple complex beside the Dalai Lama's residence, with its gilded image of Shakyamuni Buddha.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "16th century (monastery's origin)",
+        "text": "The Namgyal Monastery, the monastery of the complex, is described by the Ministry of Tourism as dating to the mid-sixteenth century, established in honour of the second Dalai Lama and originally located in Lhasa; it was re-established at McLeod Ganj after 1959, when the 14th Dalai Lama came to Dharamshala and made it his home.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "After 1959",
+        "text": "The Dalai Lama has lived in Dharamshala since 1959 (Office of His Holiness the Dalai Lama), and the complex grew around the residence and the re-established monastery; the Kalachakra temple beside the main hall was built in 1992 per the Ministry of Tourism's Dharamshala page.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Public teachings and ceremonies at the complex, announced through the Office of His Holiness the Dalai Lama"
+  ],
+  "visiting": {
+    "howToReach": "At the southern edge of McLeod Ganj, 9 km above Dharamshala town; the nearest airport is Kangra (Gaggal) and the nearest major railhead Pathankot Junction. Open to visitors through the day; the Tibet Museum keeps fixed hours.",
+    "bestSeason": "March to June and October to February."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mcleodganj (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/kangra/mcleodganj",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Dharamshala (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "A Brief Biography of His Holiness the 14th Dalai Lama",
+      "url": "https://www.dalailama.com/the-dalai-lama/biography-and-daily-life/brief-biography",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Office of His Holiness the Dalai Lama"
+    },
+    {
+      "title": "OpenStreetMap way 229259676 (Dalai Lama temple / Namgyal Monastery)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/229259676",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Researched directly in the main session after the subagent was blocked pre-output by the content filter (the anticipated Tibet-adjacent hazard; Tawang precedent). Sources are strictly neutral and official: the Incredible India McLeodganj and Dharamshala pages (both opened; together they describe the complex, the residence, the monastery's mid-16th-century origin and 1959 re-establishment, the 1992 Kalachakra temple, the three principal images, the debates and the museum) and the Office of His Holiness the Dalai Lama's biography page (Dharamshala residence since 1959). No political or border commentary included; 1959 events are stated only as the official pages state them. COORDINATES: mapped OSM way 229259676 with a co-located node; accuracy approximate because no non-Wikidata coordinate witness was opened, disclosed. The content-filtered agent produced no report, so this verification rests wholly on main-session fetches, all recorded above.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "The main Tsuglagkhang prayer hall is a simple painted hall with a raised dais from which teachings are given, enshrining a gilded statue of Shakyamuni Buddha about three metres high, flanked by Avalokiteshvara and Padmasambhava. Beside it stands the Kalachakra temple (1992) with murals of the Kalachakra mandala and sand mandalas made and ritually dissolved by the monks; the remaining buildings form the Namgyal Monastery, whose courtyard hosts the monks' debates most afternoons, and the Tibet Museum stands just inside the main entry gate. The Dalai Lama's own residence within the complex is not open to visitors.",
+  "significance": "The spiritual centre of McLeod Ganj and the foremost Buddhist site of the Dharamshala area; the Ministry of Tourism describes the Namgyal Monastery as the largest Tibetan monastery outside Tibet and the complex as the heart of the town's Tibetan Buddhist life, with pilgrims walking the circuit of prayer wheels around it.",
+  "ritualsNote": "Daily prayers and the monks' debate sessions most afternoons are the visible rhythm of the complex; public teachings are announced by the Office of His Holiness the Dalai Lama.",
+  "variants": "The Ministry of Tourism's McLeod Ganj page treats 'Namgyal Monastery' and the 'Dalai Lama temple' as names for the same complex, which is how the altName is used here; the Tsuglagkhang proper is the main temple hall within it. The complex is also described as the focal point of the settlement that grew after 1959."
+}

@@ -1,0 +1,179 @@
+{
+  "id": "sugandha-shikarpur",
+  "slug": "sugandha-shikarpur",
+  "name": "Sugandha Shakti Peetha, Shikarpur",
+  "altNames": [
+    "Sunanda Peetha",
+    "Sugandha Shaktipeeth",
+    "Shikarpur Ugratara Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Sunanda (Sugandha)",
+    "Tryambaka (Bhairava)",
+    "Ugratara (name of the temple goddess)"
+  ],
+  "location": {
+    "country": "Bangladesh",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia (22°50′36.3″N 90°15′33.4″E)",
+      "Google Maps place 'Shaktipeeth Shri Sunanda Devi Mandir' (22.84335, 90.25938), resolved 2026-11-17 — agrees within about 8 m but may share an origin with Wikipedia",
+      "mandir.bd directory (22.8434, 90.2593; possible circularity)"
+    ],
+    "state": "Barishal Division",
+    "city": "Shikarpur",
+    "lat": 22.8434,
+    "lng": 90.2593,
+    "district": "Barishal",
+    "note": "Village-precinct pin. OpenStreetMap has no feature for this temple; the Bhairava shrine's Ponabalia Shivbari place (22.6024, 90.2082) independently corroborates Sircar's separate placement near Jhalakati."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Shikarpur village in Ujirpur (Wazirpur) upazila, Barishal district, Barishal Division, Bangladesh, is the place identified with the Sugandha pitha of the Shakti Peetha corpus: where Sati's nose is said to have fallen, with the goddess Sunanda and the Bhairava Tryambaka. The shrine standing there today is called the Shri Shri Ugratara temple, the goddess of the pitha being worshipped in the form of Ugratara; D. C. Sircar placed the pitha at Shikarpur on the Sondha (Sugandha) river about 13 miles north of Barishal town, noting that the Bhairava's Tryambakeshvara temple stands separately at Ponabalia-Samrail near Jhalakati.",
+  "legend": [
+    {
+      "text": "In the Daksha-yajna narrative of the Peetha corpus, Sati immolated herself at her father's sacrifice; as Shiva wandered with her body, Vishnu's discus dismembered it, and at Sugandha her nose fell to earth. The Pithanirnaya names the goddess of the place Sunanda and her Bhairava Tryambaka; a Bengali verse of the Annada Mangal renders the row: at Sugandha fell the nose struck by the discus, Tryambaka the Bhairava, Sunanda the goddess.",
+      "attributedTo": "Pithanirnaya / Mahapithanirupana list as tabulated in D. C. Sircar, The Sakta Pithas (1948), with the Bengali verse as quoted in Bangladeshi community sources"
+    },
+    {
+      "text": "Local tradition — the names vary by telling — credits a zamindar, Shriram Ray, with discovering a Shiva linga on a forest mound after a dream, and a Brahmin, Panchanan Chakrabarti, with retrieving the goddess's stone idol from the Sugandha river bed; both episodes are folklore without documentation.",
+      "attributedTo": "Local founding folklore of Shikarpur, as retold in Bangladeshi community and directory sources (names flagged as varying)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Corpus formation (circa 1690-1720)",
+        "text": "The Mahapithanirupana manuscript, the list behind the 51-pitha enumeration, names Sugandha with the nose, Sunanda and Tryambaka; Sircar's table and Appendix I (reconstructed with the Annadamangala) witness the row, and Banglapedia dates the manuscript to 1690-1720 while stressing that pitha locations remain unsettled.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Local founding and early temple (undated)",
+        "text": "Village tradition attributes the shrine's origin to a dream-revealed linga and an idol rescued from the river; no date is documented and tellings disagree on names. Press reporting in 2021 called the temple one of the oldest in Barishal division, attributing the estimate to the temple committee.",
+        "confidence": "traditional",
+        "sources": [
+          5,
+          7
+        ]
+      },
+      {
+        "era": "Loss of the old shrine and rebuilding (undocumented)",
+        "text": "Community sources state that the original ancient temple no longer exists and the present shrine is a newly built structure; no construction date is documented.",
+        "confidence": "traditional",
+        "sources": [
+          7
+        ]
+      },
+      {
+        "era": "2020 to 2021",
+        "text": "A renovation and re-establishment was completed and reported in local news on 5 March 2020, on the initiative of local devotees — not a foundation date. In February 2021 gold ornaments were stolen from the idol, and the temple is run by an elected committee; in March 2021 it was reported as a likely stop on the Indian Prime Minister's Bangladesh visit (reported, not confirmed as having taken place).",
+        "confidence": "probable",
+        "sources": [
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shiva Chaturdashi spring gathering",
+    "Tara Puja, Kali Puja, Shitala Puja and Durga Puja"
+  ],
+  "visiting": {
+    "howToReach": "The temple stands at Tarabari in Shikarpur Union, Ujirpur (Wazirpur) upazila, Barishal district, about 16-21 km north of Barishal city on the old Sugandha (Sondha) stream. From Barishal, highway buses toward Dhaka stop at Ichaladi, from where rickshaws reach the village; from Dhaka, agree the Ichaladi drop with the operator in advance. The Tryambaka shrine at Ponabalia near Jhalakati is a separate site in the neighbouring district.",
+    "bestSeason": "Winter (November to February); festival days for the fullest observances."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Peetha Nirnaya Tantra: Sugandha Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/sugandha_shakti_peetha.php",
+      "type": "primary",
+      "publisher": "Green Message",
+      "accessed": "2026-10-04"
+    },
+    {
+      "title": "Shikarpur Ugratara (Green Message pilgrimage page)",
+      "url": "https://www.greenmesg.org/bharatavarsha/pilgrimages/bangladesh/shikarpur-ugratara.php",
+      "type": "secondary",
+      "publisher": "Green Message",
+      "accessed": "2026-10-04"
+    },
+    {
+      "title": "Sugandha Shakta pitha",
+      "url": "https://en.wikipedia.org/wiki/Sugandha_Shakta_pitha",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-04"
+    },
+    {
+      "title": "The Sakta Pithas (D. C. Sircar, 1948; full text)",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "publisher": "archive.org (Journal of the Asiatic Society of Bengal scan)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sakta-pitha (Banglapedia article)",
+      "url": "https://en.banglapedia.org/index.php/Sakta-pitha",
+      "type": "secondary",
+      "publisher": "Banglapedia, Asiatic Society of Bangladesh",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Gold robbed from temple in Barishal (1 February 2021)",
+      "url": "https://thedailystar.net/backpage/news/gold-robbed-temple-barishal-2037617",
+      "type": "secondary",
+      "publisher": "The Daily Star",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "PM Modi in Bangladesh: What is the significance of the places on his itinerary? (20 March 2021)",
+      "url": "https://indianexpress.com/article/explained/pm-narendra-modi-bangladesh-itinerary-explained-7235564/",
+      "type": "secondary",
+      "publisher": "The Indian Express",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sugandha Shaktipeeth - Shikarpur Ugratara Temple, Ujirpur (directory entry)",
+      "url": "https://mandir.bd/en/mandirs/sugandha-shaktipeeth-shikarpur-ugratara-temple-ujirpur",
+      "type": "secondary",
+      "publisher": "MandirBD",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sugandha Shaktipeeth, Barishal (27 January 2022)",
+      "url": "https://bdhindu.org/en/docs/heritage/shaktipeeth/bangladesh/barisal-sugandha",
+      "type": "secondary",
+      "publisher": "bdhindu.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sugandha Shakti Peetha, Shikarpur (directory entry with apparatus)",
+      "url": "https://sanatanbodh.in/en/directory/mandir/sugandha-shikarpur",
+      "type": "secondary",
+      "publisher": "SanatanBodh",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth), by the established Sircar-first method (chandranath/jainpur precedent). Sircar opened at full text: Pithanirnaya table row (nose / Sunanda / Tryambaka), his identification at Shikarpur about 13 miles north of Barisal on the Sondha (Sugandha) river, and his SEPARATION of the Tryambakeshvara temple at Ponabalia-Samrail near Jhalakati — the co-pinning guard for the Bhairava shrine. Banglapedia (Asiatic Society of Bangladesh) independently confirms the row ('Sikalpur', nose) among the seven Bangladesh pithas and dates the manuscript 1690-1720. Dated press: Daily Star 2021 (living Ugratara temple at Shikarpur, Ujirpur upazila; committee; theft), Indian Express 2021 (51-pitha framing, reported itinerary). Green Message entries RETAINED from the seed as never re-openable (robot-blocked; never cited for new claims). Honest gaps disclosed: no official Bangladeshi listing opened — the Union/Upazila portals failed on TLS errors, and a curated directory reports they do not label the temple a Shakti Peetha (doubt carried in variants); coordinates approximate — Wikipedia and the Google place agree within 8 m but may share an origin, mandir.bd possibly circular, OSM empty for the temple (the Ponabalia Shivbari place corroborates the separate Bhairava shrine); construction history is community-sourced only (2020 reopening single-directory-reported). Bangladesh labelled neutrally; no border commentary.",
+    "lastChecked": "2026-11-17"
+  },
+  "variants": "Goddess naming: Sunanda in the corpus row (with 'Sugandha' also applied to the goddess and the place); the present image and temple are Ugratara. Village spellings: Shikarpur / Sikalpur (Banglapedia). Upazila: Ujirpur / Wazirpur. Distance from Barishal: about 10 miles in modern sources vs Sircar's 13 miles (1948, colonial-era district boundaries). Banglapedia's standing caution: no consensus on the exact locations of the pithas; the Union and Upazila government portals (unreachable this pass) reportedly list the Tarabari temples without the Shakti Peetha label.",
+  "significance": "One of the pithas of the Pithanirnaya (Mahapithanirupana), the Bengali manuscript behind the 51-pitha list that Bangladeshi scholarship dates to circa 1690-1720 — a corpus layer, not archaeology, and Banglapedia cautions that there is no consensus on the exact locations of these pithas. Sugandha is among the seven pithas the corpus places in present-day Bangladesh and is treated in Bangladesh and India alike as a living place of Shakti pilgrimage; national press in 2021 described the temple as one of the oldest in Barishal division and reported it as a likely stop on a prime-ministerial itinerary. The naming layer is distinct: Sunanda belongs to the corpus row, Ugratara to the present temple and its iconography, and the Bhairava's own shrine lies about 27 km south near Jhalakati — the two must not be co-pinned.",
+  "architecture": "A modest modern shrine replacing the older structure; local accounts mention a walled courtyard, an entrance gate and two ponds by a ghat. The cult image is of Ugratara in Tantric iconography — sword, khatvanga, blue lotus and skull-garland, with attendant deities above — worshipped as the pitha goddess Sunanda. The Bhairava Tryambaka's own temple (the Ponabalia Shivbari) stands at Ponabalia-Samrail near Jhalakati, roughly 27 km south; the two shrines are separate sites.",
+  "rebuilding": "Documented rebuilding event: a post-renovation reopening reported in local news on 5 March 2020. The replacement of the older structure and a theft of the ancient idol are community-reported without dates; no construction chronology is documented.",
+  "ritualsNote": "Daily service with evening aarti and food offerings; worship follows a Tantric method connected with Tara traditions. Observances listed by Bangladeshi directories include Tara Puja, Shiva Puja, Kali Puja, Shitala Puja and Durga Puja, with a spring gathering at Shiva Chaturdashi; schedules vary by tithi and year and should be confirmed locally."
+}

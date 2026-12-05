@@ -1,0 +1,138 @@
+{
+  "id": "thirupulingudi-kaaichina-vendhan",
+  "slug": "thirupulingudi-kaaichina-vendhan",
+  "name": "Kaaichina Vendhan Temple, Thirupulingudi",
+  "altNames": [
+    "Thirupuliangudi",
+    "Thiruppulingudi",
+    "Tirupuliangudi",
+    "Kaisinivendan Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Kaaichina Vendhan Perumal (Bhujanga sayanam)",
+    "Malarmagal Nachiyar",
+    "Poomagal Nachiyar",
+    "Pulingudivalli (processional)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 755079803 (Thiruppuliyangudi temple building, place_of_worship): centroid 8.63974, 77.93276",
+      "TN Temples Project map point 8.639801, 77.932781, about 7 m away; Wikipedia's temple points agree within metres"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirupulingudi",
+    "district": "Thoothukudi",
+    "lat": 8.63975,
+    "lng": 77.93276,
+    "note": "The pin is the mapped temple building, not the village centroid; all opened witnesses agree within about ten metres."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Divya Desam at Thiruppuliangudi on the Tamiraparani plain about 3 km east of Srivaikuntam, where Vishnu reclines in bhujanga-sayana as Kaaichina Vendhan, the name Nammalvar gave him; locally the reclining moolavar is also called Bhumipalar, guardian of the earth, with Malarmagal and Poomagal Nachiyar.",
+  "legend": [
+    {
+      "text": "The sthala purana tells that Indra, stained by brahmahatti after killing Vishvarupa, and Yagnasharma, cursed by Vasishtha's sons into demonhood, were both freed at this shrine, and that Varuna, Nirriti, Yama and Nara received vision of the lord here.",
+      "attributedTo": "Temple sthala purana, as retold in published accounts"
+    },
+    {
+      "text": "A regional legend explains the name Bhumipalar: Bhudevi, neglected while Vishnu stayed with Sridevi on earth, withdrew below the ground, and he followed, pacified her and brought her back, winning the name guardian of the earth.",
+      "attributedTo": "Regional legend, as recorded in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (7th-9th century)",
+        "text": "Nammalvar praises the lord reclining at Thiruppulingudi in his Tiruvaymoli decad 9.2 (verses 3684-3694) and names the village again in 8.3.5, twelve pasurams in all; the temple's name Kaaichina Vendhan is Nammalvar's own phrase from 9.2.6. Inscriptions are said to exist but none was read here.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikuntha Ekadasi (Margazhi)",
+    "Vaikasi Garuda Sevai, when the Nava Tirupati processional deities and Nammalvar move through the paddy fields"
+  ],
+  "visiting": {
+    "howToReach": "About 3 km east of Srivaikuntam and a mile east of Varagunamangai, roughly 32 km from Tirunelveli, which is the convenient railhead; reached by road from Tirunelveli or Tiruchendur."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham Part V: Tiruvaymoli full text (Tamil)",
+      "url": "http://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 9.2 and verse 8.3.5 read in the original)"
+    },
+    {
+      "title": "Kaisinivendhan Perumal, Tirupuliangudi",
+      "url": "https://tntemplesproject.in/2016/12/23/kaisinivendhan-perumal-tirupuliangudi-tirunelveli/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Bhumipalar Temple (Nava Tirupati 4), Thiruppulingudi (Tamil page 575)",
+      "url": "http://temple.dinamalar.com/New.php?id=575",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Thiruppulingudu - Sri Kaaichina Vendha Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/navatirupathi/pulingudi-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divyadesam.com"
+    },
+    {
+      "title": "108 Divyadesa Pasurangal index",
+      "url": "http://www.prapatti.com/categories/108divyadesapasurangal.php",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Prapatti Online"
+    },
+    {
+      "title": "OpenStreetMap way 755079803: Thiruppuliyangudi temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/755079803",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Thirupuliyangudi Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Thirupuliyangudi_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Nava Tirupati",
+      "url": "https://en.wikipedia.org/wiki/Nava_Tirupati",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The hymn facts were verified in the opened original text (Project Madurai Tiruvaymoli: decad 9.2, verses 3684-3694, refrain on the Lord reclining at Thiruppulingudi, plus 8.3.5, twelve pasurams in all), supported by TN Temples Project, Dinamalar, Divyadesam.com and Prapatti. Correction to the seed: this is the fourth Nava Tirupati and the Budha sthalam, not the third, per TN Temples Project, Dinamalar and the Nava Tirupati table; a Tamil-Wikipedia gloss calling it a Jupiter shrine is an unadopted outlier. Moolavar naming varies - Kaisinivendhan/Kaaichina Vendhan as the reclining image versus Dinamalar and Tamil Wikipedia naming Bhumipalar as moolavar with Kaaichina Vendhan as utsavar; both usages are recorded rather than adjudicated. The 'Manmatha-dahana' gloss from the research lead was not found in any opened source and is not used. No HR&CE or tourism page could be found or opened (recorded), so the substantive-source requirement is met by the primary text and independent secondaries. Coordinates: the mapped OSM temple building, TN Temples Project and the Wikipedia temple points all agree within about seven metres, supporting an exact identified-temple reference; the old single-source pin moved about seven metres.",
+    "lastChecked": "2026-11-14"
+  },
+  "nameNative": "திருப்புளிங்குடி",
+  "significance": "The temple is counted fourth of the Nava Tirupati on the Tamiraparani and is their Budha (Mercury) shrine, to which devotees come for relief from planetary ills.",
+  "architecture": "A Dravidian temple in two prakarams with a Vedachara vimana, where the east-facing recumbent Vishnu rests his head on a measure and a lotus stalk from his navel joins an image of Brahma on the sanctum wall; his feet are viewed through a window in the outer corridor, and the images of the two consorts are unusually large.",
+  "ritualsNote": "Daily worship follows Thenkalai usage in two sessions, with earlier morning hours in Margazhi."
+}

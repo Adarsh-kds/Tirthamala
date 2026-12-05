@@ -1,0 +1,181 @@
+{
+  "id": "rajgir",
+  "slug": "rajgir",
+  "name": "Rajgir",
+  "altNames": [
+    "Rajagriha",
+    "Rajagaha",
+    "Girivraja",
+    "Vasumati",
+    "Kusagrapura"
+  ],
+  "kind": "town",
+  "traditions": [
+    "jain",
+    "buddhist"
+  ],
+  "deities": [
+    "Mahavira",
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 335736609 'Rajgir' (place=town, the mapped residential town way): centroid 25.0299973, 85.4207368 - the adopted pin",
+      "The Wikipedia infobox coordinate 25.03000, 85.42000 - about 76 m west, agreeing closely",
+      "Photon geocoder confirming the same town way as the top hit"
+    ],
+    "state": "Bihar",
+    "city": "Rajgir",
+    "district": "Nalanda",
+    "lat": 25.03,
+    "lng": 85.42074,
+    "note": "Approximate by design, per this atlas's town-hub convention (the nashik precedent): the pin marks the modern town core - the mapped town way at the northern mouth of the old walled valley - not any single shrine. The pin moves about 75 m east from the seed's infobox value onto the surveyed feature. Separations a validation script asserts: pavapuri-jal-mandir about 13.7 km south-east and nalanda-mahavihara about 12.1 km north-east - both far beyond the 1 km band, and neither absorbed (the Jal Mandir owns Mahavira's nirvana; Nalanda owns the mahavihara)."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Rajgir - ancient Rajagriha, 'the house of the king' - in Nalanda district, Bihar, was the first capital of Magadha, ruled by the Haryanka kings Bimbisara and Ajatashatru, contemporaries of both the Buddha and Mahavira, until the capital moved to Pataliputra. A town ringed by five hills within the remains of a cyclopean stone wall, it is sacred to Buddhists (Griddhakuta the Vulture's Peak, the First Council's Saptaparni cave, the Venuvana grove), to Jains (Mahavira's fourteen years here, Munisuvrata's birth) and to Hindus (the Brahmakund hot springs) - one valley where the three traditions each hold their own ground.",
+  "legend": [
+    {
+      "text": "The imprisoned king Bimbisara remained the Buddha's disciple: Ajatashatru let his father choose his prison, and Bimbisara picked the spot from which he could see the Buddha on Griddhakuta hill.",
+      "attributedTo": "Buddhist and local tradition, as told by the Nalanda district administration"
+    },
+    {
+      "text": "Mahavira spent fourteen years in Rajgir and its vicinity, keeping ten rainy-season retreats (chaturmasa) here in the capital of his royal disciple Shrenika - Bimbisara himself in the Jain reckoning.",
+      "attributedTo": "Jain tradition (the Kalpa Sutra reckoning, via the lead account)"
+    },
+    {
+      "text": "The twentieth Tirthankara, Munisuvrata, was born at Rajgir, and Mahavira's eleven ganadharas - his chief disciples - attained nirvana here.",
+      "attributedTo": "Jain tradition (the lead account; the Naulakha temple on Vaibhara hill keeps a 1447 CE Munisuvrata idol)"
+    },
+    {
+      "text": "Brahma blessed the hot spring of Brahmakund, and its waters heal.",
+      "attributedTo": "Local Hindu tradition, per Bihar Tourism"
+    },
+    {
+      "text": "In the intercalary Purushottam month - the Malmas - thirty-three koti deities take up residence in Rajgir, and a bath in the Saraswati stream then earns special merit.",
+      "attributedTo": "Local tradition citing the Vayu Purana, per the Nalanda district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "6th-5th century BCE: the Magadhan capital",
+        "text": "Rajagriha was the capital of Magadha under the Haryanka dynasty - Bimbisara, who established it, and his son Ajatashatru, who held him captive here - until Udayin moved the capital to Pataliputra. The old city within the valley was enclosed by a cyclopean wall of massive undressed stones fitted without mortar, about 14 feet wide, with 32 great and 64 lesser gates in the Pali texts' reckoning; the wall's archaeological dating to about the 6th century BCE (with the 'New Rajgir' extension later) comes from the lead account and is carried as such.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "era": "The Buddha and Mahavira",
+        "text": "The Buddha meditated and preached at Griddhakuta - the Vulture's Peak where the Lotus Sermon is placed - was gifted the Venuvana bamboo grove by Bimbisara, and the First Buddhist Council was held in the Saptaparni cave under Maha Kassapa after his death. Mahavira spent fourteen years here, and Munisuvrata, the twentieth Tirthankara, is held to have been born in the city.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          6
+        ]
+      },
+      {
+        "era": "Gupta to Pala centuries",
+        "text": "Xuanzang in the 7th century found the city living in its sacred past, with working monasteries on the heights; Jain patronage never lapsed, and the Son Bhandar cave - dated by published accounts to about the 3rd-4th century CE - was cut for Jain ascetics, its walls holding sculpture and inscription.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "The modern pilgrimage town",
+        "text": "The Vishwa Shanti Stupa of 1969 - built by the Japanese monk Nichidatsu Fujii's order, among the oldest of India's peace pagodas and reached by ropeway - crowns Ratnagiri hill, and the Brahmakund hot-spring complex anchors the Hindu pilgrimage (the 1969 date via the lead account).",
+        "confidence": "probable",
+        "sources": [
+          4,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Malmas (Purushottam Maas) Mela - held roughly every three years when the intercalary month falls; the 2026 observance ran 17 May to 15 June with royal baths on set dates",
+    "Rajgir Mahotsav (carried from the lead account)",
+    "Makar Sankranti mela (carried from the lead account)"
+  ],
+  "visiting": {
+    "bestSeason": "September to April, per Bihar Tourism.",
+    "howToReach": "Rajgir railway station links to Patna, Delhi (the Shramjeevi Express) and Kolkata; by road Patna is 110 km, Gaya 78 km, Bihar Sharif 25 km and Nalanda 15 km; the airports are Patna and Gaya.",
+    "officialUrl": "https://nalanda.nic.in/en/tourist-places"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Cyclopean Wall, Rajgir (tourist place)",
+      "url": "https://nalanda.nic.in/en/tourist-place/cyclopean-wall/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nalanda District Administration, Government of Bihar (opened live: the Haryanka capital under Bimbisara and Ajatashatru, the wall's undressed-stone construction and 14-foot width, the 32 and 64 gates of the Pali reckoning)"
+    },
+    {
+      "title": "Bimbisar Jail, Rajgir (tourist place)",
+      "url": "https://nalanda.nic.in/en/tourist-place/bimbisar-jail/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nalanda District Administration (opened live: the Haryanka dynasty's founding, Bimbisara's imprisonment by his son, the king's discipleship of the Buddha)"
+    },
+    {
+      "title": "Gridhakut Hill, Rajgir (tourist place)",
+      "url": "https://nalanda.nic.in/en/tourist-place/gridhakut-hill/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nalanda District Administration (opened live: the Vulture's Peak, the Lotus Sermon placement, the Buddha statue found on the hill)"
+    },
+    {
+      "title": "Rajgir Malmas Mela 2026",
+      "url": "https://nalanda.nic.in/en/rajgir-malmas-mela-2026/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nalanda District Administration (opened live: the Malmas/Purushottam-month mela with its 2026 dates, the royal baths, the Vayu Purana bath-merit tradition)"
+    },
+    {
+      "title": "Brahmakund, Rajgir (destination page)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/nalanda/brahmakund",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Bihar State Tourism Development Corporation, Government of Bihar (opened live: the eleven hot springs, the Hindu pilgrimage, the Brahma legend, the season)"
+    },
+    {
+      "title": "Tourist Places of Nalanda (inventory)",
+      "url": "https://nalanda.nic.in/en/tourist-places",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nalanda District Administration (the district's component-monument inventory for Rajgir, the basis for the officialUrl)"
+    },
+    {
+      "title": "Rajgir",
+      "url": "https://en.wikipedia.org/wiki/Rajgir",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the town history, the wall's archaeological dating, the First Council, the Jain kalyanaka details, Xuanzang, the Son Bhandar dating, the 1969 stupa, the festivals - used only where flagged in the text)"
+    },
+    {
+      "title": "OpenStreetMap way 335736609: Rajgir (town)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/335736609",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped town way - the pin basis)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt on the official layer that worked for Pavapuri: five government pages opened live (four Nalanda district pages - the Cyclopean Wall, Bimbisara's Jail, Gridhakut Hill, the Malmas Mela - and Bihar Tourism's Brahmakund page), giving the record its documented spine (the Haryanka capital, the wall's construction and gates, the Vulture's Peak, the springs, the living Malmas mela with 2026 dates) while the Buddhist-council and Jain traditions stay attributed and the lead account is used only where flagged. Both circuit memberships (the Eight Great Places and the major Jain tirthas) are stated per the circuits' own wording, read-only. Coordinates: approximate by design under the town-hub convention - the mapped OSM town way with the infobox witness 76 m off, a 75 m move from the seed's infobox value onto the surveyed feature; the pavapuri and nalanda siblings stand 12-14 km beyond the asserted band, each owning its own scope.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The sacred geography is the monument: a valley enclosed by five hills - Vaibhara, Vipula, Ratna, Udaya and Sona - whose crests still carry long stretches of the cyclopean wall with watchtower bastions. Griddhakuta and the Saptaparni cave sit on the heights; Venuvana, the Brahmakund hot springs (eleven of them, one enclosed for women) and the Jain temples - including the Naulakha temple with its 1447 CE Munisuvrata idol - stand at the foot; and the marble Shanti Stupa crowns Ratnagiri.",
+  "significance": "One of the Eight Great Places of Buddhist tradition (with Lumbini, Bodh Gaya, Sarnath, Kushinagar, Sravasti, Sankisa and Vaishali, in this atlas's circuit listing) and among the major Jain tirthas - a single valley about 12 km from Nalanda Mahavihara and 14 km from Pavapuri where the Buddha's sangha, Mahavira's community and Hindu bathers each hold their own ground.",
+  "ritualsNote": "Buddhist pilgrims climb Griddhakuta to chant; Hindus bathe at Brahmakund through the year, with the Malmas intercalary month bringing the royal baths; Jain pilgrims circuit the temples of the five hills.",
+  "variants": "The seed's framing - a town of both the Buddha and Mahavira - is verified on both layers and preserved unchanged (traditions jain and buddhist). The wall's 6th-century BCE dating, its full ~50 km length, the 16 towers, Udayin's capital move, the First Council, the Jain kalyanaka details, the Son Bhandar dating, the 1969 stupa date and the two non-Malmas festivals all rest on the lead account (some of it citing scholarship not opened here) and are carried with that basis flagged or as tradition. Road-distance variants exist across the sources (Pawapuri 19 km by one road reckoning against 38 km by another; Nalanda 12-15 km; Patna 101-110 km) - the straight-line separations in the location note are computed from the pins. Incredible India opened and confirmed to carry NO Rajgir page (a negative finding recorded). Name variants: Rajagriha / Rajagaha (the Pali form) / Girivraja / Vasumati / Kusagrapura. Failed fetches: a Bihar Tourism Rajgir destination URL (404), a district rajgir page form (404) - the component-monument pages opened instead. The seed-era gap ('no primary or official source could be opened') is closed with five official pages live."
+}

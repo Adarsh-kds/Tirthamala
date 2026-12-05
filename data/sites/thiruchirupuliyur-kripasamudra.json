@@ -1,0 +1,141 @@
+{
+  "id": "thiruchirupuliyur-kripasamudra",
+  "slug": "thiruchirupuliyur-kripasamudra",
+  "name": "Kripasamudra Perumal Temple, Thiruchirupuliyur",
+  "altNames": [
+    "Thirusirupuliyur",
+    "Tirusirupuliyur",
+    "Sirupuliyur",
+    "Chalasayanam",
+    "Bala Vyagrapuram",
+    "Arulmigu Kirupasamuthira Perumal Temple",
+    "Sala Sayana Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Arulmakadal Amudan (Sala Sayana Perumal, moolavar, reclining)",
+    "Kripasamudra Perumal (utsavar)",
+    "Thirumamagal Nachiyar (moolavar thayar)",
+    "Dayanayaki (utsava thayar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project map link 10.991651, 79.669358",
+      "Dinamalar temple-page map fields 10.9912548, 79.6694167 - about 44 m from the TN Temples Project point; the pin is their midpoint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruchirupuliyur",
+    "district": "Tiruvarur",
+    "note": "Approximate: two independent temple-database witnesses agree within 44 m but OpenStreetMap has no mapped building for this temple (the area's map data shows only roads), so no feature-level confirmation exists. The village node Sirupuliyur lies about 120 m south-west; the temple sits at the village's north end. The district is resolved to Thiruvarur by the HR&CE page; older Nagapattinam/Mayiladuthurai attributions are pre-2020 relics.",
+    "lat": 10.99145,
+    "lng": 79.66939
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Kripasamudra Perumal Temple at Thiruchirupuliyur (Sirupuliyur) village, Nannilam taluk, Thiruvarur district, Tamil Nadu, is one of the 108 Divya Desams - the eleventh in the HR&CE ordering. The presiding image, Arulmakadal Amudan as Sala Sayana Perumal, is a strikingly small Vishnu reclining on Adisesha and facing south; the processional deity Kripasamudra Perumal gives the temple its popular name. Thirumamagal Nachiyar is the consort, with Dayanayaki as utsava thayar. Thirumangai Alvar sang the shrine in ten verses of Periya Tirumozhi 7.9, every one addressing the Sala Sayana of Sirupuliyur.",
+  "legend": [
+    {
+      "text": "The tiger-footed sage Vyagrapada of Chidambaram, accompanied by Patanjali, was directed by Shiva toward Srirangam for liberation; aged and dim-sighted, the sages lost their way and reached this spot believing it Srirangam. Vishnu appeared as Ranganatha, and seeing they could not take in the vast form, shrank to a child's size in recline - the Bala Sayanam; hence siru (small), puli (tiger, for Vyagrapada) and ur.",
+      "attributedTo": "Sthala purana, retold by the TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "In a quarrel over devotion, Vishnu favoured Adisesha over the arrogant Garuda; Adisesha curled beneath the Lord as his bed, and Garuda, angered, never flies over the village - the reason devotees give for the separate Adisesha shrine by the Ananta Saras tank and for the temple's repute against naga dosha.",
+      "attributedTo": "Sthala purana, as retold by Dinamalar and Thanjavur Parampara"
+    },
+    {
+      "text": "A disappointed Thirumangai Alvar, longing for the Lord's full form, was told to behold it elsewhere - at Tirukannapuram in one telling, at Tirukkannamangai in another.",
+      "attributedTo": "Temple tradition, with the two destinations recorded as variants"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally 6th-9th century)",
+        "text": "Thirumangai Alvar sang the shrine in Periya Tirumozhi 7.9 (Nalayiram verses 1628-1637), read in the opened translation and e-text; the HR&CE page records him as the temple's singer and calls the shrine more than a thousand years old.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4,
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Brahmotsavam, the annual festival",
+    "Masi shukla Ekadasi, when the Adisesha-Anantha Sayana darshan is granted",
+    "Margazhi Vaikunta Ekadasi",
+    "Aipasi Moola Manavala Mamunigal utsavam, Panguni Uthiram, Gokulashtami, Tirukkartikai and Aadi Perukku"
+  ],
+  "visiting": {
+    "howToReach": "On the Mayiladuthurai-Tiruvarur route about 2 km east of Kollumangudi and about 17 km from Mayiladuthurai, with the bus stop about 1 km away; Mayiladuthurai is the convenient railhead.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14479"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Kirupasamuthira Perumal Temple, Sirupuliyur [TM014479]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14479",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Krubhasamudra Perumal Temple (Dinamalar page 600)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=600",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Kripa Samudra Perumal, Tiruchirupuliyur, Tiruvarur",
+      "url": "https://tntemplesproject.in/2019/12/20/kripa-samudra-perumal-tiruchirupuliyur-tiruvarur/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 2: Periya Thirumozhi (Kausalya Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 69, Thiruchirupuliyur, verses 1628-1637, read in translation)"
+    },
+    {
+      "title": "Periya Tirumozhi 7.9 (Tamil e-text with numbering)",
+      "url": "https://vyloka.in/ta/alwars/thirumangai-alwar/periya-tirumozhi/7.9",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Vyloka (Project Madurai e-text; ten verses numbered 1628-1637)"
+    },
+    {
+      "title": "108 Divya Desam descriptions",
+      "url": "https://www.divyadesam.org/description.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "divyadesam.org (T. Sampath Kumaran compilation)"
+    },
+    {
+      "title": "Sri Sala Shyana Perumal, Thiruchirupuliyur",
+      "url": "https://www.thanjavurparampara.com/post/2014/02/28/sri-sri-sala-shyana-perumal-thiruchirupuliyur-mayil-aduthurai-nagapattinam-district-tamil",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Thanjavur Parampara (2014; predates the 2020 district changes)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the HR&CE temple page (official, TM014479: the official name, Nannilam in Thiruvarur district - resolving the district conflict - the eleventh Divya Desam standing, Thirumangai as singer, the south-facing orientation and the timings), Dinamalar, the TN Temples Project, and two primary texts: the Project Madurai Hart translation of Periya Tirumozhi decad 69 (Thiruchirupuliyur, verses 1628-1637, read in full) and the Tamil e-text with the same numbering - fixing the Alvar attribution (Thirumangai only) and the moolavar/utsavar split (Arulmakadal Amudan as Sala Sayana is the moolavar; Kripasamudra is the utsavar, after whom the temple is popularly named). The 'big/small Puliyur' pairing lead is unattested in opened sources; the attested pairing is the shared south-facing sayana with Srirangam. Coordinates: two temple-database witnesses agree within 44 m with no OpenStreetMap building (the map area holds only roads), so the pin stays approximate at their midpoint; the old pin equalled one witness and moves about 22 m. Distinctness from the Kerala Thirupuliyoor checked. Failed fetches recorded: photon returned nothing for the temple name; the HR&CE PDF list could not be parsed.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple of two prakarams with a rajagopuram of four or five tiers about 75 feet high, its base sculpture drawn from the Ramayana and Mahabharata; the Nandiyavardhana vimana rises over the sanctum, and Dasavatara paintings are kept in the halls. Shrines serve the Thayar, Andal, the Alvars, Ramanuja, Manavala Mamunigal and Anjaneya, with Vyagrapada and Vyasa images near the Lord's feet in the sanctum and a separate Adisesha shrine by the Ananta Saras tank.",
+  "significance": "A Divya Desam where prayers are offered for relief from naga dosha and for childbirth and mangalya well-being; its south-facing reclining Lord pairs it with Srirangam, one of only two Divya Desams said to share that orientation, and its vilva archana and Pancharatra worship continue unbroken.",
+  "ritualsNote": "Five daily services including the palliyarai (night chamber) are held; the temple is open 06:00-12:30 and 16:00-20:00 per HR&CE, and vilva archana is the special offering.",
+  "variants": "The Alvar's redirection destination varies between Tirukannapuram and Tirukkannamangai, and the lost-sage cast between Vyagrapada and Patanjali, Yagapalar and Kanvar, or Vyasa and Kanva - all recorded as tradition. The gopuram is given four tiers by one account and five by another. The Divya Desam numbering differs between the HR&CE 'eleventh' and the Chola-region 'twenty-fourth' convention. The temple is distinct from Thirupuliyoor at Chengannur in Kerala, another Divya Desam with a similar name. The Thayar appears as Thirumamagal (moolavar) and Dayanayaki (utsava). District attributions to Nagapattinam or Mayiladuthurai on older pages predate the 2020 reorganization; the HR&CE page gives Nannilam taluk, Thiruvarur district."
+}

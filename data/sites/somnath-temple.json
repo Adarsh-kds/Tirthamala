@@ -1,0 +1,167 @@
+{
+  "id": "somnath-temple",
+  "slug": "somnath-temple",
+  "name": "Somnath Temple",
+  "altNames": [
+    "Somanatha",
+    "Somnath Mahadev",
+    "Shree Somnath",
+    "Somnath Jyotirlinga",
+    "Somanatha Jyotirlinga",
+    "Somnath Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Somnath)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Mapcarta place entry for Somnath Temple (20.88801, 70.40125)",
+      "Prabhas Patan town coordinates in a general encyclopedia entry (about 20.8897, 70.4067, roughly 500 m east)"
+    ],
+    "state": "Gujarat",
+    "city": "Prabhas Patan, Veraval",
+    "district": "Gir Somnath",
+    "lat": 20.888,
+    "lng": 70.4013,
+    "note": "The two coordinate sources differ by about half a kilometre, so the marker is shown as approximate."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Somnath, on the shore of the Arabian Sea at Prabhas Patan near Veraval, is the temple that Shaiva tradition lists first among the twelve Jyotirlingas. The present shrine was rebuilt in the Māru-Gurjara style and consecrated in May 1951 on a site with a long and much-recorded history of building, damage and restoration.",
+  "legend": [
+    {
+      "text": "Tradition explains the name as 'Lord of the Moon' (Soma). The moon god was cursed by his father-in-law Daksha, so that his light began to fade. He is said to have come to Prabhasa, worshipped Shiva and bathed in the waters here, and to have regained his radiance in part. This is the traditional account of why the moon waxes and wanes, and of why the shrine is called Somnath.",
+      "attributedTo": "Puranic tradition of Prabhasa Kshetra, as retold in temple and pilgrim literature"
+    },
+    {
+      "text": "Prabhasa is also a Krishna tirtha. Local tradition places here the end of Krishna's earthly life, after the hunter Jara wounded him with an arrow at nearby Bhalka, and he walked to the confluence of the Hiran, Kapila and Saraswati rivers. The Somnath trust itself describes the site as the place from which Krishna set out for his own abode.",
+      "attributedTo": "Vaishnava and local Prabhasa tradition; the Shree Somnath Trust website"
+    },
+    {
+      "text": "In the Shiva Purana's list of the twelve Jyotirlingas, Somnath is named first. Devotees therefore call it the first of the twelve Adi Jyotirlingas, the self-manifested lingas of light.",
+      "attributedTo": "Shiva Purana (Jnanasamhita), as reported in later scholarship and by the temple trust"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before the 11th century",
+        "text": "Prabhasa was an established pilgrimage centre on the Saurashtra coast well before the present building, and published accounts place an earlier Chaulukya-period shrine on the site before the early 11th century. Details of these earliest structures are poorly documented, and accounts differ on who built them.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "1026 and the early sources",
+        "text": "Somnath was raided in the early 11th century by Mahmud of Ghazni. This is the best known event in its history, but the record is uneven. Persian chronicles give elaborate accounts, while Sanskrit inscriptions from Somnath itself do not mention the raid. Historian Romila Thapar has argued that the surviving sources reflect the differing concerns of their authors and should be read one by one, and that later retellings added a great deal.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "12th century",
+        "text": "An inscription of 1169 in the name of the Chaulukya king Kumarapala (recorded in a prashasti composed by Bhava Brihaspati and edited by Bühler and Ozha in the 1880s) records the rebuilding of the temple in stone. According to Thapar's reading of such inscriptions, the earlier structure was described as old and decaying, and the texts stress protection of the shrine from piracy and local plunder.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "13th to 18th centuries",
+        "text": "Published accounts record further attacks and damage, commonly dated to 1299, 1395 and 1451, and an order for demolition in 1706. Dates and details vary between the chronicles and modern summaries, and the shrine seems to have been used and repaired between these episodes.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kartik Purnima fair (five days, in the month of Kartik, roughly November to December)",
+    "Mahashivratri",
+    "Shravan month worship",
+    "Golokdham Utsav",
+    "Somnath Sthapana Divas"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from about October to March are generally the more comfortable time for a coastal Gujarat pilgrimage. The trust itself does not name a best season.",
+    "closedSeason": "The temple is not seasonally closed; the evening sound and light programme is not held in the monsoon, according to the trust.",
+    "howToReach": "Somnath has its own small railway station very close to the temple, and Veraval junction is about 7 km away. The nearest airport is at Diu, with Rajkot and Ahmedabad as larger gateways, and the town is connected by road with Junagadh and the rest of Saurashtra.",
+    "officialUrl": "https://somnath.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shree Somnath Trust (official website)",
+      "url": "https://somnath.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shree Somnath Trust"
+    },
+    {
+      "title": "FAQs, Shree Somnath Trust",
+      "url": "https://somnath.org/faq/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shree Somnath Trust"
+    },
+    {
+      "title": "Kartikey Purnima, Somnath",
+      "url": "https://utsav.gov.in/view-event/kartikey-purnima-somnath",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Culture, Government of India (Utsav portal)"
+    },
+    {
+      "title": "Somanatha and Mahmud (essay by Romila Thapar, reproduced online)",
+      "url": "https://franpritchett.com/00islamlinks/txt_thapar_somnath.html",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Columbia University (Frances Pritchett's site), reproducing Thapar"
+    },
+    {
+      "title": "Somnath temple",
+      "url": "https://en.wikipedia.org/wiki/Somnath_temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Prabhas Patan",
+      "url": "https://en.wikipedia.org/wiki/Prabhas_Patan",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Somnath Temple, Patan Veraval",
+      "url": "https://mapcarta.com/36745766",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked the official Somnath trust site and FAQ, the Ministry of Culture Utsav page and Romila Thapar's essay; the 1951 consecration date is from the trust. The Bühler and Ozha edition of the 1169 prashasti was not opened directly and is cited via a reference in a lead source. Coordinates: two sources within about 0.5 km, so listed as approximate. The rebuilding dates 1299, 1395, 1451 and 1706 rest on one secondary summary and are worded cautiously. Seed accurate (name, place, tradition). AUDIT 2026-09-30: Re-checked trust site and FAQ, Utsav page, Thapar essay, Wikipedia: 11 May 1951 consecration, Prabhashankar Sompura, Bhalka/Dehotsarg/Prachi tirthas, Krishna tradition, Kartik fair 5 days and moon-at-midnight belief, Diu airport, station distances, sound-and-light not in monsoon, 1169 Kumarapala stone rebuild, Thapar on Sanskrit/Persian sources, 1299/1395/1451/1706 (Wikipedia) supported. Could not re-check: Golokdham Utsav, Somnath Sthapana Divas, Bühler/Ozha edition. NAMES/IDENTITY 2026-10-04: Name: 'Somnath Temple' is the trust's own name. Prabhas Patan is the town; the stotra reads 'Saurashtre Somanatham'. The Chandrabhaga shrine record is a separate nearby shrine, not part of this temple; linked from that record. 4A-1 EXACT-DATA PASS 2026-10-04: removed altNames Prabhas Patan, Prabhas Kshetra and Patan Somnath (the town and the wider sacred region, not names of the shrine). Stotra verse 1 re-read: Saurashtre Somanatham.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The present temple follows the Māru-Gurjara (Chaulukya or Solanki) tradition of western India, in the Kailash Mahameru Prasada form. It is laid out with a sanctum (garbhagriha), an assembly hall (sabhamandapa) and a dance hall (nrityamandapa), and a tall spire above the sanctum crowned by a flagstaff. Surfaces are rich in carved relief, and the design uses projecting stone balconies, small domed pavilions and pierced-stone screens. The temple stands directly above the sea, and the shore is a large part of its setting.",
+  "rebuilding": "After Independence the government of India, at the urging of Sardar Vallabhbhai Patel, took up the reconstruction of the ruined shrine. The old structure was cleared in 1950 and a new temple was built to the design of the Sompura family of temple architects, led by Prabhashankar Sompura. The Shree Somnath Trust records that the Pran Pratishtha (consecration) was performed on 11 May 1951 by Dr Rajendra Prasad, then President of India. The trust now runs the temple, its pilgrim lodgings and a cluster of nearby sacred sites, including Bhalka Tirth, Dehotsarg Tirth and Prachi Tirth.",
+  "significance": "Somnath is the first of the twelve Jyotirlingas in the Shaiva canon and one of the best known Hindu pilgrimage places on the western coast. Its meaning is layered: it is a Shiva shrine, the Prabhasa tirtha of the Moon legend, and a Krishna pilgrimage site. Because of its long record of damage and restoration it is also a subject of historical debate and of modern commemoration, and readers will find quite different narratives in the sources. This atlas gives only what the cited sources establish.",
+  "ritualsNote": "The trust lists daily aarti and worship at the temple and offers services such as prasad and pooja booking through its official channels. At the Kartik Purnima fair, devotees hold that the moon god takes his place over the temple's spire at midnight during the special worship, an idea that ties the fair to the Soma legend.",
+  "variants": "Dates and the number of destructions vary between sources. The early 11th-century raid is documented in Persian chronicles but not in Sanskrit inscriptions from the site, and modern accounts interpret it differently.",
+  "nameDevanagari": "सोमनाथ मंदिर"
+}

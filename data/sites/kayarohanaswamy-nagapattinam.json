@@ -1,0 +1,189 @@
+{
+  "id": "kayarohanaswamy-nagapattinam",
+  "slug": "kayarohanaswamy-nagapattinam",
+  "name": "Kayarohanaswamy Temple, Nagapattinam",
+  "altNames": [
+    "Nagai Karonam",
+    "Kayarohaneswarar",
+    "Kayaroganeswarar",
+    "Kaaya Rohanam",
+    "Adi Kayarohanam",
+    "Tirunagaikkaaronam",
+    "Nagapattinam Kayarohanaswamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Kayarohanaswamy, also Sundara Vidangar/Thyagaraja)",
+    "Neelayadakshi (Nilayathakshi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project map pin 10.766386, 79.842694 - the identified temple witness",
+      "OpenStreetMap way 157749335, a large unnamed Hindu place_of_worship footprint (about 80 by 130 m) that contains the TN Temples pin; its centroid agrees within about 18 m",
+      "OpenStreetMap way 380822031, a temple pond about 133 m west-north-west (presumably the Pundarika Pushkarini)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Nagapattinam",
+    "district": "Nagapattinam",
+    "lat": 10.76639,
+    "lng": 79.84269,
+    "note": "Approximate, precinct-level: the OSM footprint is unnamed, so there is only one identified witness (TN Temples Project) contained in an unnamed mapped worship complex. The Wikipedia infobox point 10.77028, 79.84056 disagrees by 492 m and has no mapped worship feature beside it, so it is rejected. The previous pin, a midpoint of the two, moves about 254 m south-south-east."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Kayarohanaswamy Temple in Nagapattinam, Tamil Nadu, is a Chola-era Shaiva shrine administered by the HR&CE Department as Arulmigu Kayarohanaswamy Udanurai Neelayathatchiamman Temple (also registered as Adi Kayarohanam). Its presiding Shiva is Kayarohanaswamy and the goddess is Neelayadakshi, the blue-eyed one. The temple is counted the 82nd of the Tevaram-sung Shivasthalams on the Cauvery's southern bank and is one of the seven Sapta Vidanga shrines: its Thyagaraja, Sundara Vidangar, is said to dance the Vilathi Nadanam, like the waves of the sea - fitting for a temple beside the Bay of Bengal.",
+  "legend": [
+    {
+      "text": "The sage Pundarika, guided by the sage Kanva, worshipped here for release; Shiva embraced him so that his body, not merely his soul, ascended to Kailasa - hence Kaya-arohana, bodily ascent, and the lord's name.",
+      "attributedTo": "Sthala puranam, as retold by the TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "The king Muchukunda received seven Thyagaraja images from Indra; six were installed at Nagapattinam and five other delta shrines around Tiruvarur, this temple receiving the Sundara Vidangar of ruby.",
+      "attributedTo": "Sapta Vidanga tradition, as told by Dinamalar and the TN Temples Project"
+    },
+    {
+      "text": "The fisherman-devotee Adipaththa Nayanar, who threw back the sea's golden first catch, attained mukti here; his community still rests its dead at this temple's entrance with the lord's garlands.",
+      "attributedTo": "Periya Puranam tradition, as summarised by the TN Temples Project and Dinamalar"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tevaram period (traditionally c. 6th-8th century)",
+        "text": "Two decads of Sambandar (1.84 and 2.116), four of Appar (4.71, 4.104, 5.83 and the Thiruthandakam 6.22) and one of Sundarar (7.46, the gift-hymn of pearls and diamond ornaments) address the shrine as kadal-nagai karonam - all three premier Nayanmars, verified in the opened Tamil e-texts.",
+        "confidence": "certain",
+        "sources": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "era": "Medieval Chola to Pandya",
+        "text": "The structural temple is medieval Chola; inscriptions here are said to cite Rajaraja I, Rajadhiraja I (a Nataraja murti) and Kulottunga III, with Pandya records - secondary reports, not verified against published epigraphy this pass.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Cult origins (attributed)",
+        "text": "Secondary accounts attribute the shrine's earliest foundation to Lakulisa Pasupata followers and note Karonam twin-shrines at Kumbakonam and Kanchipuram; this is scholarly attribution, not documentation.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Visakam wedding festival (May-June)",
+    "Adi Pooram (July-August), grand, with an earthen-pot ratha for the goddess",
+    "Avani-Ayilyam: Adipaththa Nayanar guru puja with the golden-fish catamaran re-enactment",
+    "Aipasi Annabishekam, Tirukkartikai and Maha Shivaratri",
+    "Sundarar's horse-carriage festival"
+  ],
+  "visiting": {
+    "howToReach": "In Nagapattinam town about 2 km from the bus stand and near the railway station; Tiruchirappalli is the nearest airport.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14608"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kayarohanaswami Temple, Nagapattinam",
+      "url": "https://en.wikipedia.org/wiki/Kayarohanaswami_Temple,_Nagapattinam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Kayarohaneswarar, Nagapattinam",
+      "url": "https://tntemplesproject.in/2019/12/20/kayarohaneswarar-nagapattinam-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Arulmigu Kayarohanaswamy Udanurai Neelayathatchiamman Temple [TM014608]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14608",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Sri Kayaroganeswarar Temple, Nagapattinam (Dinamalar page 205)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=205",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Tevaram, Sambandar decads 1.84 and 2.116 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0151.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (pmuni0151; also pmuni0162 for 2.116)"
+    },
+    {
+      "title": "Tevaram, Sambandar decad 2.116 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0162.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tevaram, Appar decads 4.71 and 4.104 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0182.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tevaram, Appar decad 5.83 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0188.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tevaram, Appar Thiruthandakam 6.22 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0192.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tevaram, Sundarar decad 7.46 (Tamil e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0207.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "OpenStreetMap way 157749335: Hindu place of worship, Nagapattinam",
+      "url": "https://www.openstreetmap.org/api/0.6/way/157749335",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; unnamed footprint containing the temple pin)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the HR&CE temple page (official, TM014608: the full joint name with the goddess, the Adi Kayarohanam registration, the 82nd south-bank sthalam, the Saptavidangar standing, timings), the TN Temples Project and Dinamalar pages (secondary), and six Project Madurai Tamil e-texts in which all seven relevant decads were read in the original with their verse numbers - the all-three-Nayanmar standing, previously an open question against a primary list, is now text-verified (the Sapta Vidanga dance form Vilathithanam is HR&CE-confirmed). Coordinates: precinct-level approximate, because the mapped OSM worship footprint is unnamed and the only identified witness is the TN Temples pin it contains; the Wikipedia point 492 m away with no mapped feature beside it is rejected with reasoning. The Chola/Pandya inscription attributions and the Lakulisa foundation remain secondary reports and stay traditional; no epigraphy was opened. Failed fetches recorded: the Kausalya Hart English translation URL (404), several Project Madurai files opened with zero relevant decads (the search space), and empty photon results for every name variant.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian complex with a five-tier raja gopuram and separate vimanas for Shiva and Neelayadakshi, her shrine chariot-shaped with its own flagstaff. Notable images include an in-line Navagraha ensemble, the five-faced ten-armed Herambha Ganapati, the Nagabharana Vinayaka, Kala Samhara Bhairava on his lion mount and the twin-gazed Irattai Parvai Nandi, besides the jiva-samadhi of Azhuguni Siddhar. The small ruby Vidanga lingam rests in the Thyagaraja shrine, whose festival images show alankara of Thyagaraja's hand and foot.",
+  "significance": "A Paadal Petra Sthalam sung by all three premier Nayanmars and the Nagapattinam seat of the Sapta Vidanga cult; the goddess is honoured as one of the five stages-of-life Devis, and the temple anchors the twelve-shrine Nagai 12 circuit.",
+  "ritualsNote": "HR&CE hours are 06:00-12:00 and 16:30-21:00; Mohini-Vishnu accompanies Shiva on pradosham days, and the lord bathes in the sea on Masi Magam.",
+  "variants": "The singers are all three Nayanmars (not Alvars): Sambandar in decads 1.84 (verses 904-914) and 2.116 (1256-1266), Appar in 4.71, 4.104, 5.83 and 6.22, and Sundarar in 7.46 - Dinamalar's infobox crediting only Sambandar is incomplete. HR&CE and Dinamalar number the shrine the 82nd Shivasthalam on the Cauvery's southern bank. The Vidanga lingam is described as ruby and the Thyagaraja murti as lapis lazuli. Timing variants differ slightly between HR&CE and Dinamalar; the official page is followed. Historical names include Nagai Karonam and Tirunagaikkaaronam; the HR&CE variant is Adi Kayarohanam; Dinamalar spells the lord Kayaroganeswarar."
+}

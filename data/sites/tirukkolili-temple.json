@@ -1,0 +1,122 @@
+{
+  "id": "tirukkolili-temple",
+  "slug": "tirukkolili-temple",
+  "name": "Tirukkolili Temple",
+  "altNames": [
+    "Tirukkuvalai",
+    "Thirukuvalai",
+    "Thirukkolili",
+    "Brahmapureeswarar Temple, Thirukkuvalai",
+    "Kolilinathar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Brahmapureeswarar, Kolilinathar)",
+    "Parvati (Vandamar Poonkuzhali)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (10.6314, 79.7203)",
+      "TN Temples Project embedded map (10.63159, 79.72004)",
+      "OpenStreetMap village node 6297963828 for Tirukkuvalai (10.63166, 79.72042; about 33 m - village-level witness)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tirukkuvalai",
+    "district": "Nagapattinam",
+    "lat": 10.6315,
+    "lng": 79.7202,
+    "note": "Downgraded from the seed's 'exact': the temple itself is not a mapped OSM feature (Photon returns nothing for Tirukkuvalai; an amenity search in the bounding box found no mapped temple), so the pin is the village centre, agreed by all sources within about 120 m, and stays approximate."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Brahmapureeswarar temple at Tirukkuvalai (the Tevaram's Tirukkolili) in Nagapattinam district is a Paadal Petra Sthalam sung by all three Nayanmars and one of the seven Sapta Vidanga shrines, where the emerald Vitanka lingam of Avani Vidangar is said to dance the Bhringa natanam and the nine planets are said to have been freed of their afflictions.",
+  "legend": [
+    {
+      "text": "Brahma, cursed for falsely claiming to have seen the top of the pillar of fire, dug the Brahma Tirtha here and made a lingam of sand to seek pardon; the sand lingam must remain covered during worship - a kuvalai (vessel) is used - and the town's name is explained from that covering. The nine planets are said to have been absolved of their dosha here, which is why the shrine is sought for planetary relief; Bhima's Brahmahati from the killing of Bakasura and the worship of Agastya, Muchukunda and the Pandavas are also told of the place.",
+      "attributedTo": "Sthala purana tradition, as recorded by the TN Temples Project and Shaivam.org"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola to Pandya (inscriptions)",
+        "text": "Nineteen inscriptions are reported at the temple, of the Chola and Pandya periods; attributions differ by source - the TN Temples Project names Kulottunga Chola I and Sundara Pandiyan, Shaivam.org lists Rajaraja, Rajadhiraja, Kulottunga III, Rajendra III and two later Pandyas, and an encyclopedic account gives Jatavarman Sundara Pandyan I. The inscriptions call the deity 'Thirukkoli Udaiya Nayanar' and the processional Thyagesar 'Avanividanga Thyagar'; none was read.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sundarar Utsavam on Masi Magam, three days, with the paddy procession and theerthavari at the Chandra teertham",
+    "Karthigai Sundays at the Brahma Tirtha, Thai Poosam and the Margazhi Agastya teertham observances"
+  ],
+  "visiting": {
+    "howToReach": "About 19 km from Tiruvarur on the Tiruvarur-Ettikkudi road (accounts give 15 to 30 km), in the Kaveri delta.",
+    "bestSeason": "November to February."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Brahmapureeswarar, Tirukkuvalai (TN Temples Project)",
+      "url": "https://tntemplesproject.in/2019/12/21/brahmapureeswarar-tirukkuvalai-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Thirukkolili Brahmapureeswarar sthala puranam (Shaivam.org)",
+      "url": "https://www.shaivam.org/hindu-hub/temples/place/272/thirukkolili-brahmapureeswarar-temple",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Shaivam.org"
+    },
+    {
+      "title": "Tevaram, Tirumurai 7 part 1 (Sundarar 7.20)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0207.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tevaram, Tirumurai 1 part 1 (Sambandar 1.62)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0150.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tevaram, Tirumurai 5 part 2 (Appar 5.56-5.57)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0188.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Brahmapureeswarar Temple, Thirukkuvalai",
+      "url": "https://en.wikipedia.org/wiki/Brahmapureeswarar_Temple,_Thirukkuvalai",
+      "type": "lead",
+      "accessed": "2026-11-22",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Relaunched after a rate-limit death; completed on the single relaunch. Verified from the TN Temples Project, Shaivam.org and the Project Madurai Tevaram e-texts (verse-level for Sambandar 1.62, Appar 5.56-5.57 and Sundarar 7.20; TM6 was not exhaustively grepped - Appar's presence already established - recorded as an honest limit). NO OFFICIAL PAGE EXISTS: two HR&CE searches found no listing (the temple is administered by the Dharmapuram Adheenam), TN Tourism and Incredible India have no page - all recorded; the two-substantive-source bar is met by TNTP + Shaivam + the primary corpus text. SAPTA VIDANGA CONFIRMED: Avani Vidangar with the Bhringa natanam and the maragatha lingam, per TNTP and Shaivam.org, matching the Thirunallar trust's list naming this member Tirukkuvalai/Tirukkolili. COORDINATE DOWNGRADED exact to approximate (temple unmapped; village node the nearest witness). CORRECTIONS: goddess spelling fixed; king attributions recorded as differing; goddess-shrine orientation left unresolved. Corpus: all three Nayanmars confirmed, as the seed held.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "A five-tier rajagopuram and three prakarams enclose the sanctum and the Somaskanda (Avanividangar) shrine that stands parallel to it; there are three Chandikeswara images, sculpted pillars, an Agastya lingam between the shrines, and Pakasura and Brahmahati reliefs on the gopuram. The sthala tree is the therku (thetra) tree, the tank the Brahma Tirtha (with five further teerthams listed by Shaivam.org), and the Vinayaka is called Thyaga Vinayakar in one account and Hemakantha (Sivaloka) Vinayagar in another - recorded as a variant.",
+  "significance": "One of the seven Sapta Vidanga shrines - Avani Vidangar here, whose dance is the Bhringa (bee) natanam, with the emerald (maragatha) lingam - and a Paadal Petra Sthalam of the Kaveri delta sung by all three Nayanmars: Sambandar's patikam 1.62, Appar's 5.56 and 5.57, and Sundarar's 7.20 with its Kundaiyur paddy episode named in the verses; Paranadeva Nayanar's 11.24.49 and the Periya Puranam passages also carry the place. The shrine is sought for Navagraha dosha parihara, the planets being set facing south in a line.",
+  "variants": "GODDESS NAME CORRECTED: Vandamar Poonkuzhali (the encyclopedic 'Vadar Poonguzhali' is a corruption); her shrine's orientation is east per the TN Temples Project against west per encyclopedic text - unresolved. KING ATTRIBUTIONS for the inscriptions differ by source (Kulottunga I vs Kulottunga III among them) - recorded, not resolved. The seed's 'exact' coordinate is downgraded to approximate (the temple is unmapped in OSM). Distances to Tiruvarur vary 15/19/30 km across sources. This is the Tevaram Tirukkolili at Tirukkuvalai - the Sapta Vidanga lists name the member either Tirukkuvalai or Tirukkolili for this same shrine.",
+  "rebuilding": "A ninth-century Chola stone core with Pandya and Vijayanagara-Nayak expansion is the published account; a 1999 kumbhabhishekam circulates in lead-quality listings only. The temple is administered by the Dharmapuram Adheenam (no HR&CE page exists - see notes).",
+  "ritualsNote": "On new-moon days the sand lingam's worship is said to be performed with sambrani alone; an annual Muchukundarchana is kept."
+}

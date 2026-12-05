@@ -1,0 +1,65 @@
+{
+  "id": "sun-temples",
+  "slug": "sun-temples",
+  "name": "Sun Temples of India",
+  "altNames": [],
+  "traditions": [
+    "saura"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of five historic and living Surya (Sun) temples across India — Konark in Odisha, Modhera in Gujarat, Martand in Jammu and Kashmir, Arasavalli in Andhra Pradesh and Suryanar Koil in Tamil Nadu.",
+  "members": [
+    {
+      "siteSlug": "konark-sun-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "modhera-sun-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "martand-sun-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "arasavalli-sun-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "suryanar-koil",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sun Temple, Konark (World Heritage)",
+      "url": "https://asi.nic.in/pages/WorldHeritageSunTempleKonark",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Modhera Sun Temple",
+      "url": "https://gujarattourism.com/north-zone/mehsana/sun-temple-modhera.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Gujarat Tourism, Government of Gujarat"
+    },
+    {
+      "title": "Arasavilli Sun Temple",
+      "url": "https://srikakulam.ap.gov.in/tourist-place/arasavilli/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Srikakulam District, Government of Andhra Pradesh"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened Archaeological Survey of India (Konark World Heritage), Gujarat Tourism (Modhera), and Srikakulam District (Arasavalli) pages, together with all five verified member records (which also incorporate Stein's Rajatarangini for Martand and Balasubrahmanyam's Later Chola Temples for Suryanar Koil).",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Saura worship — the veneration of Surya as visible cosmic sovereign and healer — produced some of medieval India's boldest stone temple architecture alongside enduring regional shrines. Three entries here are celebrated archaeological monuments: Karkota ruler Lalitaditya Muktapida's eighth-century peristyle limestone ruin of Martand above Anantnag in Kashmir; the Chaulukya (Solanki) sandstone sanctuary and stepped Surya Kund built in 1026–1027 CE under Bhima I at Modhera in Gujarat; and Eastern Ganga king Narasimhadeva I's monumental thirteenth-century 24-wheeled stone solar chariot at Konark on the Bay of Bengal.\n\nAlongside those three protected monuments, two southern sanctuaries continue full daily liturgy: Arasavalli in Srikakulam district of coastal Andhra Pradesh (with early Eastern Ganga roots and eighteenth-century rebuilding) and Suryanar Koil near Aduthurai in Tamil Nadu, founded under Kulottunga Chola I around 1100 CE as the head of the Kaveri-delta Navagraha circuit.",
+  "significance": "Distinguished between non-living heritage monuments (Konark, Modhera, Martand) and active liturgical temples (Arasavalli and Suryanar Koil), these five sites highlight solar-equinox alignments, Ratha Saptami and Makara Sankranti/Pongal festivities, and the regional diversity of Indian Saura architecture.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not a fixed traditional list. Other historic Surya sanctuaries in India — such as Deo Sun Temple in Bihar (famed for Chhath Puja), Katarmal in Almora (Uttarakhand), Dakshinaarka at Gaya, Brahmanya Dev at Unao and Multan's ancient Aditya tradition — lie outside the current five-site selection."
+}

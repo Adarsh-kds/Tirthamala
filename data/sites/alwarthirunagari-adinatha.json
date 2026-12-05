@@ -1,0 +1,95 @@
+{
+  "id": "alwarthirunagari-adinatha",
+  "slug": "alwarthirunagari-adinatha",
+  "name": "Adinatha Perumal Temple, Alwarthirunagari",
+  "altNames": [
+    "Thirukkurugur",
+    "Thirukurugur",
+    "Alwarthirunagiri",
+    "Azhvartirunagari",
+    "Adinathar Temple",
+    "Aadhinatha Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Adinatha Perumal (Polindhu Ninra Piran, Vishnu)",
+    "Adinathavalli / Adinathanayaki Thayar",
+    "Thirukkurugur Nayaki / Gurukurnachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project temple-specific direction target8.607228,77.937922: https://tntemplesproject.in/2016/12/23/aadinatha-perumal-azhvartirunagari-thoothukudi/, checked2026-10-31.",
+      "Original temple photograph by Madhavan A,25January2026, camera8.608276,77.938704: https://commons.wikimedia.org/wiki/File:Alwarthirunagari_Perumal_Temple_36.jpg, checked2026-10-31. Camera is approximately145m from the guide point; it corroborates the temple precinct, not a sanctum."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Alwarthirunagari",
+    "district": "Thoothukudi",
+    "lat": 8.60723,
+    "lng": 77.93792,
+    "note": "Temple-precinct point from the illustrated guide, corroborated by an independent geotagged temple photograph. HR&CE confirms the town, riverbank setting and district. Exact denotes the identified temple site, not survey-grade precision or an entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Adinatha Perumal Temple at Alwarthirunagari, also called Thirukkurugur, is a Vishnu shrine in Thoothukudi district. It belongs to the Divya Desam and Nava Tirupati traditions and is closely associated with Nammalvar. [1, 2]",
+  "legend": [
+    {
+      "text": "The official temple history says Vishnu appeared here before Brahma sought a place for penance and then instructed him as a guru. It connects this account with the names Adinatha and Thirukkurugur. The temple also preserves the story of the child Nammalvar meditating beneath a tamarind tree until Madhurakavi approached him. [1]",
+      "attributedTo": "Thirukkurugur sthala-purana and Nammalvar tradition recorded by HR&CE"
+    }
+  ],
+  "history": {
+    "periods": [],
+    "notes": "The official description establishes the shrine and its Nammalvar association, but does not establish a construction year for the surviving buildings. The sacred origin stories are therefore kept separate from architectural chronology. [1]"
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Alwarthirunagari lies on the Tirunelveli-Tiruchendur route, on the southern side of the Tamiraparani. The temple guide places it about six kilometres from Srivaikuntam. [1, 2]",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38199"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Athinathar Alwar Temple, TM038199: official description and sacred history",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=38199",
+      "type": "official",
+      "publisher": "Tamil Nadu HR&CE Department",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Aadinatha Perumal, Azhvartirunagari: illustrated guide and map target",
+      "url": "https://tntemplesproject.in/2016/12/23/aadinatha-perumal-azhvartirunagari-thoothukudi/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alwarthirunagari Perumal Temple36: original geotagged photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Alwarthirunagari_Perumal_Temple_36.jpg",
+      "type": "primary",
+      "publisher": "Madhavan A / Wikimedia Commons",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Athinathar Alwar Temple: official deity and location description",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38199",
+      "type": "official",
+      "publisher": "Tamil Nadu HR&CE Department",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Cross-checked identity, Thoothukudi district, Vishnu and consort names, Nammalvar and tamarind-tree tradition using official HR&CE TM038199 and illustrated guide. Primary original2026photo independently supports temple locality within145m of guide point; exact means precinct reference, not sanctum or entrance. Removed duplicated significance prose, unsupported construction implications, unverified numerical ranking and festival timetable. Both HR&CE pages are one institutional source. No primary hymn edition collated. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The sacred tamarind tree is an important feature of the precinct. HR&CE identifies separate sanctuaries for Adinatha, the goddesses and Nammalvar, including the saint's processional image. The presence of the poet-saint within the temple explains why worship and literary remembrance are closely linked here. [1]",
+  "significance": "The temple is one of the nine Nava Tirupati shrines around the Tamiraparani and one of the 108 Divya Desams. Its association with Nammalvar gives Thirukkurugur a central place in Sri Vaishnava devotional memory. [2]",
+  "nameNative": "திருக்குருகூர்",
+  "ritualsNote": "Nammalvar is honoured within the temple alongside the worship of Vishnu. Consult the official HR&CE portal for current puja and festival arrangements. [1]"
+}

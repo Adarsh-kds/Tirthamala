@@ -1,0 +1,60 @@
+{
+  "id": "thiruppaarkadal",
+  "slug": "thiruppaarkadal",
+  "name": "Thiruppaarkadal (Ocean of Milk)",
+  "altNames": [
+    "Tirupparkatal",
+    "Thiruparkadal",
+    "Kshira Sagara",
+    "Kshirabdhi"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Ksheerabdhinatha (Parkadalnathan, Ksheerapthi Nathan) Perumal",
+    "Kadal Magal Nachiyar",
+    "Sri Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "unverified",
+    "coordinateSources": [],
+    "note": "Celestial abode with no earthly location; country is a schema placeholder."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "stub",
+  "summary": "Thiruppaarkadal, the Ocean of Milk where Vishnu reclines on Adisesha, is counted among the 108 Divya Desams as a celestial abode and has no earthly location.",
+  "legend": [],
+  "history": {
+    "periods": []
+  },
+  "festivals": [],
+  "visiting": {},
+  "images": [],
+  "sources": [
+    {
+      "title": "Divya Desam (list of the 108 temples)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Thiru Paarkadal (Sri Ksheerapthi Nathan)",
+      "url": "https://www.divyadesam.com/hindu/temples/paarkadal.shtml",
+      "type": "secondary",
+      "publisher": "Divyadesam.com",
+      "accessed": "2026-10-05"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "notes": "Created from the Divya Desam list research; details unverified. Non-earthly Divya Desam (Kshira Sagara); traditionally not located on earth. Kept as a placeholder entity, kind site, no coordinates. | Exact-data pass 2026-10-05 (agent 4B-2): Identity: not the Thirupalkadal Sreekrishnaswamy Temple (Kerala) nor the Thiruparkadal Nambi shrine at Thirukkurungudi (separate temples with similar names). No coordinates by design; kept unverified. Alvar count in the source (twelve stated, ten listed) is inconsistent.",
+    "lastChecked": "2026-10-05"
+  },
+  "nameNative": "திருப்பாற்கடல்",
+  "significance": "One of the two celestial Divya Desams. Divyadesam.com lists ten Alvars with 50 pasurams (Periyalvar, Andal, Kulasekhara, Thirumazhisai, Thondaradippodi, Thirumangai, Poigai, Bhoothath, Pey and Nammalvar) although it states twelve."
+}

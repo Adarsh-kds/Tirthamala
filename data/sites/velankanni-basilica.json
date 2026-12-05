@@ -1,0 +1,197 @@
+{
+  "id": "velankanni-basilica",
+  "slug": "velankanni-basilica",
+  "name": "Basilica of Our Lady of Good Health, Velankanni",
+  "altNames": [
+    "Velankanni Church",
+    "Vailankanni Basilica",
+    "Basilica of Our Lady of Good Health, Velankanni",
+    "Our Lady of Good Health Shrine",
+    "Vailankanni Shrine",
+    "Velankanni Matha Koil",
+    "Annai Velankanni"
+  ],
+  "kind": "church",
+  "traditions": [
+    "christian"
+  ],
+  "deities": [
+    "Virgin Mary, honoured as Our Lady of Good Health / Annai Velankanni"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Independently mapped main basilica building, OpenStreetMap way672541959, https://mapcarta.com/W672541959 :10.68025,79.84964.",
+      "GCatholic church894, https://gcatholic.org/churches/asia/0894 :full Plus Code7J2XMRJX+4J, decoded cell centre10.6803125,79.8490625, approximately63m west of the selected building reference."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Velankanni",
+    "district": "Nagapattinam",
+    "lat": 10.68025,
+    "lng": 79.84964,
+    "note": "Main historic basilica reference, corroborated by the separately published Catholic church-location record. Exact denotes the identified church site, not a surveyed altar or entrance. The Morning Star Church and other chapels are separate buildings in the wider pilgrimage complex."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Basilica of Our Lady of Good Health at Velankanni is a Roman Catholic Marian shrine on Tamil Nadu's Bay of Bengal coast, within the Diocese of Thanjavur. It brings together local apparition traditions, a documented church history and pilgrimage by Christians and people of other faiths.",
+  "legend": [
+    {
+      "text": "The founding traditions tell of Mary appearing to a boy carrying milk and to a boy selling buttermilk who is healed and sent with a request for a chapel. A third account concerns Portuguese sailors saved during a storm, who promise a church in thanksgiving. The diocese explicitly identifies these as oral traditions. They explain the shrine's religious memory without establishing exact dates for the encounters.",
+      "attributedTo": "Diocese of Thanjavur's shrine history and the traditional accounts discussed in Catholic field research"
+    },
+    {
+      "text": "The Vatican's 2024 letter interprets the milk offered by the boy as a sign of generosity and describes the sailors' vow as part of the shrine's tradition. Miraculous healing and protection are presented here as matters of belief and testimony, not independently demonstrated historical or medical findings.",
+      "attributedTo": "Dicastery for the Doctrine of the Faith, letter of1August2024"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Seventeenth-century chapel evidence",
+        "text": "The diocesan history cites a chronicle composed in 1630–1635 and a 1642 letter mentioning a Christian centre and chapel at Vailankanni. The Indian Franciscans' historical account also identifies the 1630–1635 chronicle as early documentary evidence. These references support a chapel before the present basilica, without independently dating every apparition narrative.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Parish chronology",
+        "text": "Parish-priest lists are commonly dated from 1771. The Franciscan account cautions that the exact date of formal parish establishment is not securely determined. The year is therefore retained as a reported administrative milestone, not the construction date of the first chapel.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "1933 and later building expansion",
+        "text": "The diocese records a spacious Gothic church built in 1933 under Fr.Sebastiao Xavier de Noronha. A two-level extension followed in the 1970s. Academic fieldwork gives 1974 for that extension while the diocesan summary gives 1975; the broader period is used here.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "3 November 1962: minor-basilica title",
+        "text": "John XXIII's apostolic letter Salutem supplicibus, dated 3 November 1962 and published in Acta Apostolicae Sedis 56(1964), pages 258–259, grants the church the dignity and privileges of a minor basilica. The primary document resolves the decree date despite 1963 appearing in a later diocesan summary. It does not itself date the original apparition accounts.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "2004 tsunami and relief",
+        "text": "The diocese describes relief and shelter for people affected by the 26 December 2004 tsunami. Academic fieldwork records the loss of life around the shrine. The disaster belongs to the area's human history and should not be reduced to an unqualified claim that no harm occurred there.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "era": "2013 Morning Star Church",
+        "text": "The diocese records the blessing and opening of the Morning Star Church by Cardinal Fernando Filoni during the basilica jubilee celebrations in February 2013. This is a later building within the pilgrimage setting, distinct from the historic basilica identified by the map point.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1 August 2024 Vatican letter",
+        "text": "Cardinal Victor Manuel Fernandez wrote to the Bishop of Thanjavur with Pope Francis's approval, affirming the shrine's spiritual fruits and welcoming character, including for non-Christian pilgrims. The letter is explicit support for this place of faith. Its wording should not be expanded into a separate formal ruling on the supernatural origin of every founding story.",
+        "confidence": "certain",
+        "sources": [
+          4
+        ]
+      }
+    ],
+    "notes": "Documented institutional milestones and construction campaigns are distinguished from oral tradition. The cited early chronicles and letters are reported through the diocese and Franciscan history; their original manuscripts were not separately examined. The basilica decree itself was checked in the Vatican's official published acts."
+  },
+  "festivals": [
+    "Annual feast and novena, opening with flag-hoisting on 29 August and culminating on 8 September, the Nativity of Mary"
+  ],
+  "visiting": {
+    "bestSeason": "The annual feast is a major pilgrimage period and can be crowded. Consult the shrine's current notices when choosing dates.",
+    "howToReach": "Velankanni is a coastal town in Nagapattinam district, reached by road and served by its own railway station. Check current train operation and local transport. Identify whether you need the historic basilica, tank church or Morning Star Church before arranging the final approach. Use the shrine administration's published contact and programme for present visiting arrangements.",
+    "officialUrl": "https://vailankannishrine.net/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Salutem supplicibus, 3 November 1962: minor-basilica grant, AAS 56(1964), pp.258–259",
+      "url": "https://www.vatican.va/archive/aas/documents/AAS-56-1964-ocr.pdf",
+      "type": "primary",
+      "publisher": "Holy See, Acta Apostolicae Sedis",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Diocese of Thanjavur history: Marian shrine at Vailankanni",
+      "url": "https://tanjorediocese.org/front/history",
+      "type": "official",
+      "publisher": "Diocese of Thanjavur",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Franciscan roots in Nagapattinam and Velankanni",
+      "url": "https://www.franciscansindia.com/about-us/franciscans-in-velankanni",
+      "type": "official",
+      "publisher": "Order of Friars Minor, Province of St.Thomas the Apostle, India",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Velankanni Mata, India's Blessed, and Blessing, Mother",
+      "url": "https://www.catholicsandcultures.org/velankanni-mata-indias-blessed-and-blessing-mother",
+      "type": "primary",
+      "publisher": "Thomas M.Landy, Catholics & Cultures, College of the Holy Cross; fieldwork 2014 and 2019",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "The love of Mary at Vailankanni: letter to the Bishop of Thanjavur, 1 August 2024",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240801_lettera-vescovo-tanjore_en.html",
+      "type": "primary",
+      "publisher": "Dicastery for the Doctrine of the Faith, Holy See",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Velankanni",
+      "url": "https://nagapattinam.nic.in/tourist-place/velankanni/",
+      "type": "official",
+      "publisher": "Nagapattinam District Administration, Government of Tamil Nadu",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Basilica of Our Lady of Good Health: church 894 and location Plus Code",
+      "url": "https://gcatholic.org/churches/asia/0894",
+      "type": "secondary",
+      "publisher": "GCatholic.org",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Basilica of Our Lady of Good Health: OSM church-building way 672541959",
+      "url": "https://mapcarta.com/W672541959",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap contributors",
+      "accessed": "2026-11-07"
+    },
+    {
+      "title": "Shrine Basilica of Our Lady of Health: administration and visitor programme",
+      "url": "https://vailankannishrine.net/",
+      "type": "official",
+      "publisher": "Shrine Basilica of Our Lady of Health, Vailankanni",
+      "accessed": "2026-11-07"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Vatican original1962 minor-basilica grant in AAS56(1964) printed258–259, PDF indices257–258; operative grant and closing3NovemberMCMLXII checked, not merely index. This resolves1963 in diocesan history. Original2024 DDF letter read: support for spiritual fruits/devotion, not invented separate supernatural-origin decree. Official diocese, Franciscan historical discussion, district and independent Landy fieldwork support expanded TierA narrative; originals of early chronicles not claimed examined.1771 parish-list date qualified;1933 church and1970s extension supported,1974/1975 variant retained. No miracle/health guarantee or largest/crowd-count claims. Main basilica pin10.68025,79.84964 from OSM building672541959 agrees within63m with separately published GCatholic full Plus Code7J2XMRJX+4J; exact site, not altar/entrance. Wider Morning Star/tank buildings distinguished. Official shrine AboutUs body is JS-empty; contact/site identity visible, not cited for construction. Evidence: research/five-sites-thirukkurungudi-to-velankanni-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "Nagapattinam district describes a Gothic church with white walls and contrasting red-tiled roof areas, together with a later two-storey extension. The wider complex includes other chapels, devotional spaces and facilities for pilgrims. Thomas M.Landy's fieldwork distinguishes the main basilica from the tank church, associated with an apparition tradition, and describes a museum of offerings commemorating favours believed to have been received. These buildings and devotional objects serve different purposes; a single point cannot represent all their entrances.",
+  "significance": "Our Lady of Good Health is also addressed as Annai Velankanni, the Mother of Velankanni. Both the district account and academic research describe pilgrimage across religious boundaries. The Vatican's 2024 letter recognises this welcome while explaining it in Catholic terms. Participation by people from different traditions does not require presenting their beliefs as identical. The Marian title, the church's minor-basilica rank and the historical assessment of apparition accounts are related but distinct subjects.",
+  "rebuilding": "The present pilgrimage landscape developed through repeated enlargement. The 1933 church,1970s extension and 2013 Morning Star Church are separate stages. The progression from a small chapel to a major pilgrimage centre does not by itself establish an exact original foundation year.",
+  "ritualsNote": "The feast includes Mass, the Rosary, novena prayers and processions. Landy's observed pilgrimages in 2014 and 2019 document family worship, devotional offerings and participation in the flag ceremonies. Some pilgrims undertake demanding bodily practices, but these are descriptions of devotion, not requirements for visitors. Mass is celebrated in several languages; use the shrine's current programme to confirm language, time and location rather than treating a historical account as today's schedule.",
+  "variants": "Founding apparition dates vary and are not imposed as historical chronology. A diocesan summary gives 1963 for basilica status, but the original papal document is dated 3 November 1962. Sources also differ between 1974 and 1975 for the two-level extension, so its construction is described as 1970s. The 2024 Vatican letter supports the shrine and its devotion; it does not provide a separate formal ruling on the origin of every apparition account."
+}

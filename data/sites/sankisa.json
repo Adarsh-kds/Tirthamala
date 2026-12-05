@@ -1,0 +1,151 @@
+{
+  "id": "sankisa",
+  "slug": "sankisa",
+  "name": "Sankisa",
+  "altNames": [
+    "Sankasya",
+    "Samkasya",
+    "Sankissa",
+    "Sankasia",
+    "Sankisa Basantpur"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 10789359607 - a Burmese-mapped place of worship at the monument core, named in the map data as the Buddha's descent place: 27.33409, 79.27141 - the adopted pin",
+      "The Wikipedia infobox value 27.33389, 79.27111 - about 36 m south-west, agreeing closely",
+      "The OSM map extract of the site - the mound, the Sariputta shrine node about 470 m east-south-east, the Myanmar vihara about 1 km north-north-east, and the village core about 630 m north, the geometry that confirms the pin sits at the shrine-and-mound core rather than the village"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Sankisa Basantpur",
+    "district": "Farrukhabad",
+    "lat": 27.33409,
+    "lng": 79.27141,
+    "note": "Approximate: the pin is the mapped descent-shrine node at the monument core with one independent close witness (the infobox value, 36 m) - one short of the exact bar's two, the basis disclosed (GeoNames carries no Sankissa entry at all - a negative recorded). The pin moves about 36 m east-north-east from the seed's infobox value onto the mapped feature; it marks the shrine and mound core of the protected remains, not the village. No other atlas record is nearby - the eight-great-places siblings all lie hundreds of kilometres away - so the generic >100 m guard applies and is trivially held."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Sankisa, ancient Sankasya, lies in the village of Sankisa Basantpur in Farrukhabad district, Uttar Pradesh, on the north bank of the Kali Nadi - the old Ikkhumati - between Kampil and Kannauj. Buddhist tradition remembers it as the place where the Buddha descended from the Trayastrimsa heaven, the Heaven of the Thirty-Three, after spending the rains retreat there teaching the Abhidhamma to his mother Maya. Its remains - a stupa mound and an Ashokan pillar crowned by its surviving elephant capital - and its living Burmese monastery make it one of the Eight Great Places of Buddhist tradition.",
+  "legend": [
+    {
+      "text": "After the Twin Miracle at Sravasti, the Buddha passed the rains in the Trayastrimsa heaven teaching his mother; he descended at Sankisa's gate by three stairways - jewels for the Buddha in the middle, gold for the gods, silver for Brahma - on the Mahapavarana day, where Sariputta first welcomed him. Only seven steps remained visible to later generations.",
+      "attributedTo": "The Pali commentaries (the Dhammapada-atthakatha and Sutta Nipata commentary), summarised by Malalasekera's dictionary"
+    },
+    {
+      "text": "Faxian's telling varies the sides - Brahma's silver steps on the right, Sakra's purple-gold on the left - and adds that king Ashoka dug for the steps' ends without finding their bottom.",
+      "attributedTo": "Faxian, early fifth century CE, in James Legge's translation (the primary text opened)"
+    },
+    {
+      "text": "The city gate is one of the 'unchangeable' spots of the world - where every Buddha descends after teaching his mother.",
+      "attributedTo": "The Buddhavamsa and Majjhima Nikaya commentaries, via Malalasekera"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The descent (tradition)",
+        "text": "The descent event itself belongs to tradition; the monuments came centuries later.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "3rd century BCE (Mauryan)",
+        "text": "An Ashokan pillar stood here - its ELEPHANT capital survives on the site, under a protective roof, one of the few Ashokan capitals still on its own ground. Faxian credits Asoka with the vihara over the steps, a standing image and the pillar with Buddha images let into its four sides (the pilgrim describes a LION atop the pillar - the variant between what he saw or records and the surviving capital is carried, not reconciled).",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "5th century CE: Faxian",
+        "text": "Faxian found perhaps a thousand monks and nuns living from a common store - mahayana and hinayana together - with topes, a bathing-house and the seven visible steps.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "7th century CE: Xuanzang",
+        "text": "The Chinese pilgrims found the three ladders of brick and stone still commemorated but nearly sunk in the earth (Xuanzang via Beal, as cited by the opened accounts - his translation not opened directly, disclosed).",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "The modern village",
+        "text": "Cunningham explored the site in 1842 (a lead-account figure); excavations are reported to have yielded few artefacts, and the village now keeps Burmese-built shrines and a monastery.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "By road from Farrukhabad or Fatehgarh; about 250 km - a four-and-a-half-hour drive - from Kanpur, the nearest major city. Facilities are modest."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "A Record of Buddhistic Kingdoms, chapter XVII (Faxian, tr. Legge 1886)",
+      "url": "https://www.gutenberg.org/cache/epub/2124/pg2124.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Gutenberg (the pilgrim's own eyewitness account opened in full: the descent from the Trayastrimsas, the three stairways with his side-assignment variant, the seven remaining steps, the thousand monks and nuns of both schools, Asoka's vihara and pillar with the lion he records)"
+    },
+    {
+      "title": "Sankassa (Dictionary of Pali Proper Names)",
+      "url": "http://www.palikanon.com/english/pali_names/sa/sankassa.htm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Malalasekera's dictionary at palikanon.com (the Pali commentarial tradition with its citations: the Tavatimsa framing, Sakka's three ladders with the commentaries' side assignment, the Mahapavarana day, Sariputta first to welcome, the unchangeable-spot tradition, the Sankissa-Basantapura-on-the-Ikkhumati identification)"
+    },
+    {
+      "title": "Sankissa",
+      "url": "https://en.wikipedia.org/wiki/Sankissa",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (re-opened and verified: the surviving elephant capital, the pilgrims' sunk-ladder reports, the Vishari Devi temple and ancient staircase, the access; its one 'Tushita' aside is a conflation dropped - see variants)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Sankisa",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.26,27.32,79.29,27.35",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the monument-core geometry - the descent shrine node, the Sariputta shrine, the Myanmar vihara, the village core)"
+    },
+    {
+      "title": "Photon geocoder: Sankisa Basantpur",
+      "url": "https://photon.komoot.io/api/?q=Sankisa%20Basantpur&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot/OSM (the village PHC node - the village-core reference the monument pin is distinguished from)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt on the primary layer the site has long needed: Faxian's own account opened in full (Project Gutenberg) with Malalasekera's dictionary as the scholarly secondary carrying the Pali commentarial tradition - the descent framing, the ladder variants, the pilgrim-era monastery. The eight-places membership is stated per the circuit's own listing, consistent with the verified rajgir sibling. Coordinates: the Burmese-mapped descent-shrine node at the monument core with the infobox witness 36 m away - approximate honestly, one witness short of exact (GeoNames empty - the negative recorded); the pin marks the protected remains, not the village. The ASI-monument confirmation remains the record's open item, disclosed.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The core is the stupa mound of the protected remains; beside it the Ashokan pillar stump with its elephant capital, kept under a protective roof. A Vishari Devi temple stands on a mound, and the 'ancient staircase' of local memory echoes the ladders of the descent.",
+  "significance": "One of the Eight Great Places of Buddhist tradition - with Lumbini, Bodh Gaya, Sarnath, Kushinagar, Sravasti, Rajgir and Vaishali, in this atlas's circuit listing, the framing the verified rajgir sibling already carries - and the descent place that completes the twin-miracle arc begun at Sravasti.",
+  "ritualsNote": "Pilgrims from the Buddhist countries visit the mound and shrines; a Burmese monastery and Burmese-named shrines mark the modern presence at the site.",
+  "variants": "THE HEAVEN IS TRAYASTRIMSA (Pali Tavatimsa) - both opened sources agree; a 'Tushita' aside in the lead article is a conflation and is dropped. The ladder side-assignments VARY between the tellings (Faxian: Brahma's silver right, Sakra's purple-gold left; the Pali commentaries: gold right for the gods, silver left for Brahma, jewels middle for the Buddha) - both carried, neither reconciled. The CAPITAL VARIANT: the surviving Ashokan capital is the elephant (on site, under a roof), while Faxian describes a lion atop the pillar - carried as the variant between the pilgrim's account and what stands. Sakka and Indra are the same deity across the tellings. Name variants: Sankisa / Sankissa / Sankasia / Sankasya / Samkasya / Sankisa Basantpur, Pali Sankassa. The 'soma' lead in the research brief was a misreading - nothing of the kind appears in any source. Negative findings recorded honestly: no ASI page could be opened (the ASI-protected status rests on the lead's statement plus the on-site capital - the Agra Circle pages are the natural next check), the Farrukhabad district tourist-places page opens live but lists ZERO places, Incredible India's Buddhist-circuit listing carries no Sankisa page, and GeoNames has no Sankissa entry. Failed fetches (honest list): sacred-texts (404), a Wayback capture of an old ASI page (404), a Wayback CDX query (empty), and five empty websearches."
+}

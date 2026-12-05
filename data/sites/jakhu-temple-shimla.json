@@ -1,0 +1,137 @@
+{
+  "id": "jakhu-temple-shimla",
+  "slug": "jakhu-temple-shimla",
+  "name": "Jakhu Temple, Shimla",
+  "altNames": [
+    "Jakhu Hanuman Temple",
+    "Jakhoo Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Hanuman"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 1329314535 (Jakhoo Temple, place_of_worship, linked to Wikidata Q6125155): 31.10112, 77.18398",
+      "Wikipedia article point 31.10117, 77.18183, about 205 m west of the mapped temple feature; both identify the same hilltop complex"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Shimla",
+    "district": "Shimla",
+    "lat": 31.10112,
+    "lng": 77.18398,
+    "altitudeM": 2438,
+    "note": "The pin marks the hilltop temple complex; the 108-foot statue stands within the grounds. The two identified references lie about 200 m apart on the summit, so the position is given as approximate."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Hanuman temple on Jakhoo Hill, the highest point of Shimla in Himachal Pradesh, best known for the 108-foot Hanuman statue unveiled in its grounds in 2010.",
+  "legend": [
+    {
+      "text": "Local tradition links the hill to Hanuman's search for the life-restoring sanjivani herb for the wounded Lakshmana: he is said to have paused here to ask the way to Dronagiri before lifting the mountain. Devotees also credit a sage named Yaaku (Yaksha) with raising the first shrine here. Both accounts are local tradition displayed at the temple, not narratives from a primary text.",
+      "attributedTo": "Local tradition of Shimla, as reported in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early history",
+        "text": "Himachal Pradesh's tourism department describes the shrine only as an ancient Hanuman temple on the hill above the town; no documented foundation date is known.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "2010",
+        "text": "A 108-foot (33 m) reinforced-concrete statue of Hanuman, founded on Hanuman Jayanti, 26 October 2008, was unveiled on 4 November 2010 by Chief Minister Prem Kumar Dhumal. It was sculpted by Naresh Kumar Verma of Pilani and funded by the H.C. Nanda Trust at a reported cost of about Rs 1.5 crore, and was reported as the tallest statue at such an altitude.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "2017",
+        "text": "A gondola ropeway built by Jagson International under a public-private partnership linked the Ridge area of Shimla to the temple in about five minutes; Chief Minister Virbhadra Singh inaugurated it on 10 April 2017.",
+        "confidence": "certain",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "From the Ridge in central Shimla the temple is reached by a steep footpath of about 2 km (30-45 minutes), by taxi or shared taxi, by pony, or by the Jakhu Ropeway gondola from near the Ridge.",
+    "officialUrl": "https://hpshimla.nic.in/tourist-place/jakhoo-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Jakhoo Temple (Tourist Places)",
+      "url": "https://hpshimla.nic.in/tourist-place/jakhoo-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Shimla, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Shimla (archived Himachal Pradesh Tourism page, 4 June 2008)",
+      "url": "https://web.archive.org/web/20080604204939/http://himachaltourism.nic.in/shim.htm",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Himachal Pradesh Tourism (via Internet Archive)"
+    },
+    {
+      "title": "Giant Hanuman statue to be unveiled in Shimla",
+      "url": "https://www.thehindu.com/news/Giant-Hanuman-statue-to-be-unveiled-in-Shimla/article15673486.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu, 3 November 2010"
+    },
+    {
+      "title": "World's tallest Hanuman statue at Shimla",
+      "url": "https://timesofindia.indiatimes.com/india/worlds-tallest-hanuman-statue-at-shimla/articleshow/6871465.cms",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Times of India, 4 November 2010"
+    },
+    {
+      "title": "Take Shimla ropeway to reach Jakhu from Ridge in 5 minutes",
+      "url": "https://www.tribuneindia.com/news/archive/community/take-shimla-ropeway-to-reach-jakhu-from-ridge-in-5-minutes-390182/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Tribune, 11 April 2017"
+    },
+    {
+      "title": "OpenStreetMap node 1329314535: Jakhoo Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1329314535",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Jakhu Temple",
+      "url": "https://en.wikipedia.org/wiki/Jakhu_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity established from the Shimla district administration page and Himachal Pradesh Tourism's archived Shimla guide (both official), with the 2010 statue and 2017 ropeway documented by contemporary reports in The Hindu, The Times of India and The Tribune. Removed two unsupported details from the previous record: the 'kath kuni' architectural style and the Dussehra festival said to have moved from Annadale in 1972 appear only in Wikipedia's uncited infobox or cite a homepage, and no official page confirms them. The jakhumandir.online domain listed as the temple's website is an expired domain for sale and was excluded. Coordinates: the Wikipedia article point and the mapped OpenStreetMap temple feature (node 1329314535, linked to the same Wikidata entity) lie about 205 m apart, so the adopted OSM point is labelled approximate for the hilltop complex; official pages give the hill's height variously as 2,438-2,455 m.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The temple itself is a modest hilltop shrine; its modern landmark is the 108-foot statue, which rises above the deodar slopes, is visible from across the city and is floodlit at night. The district administration notes free daily entry to the temple.",
+  "significance": "Jakhoo Hill, described by the district administration as Shimla's highest peak at about 2,438 m and by tourism pages at about 2,455 m, rises roughly 2.5 km east of the Ridge, and its temple is the town's best-known Hanuman shrine.",
+  "rebuilding": "Trees around the statue were cut or pruned so it could be seen from all corners of the town, a change criticised by environmentalists and long-time residents who felt it altered Shimla's forested skyline.",
+  "ritualsNote": "The temple is open on all days with no entry fee, according to the Shimla district administration."
+}

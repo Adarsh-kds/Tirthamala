@@ -1,0 +1,162 @@
+{
+  "id": "kalighat-kali-temple",
+  "slug": "kalighat-kali-temple",
+  "name": "Kalighat Kali Temple",
+  "altNames": [
+    "Kalighat",
+    "Kalighat Temple",
+    "Kalighater Kali",
+    "Kalighat Kali Mandir",
+    "Kalighat Kalibari",
+    "Kalikshetra Kalighat"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kali (Kalika)",
+    "Nakuleshwar (Nakulisha), the Bhairava"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Mapcarta (OpenStreetMap-based) listing for Kalighat Temple, 22.52028 N 88.34203 E",
+      "Wikipedia article on the Kalighat locality, 22.518 N 88.346 E (locality centre, about 400 m away)"
+    ],
+    "state": "West Bengal",
+    "city": "Kolkata",
+    "district": "Kolkata",
+    "lat": 22.5203,
+    "lng": 88.342
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Kalighat Kali Temple, on the Adi Ganga canal in south Kolkata, is the city's best-known shrine of Kali and is counted among the Shakti Peethas in Bengali tradition. The present building was completed in 1809, and published accounts say the site was known in Bengali literature from the fifteenth century.",
+  "legend": [
+    {
+      "text": "In the Shakti Peetha tradition, Sati's body was divided after her death and its parts fell at many places on earth. The Peetha Nirnaya Tantra, in the online edition read, names a Kalipitha where the fingers of Sati's right foot fell, with the goddess Kalika and the Bhairava Nakulisha, and that edition identifies it with Kalighat in Kolkata. Other published accounts speak of the toes of the right foot, and the Government of India tourism page speaks of the right toe; lists of Peethas differ between texts.",
+      "attributedTo": "Peetha Nirnaya Tantra (Shakti Peetha Stotram), as given in the Green Message online edition; Incredible India tourism page"
+    },
+    {
+      "text": "A local account recorded on the tourism page tells of a Brahmin named Atma Ram who found a stone shaped like a human toe in the Bhagirathi (Hooghly) river and recognised it as sacred, and who then founded the worship of the goddess at this spot. The image of the goddess is said in tradition to have been shaped by the ascetics Atmaram Giri and Brahmananda Giri.",
+      "attributedTo": "Local tradition, as recorded on the Incredible India tourism page"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "15th to 17th century (literary references)",
+        "text": "An editorial essay on the neighbourhood says references to the temple go back to the fifteenth century, and a published encyclopedic account names the 15th-century Mansar Bhasan and the 17th-century Kavikankan Chandi as texts that mention Kalighat. We did not read these texts, so the claim rests on secondary accounts. They show that a Kali shrine was known here, but they do not describe the building, which is said to have been a small hut-like structure.",
+        "confidence": "probable",
+        "sources": [
+          5,
+          2
+        ]
+      },
+      {
+        "era": "Early shrine (traditional attributions)",
+        "text": "The tourism page credits a king named Manasingha with commissioning an early modest shrine, while the editorial essay says a devotee named Kalapahad is said to have established the original structure. The two accounts differ, and no inscription was found for either, so both are kept as tradition.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          5
+        ]
+      },
+      {
+        "era": "1809: the present temple",
+        "text": "The present temple was completed in 1809 under the patronage of the Sabarna Roy Choudhury family of Barisha, according to the editorial essay, and one secondary account gives the building period as 1798 to 1809. The family's exact role is described differently in different accounts, so it is best described as a late 18th and early 19th century rebuilding supported by landed patrons of the area.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5,
+          2
+        ]
+      },
+      {
+        "era": "19th century neighbourhood",
+        "text": "As the temple became a major pilgrimage place, scroll painters (patuas) settled in the neighbourhood during the nineteenth century and produced the distinctive Kalighat paintings of the goddess and temple scenes. Later 19th-century additions are described in secondary accounts, among them the large open hall called the Natmandir, but the years given there were not checked and are omitted.",
+        "confidence": "probable",
+        "sources": [
+          5,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kali Puja",
+    "Poila Baisakh (Bengali New Year)",
+    "Snana Yatra",
+    "Durga Puja",
+    "Amavasya (new moon) observances"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the more comfortable period; the Government of India tourism page notes moderate temperatures in October and November, while May is the hottest month.",
+    "howToReach": "Kalighat is in south Kolkata, served by the Kalighat metro station and by road. The nearest airport is Netaji Subhas Chandra Bose International Airport, and Howrah and Sealdah are the main railway stations."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kalighat Temple, Kolkata",
+      "url": "https://www.incredibleindia.gov.in/en/west-bengal/kolkata/kalighat-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)"
+    },
+    {
+      "title": "Kalighat Temple Map",
+      "url": "https://mapcarta.com/W146081534",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Kalighat Kali Temple",
+      "url": "https://en.wikipedia.org/wiki/Kalighat_Kali_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Kalighat",
+      "url": "https://en.wikipedia.org/wiki/Kalighat",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Kalighat Kali Temple, Kolkata",
+      "url": "https://www.trawell.in/west-bengal/kolkata/kalighat-kali-temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Trawell"
+    },
+    {
+      "title": "Images of Kalighat: Views around a temple neighbourhood",
+      "url": "https://dagworld.com/images-of-kalighat-views-around-a-temple-neighbourhood.html",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "DAG (editorial essay, 1 February 2024)"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: kalipitha Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/kalipitha_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked 2026-10-04. The Government of India Incredible India page (official) and a DAG editorial essay (secondary, independent) agree on the Sabarna Roy Choudhury patronage and completion in 1809, on the Shakti Peetha identification and on the 15th-century literary background. They differ on who founded the early shrine (Manasingha vs Kalapahad), recorded in variants. Coordinates: Mapcarta (OpenStreetMap-based) shrine listing 22.5203 N 88.3420 E and the Wikipedia locality point agree within about 400 m, so accuracy is approximate; GeoNames lists only railway stations here. Specific dates for the 19th-century additions (Natmandir, Radha-Krishna shrine, Dal Mancha), the 2024 restoration and the Mansar Bhasan/Kavikankan Chandi references come from secondary or lead accounts only and are hedged or omitted. Not found in opened sources: the text naming Kalighat as a Peetha (Pithanirnaya, Tantrachudamani) and the Bhairava, so none is stated. A Gupta-era origin claim in one source was not used. | Exact-data pass 2026-10-04: Fixed the earlier gap: the Peetha Nirnaya Tantra (Green Message edition, Kalipitha) gives right-foot fingers, goddess Kalika, Bhairava Nakulisha and names Kalighat as the present site; the Bhairava is now stated. Canonical name kept as Kalighat Kali Temple; no altName belongs to another place. Membership in the 51 confirmed (Kalipitha). Coordinates unchanged (Mapcarta and Wikipedia locality point within about 400 m; GeoNames lists only railway stations here).",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple follows the Bengal ath-chala pattern, an eight-faced curved-eaves roof over the sanctum, with terracotta relief panels and a truncated dome. Secondary accounts also mention three spires that were gilded in the recent renovation. The complex includes the Natmandir, the Jor Bangla viewing platform, the Sosthi Tala altar, a Radha-Krishna shrine and a shrine of Nakuleshwar Mahadev, a form of Shiva. Published descriptions of the sanctum image speak of a three-eyed Kali with an extended tongue and four hands, two holding a scimitar and a severed head and two in gestures of blessing and reassurance.",
+  "rebuilding": "Apart from the rebuilding completed in 1809 and the later nineteenth-century additions, a secondary account reports a major restoration in 2024; details and dates were not confirmed. The temple stands today on the banks of the Adi Ganga, a small canal that marks an older course of the Hooghly, and tradition holds that the shrine once stood directly on the river.",
+  "significance": "Kalighat is one of the most visited Shakta centres in eastern India and gives its name to the south Kolkata neighbourhood around it. The Government of India tourism page describes the goddess as one of the ten Mahavidyas of the tantric tradition and as the supreme deity of the Kalikula tradition of worship, and the shrine draws local devotees and pilgrims from other regions throughout the year.",
+  "ritualsNote": "Worship is offered daily in morning and evening sessions, and the tourism page lists Kali Puja, Poila Baisakh, Snana Yatra, Durga Puja and the amavasya nights among the occasions when the temple is busiest. Visitors should check current arrangements with the temple before travelling.",
+  "variants": "Accounts differ on whether the right toe or the toes of the right foot fell here, and on the extent and nature of the Sabarna Roy Choudhury family's role. The early shrine is credited to a king named Manasingha on the tourism page and to a devotee named Kalapahad in an editorial essay. The building period is given as completed in 1809 or as 1798 to 1809. Peetha lists differ between texts. The Peetha Nirnaya Tantra edition read gives the fingers of the right foot with the goddess Kalika and Bhairava Nakulisha (Nakuleshwar is also the name of the shrine within the Kalighat complex)."
+}

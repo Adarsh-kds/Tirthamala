@@ -1,0 +1,124 @@
+{
+  "id": "govardhan-matha-puri",
+  "slug": "govardhan-matha-puri",
+  "name": "Govardhan Matha, Puri",
+  "altNames": [
+    "Govardhana Matha",
+    "Govardhan Peetham",
+    "Govardhan Peeth",
+    "Eastern Amnaya Matha",
+    "Purvamnaya Matha"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Jagannath (Vishnu)",
+    "Vimala"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OdiTour named Govardhan Peetham Google route endpoint: 19.7950316,85.8169505; https://oditour.wordpress.com/2019/01/21/govardhan-peetham-sankaracharya-matha-mutt-puri-i-how-to-visit-i-location-map/",
+      "Wikipedia Govardhan Math: 19.795043,85.8167599; nearby reference only, independence from Google unestablished"
+    ],
+    "state": "Odisha",
+    "city": "Puri",
+    "district": "Puri",
+    "lat": 19.79503,
+    "lng": 85.81695,
+    "note": "Approximate monastery reference near Swargadwar, replacing the old Puri town point. Published nearby points do not establish an independently surveyed entrance or sanctum."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Govardhan Matha in Puri is the eastern monastic seat in the four-peetha tradition associated with Adi Shankara. It teaches Advaita Vedanta and is traditionally linked with the Rig Veda and the sacred centre of Jagannath.",
+  "legend": [
+    {
+      "text": "The monastery attributes its establishment to Adi Shankara and identifies Padmapada as the first head of the eastern seat. Its institutional chronology places the foundation in 486 BCE; this is a monastic tradition rather than an independently established construction date.",
+      "attributedTo": "Govardhan Peeth institutional account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Foundation traditions and historical chronology",
+        "text": "Published chronologies differ substantially. Shivangi Bahadur’s 2022 study follows an eighth-century account, while the essay by Godavarisha Mishra in Studies in the Cult of Jagannatha discusses later biographies and competing dates. Those biographies were written after Shankara’s lifetime. The monastery’s traditional origin therefore cannot securely date its surviving buildings.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "The monastery’s contact page places it on Shankaracharya Marg in Puri. Use that institutional contact for visitor and study enquiries, and distinguish the monastery from the main Jagannath temple when arranging local transport.",
+    "officialUrl": "https://govardhanpeeth.org/en/contact/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "About Govardhan Matha",
+      "url": "https://www.govardhanpeeth.org/en/about-us-en/about-govardhan-matha",
+      "type": "official",
+      "publisher": "Govardhan Peeth",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "The Contrasting Worlds of Heritage Monasteries in Puri, Odisha (2022), pp.145–146",
+      "url": "https://serialsjournals.com/abstract/99361_article_7._shivangi_for_saan_september_2022.pdf",
+      "type": "primary",
+      "publisher": "Shivangi Bahadur / South Asian Anthropologist",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "The visits of Shankara and Ramanuja: Godavarisha Mishra essay",
+      "url": "https://www.wisdomlib.org/history/book/studies-in-the-cult-of-jagannatha/d/doc1883746.html",
+      "type": "primary",
+      "publisher": "Studies in the Cult of Jagannatha, reproduced by Wisdomlib",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Veda Gurukulam: Overview and Eligibility",
+      "url": "https://www.govardhanpeeth.org/en/ved-gurukulam/overview-and-eligibility",
+      "type": "official",
+      "publisher": "Govardhan Peeth",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Contact Us",
+      "url": "https://govardhanpeeth.org/en/contact/",
+      "type": "official",
+      "publisher": "Govardhan Peeth",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Govardhan Peetham: named map endpoint",
+      "url": "https://oditour.wordpress.com/2019/01/21/govardhan-peetham-sankaracharya-matha-mutt-puri-i-how-to-visit-i-location-map/",
+      "type": "lead",
+      "publisher": "OdiTour",
+      "accessed": "2026-11-10"
+    },
+    {
+      "title": "Govardhan Math: nearby coordinate reference",
+      "url": "https://en.wikipedia.org/wiki/Govardhan_Math",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-10"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Institutional identity cross-checked with Bahadur field study and Godavarisha Mishra essay. Foundation remains attributed/qualified; source chronology is not proof of building age. No current officeholder claim or unsupported festival schedule retained. Puri town coordinates replaced by named monastery endpoint, D15 approximate; Wikipedia near point not independent survey corroboration. See dated batch report.",
+    "lastChecked": "2026-11-10"
+  },
+  "architecture": "Bahadur’s field study locates the monastery near Swargadwar and documents a Bimala shrine beside a pond. It also records an Ardhanarishvara image, whose installation by Shankara belongs to local belief. These observations describe a living monastic compound with shrines and teaching functions, without establishing one date for all its structures.",
+  "significance": "The eastern seat belongs to a wider religious geography connecting Puri with the other cardinal peethas. Its association with Jagannath expresses a relationship between monastic learning and Puri’s temple traditions. The monastery is distinct from Govardhan hill and town in Uttar Pradesh.",
+  "variants": "The institution gives 486 BCE for its foundation, while modern studies use much later chronologies for Shankara and discuss the limitations of retrospective biographies. No exact foundation year is treated as established history.",
+  "ritualsNote": "The institution describes a residential Sanskrit and Vedic school with teaching in Vedanta. Its published curriculum combines Vedic study with Sanskrit and general subjects. Learning and the transmission of religious texts form a continuing part of its work alongside shrine worship."
+}

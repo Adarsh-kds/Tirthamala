@@ -1,0 +1,114 @@
+{
+  "id": "nathan-koil-jagannatha",
+  "slug": "nathan-koil-jagannatha",
+  "name": "Jagannatha Perumal Temple, Nathan Koil",
+  "altNames": [
+    "Thirunandipura Vinnagaram",
+    "Thiru Nandipura Vinnagaram",
+    "Nathan Kovil",
+    "Nandipura Vinnagaram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Jagannatha Perumal (Vishnu)",
+    "Shenbagavalli Thayar (Lakshmi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project actual temple map embed: 10.922057,79.371983; https://tntemplesproject.in/2017/12/23/jagannatha-perumal-nathan-koil-thanjavur/",
+      "National Sanskrit University, Prof Korada Subrahmanyam, M31 108 Divya Desam, PDF page 40: named Thirunandhipura Vinnagaram temple 10.922075,79.372192; https://nsktu.ac.in/wp-content/uploads/2022/01/M31-108-Divya-Desam-Prof-Korada-subrahmanyam.pdf (coordinate compilation, survey provenance unstated; district label conflicts with local accounts)",
+      "Named Sri Jagannatha Perumal directory entry gives W9CC+QP7, Nathan Koil, near Kumbakonam; https://www.bharatibiz.com/en/sri-jagannatha-perumal-nathan-koil-0435-241-7573 (Google-derived listing, not independent survey)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Nathan Koil",
+    "district": "Thanjavur",
+    "lat": 10.92206,
+    "lng": 79.37198,
+    "note": "Approximate temple-compound reference near Kumbakonam and Pazhayarai. Published mapping sources do not establish independent survey provenance. The distant 11.17750,79.77917 point circulating in some references is excluded."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Jagannatha Perumal Temple at Nathan Koil, near Kumbakonam in Thanjavur district, is the Divya Desam called Thirunandipura Vinnagaram. Vishnu is worshipped with Shenbagavalli Thayar, and the shrine's traditions connect Nandi's penance with the worship of Vishnu.",
+  "legend": [
+    {
+      "text": "The local sacred narrative tells of Nandi approaching Vishnu without honouring the divine gatekeepers. Cursed with unbearable heat, he follows Shiva's advice to perform penance in Shenbagaranyam and receives Vishnu's grace. Another account connects Lakshmi's penance here with her place upon Vishnu's chest.",
+      "attributedTo": "Temple traditions recorded by Dinamalar and TN Temples Project"
+    },
+    {
+      "text": "The deity's westward orientation is also explained through King Sibi's compassion: Vishnu turns to witness the king offering his own flesh to save a bird. This is an attributed devotional explanation, not a dated account of the building's construction.",
+      "attributedTo": "Local Sibi tradition recorded by TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar literary testimony",
+        "text": "Thirumangai Alvar's Periya Tirumozhi 5.10 repeatedly names Nandipura Vinnagaram. Its ten verses provide direct literary testimony to the sacred place, without establishing the age of every surviving wall or shrine.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "A precise foundation date and particular Chola inscription-based donations are not asserted without an identified inscription or an opened scholarly edition."
+  },
+  "festivals": [
+    "Vaikuntha Ekadashi",
+    "Akshaya Tritiya Garuda procession"
+  ],
+  "visiting": {
+    "howToReach": "Approach Nathan Koil by local road from Kumbakonam, in the Pazhayarai area. Kumbakonam is the rail and accommodation base. Ask specifically for Jagannatha Perumal at Nandipura Vinnagaram; published road distances vary by approach. Confirm worship hours locally and follow custodial instructions."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Divya Prabandham verses for Tirunandipura Vinnagaram, Periya Tirumozhi 5.10",
+      "url": "https://www.prapatti.com/slokas/english/tirunandipuravinnagarampaasurangal.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Thirumangai Alvar; romanised devotional edition prepared by Sunder Kidambi, Prapatti.com"
+    },
+    {
+      "title": "Sri Jagannatha Perumal temple, Nathankoil",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=353",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar temple guide"
+    },
+    {
+      "title": "Jagannatha Perumal, Nathan Koil: temple account and actual map embed",
+      "url": "https://tntemplesproject.in/2017/12/23/jagannatha-perumal-nathan-koil-thanjavur/",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "M31: 108 Divya Desam, page 40 — Thirunandhipura Vinnagaram",
+      "url": "https://nsktu.ac.in/wp-content/uploads/2022/01/M31-108-Divya-Desam-Prof-Korada-subrahmanyam.pdf",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Prof Korada Subrahmanyam, National Sanskrit University teaching module; coordinate compilation"
+    },
+    {
+      "title": "Sri Jagannatha Perumal, Nathan Koil: named location listing",
+      "url": "https://www.bharatibiz.com/en/sri-jagannatha-perumal-nathan-koil-0435-241-7573",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "BharatiBiz / AllBiz"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Actual site-specific original hymn edition opened, not merely a Divya Desam list; ten verses 5.10.1–10 correct eleven. Independent Dinamalar account opened for identity, traditions and practice; TN Temples Project supplementary. Removed unsupported Sengamalavalli alias and specific Chola inscription claim. University PDF page40 supports named temple point but survey provenance is unspecified and its Thiruvarur district label conflicts with Dinamalar/TN Temples Project; retained prevailing Thanjavur identification near Pazhayarai. Map approximate under D15; Google-based sources not counted as independent surveys. The Hindu articles, historian newspaper permalink and full scholarly inscription book were not successfully opened; no claim of reading them. Evidence: research/five-sites-hinglaj-to-jageshwar-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The seated Jagannatha faces west. Published temple descriptions identify his weapons and the unusual presence of Nandi in the sanctum, alongside a separate shrine for Shenbagavalli. The sacred tank is called Nandi Pushkarini. These distinctive features help identify this shrine among the many Vishnu temples around Kumbakonam.",
+  "significance": "The temple belongs to the Sri Vaishnava Divya Desam tradition. The site-specific hymn sequence is Periya Tirumozhi 5.10.1–10, conventionally numbered 1438–1447: ten verses, rather than the eleven stated in the earlier draft. Its Nandi tradition gives a special local expression to connections between Shaiva and Vaishnava devotion.",
+  "ritualsNote": "Dinamalar records ceremonial bathing of Perumal and offerings of clothing, as well as special devotion to Shenbagavalli on Aipasi Fridays. TN Temples Project describes an Akshaya Tritiya procession on Garuda. Confirm the current programme with the temple before planning a festival visit."
+}

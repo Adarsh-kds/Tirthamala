@@ -1,0 +1,178 @@
+{
+  "id": "nainativu-nagapooshani",
+  "slug": "nainativu-nagapooshani",
+  "name": "Nagapooshani Amman Temple, Nainativu",
+  "altNames": [
+    "Nagapooshani Amman Kovil",
+    "Nainativu Nagapooshani Amman Kovil",
+    "Nagapoosani Amman",
+    "Nagapooshani Amman Temple, Nainativu"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Nagapooshani (Bhuvaneshwari)",
+    "Nayinaar (Shiva, consort)"
+  ],
+  "location": {
+    "country": "Sri Lanka",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 1644139943 ('Sri Nagapooshani Amman Kovil', hindu place_of_worship), found via the photon geocoder: 9.61909, 79.77431",
+      "Wikipedia / Wikidata: 9.619056, 79.774278 - about 7 m",
+      "LankaPradeepa's Google Maps pin: 9.6190261, 79.7742876 - about 8 m, an independent lineage"
+    ],
+    "state": "Northern Province",
+    "city": "Nainativu",
+    "lat": 9.61909,
+    "lng": 79.77431,
+    "district": "Jaffna",
+    "note": "The pin is the mapped OSM temple node, with two further witnesses within 8 m (exact; the LankaPradeepa pin's independence makes the class safe even if the Wikidata value shares the Wikipedia lineage). The previous pin was an island-level GeoNames point 1.85 km north-east - this is the record's main coordinate correction. The Nagadeepa Purana Vihara, the island's great Buddhist shrine, lies about 705 m south-south-west and is a separate site of worship recorded here only for distinctness."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "On Nainativu (Sinhala Nagadeepa), a small island off the Jaffna peninsula in Sri Lanka's Northern Province, the Nagapooshani Amman temple venerates the goddess Nagapooshani, identified with Bhuvaneshwari, with Shiva as Nayinaar. It is the shrine most widely identified today with the Lanka pitha of the Shakti Peetha lists - where Sati's anklet is said to have fallen - though the grounding deserves precision: the classical lists name only 'Lanka' (the goddess Indrakshi, the Bhairava Rakshaseshvara), and Sircar's study doubts the list-maker knew any Ceylonese tirtha at all, so the Nainativu equation is modern temple and local tradition. The same island is also sacred to Buddhists as Nagadeepa, and the two pilgrimages share its jetties and crowds.",
+  "legend": [
+    {
+      "text": "The Pithanirnaya lists Lanka among the pithas: Sati's anklet (nupura) fell there, with the goddess Indrakshi and the Bhairava Rakshaseshvara; the Shankara-tradition list of eighteen instead names the goddess Sankari. Sircar's index places this pitha only at 'modern Ceylon', with the footnote that the Bhairava's name suggests Ceylon 'although the author may have had no knowledge of the Ceylonese tirthas' - and Lanka is absent from his reconstructed original text. The Nainativu identification is not classical.",
+      "attributedTo": "Pithanirnaya (Mahapithanirupana) and the Astadasapitha list, per D. C. Sircar's critical edition (opened in full text)"
+    },
+    {
+      "text": "Local tradition holds that Sati's anklet - the silambu - fell on this island, though one telling gives her waist instead. Indra, cursed with a thousand yonis, is said to have worshipped Bhuvaneshwari here, the curse turning to eyes, and to have built her temple; another tale has merchants rescue a flower-bearing serpent from eagles and raise a shrine to the goddess in its gratitude.",
+      "attributedTo": "Sri Lankan Tamil temple tradition, as reported in the opened accounts (the waist variant from the Tamil Guardian's festival reporting)"
+    },
+    {
+      "text": "The island's names - Nagadeepa, Nagapooshani, Nayinaar - preserve its naga (serpent) worship substrate, and a five-headed naga image stands in the sanctum.",
+      "attributedTo": "Local tradition and scholarly accounts of the island's naga cult"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early centuries CE",
+        "text": "The island appears as Manipallavam in the Tamil epics Manimekalai and Kundalakesi and in the Mahavamsa's narrative of the naga kings; a twelfth-century Tamil inscription of Parakramabahu I concerning shipwrecked traders was unearthed in the temple and is displayed in its museum.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "era": "1620 (or 1625)",
+        "text": "The earlier temple, developed by the patron Veerasami Chettiyar, was looted and destroyed by the Portuguese; tradition says the main image was hidden in a tree trunk and survived.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Rebuilding (conflicting)",
+        "text": "The rebuilding chronology is genuinely unresolved and is presented as such: the Northern Provincial Council dates the present structure to 1720-1790, while Arumugam's 1991 study holds the present temple was established only in 1882, with the rajagopuram raised in 1935 and the east gopuram in 1951.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Mahotsavam (Thiruvizha): fifteen to sixteen days in Aani (June-July), drawing over a hundred thousand pilgrims - in 2026 the flag-hoisting fell on 15 June and the chariot festival on 28 June",
+    "Navaratri",
+    "Maha Sivaratri",
+    "Aadi Pooram"
+  ],
+  "visiting": {
+    "howToReach": "From Jaffna by road via Kayts and Punkudutivu (about 32 km) to Kurikattuvan jetty, then a short ferry to the island; the boats land near the vihara jetty and depart from the jetty by the kovil.",
+    "bestSeason": "June-July for the Mahotsavam."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Pithanirnaya's Lanka row - nupura, Indrakshi, Rakshaseshvara - the Astadasa's Sankari variant, the 'no knowledge of the Ceylonese tirthas' footnote, and the index's 'modern Ceylon' gloss; Nainativu appears nowhere in Sircar)"
+    },
+    {
+      "title": "Naga Pooshani Amman Kovil",
+      "url": "https://npgov.lk/attraction/naga-pooshani-amman-kovil/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Northern Provincial Council (Sri Lanka) tourism listing (the 1720-1790 rebuilding date and the Aani Mahotsavam)"
+    },
+    {
+      "title": "Nagapooshani Amman Temple (Nainativu)",
+      "url": "https://www.lankapradeepa.com/2019/09/nagapooshani-amman-temple-nainativu.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "LankaPradeepa (citing Arumugam 1991, Dias et al. 2016, Indrapala 1963, Hewapaththuwa et al. 2018: the 1882 rebuilding account, the Parakramabahu inscription, the anklet claim)"
+    },
+    {
+      "title": "Nagapooshani Amman Kovil at Nainativu",
+      "url": "https://amazinglanka.com/wp/nagapooshani/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "AmazingLanka (citing Arumugam 1991, Indrapala 1963, JCIC-Heritage 2015, Lewis/Prakasar 1917: the destruction history, the shared-island geography, the ferry access)"
+    },
+    {
+      "title": "The Isle of the Goddess: Nagapooshani Amman's Mahotsavam",
+      "url": "https://www.tamilguardian.com/content/beyond-mahotsavam-battle-nainativus-identity",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Guardian, 2 July 2026 (festival reportage and the attributed local traditions including the waist variant; an advocacy-leaning outlet, used only for festival facts and attributed tradition)"
+    },
+    {
+      "title": "Nainativu Nagapooshani Amman Temple",
+      "url": "https://en.wikipedia.org/wiki/Nainativu_Nagapooshani_Amman_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Nainativu",
+      "url": "https://en.wikipedia.org/wiki/Nainativu",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the island's shared Hindu-Buddhist geography)"
+    },
+    {
+      "title": "Nagadeepa Purana Vihara",
+      "url": "https://en.wikipedia.org/wiki/Nagadeepa_Purana_Viharaya",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Buddhist shrine's separate identity and its ~700 m separation)"
+    },
+    {
+      "title": "OpenStreetMap node 1644139943: Sri Nagapooshani Amman Kovil",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1644139943",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's robot-blocked Green Message edition is replaced by Sircar's critical edition opened in full text (the Lanka row, the Sankari variant, the Ceylon-tirthas footnote, the absence of Nainativu anywhere in his text) - so the pitha claim now carries its classical grounding exactly: the row is real, the island equation is modern tradition. The official layer is the Northern Provincial Council's listing (the 1720-1790 date, the Mahotsavam); the scholarly layer is two detailed heritage accounts built on Arumugam, Indrapala and others, plus a 2026 festival report used only for reportage; the Buddhist vihara is recorded as distinct with no separate atlas record existing for it. The 1620-25 destruction and the Parakramabahu inscription are sourced; the rebuild conflict is presented, not reconciled. Coordinates: the island-level pin is corrected 1.85 km onto the mapped OSM temple node with two witnesses within 8 m, one of them independent (exact). The deities field is corrected to the temple's own deities, the classical names moving into the legend attribution where they are sourced. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "variants": "The pitha variance is stated explicitly: the classical row is anklet-Indrakshi-Rakshaseshvara (the Astadasa list naming Sankari instead), while the living temple speaks of Bhuvaneshwari/Nagapooshani with Nayinaar; the limb is the anklet (silambu) in most tellings and the waist in one; and Sircar never mentions Nainativu - his index equates the pitha with 'modern Ceylon' and his footnote doubts the list-maker knew the Ceylonese tirthas, so the island identification is modern tradition (the record's earlier framing already sensed this; it is now grounded). The rebuilding chronology conflicts and is left unresolved: 1720-1790 (official provincial listing) against 1882 with the 1935 and 1951 gopurams (Arumugam 1991). Pitha counts vary (51 against the temple's 64 tradition); one scholarly account harmonises the classical Bhairava with Nayinaar as 'Rakshaseshwar or Nayinar'. The goddess-deities entry for Indrakshi/Rakshaseshwara has been moved from the deities field into the legend attribution, where it belongs. Failed fetches recorded: the seed's Daily News article (403 - its 1720-1790 figure survives via the provincial listing), the temple's own site (transport error on both http and https, so no officialUrl is given), one Wikipedia URL form (404), srilanka.travel not reached.",
+  "related": [
+    {
+      "siteSlug": "shankari-devi-trincomalee",
+      "relation": "claimant",
+      "note": "Competing identification of the Lanka peetha (Shankari Devi, Trincomalee; Ashtadasha list)."
+    }
+  ],
+  "architecture": "Dravidian in the Jaffna idiom: four colourfully sculpted gopurams, the eastern Raja Raja Gopuram rising about 108 feet, an estimated ten thousand sculptures from the recent renovation campaigns, a temple tank and a banyan temple-tree.",
+  "significance": "A major symbol of Sri Lankan Tamil Hindu identity and a living naga-cult site where childless couples seek fertility blessings. Nainativu is a shared sacred landscape - the Amman temple, the Buddhist Nagadeepa vihara and a mosque on one small island - visited by pilgrims of all communities.",
+  "ritualsNote": "During the Aani festival couples make and fulfil vows - kavadi, fire pots and anga pradakshinam among them."
+}

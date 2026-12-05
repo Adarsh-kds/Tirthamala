@@ -1,0 +1,142 @@
+{
+  "id": "haji-ali-dargah",
+  "slug": "haji-ali-dargah",
+  "name": "Haji Ali Dargah",
+  "altNames": [
+    "Haji Ali Dargah Sharief"
+  ],
+  "kind": "dargah",
+  "traditions": [
+    "islamic"
+  ],
+  "deities": [],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Mumbai City district Haji Ali Dargah Map Location destination: 18.9828273,72.8088966; https://mumbaicity.gov.in/en/tourist-place/haji-ali-dargah/",
+      "OpenStreetMap place-of-worship node 674769829: 18.98282,72.80899; https://mapcarta.com/N674769829"
+    ],
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "district": "Mumbai City",
+    "lat": 18.98282,
+    "lng": 72.80899,
+    "note": "Identified dargah site on the islet; not a surveyed tomb or entrance position. Approach from the shore by the causeway, subject to sea conditions and local access instructions."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Haji Ali Dargah is the tomb-shrine of Pir Haji Ali Shah Bukhari on an islet off Mumbai's Worli coast. Its mosque and shrine complex are reached by a pedestrian causeway from Lala Lajpat Rai Marg.",
+  "legend": [
+    {
+      "text": "The trust preserves a tradition that the saint settled near Worli and asked his followers to place his shroud in the sea after his death. The shrine is said to mark the rocks where it came to rest; this is devotional tradition rather than a dated foundation record.",
+      "attributedTo": "Inherited caretaker tradition recorded by Haji Ali Dargah Trust"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Nineteenth and early twentieth centuries",
+        "text": "A Bombay High Court judgment recounts an endowment made by Haji Essa Haji Fadla around 1865 for the dargah and mosque. It records management proceedings begun in 1916 and a trust scheme sanctioned in 1934. These institutional dates do not establish when the saint lived or when devotion at the site began.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "2016",
+        "text": "On 26 August 2016 the Bombay High Court ruled against the trust's restriction on women's entry to the inner shrine, directing equal access with men and measures for visitors' security.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "The original foundation date is not securely established by the documentary evidence used here."
+  },
+  "festivals": [
+    "Urs commemorating the saint's death anniversary",
+    "Eid-e-Milad-un-Nabi observances"
+  ],
+  "visiting": {
+    "howToReach": "Reach the mainland approach on Lala Lajpat Rai Marg using Mumbai's local transport. The trust identifies Mahalakshmi, Mumbai Central and Byculla as rail approaches with onward road transport; the final approach is on foot along the causeway.",
+    "closedSeason": "Rough seas and high tides can interrupt causeway access, particularly during the monsoon. Check the trust's current instructions before setting out and obey closures at the approach.",
+    "officialUrl": "https://www.hajialidargah.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Bombay High Court, Dr Noorjehan Safia Niaz v State of Maharashtra, 26 August 2016, paragraphs 33 and 38",
+      "url": "https://indiankanoon.org/doc/139113138/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Bombay High Court; transcription hosted by Indian Kanoon"
+    },
+    {
+      "title": "History of Pir Haji Ali Shah Bukhari",
+      "url": "https://www.hajialidargah.in/hajiali_history1.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Haji Ali Dargah Trust"
+    },
+    {
+      "title": "Dargah Complex",
+      "url": "https://www.hajialidargah.in/hajiali_complex3.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Haji Ali Dargah Trust"
+    },
+    {
+      "title": "Restoration of Haji Ali Dargah",
+      "url": "https://www.hajialidargah.in/hajiali_restore4.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Haji Ali Dargah Trust"
+    },
+    {
+      "title": "Haji Ali Dargah: devotion and observances",
+      "url": "https://www.hajialidargah.in/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Haji Ali Dargah Trust"
+    },
+    {
+      "title": "Directions",
+      "url": "https://www.hajialidargah.in/hajiali_dir14.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Haji Ali Dargah Trust"
+    },
+    {
+      "title": "Pathway to the Dargah Sharief",
+      "url": "https://www.hajialidargah.in/hajiali_pathway7.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Haji Ali Dargah Trust"
+    },
+    {
+      "title": "Haji Ali Dargah: district visitor page and actual map destination",
+      "url": "https://mumbaicity.gov.in/en/tourist-place/haji-ali-dargah/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Mumbai City District"
+    },
+    {
+      "title": "Haji Ali Dargah, OpenStreetMap node 674769829",
+      "url": "https://mapcarta.com/N674769829",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Trust accounts and independent primary court judgment opened and checked. Historical trust/endowment chronology separated from undated saint traditions; internally contradictory homepage chronology and unestablished 1431 foundation excluded. Reconstruction dates derive from detailed trust pages. Removed the saint from the deities array: his identity belongs in the shrine narrative, not a deity classification. District map destination and OSM named worship feature corroborate the actual shrine site; exact denotes a site reference, not a surveyed tomb. Evidence and distance audit: research/five-sites-haji-ali-to-hemis-2026-11-14.md. Current hours/access rules are not inferred from the historical judgment.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The seaward complex combines the saint's tomb, mosque, minaret, devotional gathering spaces and accommodation buildings. White domes and marble surfaces give it its familiar appearance. The trust distinguishes the island complex from the Kinara Masjid beside the mainland approach.",
+  "rebuilding": "The trust records reconstruction of the shrine and mosque in 1960–1964. Its restoration account dates the start of a subsequent phased marble rebuilding to 2009, responding to corrosion of the earlier reinforced-concrete structure in the marine environment.",
+  "significance": "The dargah is a place of Muslim pilgrimage that also welcomes visitors of other faiths. Devotion centres on the saint's tomb, prayers and charitable food distribution.",
+  "ritualsNote": "The trust describes prayers and distribution of niyaaz during commemorative observances. Consult its announcements for arrangements on any intended visit."
+}

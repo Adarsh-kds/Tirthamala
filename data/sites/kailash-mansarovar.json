@@ -1,0 +1,182 @@
+{
+  "id": "kailash-mansarovar",
+  "slug": "kailash-mansarovar",
+  "name": "Mount Kailash and Lake Manasarovar",
+  "altNames": [
+    "Kailasa",
+    "Kailash",
+    "Kang Rinpoche",
+    "Gang Rinpoche",
+    "Gangs Rin-po-che",
+    "Kangrinboqê",
+    "Mansarovar",
+    "Manasarovar",
+    "Mapam Yumtso"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "shaiva",
+    "shakta",
+    "jain",
+    "buddhist",
+    "other"
+  ],
+  "deities": [
+    "Shiva",
+    "Dakshayani (Shakta tradition, at Manasarovar)",
+    "Amara (Bhairava, Manasa peetha)"
+  ],
+  "location": {
+    "country": "China",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "US National Geospatial-Intelligence Agency GEOnet Names Server peak records for Kailas / Kang Rinpoche (31.0634 N 81.3230 E)",
+      "Wikipedia infobox for Mount Kailash (about 31.07 N 81.31 E), agreeing within about 1.2 km"
+    ],
+    "state": "Tibet Autonomous Region",
+    "city": "Ngari Prefecture",
+    "district": "Burang County, Ngari Prefecture",
+    "note": "The point is the mountain peak; Lake Manasarovar lies to the south and was not separately located from an independent source (a single encyclopedic source places it near 30.65 N 81.45 E), so accuracy is given as area.",
+    "lat": 31.0634,
+    "lng": 81.323
+  },
+  "outsideIndia": true,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Mount Kailash and Lake Manasarovar lie close together in the Ngari region of the Tibet Autonomous Region, China, and are sacred to Hindus, Buddhists, Jains and followers of Bon. The mountain is regarded in Hindu tradition as the abode of Shiva.",
+  "legend": [
+    {
+      "text": "In Hindu tradition Kailash is the dwelling of Shiva. Ramayana tradition tells how the demon-king Ravana once shook the mountain and was pinned beneath Shiva's toe until he sang hymns of praise. Manasarovar, the lake whose name is often read as born of the mind (manas), is associated in Hindu tradition with the god Brahma.",
+      "attributedTo": "Hindu tradition and the Ramayana, as summarised in encyclopedic accounts"
+    },
+    {
+      "text": "Buddhist tradition identifies Kailasa with the mythical Mount Meru at the centre of the world. Encyclopedia.com notes that the Cakrasamvara-tantra places Kailash among twenty-four sacred lands. Tibetan Buddhist tradition tells of a contest in which the poet-yogin Milarepa defeated a Bon priest, Naro Bonchung, and so established the ascendancy of Buddhism at the mountain.",
+      "attributedTo": "Buddhist tradition, as summarised by Encyclopedia.com"
+    },
+    {
+      "text": "Jain tradition holds that Rishabhadeva, the first Tirthankara, attained liberation on this peak. In Bon tradition the mountain is the seat of the sky goddess Sipaimen and is bound up with the ancient Zhang Zhung culture.",
+      "attributedTo": "Jain and Bon traditions, as summarised in encyclopedic accounts"
+    },
+    {
+      "text": "In the Shakti Peetha tradition, the Peetha Nirnaya Tantra edition read names Manasa as the place where the right hand of Sati fell, with the goddess Dakshayani and the Bhairava Amara, and identifies it with Manasarovar in Tibet.",
+      "attributedTo": "Peetha Nirnaya Tantra (Shakti Peetha Stotram), as given in the Green Message online edition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pilgrimage tradition",
+        "text": "The mountain and lake have been visited on pilgrimage by several religious communities for a very long time, but the sources opened here give no dated inscription, excavation or contemporary account, so no firm date can be assigned to the start of the practice. A district government page and Britannica both describe the mountain as sacred to four faiths, and the district page says Hindu and Buddhist pilgrims walk around it clockwise, while Jain and Bon followers walk counterclockwise. Published accounts give the circuit as about 52 to 53 km, usually walked over about three days.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Modern organised pilgrimage from India",
+        "text": "The Ministry of External Affairs of India states on its yatra website that it organises the Kailash Manasarovar Yatra each year in the summer months, by two routes, one through the Lipulekh Pass in Uttarakhand and one through the Nathu La Pass in Sikkim, for eligible Indian citizens. The site describes the mountain as the abode of Shiva and as spiritually significant to Jains and Buddhists. Only the general arrangement is recorded here, and readers should consult current official notices for any practical details, since the yatra has been interrupted in some years.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "The site lies in a remote high-altitude part of western Tibet. Pilgrims from India travel in organised groups arranged by the Government of India, and travel to the region is subject to the requirements of the authorities in China. No practical details are given here."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mount Kailash",
+      "url": "https://pithoragarh.nic.in/mount-kailash/",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "District Administration, Pithoragarh (Government of Uttarakhand)"
+    },
+    {
+      "title": "Kailash Manasarovar Yatra",
+      "url": "https://kmy.gov.in/kmy/?lang=en",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Ministry of External Affairs, Government of India"
+    },
+    {
+      "title": "Mount Kailash",
+      "url": "https://www.britannica.com/place/Mount-Kailash",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Kailasa (Kailash)",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kailasa-kailash",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Encyclopedia.com"
+    },
+    {
+      "title": "GEOnet Names Server: Kailas (feature record 2861403)",
+      "url": "https://geonames.nga.mil/geon-ags/rest/services/RESEARCH/GIS_OUTPUT/MapServer/0/2861403/htmlPopup?f=html",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "US National Geospatial-Intelligence Agency"
+    },
+    {
+      "title": "Mount Kailash",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kailash",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Lake Manasarovar",
+      "url": "https://en.wikipedia.org/wiki/Lake_Manasarovar",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Kailash Mansarovar Yatra",
+      "url": "https://en.wikipedia.org/wiki/Kailash_Mansarovar_Yatra",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Pancha Sarovars (Green Message)",
+      "url": "https://greenmesg.org/bharatavarsha/pilgrimages/groups/pancha_sarovars/",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    },
+    {
+      "title": "Panch Kailash Yatra (Trip to Temples)",
+      "url": "https://triptotemples.com/blogs/panch-kailash/panch-kailash-yatra",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Trip to Temples"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: manasa Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/manasa_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified for the mountain at area accuracy: the Ministry of External Affairs yatra site and the Pithoragarh district page (both official) and Britannica and Encyclopedia.com (secondary) agree on sacredness to four faiths, the Shiva abode tradition, height of 6,638 m and the Indian yatra; peak coordinates from the NGA GEOnet Names Server and Wikipedia agree within about 1.2 km. The label 'China, Tibet Autonomous Region' follows the protocol and no comment is made on borders. Lake Manasarovar details (about 4,600 m, link to Rakshastal, location) rest on encyclopedic accounts only and are hedged; the lake has no separate independent coordinate. Textual references in the Ramayana and Puranas were not read directly and are given as tradition. Reader-facing text no longer names Wikipedia. Panch Kailash circuit membership was not checked. | Exact-data pass 2026-10-04: Panch Kailash membership confirmed (Kailash is the first of the five in all lists seen) and Manasarovar confirmed as one of the five sarovars (Green Message citing Peetha Nirnaya Tantra for its Manasa Shakti link). STRUCTURAL PROBLEM: this single record merges a mountain and a lake, and is used for both the Panch Kailash and Pancha Sarovar circuits; the lake itself has no separate coordinate. Recommend splitting into two records (mountain; lake) in a later pass. altNames kept: Mapam Yumtso and Mansarovar names belong to the lake, the others to the mountain. | Exact-data pass 2026-10-04: Exact-data pass (second): Manasa peetha (right hand, Dakshayani, Bhairava Amara) confirmed in the edition read and identified with Manasarovar; the Shakta tradition tag and deity entries were added. The Wikipedia yatra article does not mention the peetha. Still recommended: split mountain and lake into two records.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "कैलाश मानसरोवर",
+  "architecture": "Kailash is a natural feature and no temple stands on it. The district page gives its height as 6,638 metres, and encyclopedic accounts describe a black-rock peak of near-pyramidal shape in the Kailash range of the Transhimalaya, in the Ngari region of western Tibet. It has no recorded successful ascent, and published accounts say climbing is not permitted because of its religious importance. Manasarovar lies to the south at about 4,600 metres, according to published accounts, and a channel links it to the neighbouring saltwater lake Rakshastal. Monasteries and other pilgrim sites around the circuit were not documented in the sources opened.",
+  "rebuilding": "Not applicable in the ordinary sense, since the site is a mountain and lake. No source opened for this record gave a history of shrines or monasteries at the site, so none is described.",
+  "significance": "Few places are sacred to four traditions at once. Hindus see Kailash as Shiva's home, Buddhists as Meru, Jains as the place of Rishabhadeva's liberation and followers of Bon as the seat of their sky goddess. Published accounts note that four major rivers, the Indus, Sutlej, Brahmaputra and a tributary of the Ganga system often given as the Karnali or Ghaghara, rise within a short distance of the mountain, which adds to its role in cosmology.",
+  "ritualsNote": "Kora, or circumambulation, is the central rite for all four traditions, and the direction differs by tradition as noted above. Bathing in Manasarovar is widely regarded as cleansing, but this was not documented in the opened sources and is not described further.",
+  "variants": "The kora is given as 53 km or 52 km depending on the source. On direction of circuit, the district page says Jains and Bon followers go counterclockwise, whereas an encyclopedic account groups Jains with the clockwise pilgrims. Names differ by tradition (Kailasa, Kang Rinpoche, Sipaimen's mountain). The fourth river rising nearby is given as Ghaghara or Karnali depending on the source. Coordinate sources differ by about 1.2 km for the peak."
+}

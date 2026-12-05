@@ -1,0 +1,614 @@
+{
+  "id": "divya-desams",
+  "slug": "divya-desams",
+  "name": "The 108 Divya Desams",
+  "altNames": [
+    "108 Divya Desam",
+    "Nootrettu Tirupati"
+  ],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "The 108 sacred abodes of Vishnu praised in the Tamil pasurams of the twelve Alvars collected in the Nalayira Divya Prabandham — 105 temples across India, one in Nepal, and two celestial realms beyond the earth.",
+  "members": [
+    {
+      "siteSlug": "srirangam-ranganathaswamy",
+      "order": 1,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "uraiyur-azhagiya-manavala-perumal",
+      "order": 2,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "uthamarkoil-purushottama-perumal",
+      "order": 3,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvellarai-pundarikakshan",
+      "order": 4,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "anbil-vadivazhagiya-nambi",
+      "order": 5,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "koviladi-appakkudathaan",
+      "order": 6,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kandiyur-hara-saabha-vimochana",
+      "order": 7,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukoodalur-jagathratchagan",
+      "order": 8,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kabisthalam-gajendra-varadha",
+      "order": 9,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruppullamboothangudi-valvil-ramar",
+      "order": 10,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruaadhanur-andalukkum-aiyyan",
+      "order": 11,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkudanthai-sarangapani",
+      "order": 12,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvinnagar-oppiliappan",
+      "order": 13,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirunaraiyur-nambi-nachiyar-koil",
+      "order": 14,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirucherai-saranatha-perumal",
+      "order": 15,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukannamangai-bhaktavatsala",
+      "order": 16,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukannapuram-sowriraja",
+      "order": 17,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukannankudi-lokanatha",
+      "order": 18,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nagapattinam-soundararaja",
+      "order": 19,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thanjavur-mamanikoil-neelamegha",
+      "order": 20,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nathan-koil-jagannatha",
+      "order": 21,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvelliyangudi-kolavilli-ramar",
+      "order": 22,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvazhundur-devadhirajan",
+      "order": 23,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruchirupuliyur-kripasamudra",
+      "order": 24,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thalachangadu-nanmadiya-perumal",
+      "order": 25,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruindalur-parimala-ranganatha",
+      "order": 26,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkavalampadi-gopalakrishna",
+      "order": 27,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sirkazhi-trivikrama-perumal",
+      "order": 28,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruarimeya-vinnagaram-kudamadukoothan",
+      "order": 29,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvanpurushothamam-purushottama",
+      "order": 30,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirusemponsaikoil-perarulalan",
+      "order": 31,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirumanimadakoil-narayana",
+      "order": 32,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvaikunta-vinnagaram-vaikuntanatha",
+      "order": 33,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvali-thirunagari",
+      "order": 34,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruthevanarthogai-devanayaka",
+      "order": 35,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruthetriambalam-senganmal",
+      "order": 36,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirumanikkoodam-varadharaja",
+      "order": 37,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvellakulam-srinivasa",
+      "order": 38,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruparthanpalli-thamaraiyal-kelvan",
+      "order": 39,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "chidambaram-govindaraja-perumal",
+      "order": 40,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvanthipuram-devanatha-perumal",
+      "order": 41,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkoyilur-ulagalandha-perumal",
+      "order": 42,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "varadaraja-perumal-kanchipuram",
+      "order": 43,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ashtabhujakaram-ashtabhuja",
+      "order": 44,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruthanka-deepaprakasa",
+      "order": 45,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvelukkai-azhagiyasingar",
+      "order": 46,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruneeragam-jagadeesha",
+      "order": 47,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruppadagam-pandavadootha",
+      "order": 48,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nilathingal-thundam-perumal",
+      "order": 49,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruooragam-ulagalandha",
+      "order": 50,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvekka-yathothakari",
+      "order": 51,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkaragam-karunakara",
+      "order": 52,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkarvanam-neelamega",
+      "order": 53,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkalvanur-adi-varaha",
+      "order": 54,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruppavalavannam-pavalavarna",
+      "order": 55,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "parameswara-vinnagaram-vaikuntanatha",
+      "order": 56,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruputkuzhi-vijayaraghava",
+      "order": 57,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirunindravur-bhaktavatsala",
+      "order": 58,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvallur-veeraraghava",
+      "order": 59,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "triplicane-parthasarathy",
+      "order": 60,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruneermalai-neervanna",
+      "order": 61,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvidanthai-nityakalyana",
+      "order": 62,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mahabalipuram-sthalasayana",
+      "order": 63,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sholinghur-yoga-narasimha",
+      "order": 64,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "naimisaranyam-devaraja-perumal",
+      "order": 66,
+      "role": "standard",
+      "note": "Replaces the town entity naimisharanya, which was the seed member."
+    },
+    {
+      "siteSlug": "thiruppiruthi-paramapurusha",
+      "order": 67,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkandam-devaprayag-purushottama",
+      "order": 68,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "badrinath-temple",
+      "order": 69,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "muktinath-salagrama",
+      "order": 70,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dwarkadhish-temple",
+      "order": 73,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ahobilam-temple",
+      "order": 74,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "venkateswara-tirumala",
+      "order": 75,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirunavaya-navamukunda",
+      "order": 76,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvithuvakodu-abhayapradhan",
+      "order": 77,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thrikkakara-vamana",
+      "order": 78,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirumoozhikkalam-sookthinatha",
+      "order": 79,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvalla-sri-vallabha",
+      "order": 80,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thrikkodithanam-amruthanarayana",
+      "order": 81,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "chengannur-thrichittatt-imayavarappan",
+      "order": 82,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruppuliyur-mayapiran",
+      "order": 83,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "aranmula-parthasarathy",
+      "order": 84,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvanvandoor-pambanaiyappan",
+      "order": 85,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "padmanabhaswamy-thiruvananthapuram",
+      "order": 86,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvattar-adikesava",
+      "order": 87,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruvanparisaram-thiruvazhmarban",
+      "order": 88,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkurungudi-azhagiya-nambi",
+      "order": 89,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thothadri-vanamamalai",
+      "order": 90,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "srivaikuntam-vaikuntanatha",
+      "order": 91,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "natham-vijayasana-perumal",
+      "order": 92,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirupulingudi-kaaichina-vendhan",
+      "order": 93,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirutholaivillimangalam-aravindalochana",
+      "order": 94,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "perunkulam-srinivasa",
+      "order": 95,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukkolur-vaithamanidhi",
+      "order": 96,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thenthiruperai-makaranedunkuzhaikathar",
+      "order": 97,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "alwarthirunagari-adinatha",
+      "order": 98,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "srivilliputhur-vatapatrasayee",
+      "order": 99,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruthangal-nindra-narayana",
+      "order": 100,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "madurai-koodal-azhagar",
+      "order": 101,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirumaliruncholai-kallazhagar",
+      "order": 102,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirumohur-kalamegha",
+      "order": 103,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirukoshtiyur-sowmyanarayana",
+      "order": 104,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirupullani-kalyana-jagannatha",
+      "order": 105,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thirumayam-sathyagirinatha",
+      "order": 106,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruppaarkadal",
+      "order": 107,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "thiruparamapadam-vaikuntha",
+      "order": 108,
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ayodhya",
+      "order": 65,
+      "role": "standard",
+      "note": "Listed as Ramachandra Perumal Temple, Ayodhya."
+    },
+    {
+      "siteSlug": "gokul",
+      "order": 72,
+      "role": "standard",
+      "note": "Listed as Navamohana Krishna Temple, Gokul."
+    },
+    {
+      "siteSlug": "mathura",
+      "order": 71,
+      "role": "standard",
+      "note": "Listed as Govardhana Perumal Temple, Mathura."
+    }
+  ],
+  "countInTradition": 108,
+  "variantsNote": "Sri Vaishnava manuals agree on the 108 canon and its regional counts (40 Chola Nadu, 2 Nadu Nadu, 22 Thondai Nadu, 11 Vada Nadu, 13 Malai Nadu, 18 Pandya Nadu and 2 celestial — 105 in India, 1 in Nepal and 2 beyond the earth), and this atlas follows the Chola–Nadu–Thondai–Vada–Malai–Pandya–celestial sequence used in traditional Sri Vaishnava guides (some modern reference tables place Vada Nadu after Pandya Nadu). Key nuances across sources: (1) Thiruppiruthi (sung by Thirumangai Alvar in Periya Thirumozhi 1.2) is identified with Joshimath (Jyotirmath) by the majority devotional tradition, with Nandaprayag by another school, or as a lost inner-Himalayan shrine, and remains unpinned (`needs-review`) on its site page; (2) Thirukkandam Kadinagar is identified with Devprayag, though debated in older commentary; (3) composite Divya Desams such as Thiruvali–Thirunagari, the three Thanjai Mamanikoil shrines and twin Thirutholaivillimangalam each count as a single Divya Desam despite spanning multiple sanctums; (4) northern Divya Desams at Ayodhya, Mathura, Gokul and Naimisharanya are represented here by their canonical town-hub records; and (5) Guruvayur, though a major Krishna temple in Kerala, was not sung by the Alvars and is not one of the 108.",
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham Part 1 (Kausalya Hart English translation, Project Madurai pmuni0621_eng)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0621_eng.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham Part 2 — Periya Thirumozhi of Thirumangai Alvar (Kausalya Hart translation, Project Madurai pmuni0622_eng)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Arulmigu Aranganatha Swamy Temple, Srirangam [TM025700]",
+      "url": "https://srirangamranganathar.hrce.tn.gov.in/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Hindu Religious & Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple Legend — Sri Venkateswara Swamy Temple, Tirumala",
+      "url": "https://www.tirumala.org/TempleLegend.aspx",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tirumala Tirupati Devasthanams"
+    },
+    {
+      "title": "Guide to 108 Divya Desams (Tamarapu Sampath Kumaran)",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "secondary",
+      "accessed": "2026-12-05",
+      "publisher": "Prapatti Online"
+    },
+    {
+      "title": "Srivaishnava 108 DivyaDesam",
+      "url": "https://trsiyengar.com/srivaishnava-108-divyadesam/",
+      "type": "secondary",
+      "accessed": "2026-12-05",
+      "publisher": "trsiyengar.com"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened Project Madurai Unicode editions/translations of the Nalayira Divya Prabandham (primary), official Tamil Nadu HR&CE Srirangam (TM025700) and Tirumala Tirupati Devasthanams portals, and two Sri Vaishnava 108-Divya-Desam compendia (Prapatti Online and TRS Iyengar), alongside 105 verified earthly member records. Removed lead-source authority citations and stale pre-merge wording from variantsNote; transparently documented the two non-terrestrial realms (Thiruppaarkadal and Thiruparamapadam) and the unresolved Himalayan location of Thiruppiruthi.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Between roughly the sixth and ninth centuries CE, the twelve Tamil poet-saints known as the Alvars — among them Poigai, Bhoothath, Pey, Thirumalisai, Nammalvar, Kulasekhara, Periyalvar, Andal and Thirumangai Alvar — composed nearly four thousand devotional hymns celebrating consecrated forms (archa-avatara) of Vishnu-Narayana across southern and northern sacred centres. Compiled and arranged in the tenth century by Nathamuni as the Nalayira Divya Prabandham ('Four Thousand Divine Collect') and expounded by Ramanuja and later Sri Vaishnava acharyas, these hymns canonized 108 mangalasasanam shrines: 40 in Chola Nadu, 2 in Nadu Nadu, 22 in Thondai Nadu, 11 in Vada Nadu (from Tirumala and Ahobilam to Badrinath and Salagramam/Muktinath in Nepal), 13 in Malai Nadu (principally Kerala), 18 in Pandya Nadu, and 2 non-terrestrial realms — Thiruppaarkadal (the Ocean of Milk) and Thiruparamapadam (Vaikuntha).",
+  "significance": "Central to Sri Vaishnava theology and temple liturgy — led by Srirangam ('Koil'), Tirumala ('Malai') and Kanchipuram Varadaraja ('Perumal Koil') — the 108 Divya Desams preserve Tamil recitation alongside Sanskrit Veda in daily seva, Brahmotsavams and the Margazhi Pagal Pathu–Raa Pathu (Adhyayana Utsavam) festival."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "vishnuprayag",
+  "slug": "vishnuprayag",
+  "name": "Vishnuprayag",
+  "altNames": [],
+  "kind": "confluence",
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "deities": [
+    "Vishnu"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (30°33′45″N 79°34′31″E)",
+      "OpenStreetMap node 2376466294 (Vishnuprayag hamlet, Bing/USGS/NGA-derived; about 0.4 km east of the stored point, itself tagged 'location approximate')"
+    ],
+    "state": "Uttarakhand",
+    "city": "Vishnuprayag (near Joshimath)",
+    "district": "Chamoli",
+    "altitudeM": 1372,
+    "lat": 30.5625,
+    "lng": 79.5753,
+    "note": "The two witnesses agree within about 0.4 km and the only mapped OSM feature carries its own 'location approximate' fixme, so accuracy stays approximate, disclosed; the pin marks the confluence basin below the Badrinath road, with the footbridge to the shrines on the Alaknanda's west bank."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Vishnuprayag, about 10-12 km above Joshimath in Chamoli district on the Rishikesh-Badrinath highway, is the first of the five Panch Prayag, where the Dhauliganga coming down from the Niti valley meets the Alaknanda. Above the confluence the Alaknanda itself is called the Vishnu Ganga, an octagonal Vishnu temple of 1889 stands over the sangam ghat, and the pool of the sage Narada's penance is worshipped as the Vishnukund.",
+  "legend": [
+    {
+      "text": "The state tourism board's telling has the sage Narad worshipping Vishnu at this sanctified spot, blessed with knowledge and the rank of a divine sage; pilgrimage accounts add that the pool of his penance is the Vishnukund below the temple. Incredible India's variant is that Vishnu himself meditated here, and the twin peaks at the gorge are named for his gatekeepers Jaya and Vijaya.",
+      "attributedTo": "Local tradition as recounted by the Uttarakhand tourism board, Incredible India and pilgrimage accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1889",
+        "text": "The octagonal Vishnu temple at the confluence, with its stairway down to the sangam ghat, is dated 1889 and credited to a Maharani of the Indore (Holkar) royal house, who is said to have installed a Shivalinga brought from the Narmada, with Vishnu later the principal deity. The account is consistent across pilgrimage sources that appear to share one origin, and no contemporary document was opened, so it stays probable; naming the donor Ahilyabai Holkar, as some accounts do, is an anachronism (she died in 1795) and is not written.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Makar Sankranti",
+    "Basant Panchami",
+    "Ram Navami",
+    "Uttarayani, when the confluence draws its largest crowds"
+  ],
+  "visiting": {
+    "howToReach": "On the Rishikesh-Badrinath highway between Chamoli or Pipalkoti and Joshimath (about 10-12 km below Joshimath; one guide's 27 km is an outlier), with a viewing platform and a footbridge over the Alaknanda to the shrines and ghat. Jolly Grant airport at Dehradun and the railhead at Rishikesh are the arrival points, and a GMVN guesthouse stands nearby.",
+    "bestSeason": "Open year-round but cold in winter and landslide-prone in the monsoon; May-June and September-October are the best windows.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/chamoli/vishnuprayag"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vishnuprayag, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/chamoli/vishnuprayag",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Panch Prayag (Uttarakhand Tourism Development Board, archived page)",
+      "url": "https://web.archive.org/web/20241212230710/https://uttarakhandtourism.gov.in/destination/panch-prayag",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Uttarakhand Tourism Development Board"
+    },
+    {
+      "title": "OpenStreetMap node 2376466294 (Vishnuprayag)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/2376466294",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vishnuprayag",
+      "url": "https://www.tirthayatra.org/vishnuprayag/",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Tirtha Yatra"
+    },
+    {
+      "title": "Vishnuprayag travel guide",
+      "url": "https://www.chardhamtour.in/tourism/vishnu-prayag",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Chardham Tour (Uttarakhand-registered travel agency)"
+    },
+    {
+      "title": "Vishnuprayag",
+      "url": "https://en.wikipedia.org/wiki/Vishnuprayag",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Deepened from 156 words. Officials opened: Incredible India (direct) and the UTDB Panch Prayag page (live uttarakhandtourism.gov.in returned empty shells twice, so the archived page is the opened witness, disclosed by its URL); the archived page names all five prayags, so the Panch Prayag membership and the first-position are now officially sourced, as is the 1,372 m elevation and the Vishnu Ganga naming (two officials). The Narada legend re-attributed from a trekking blog to the tourism board plus the opened pilgrimage accounts. The 1889 temple date and the Narmada Shivalinga stay probable with the single-origin caution written into the period text, and the Ahilyabai anachronism explicitly rejected. COORDINATES: unchanged point, second source added (OSM hamlet node 2376466294, opened; NGA/USGS-derived, self-flagged approximate), accuracy honestly kept approximate. Live tourism-board shell pages, chamoli.nic.in transport error, myoksha 404s and an unfetchable WII PDF (snippet only, not cited) recorded.",
+    "lastChecked": "2026-11-23"
+  },
+  "architecture": "An octagonal temple over the confluence with stone steps descending to the sangam ghat, the Vishnukund pool beside it, and a suspension footbridge over the Alaknanda to the west bank, from which the meeting of the two rivers' colours is watched.",
+  "significance": "The first of the Panch Prayag in descending order, the tourism board naming all five: Vishnuprayag, Nandprayag, Karnaprayag, Rudraprayag and Devprayag. Two official pages state that the Alaknanda is called the Vishnu Ganga above this meeting, after which it takes the Alaknanda name; the Dhauliganga arrives from the Niti valley past Malari and Tapovan. The holy dip at the sangam is the pilgrim act, and the route to the Kagbhusandi lake is approached from here.",
+  "rebuilding": "Nothing in the opened sources records rebuilding of the 1889 shrine; a run-of-river hydro project stands downstream and is noted here only as a modern landmark of the gorge, from a travel account.",
+  "variants": "The 1889 Maharani-of-Indore account is single-origin in the pilgrimage literature (no contemporary document opened), and the anachronistic naming of the donor as Ahilyabai Holkar is rejected while the Holkar-house attribution stands. The distance from Joshimath is 10-12 km in the accounts against one guide's 27 km. Festival crowd days rest on a single travel account. Elevation 1,372 m is official (tourism board)."
+}

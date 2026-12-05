@@ -1,0 +1,129 @@
+{
+  "id": "thiruvali-thirunagari",
+  "slug": "thiruvali-thirunagari",
+  "name": "Thiruvali-Thirunagari Temples",
+  "altNames": [
+    "Thiruvali",
+    "Thirunagari",
+    "Tiruvali Tirunagari",
+    "Azhagiya Singar Temple, Thiruvali",
+    "Vedarajan Temple, Thirunagari",
+    "Kalyana Ranganathar Temple, Thirunagari"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Azhagiya Singar (Lakshmi Narasimha) at Thiruvali, with Poornavalli Thayar",
+    "Vedarajan (Kalyana Ranganatha, Vayalali Manavalan) at Thirunagari, with Amruthavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 1429556292 (Thirunagari temple)",
+      "Wikipedia infobox",
+      "TN Temples Project page (~50 m spread)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvali and Thirunagari",
+    "district": "Mayiladuthurai",
+    "note": "PIN MOVED to the Thirunagari temple (HR&CE TM018063), the pair's larger shrine. The Thiruvali temple stands about 3.8 km south-west: two witnesses place it near 11.2036, 79.77444 (Wikipedia) and 11.20294, 79.774473 (TN Temples Project), approximate, with no OSM feature.",
+    "lat": 11.22635,
+    "lng": 79.80027
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiruvali and Thirunagari, two neighbouring temple villages near Sirkazhi, form one Divya Desam: Azhagiya Singar (Lakshmi Narasimha) at Thiruvali and Vedarajan (Kalyana Ranganatha) at Thirunagari, the home belt of the Alvar Thirumangai.",
+  "legend": [
+    {
+      "text": "Narasimha, still fierce after slaying Hiranya, was calmed by Lakshmi seated upon his right lap at Thiruvali, the 'embrace' that tradition reads into the place-name. Thirumangai's own story is re-enacted yearly: the chieftain Alvar waylaid a divine wedding party to feed his temple, received the eight-syllable mantra, and was forgiven.",
+      "attributedTo": "Local sthala tradition as recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola period (believed)",
+        "text": "A Chola origin is believed for both shrines, with 16th-century Vijayanagara and Thanjavur Nayak additions reported; no epigraphic source was opened for either.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Alvar age",
+        "text": "Thirumangai Alvar sang the pair: his Periya Thirumozhi 3.7 decad works the name Vayalali and closes with his 'Kaliyan' signature, and his Thirunedunthandakam 12 names 'the darling of Vayalali'; Kulasekhara Alvar's Perumal Thirumozhi 8.7 addresses the lord of Alinagara.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Uthiram ten-day utsavam with the ninth-night vedu pari",
+    "Garudasevai of the Thirunangur eleven (Thai)"
+  ],
+  "visiting": {
+    "howToReach": "About 10 km from Sirkazhi in Mayiladuthurai district; Sirkazhi is the railhead, and the Thirunangur Divya Desams are visited as a circuit.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=18063"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Kalyanarenganatha Swamy Temple, Thirunagari (HR&CE, index/history, TM018063)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=18063",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Nalayira Divya Prabandham e-texts (Periya Thirumozhi, Perumal Thirumozhi, Thirunedunthandakam)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Azhagiya Singa Perumal, Tiruvali",
+      "url": "https://tntemplesproject.in/2018/12/27/azhagiya-singa-perumal-tiruvali-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Vedarajan, Tirunagari",
+      "url": "https://tntemplesproject.in/2019/12/19/vedarajan-tirunagari-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "OpenStreetMap way 1429556292 (Thirunagari temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1429556292",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Thiruvali-Thirunagari",
+      "url": "https://en.wikipedia.org/wiki/Thiruvali-Thirunagari",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM018063: the header names Kalyana Renganatha Swamy Temple at Thirunagari, Sirkazhi taluk, Mayiladuthurai district, and the history page calls it one of the Pancha Narasimha shrines, 'Dakshina Ahobilam'), the Divya Prabandham e-texts (PT 3.7 with its refrain and Kaliyan signature; Thirunedunthandakam 12; Kulasekhara's Perumal Thirumozhi 8.7), and the two TN Temples Project pages. Honest corpus negatives: 'நகரி' itself never occurs in the opened hymns, and other vali/ali hits are banyan-leaf, Ramayana or Ayodhya references; the traditional forty-one-verse count is carried as tradition from a directory, not corpus-tallied. PIN DECISION: moved to Thirunagari, the HR&CE-registered temple of the pair, with OSM way 1429556292, Wikipedia and TNTP agreeing within about 50 m (exact); Thiruvali keeps two witnesses and no OSM feature (approximate, disclosed in the note). SEED CORRECTIONS: Kalyana Ranganatha was misdescribed as the 'consort' of Thiruvali's deity — he is Thirunagari's utsavar, the consorts being the Thayars; 'Kedarapathi Varaya' appears in no opened source and is dropped; the birthplace disagreement (Thirunagari against Thirukuraiyalur) is stated neutrally; no Manmatha-dahan legend was found and none is asserted. The 'Azhagiya Singar' name is shared with Thiruvelukkai of Kanchipuram, a different Divya Desam.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "Thirunagari holds a seven-tier rajagopuram of about 125 feet over an Ashtanga-vimana sanctum, an Alvar shrine with its own flagstaff facing the temple's, and two of the Pancha Narasimha images; the tiny Chinthanaikiniyan image is still carried in procession. Thiruvali is a compact west-facing shrine where Lakshmi sits on the deity's right thigh, a rare arrangement, with the Alvar shrine outside its walls.",
+  "rebuilding": "Both temples are administered under HR&CE; the register's consecration page carries no data for them.",
+  "significance": "One of the 108 Divya Desams counted as a pair, sung by Thirumangai Alvar (a traditional count of forty-one verses) and once by Kulasekhara; the pair also stands in the Pancha Narasimha belt, which the HR&CE page calls Dakshina Ahobilam. Thirumangai is the belt's own son: the HR&CE page names Thirunagari his birthplace while the TN Temples Project gives Thirukuraiyalur nearby, a disagreement recorded here rather than settled.",
+  "ritualsNote": "The Thai Garudasevai of the Thirunangur eleven and the Thirumangai Mangalasasana Utsavam bind this temple to its neighbours; Panguni Uthiram brings the ten-day utsavam whose ninth night holds the torch-lit vedu pari re-enactment at the Thirumanangollai mandapam."
+}

@@ -1,0 +1,142 @@
+{
+  "id": "shivaharkaray-pakistan",
+  "slug": "shivaharkaray-pakistan",
+  "name": "Shivaharkaray Shakti Peetha (location unsettled)",
+  "altNames": [
+    "Karavipur",
+    "Sarkarara"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Mahishamardini",
+    "Krodhisha (Bhairava)"
+  ],
+  "location": {
+    "country": "Pakistan",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "OpenStreetMap relation 6080948 (place=city 'Karachi', Sindh): centroid 24.85468, 67.02071 via the photon geocoder - a city-level point only, marking the popular tradition's stated locality, NOT a shrine"
+    ],
+    "note": "AREA, the janakpur-unsettled pattern applied in full: the pin marks the CITY of Karachi because the popular tradition names only 'the Karachi area' and no shrine exists on the ground to pin - the map layer has no temple feature (the 2025 Jodia Bazaar claim is an unmapped, anonymous lead), and Sircar's own Sarkarara gloss points instead to Sukkur, some 450 km away, disclosed here as the variant it is. THE HINGLAJ-COPY COORDINATES ARE REJECTED AND RECORDED: the old infobox value (25.51389, 65.51528) is byte-identical to the Hinglaj Mata point - a copy error that would falsely co-locate this peetha 132 m from hinglaj-mata's node and breach the atlas's own 100 m guard; recorded so no future pass reintroduces it. NEW PIN: the record previously carried none ('unverified'). Separations a validation script asserts: about 168.2 km from hinglaj-mata (25.51271, 65.51546) - two different Pakistan records, never co-located - and >100 m from every other record.",
+    "lat": 24.85468,
+    "lng": 67.02071,
+    "state": "Sindh"
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Shivaharkaray, also Karavipur, is the popular-list name for the Shakti peetha whose corpus row is Karavira: where Sati's three eyes are said to have fallen, the goddess Mahishamardini worshipped with the Bhairava Krodhisha. Sircar's critical edition records the variant place-name Sarkarara, which he identifies with Sukkur in Sindh, while Karavira itself is usually identified with Kolhapur - the split this record's possible-duplicate link to the Kolhapur shrine has always carried. Modern devotional lists place the peetha near Karachi; no shrine holds the identification by established tradition, the 'Parkai railway station' of the popular tellings is a non-existent place, and the encyclopaedia has deleted its article on the site - so the record remains a textual seat whose ground position is unsettled, and its name now says so.",
+  "legend": [
+    {
+      "text": "The peetha lists place the three eyes (trinetra) of Sati at Karavira, where the Goddess is Mahishamardini and her Bhairava Krodhisha; one manuscript tradition reads the place-name Sarkarara, and modern lists render it Shivaharkaray or Karavipur near Karachi.",
+      "attributedTo": "The Shakta pitha corpus (the Pithanirnaya/Mahapithanirupana and its Sivacarita modification, as critically edited by D. C. Sircar); the modern devotional lists for the Karachi form"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late medieval (the textual tradition)",
+        "text": "The Pithanirnaya, in the 51-pitha form dated by Sircar's study to roughly the seventeenth or eighteenth century, lists Karavira with the three eyes, Mahishamardini and Krodhisha; a variant reading names the place Sarkarara, and the Sivacarita carries Sarkara among its Mahapithas with the same triad.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1948: the critical survey",
+        "text": "Sircar glosses Sarkarara as modern Sukkur in Sindh, while Karavira is usually identified with Kolhapur (the Karvir of the devotional tradition); the Kalika Purana places Karavirapura in Brahmavarta on the Drsadvati. The survey holds the row's identity open between the two.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "The modern popular lists",
+        "text": "The name Shivaharkaray/Karavipur near Karachi circulates in the devotional directories; the English encyclopaedia article repeating it has been deleted, and the current table assigns this row to Naina Devi in Himachal Pradesh - evidence that even at lead level the Karachi placement is contested. A 2025 local report points to a small Devi Mata temple in Karachi's Jodia Bazaar whose priest makes the claim; it is unverified. The 'Parkai railway station' of the popular tellings is reported by a local editor to be a non-existent place.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "No shrine location is established; the tradition names only the Karachi area of Sindh. Travel to Pakistan from India requires a visa and current permissions, as for the Hinglaj yatra; confirm with the responsible authorities. An atlas pin here marks the popular locality, not a temple."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar), full text",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Motilal Banarsidass reprint of the JRASB edition, via the Internet Archive (the critical edition opened in full: the Karavira row with its Sarkarara variant and the triad the seed carried, the Sukkur-in-Sindh gloss, the Kolhapur identification, and the Sivacarita's Sarkara Mahapitha - the corpus grounding this record now stands on)"
+    },
+    {
+      "title": "Shakta pithas",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (opened: the current 51-table carries no Shivaharkaray, reassigns the eyes/Mahishamardini/Krodhishwar row to Naina Devi, and counts two peethas in Pakistan - the lead-level evidence of the contest)"
+    },
+    {
+      "title": "Shivaharkaray (EverybodyWiki mirror)",
+      "url": "https://en.everybodywiki.com/Shivaharkaray",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "EverybodyWiki (the mirror of the deleted encyclopaedia article - carried as the record of what the deleted page said: the Parkai/Karachi text, the Lasbela infobox, and the Hinglaj-copy coordinates rejected in the location note)"
+    },
+    {
+      "title": "Talk:Shivaharkaray (Simple English Wikipedia)",
+      "url": "https://simple.wikipedia.org/wiki/Talk:Shivaharkaray",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Simple English Wikipedia talk page (the 2025 Karachi local report: Parkai stated to be a non-existent place, the erroneous Hinglaj placement flagged, and the Jodia Bazaar claim - a lead, quoted as such)"
+    },
+    {
+      "title": "Mahishamardini Shakthi Peethas",
+      "url": "https://templefolks.com/temple-pedia/mahishamardini-shakthi-peethas",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Templefolks devotional-commercial listing (the popular row verbatim: Karachi, the eyes, Mahishamardini, Krodhish)"
+    },
+    {
+      "title": "Shivaharkaray (KaalPanchang)",
+      "url": "https://kaalpanchang.com/devi/shivaharkaray",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "KaalPanchang devotional-educational site (the hedged entry: Sindh near Karachi, 'the exact site is uncertain', no temple fabric - the devotional layer's own doubt, quoted)"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: karavira Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/karavira_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (retained from the seed - the site is robot-blocked and cannot be re-opened, disclosed; the row as the seed's edition read it, identifying Karavira with Kolhapur, now superseded and contextualised by the opened Sircar edition)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The corpus row is verified on the opened Sircar edition - the same triad the seed carried, now with its manuscript geography exposed (Karavira/Kolhapur against Sarkarara/Sukkur) and the modern Karachi placement documented as the popular layer it is, complete with its phantoms (the non-existent Parkai station) and its copy error (the Hinglaj coordinates, rejected and recorded so they are never reintroduced). The pin is the janakpur-unsettled pattern: the popular locality's city point, area class, with the Sukkur variant disclosed - satisfying the verified-requires-coordinates rule without inventing a shrine. The related link to mahalakshmi-kolhapur and the circuit's variant-entry wording are preserved untouched; the hinglaj separation asserted at 168.2 km. Outside-India access disclosure carried in visiting.",
+    "lastChecked": "2026-11-15"
+  },
+  "variants": "THE CORPUS ROW IS KARAVIRA, and this pass opens the scholarship that frames every variant: Sircar's edition records the Sarkarara manuscript variant (glossed Sukkur, Sindh), the usual Karavira=Kolhapur identification (the possible-duplicate link to mahalakshmi-kolhapur stands, and the seed's alt-name 'Sharkarare' is corrected to Sircar's form Sarkarara), and the Sivacarita's separate Sarkara Mahapitha row. The popular placements: Karachi (the devotional directories), Lasbela in Balochistan (the corrupt infobox), and the Jodia Bazaar claim of 2025 (an anonymous lead). The 'Parkai railway station' near which the lists place the shrine is reported by a local editor to be non-existent. The English encyclopaedia has DELETED its Shivaharkaray article and reassigned the row to Naina Devi, Himachal Pradesh - the strongest sign that the Karachi placement is contested even at lead level, recorded here as evidence. The Bhairava's name varies (Krodhisha/Krodhesa); one Sircar list pairs Karavira with Mahalakshmi. Kapoor's Indian Encyclopaedia (2002) and Chakrabarti (2013) are cited-only through the deleted article, not opened - disclosed. The name now carries the janakpur-style '(location unsettled)' marker. Failed fetches (honest list): the deleted encyclopaedia article (404 twice), a Google Books page (image-only shell), and the empty photon queries for any temple feature.",
+  "related": [
+    {
+      "siteSlug": "mahalakshmi-kolhapur",
+      "relation": "possible-duplicate",
+      "note": "Both are given for the same peetha entry (Karavira/Shivaharkaray: three eyes, Mahishamardini, Krodhisha); popular lists place it near Karachi, the Peetha Nirnaya Tantra edition read places it at Kolhapur."
+    }
+  ],
+  "architecture": "No shrine is documented by established tradition; an old infobox's 'Completed: Ancient; Temple(s): Many' is filler and is not carried. The 2025 local report describes only a small temple built into an apparently British-era building in Karachi's Jodia Bazaar - a lead, unverified.",
+  "significance": "The seat marks the Indus west within the Goddess's body-map - one corpus verse split by manuscript tradition between Kolhapur's Karavira and the Sindhi Sarkarara, with the modern lists adding Karachi as a third reading. A variant entry of this atlas's shakti-peethas circuit, shared with Kolhapur - the circuit's own wording for exactly this situation.",
+  "ritualsNote": "No ritual programme is established for any shrine holding this peetha; the sources note only generic Devi worship."
+}

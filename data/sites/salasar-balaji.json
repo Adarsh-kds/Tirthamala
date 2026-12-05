@@ -1,0 +1,157 @@
+{
+  "id": "salasar-balaji",
+  "slug": "salasar-balaji",
+  "name": "Salasar Balaji Temple",
+  "altNames": [
+    "Shree Salasar Balaji Mandir",
+    "Siddhpeeth Salasar Balaji",
+    "Salasar Dham"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Hanuman"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 3577977212 'Salasar Balaji Temple' (amenity=place_of_worship, tagged with the trust's email and website, source-tagged survey/local knowledge/GPS): 27.7258499, 74.7242568 - the adopted pin, the mapped temple itself",
+      "GeoNames Salasar town centre 27.7250, 74.7236 (retained from the seed) - 115 m south-west, town-scale corroboration only"
+    ],
+    "state": "Rajasthan",
+    "city": "Salasar",
+    "district": "Churu",
+    "lat": 27.72585,
+    "lng": 74.72426,
+    "note": "Approximate, honestly, in a strong form: the pin is the mapped temple node itself - GPS-tagged in the survey data and carrying the trust's own website tag - but the only corroborating witnesses are town-level (the GeoNames centre 115 m away; the Wikipedia value is minute-precision and about 1.5 km off), and no embedded official coordinate could be obtained because the trust's live site is down, so the exact bar's second temple-level independent witness is not met and the basis is disclosed. The pin moves about 115 m north-east from the seed's town-centre value onto the temple. The temple stands in the middle of the town - pinning the temple, not the settlement. Separation a validation script asserts: about 222 km from the verified mehandipur-balaji pin (26.95008, 76.79176) - the guard exists precisely to keep the two great Balaji shrines of the region from ever being conflated."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Shree Salasar Balaji Mandir at Salasar in Sujangarh tehsil, Churu district, Rajasthan - 'Salasar Dham' - stands in the middle of Salasar town on the Jaipur-Bikaner highway, at the Shekhawati edge of the Thar. Its Hanuman image, revered as swayambhu (self-manifested), is unique among Hanuman idols for its round face with moustache and beard; pilgrims rank the shrine a Shakti Sthal, and its Chaitra and Ashwin Purnima fairs draw six to seven lakh devotees - the town itself formed around the temple after the image's installation in the eighteenth century. It is entirely distinct from Mehandipur Balaji of Dausa, some 220 km east, which is a healing shrine of its own kind.",
+  "legend": [
+    {
+      "text": "In 1754 - Shravan Shukla Navami, a Saturday in the state's telling (a Tuesday in the lead's) - a Ginthala Jat farmer ploughing at Asota village in Nagaur struck and unearthed an idol of Balaji. That night the Thakur of Asota and Mohandas Maharaj of Salasar each dreamt of Hanuman; Mohandas described Asota's details without having been there, and the idol was brought to Salasar and consecrated.",
+      "attributedTo": "Local tradition as told by Rajasthan Tourism; the 1754 date also recorded by District Churu's festivals account (the discovery-day weekday varies across the tellings)"
+    },
+    {
+      "text": "In another version the Thakur loaded the idol onto a bull-cart and vowed to build the temple wherever the bulls stopped - the spot became Salasar Dham.",
+      "attributedTo": "Rajasthan Tourism, 'another version of the same story'"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1754 (traditional)",
+        "text": "The discovery at Asota and the installation at Salasar; the date rests on tradition recorded by the state tourism and district accounts and matches the shrine's own foundation-day reckoning (the 268th in 2022, per a figure the lead cites from an unopened report).",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "The 1750s (as reported)",
+        "text": "Mohandas Maharaj raised the first mud-and-stone temple with the craftsmen Noora and Dau of Fatehpur Shekhawati; a devotional portal dates completion to Samvat 1815 (about 1758) and reports that Mohandas later took jeevit samadhi there.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "Later development (undated)",
+        "text": "Mohandas's descendants Ishwardas and Kaniram developed and renovated the shrine into the present marble structure - the district account's own chain, without dates.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          0
+        ]
+      },
+      {
+        "era": "Contemporary",
+        "text": "The shrine is run by a temple trust offering online booking and live daily darshan; the fairs are reported at six to seven lakh attendees.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Chaitra Purnima fair (March-April)",
+    "The Ashwin Purnima fair (September-October)",
+    "Hanuman Jayanti (Chaitra Shukla Chaturdashi-Purnima)"
+  ],
+  "visiting": {
+    "howToReach": "On the Jaipur-Bikaner highway, 24 km from Sujangarh, 57 km from Sikar and 30 km from Laxmangarh; railheads Sujangarh, Sikar, Didwana and Ratangarh; the nearest airport is Jaipur, about three and a half hours by road.",
+    "bestSeason": "Visited year-round; the two Purnima fairs are the peak."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Salasar Balaji Temple, Rajasthan (destination page)",
+      "url": "https://tourism.rajasthan.gov.in/salasar-balaji-temple.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Rajasthan (opened live: the full founding telling with the 1754/Navami/Saturday figures and the Asota discovery, the bull-cart variant, the first mud-stone temple with Noora and Dau, the marble-and-gold architecture, the Savamani and coconut offerings, the Chaitra/Ashwin fairs with their six-to-seven-lakh attendance, the swayambhu/Shakti Sthal ranking)"
+    },
+    {
+      "title": "Festivals and Fairs, District Churu (archived)",
+      "url": "https://web.archive.org/web/2024id_/https://churu.rajasthan.gov.in/content/raj/churu/en/about-churu/festivals.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Churu, Government of Rajasthan (the live page renders empty; the archived id_ capture used: the 1754 AD founding with Mohandas as builder and the descendants Ishwardas and Kaniram's renovation, the fairs)"
+    },
+    {
+      "title": "Shree Salasar Balaji Mandir (trust site, archived)",
+      "url": "https://web.archive.org/web/20210218175131/https://shreesalasarbalajimandir.com/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "The temple trust (the live site returns 500; the Wayback capture used: the farmer-founding line, the Chaitra and Ashvin Purnima fairs, the live-darshan arrangements - the trust domain's authenticity attested independently by the lead's infobox and the OSM node's website tag)"
+    },
+    {
+      "title": "Salasar Balaji Temple, Churu District",
+      "url": "https://templepurohit.com/hindu-temple/salasar-balaji-temple-churu-district",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TemplePurohit devotional portal (the round-faced bearded idol description, the Samvat datings with their internal inconsistencies noted, the timings, the distances)"
+    },
+    {
+      "title": "Salasar Balaji",
+      "url": "https://en.wikipedia.org/wiki/Salasar_Balaji",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Asota/Ginthala legend with its Tuesday variant, the churma offering detail - lead-only; the 268th-foundation-day arithmetic)"
+    },
+    {
+      "title": "OpenStreetMap node 3577977212: Salasar Balaji Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/3577977212",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple - GPS-tagged, carrying the trust's own website and email tags - the pin basis)"
+    },
+    {
+      "title": "GeoNames search: Salasar",
+      "url": "https://www.geonames.org/search.html?q=Salasar&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the town-centre value, 115 m from the temple, which resolved the many-Salasar-villages risk in the seed era)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The two-source seed is rebuilt on the state layer that has served this atlas's Rajasthan records: Rajasthan Tourism's destination page live and substantive (the full founding telling, the architecture, the offerings, the fairs), the district's festivals account via the archived capture, and the temple trust's own site via Wayback (primary - the domain's authenticity double-attested by the lead infobox and the OSM node's website tag). Every conflicting date and weekday is carried as a variant; the round-sanctum claim is dropped with the correction recorded; the unverified details stay out. Coordinates: approximate in a strong, disclosed form - the GPS-tagged mapped temple node whose own tags carry the trust's website, with only town-level corroboration available (the trust site being down), one witness short of exact; the mehandipur conflation guard asserted at 222 km.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The present temple is sheathed in white marble, its sanctum, sabha mandap and circumambulatory path worked with gold-and-silver mosaic floral patterns; doors and ritual utensils are silver, the main entrance carved marble. It began as a mud-and-stone structure. The idol itself - a round-faced Hanuman with moustache and beard - is the shrine's signature; no opened source describes a circular sanctum, and that figure is not carried.",
+  "significance": "A swayambhu and Shakti Sthal of Hanuman as Balaji whose fame drew a whole town around itself - traders and villagers building their houses close to the installed image, in the state account. A member of this atlas's editorial grouping of well-known Hanuman temples - a convenience of this atlas, not a traditional list - and never conflated with the Mehandipur Balaji healing shrine of Dausa.",
+  "ritualsNote": "Savamani food offerings (up to fifty kilograms), coconuts tied with red moli thread, aartis, bhajans, kirtans and Ramayana recitation; the Sundar Kand is recited jointly every Tuesday. The temple is open roughly 4 AM to 10 PM, with darshan uninterrupted on Hanuman Jayanti.",
+  "variants": "THE ROUND-SANCTUM CLAIM IS DROPPED: no opened source describes a circular sanctum - 'round' in the opened accounts belongs to the idol's FACE, and the record now says exactly that (the seed-era telling had crept into the record's framing via the brief; the correction is recorded here so it is not reintroduced). The discovery weekday varies (Saturday per the state and the devotional portal against Tuesday per the lead) with Shravan Shukla Navami agreed by all; the village spelling varies (Asota per the officials against 'Ambota' per the portal). The dating variants: 1754 (officials, and the 268th-foundation-day arithmetic via an unopened report), the internally inconsistent Samvat 1811/1815 construction figures in the devotional portal (about 1758), and an unopened snippet's 1759 - noted, not cited. The name-lore variant (Gandas ki Dhani to Salamsar to Salasar after Thakur Salam Singh) is portal-tier and carried as such. NOT CONFIRMED in any opened source and not carried: the circular sanctum, the tail pooja, a continuous 24-hour darshan (the sourced claim is uninterrupted darshan only on Hanuman Jayanti), and any 'Hanuman Sewa Samiti' administration (the trust is carried instead, from its own archived site). The churma offering is lead-only. Failed fetches (honest list): the trust's live site and its history page (500), the live Churu district page (JS-empty; the archived capture used), and an india.gov.in detail page (403)."
+}

@@ -1,0 +1,101 @@
+{
+  "id": "thiruvattar-adikesava",
+  "slug": "thiruvattar-adikesava",
+  "name": "Adikesava Perumal Temple, Thiruvattar",
+  "altNames": [
+    "Thiruvattaru",
+    "Tiruvattaru",
+    "Thiruvattar Adikesava Perumal Temple",
+    "Adhikesava Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Adikesava Perumal",
+    "Maragathavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project illustrated temple guide, direction target8.329395,77.26603; https://tntemplesproject.in/2016/12/22/aadi-kesava-perumal-tiruvattaru-kanyakumari/, checked2026-10-31.",
+      "Original geotagged temple photograph by Manukrishnan80,29November2025: camera8.329699,77.266590, approximately70m from guide target; https://commons.wikimedia.org/wiki/File:Adikesava_Perumal_Temple.jpg, checked2026-10-31."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvattar",
+    "district": "Kanyakumari",
+    "lat": 8.3294,
+    "lng": 77.26603,
+    "note": "Temple-site point corroborated by an independent original photograph at the complex. The photograph coordinate is the camera position, not the sanctum; exact denotes the identified temple site, not an entrance or survey-grade precision."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Adikesava Perumal Temple at Thiruvattar in Kanyakumari district, Tamil Nadu, is one of the 108 Divya Desams. Vishnu is worshipped here in a reclining form, with Maragathavalli Thayar as the goddess of the shrine. [1-3]",
+  "legend": [
+    {
+      "text": "The district account tells how Vishnu subdued Kesan and Kesi. When rivers were summoned against the reclining deity, Mother Earth raised the ground and the waters flowed around him like garlands. This sacred narrative explains the curved-river association of the place name. [2]",
+      "attributedTo": "Thiruvattar sthala-purana tradition recorded by Kanniyakumari District Administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tamil Vaishnava hymn tradition",
+        "text": "The district administration and the illustrated temple guide associate Thiruvattar with Nammalvar. This records its place in the Divya Desam devotional tradition. A precise foundation year or date for the surviving masonry is not established here. [2, 3]",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach Thiruvattar by road from Marthandam or Nagercoil. HR&CE places the temple about 30 kilometres from Nagercoil, on the Marthandam-Kulasekaram approach. [1]",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38752"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Aadhikesava Perumal Temple, Thiruvattar, TM038752",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38752",
+      "type": "official",
+      "publisher": "Tamil Nadu Hindu Religious and Charitable Endowments Department",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Temples / Churches / Masjids: Athikesava Perumal Temple, Thiruvattar",
+      "url": "https://kanniyakumari.nic.in/temples-churches-masjids/",
+      "type": "official",
+      "publisher": "Kanniyakumari District Administration",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Aadi Kesava Perumal, Tiruvattaru, Kanyakumari: illustrated temple guide",
+      "url": "https://tntemplesproject.in/2016/12/22/aadi-kesava-perumal-tiruvattaru-kanyakumari/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Adikesava Perumal Temple: original photograph and camera coordinates,29November2025",
+      "url": "https://commons.wikimedia.org/wiki/File:Adikesava_Perumal_Temple.jpg",
+      "type": "primary",
+      "publisher": "Manukrishnan80, Wikimedia Commons",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity and current Tamil Nadu/Kanyakumari jurisdiction confirmed by HR&CE TM038752 and district administration; Divya Desam/Malai Nadu membership and Nammalvar tradition cross-checked against district and illustrated temple guide. Deity/consort and reclining image corroborated by temple guide and prior encyclopedic lead, not a newly collated hymn edition. Temple-site point from guide corroborated within70m by independent original geotagged photograph, distinguished from sanctum or entrance. Removed uncorroborated1741battle offering, Parasurama foundation claim, Vijayanagara dating, precise pillar counts and Wikipedia-only festivals. No construction year established. District English translation is garbled in part; only clear identity, hymn association, legend and pilgrimage details used. Malai Nadu retained as historical pilgrimage grouping, not modern Kerala location. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The reclining Adikesava image is viewed through three openings, according to the temple guide. The district administration also draws attention to paintings on the temple walls. These features are retained without assigning unverified construction dates or numerical counts to the pillars and halls. [2, 3]",
+  "significance": "Thiruvattar belongs to the traditional Malai Nadu group of Divya Desams. That pilgrimage grouping does not change its present location in Tamil Nadu. Official HR&CE identifies the shrine as temple TM038752 in Kanyakumari district. [1, 2]",
+  "nameNative": "திருவட்டாறு",
+  "ritualsNote": "The district account describes devotees completing their Shivaratri visits to the surrounding twelve Shiva shrines at Adikesava Perumal. Consult the official temple portal for current festival and worship arrangements. [1, 2]"
+}

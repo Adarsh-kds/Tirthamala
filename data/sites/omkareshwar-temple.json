@@ -1,0 +1,155 @@
+{
+  "id": "omkareshwar-temple",
+  "slug": "omkareshwar-temple",
+  "name": "Omkareshwar Temple",
+  "altNames": [
+    "Omkar Mandhata",
+    "Omkareshwar Jyotirlinga",
+    "Omkareshwara",
+    "Onkareshwar",
+    "Omkareswar",
+    "Omkar Mandhata Jyotirlinga"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Omkareshwar)",
+    "Parvati"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Coordinates in a general encyclopedia entry for the temple (22 14 44 N, 76 09 04 E)",
+      "Mapcarta entry for Omkareshwar Temple (22.24568, 76.15084)"
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Omkareshwar (Mandhata island)",
+    "district": "Khandwa",
+    "lat": 22.2457,
+    "lng": 76.1508,
+    "note": "The two listings agree closely but may derive from shared map data, so the marker is treated as approximate rather than exact."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Omkareshwar is a Shiva temple on Mandhata island in the Narmada river in Khandwa district, Madhya Pradesh, whose outline is said to resemble the sacred syllable Om. Shaiva tradition counts it as the fourth of the twelve Jyotirlingas, and it is paired with the Mamaleshwar (Amareshwar) shrine on the river's south bank.",
+  "legend": [
+    {
+      "text": "The Puranic account given on the temple's own website tells that the Vindhya mountain performed penance to Shiva, who appeared as the Pranava (Om) linga. This linga is said to have divided into two forms, Omkareshwar and Mamleshwar, which is why the two shrines are worshipped together.",
+      "attributedTo": "Puranic tradition, as summarised on the official Shri Omkareshwar Jyotirlinga website"
+    },
+    {
+      "text": "A second account credits the ancient king Mandhata with meditating here on Shiva and receiving his blessing. The island is called Mandhata after him, and local tradition places his capital here.",
+      "attributedTo": "Local tradition and Puranic lore, as recorded by the temple website and regional accounts"
+    },
+    {
+      "text": "Another tradition, widely repeated, holds that the young Adi Shankara met his teacher Govinda Bhagavatpada in a cave here on the Narmada, and the Govinda Bhagavatpada cave is shown to pilgrims. The story belongs to the hagiographic tradition of Shankara and is not documented by dated historical records.",
+      "attributedTo": "Shankara hagiographic tradition; Madhya Pradesh Tourism describes the cave as connected with his life"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Origins",
+        "text": "The temple's official website says that the date of construction of the main shrine is unknown. The island is a place of settled worship on a major crossing of the Narmada, and Madhya Pradesh Tourism describes the Gauri Somnath temple on it as an 11th-century structure.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Medieval to 18th century",
+        "text": "Published accounts attribute the early stone temples of the island to the Paramara period and a later rebuilding of the main shrine to the Holkar rulers of Indore in the 18th century, including the queen Ahilyabai Holkar. These claims are found in general reference works and should be checked against the Archaeological Survey of India and regional histories before being taken as settled. The temple's present worship arrangements, described below, still reflect the involvement of the Holkar and Scindia houses.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mahashivratri",
+    "Kartik Purnima",
+    "Shravan (Sawan) month, with a Monday palanquin procession",
+    "Daily evening river aarti at the ghat"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is described by Madhya Pradesh Tourism as pleasant; Shravan month (July to August) draws the largest crowds.",
+    "howToReach": "The island is about 77 km from Indore, which has the nearest airport, and about 70 to 77 km from Khandwa; both have railway stations. The place is reached by road from Indore, and by a bridge or boat across the Narmada to the island.",
+    "officialUrl": "https://shriomkareshwar.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Omkareshwar Jyotirlinga, Main Temple (official website)",
+      "url": "https://shriomkareshwar.org/MainTemple.aspx",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Omkareshwar Jyotirlinga temple administration"
+    },
+    {
+      "title": "Shri Omkareshwar Jyotirlinga (official website, home)",
+      "url": "https://shriomkareshwar.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Omkareshwar Jyotirlinga temple administration"
+    },
+    {
+      "title": "Shri Omkareshwar Jyotirlinga Temple",
+      "url": "https://www.mptourism.com/destination-omkareshwar.php",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Madhya Pradesh Tourism"
+    },
+    {
+      "title": "Omkareshwar Mandhata, District Khandwa",
+      "url": "https://khandwa.nic.in/en/tourist-place/omkareshwar/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "District Khandwa, Government of Madhya Pradesh"
+    },
+    {
+      "title": "Omkareshwar Temple",
+      "url": "https://en.wikipedia.org/wiki/Omkareshwar_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Mandhata",
+      "url": "https://en.wikipedia.org/wiki/Mandhata",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Omkareshwar, Mapcarta",
+      "url": "https://mapcarta.com/Omkareshwar",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Advaita-L discussion of the Dvadasha Jyotirlinga stotra, variant readings (Chittabhumi for Paralaya; Parameshvara for Mamaleshvara)",
+      "url": "https://lists.advaita-vedanta.org/archives/advaita-l/2005-August/014856.html",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Advaita-L archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: official site confirms Vindhya legend, unknown construction date, five storeys, 60 pillars, three worship sessions (trust, Scindia, Holkar), Monday palanquin, fourth Jyotirlinga, only one on the north bank, 7 km parikrama; MP Tourism confirms Om shape, Govinda Bhagavatpada caves, Gauri Somnath and Siddhanath; district page confirms Siddhavarakuta. Corrected: the Paramara and Holkar claims rest on the Wikipedia temple page (source index fixed from 3 to 4); the 11th to 13th century range was narrowed to the 11th-century Gauri Somnath that MP Tourism states. Coordinates: Wikipedia and Mapcarta agree but Mapcarta text repeats Wikipedia, so they are not independent and accuracy stays approximate. Could not re-check: north-facing older sanctum, Kartik Purnima and daily aarti entries. The seed was accurate. NAMES/IDENTITY 2026-10-04: Name: 'Omkareshwar Temple' is the island temple; the stotra reads 'Omkaram Amaleshwaram/Mamaleshwaram' and a discussion thread notes that Omkareshwar and Mamaleshwar are really two lingas counted as one, with a variant 'Parameshvara'. No separate record for Mamaleshwar/Amareshwar exists; recommend adding one only if wanted, and linking it same-complex here. Not a duplicate of any listed record. 4A-1 EXACT-DATA PASS 2026-10-04: removed altNames Mamaleshwar, Amareshwar, Amaleshwar (the separate south-bank shrine, and stotra reading) and Mandhata (the island). The stotra transcription opened reads Omkaram Amaleshwaram (variant Mamaleshwaram); the Shiva Purana verse list as recorded reads Omkare Paramesvara, so lists differ on which of the pair is meant; variants kept. Membership as one of the twelve is not in doubt, only which shrine of the pair.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "ओंकारेश्वर",
+  "architecture": "The main temple follows the northern Indian tradition and is topped by a high spire. According to the temple's website, the older sanctum faces north along the riverbank, while the newer construction faces south. The assembly hall stands on sixty pillars, and the temple rises in five storeys, each dedicated to a different deity, among them Omkareshwar, Mahakaleshwar, Siddhnath and Gupteshwar. Elsewhere on the island are older stone temples, notably the Siddhanath temple with carved elephants and the Gauri Somnath temple, which Madhya Pradesh Tourism compares to the style of Khajuraho. A footbridge, the Mamleshwar Setu, links the mainland with the island.",
+  "rebuilding": "The main shrine was rebuilt or extended in the Holkar period according to published accounts, and the island's monuments are now conserved by the state and, in part, by the Archaeological Survey of India. The island's wider setting has been changed by the Omkareshwar dam on the Narmada, and by modern pilgrim facilities and bridges. These changes are known from the general literature but were not documented in detail in the sources opened for this record.",
+  "significance": "Omkareshwar is counted as the fourth Jyotirlinga. The temple's website describes it as the only Jyotirlinga on the northern bank of the Narmada. Its double form with Mamaleshwar, its island setting on a river held to be sacred, and its association with both King Mandhata and Shankara make it a distinctive pilgrimage place. Some lists of the twelve Jyotirlingas name Mamaleshwar (Amareshwar) rather than the island shrine, and the two are best understood as parts of one sacred complex in the tradition. The island also has an important Jain pilgrimage site, Siddhavarakuta, according to the district administration.",
+  "ritualsNote": "The temple website says that daily worship is carried out in three sessions under different managements, the temple trust, the priests of the Scindia family and those of the Holkar family. On Mondays a golden palanquin procession of the deity is held, on a grander scale in the month of Shravan. Pilgrims also walk the Omkar Parvat parikrama, a circuit of about 7 km around the island according to the temple site, passing shrines and the river.",
+  "variants": "Lists of the twelve Jyotirlingas name Omkareshwar in one of two ways: the island temple of Omkareshwar itself, or the Mamaleshwar (Amareshwar) shrine on the south bank, and traditions treat the pair as two forms of one linga. The temple website counts Omkareshwar as fourth in the list."
+}

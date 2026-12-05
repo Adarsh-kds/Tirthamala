@@ -1,0 +1,149 @@
+{
+  "id": "bom-jesus-basilica",
+  "slug": "bom-jesus-basilica",
+  "name": "Basilica of Bom Jesus",
+  "altNames": [
+    "Basilica do Bom Jesus",
+    "Borea Jezuchi Bajilika (Konkani)"
+  ],
+  "kind": "church",
+  "traditions": [
+    "christian"
+  ],
+  "deities": [
+    "Bom Jesus (the 'Good Jesus')",
+    "St Francis Xavier"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (15.5009 N, 73.9115 E)",
+      "latitude.to (15.5005 N, 73.9069 E); the two sources differ by about 500 m"
+    ],
+    "state": "Goa",
+    "city": "Old Goa",
+    "district": "North Goa",
+    "lat": 15.5007,
+    "lng": 73.9092
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Basilica of Bom Jesus in Old Goa, completed in 1605 by the Jesuits, holds the relics of St Francis Xavier and is the best known of the Goan churches inscribed together as a UNESCO World Heritage Site.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "1594 to 1605: building the church",
+        "text": "The Jesuits began work on the church in the 1590s, when Old Goa was the capital of Portuguese India. Britannica dates construction to 1594 to 1605 and the North Goa district website to 1595 to 1605, noting that it was financed from legacies left by Dom Jeronimo Mascarenhas, a Portuguese captain of Cochin. Other published accounts say the foundation stone was laid in November 1594 and that Archbishop Aleixo de Menezes consecrated the church in May 1605. The name Bom Jesus means 'Good Jesus' in Portuguese, a title used in the Portuguese-speaking world for Christ, in particular for the Ecce Homo image according to one published account.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "era": "1624: the relics of St Francis Xavier",
+        "text": "The Jesuit missionary Francis Xavier, active in Goa in the 1540s, died in 1552 on his way to China. According to Scroll's interview with a heritage scholar and the EPW article, his remains have been kept in the Bom Jesus since 1624. UNESCO records that the tomb was commissioned in 1665 and that its bronze work is by the Florentine sculptor Giovanni Battista Foggini; Britannica gives 1698 for its completion.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "1946: basilica status",
+        "text": "The church was raised to the rank of minor basilica in 1946 by the decree Priscam Goae of Pope Pius XII, the first in India according to Incredible India, and was inscribed with other Goan churches and convents on the UNESCO World Heritage List in 1986.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "notes": "Building dates differ by a year between sources; see variants."
+  },
+  "festivals": [
+    "Solemn Exposition of the relics of St Francis Xavier, held roughly every ten years; the most recent one announced ran from 21 November 2024 to 5 January 2025, marking 400 years since the relics were moved to the basilica"
+  ],
+  "visiting": {
+    "bestSeason": "Goa is generally most comfortable from November to February, outside the monsoon; the Exposition, when held, brings large crowds.",
+    "closedSeason": "Not seasonally closed.",
+    "howToReach": "Old Goa lies east of Panaji on the Mandovi river; the Ministry of Tourism lists Dabolim airport and Madgaon railway station as the nearest, with buses and taxis from Panaji."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Churches and Convents of Goa - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/234",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Bom Jesus Basilica: A Spiritual Marvel in Goa",
+      "url": "https://www.incredibleindia.gov.in/en/goa/goa/basilica-of-bom-jesus",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Basilica of Bom Jesus",
+      "url": "https://northgoa.gov.in/tourist-place/basilica-of-bom-jesus/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "North Goa District, Government of Goa"
+    },
+    {
+      "title": "Basilica of Bom Jesus",
+      "url": "https://www.britannica.com/place/Basilica-of-Bom-Jesus",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "How the 16th century Basilica of Bom Jesus became an icon of Goan identity",
+      "url": "https://scroll.in/article/1075487/interview-how-the-16th-century-basilica-of-bom-jesus-became-an-icon-of-goan-identity",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Scroll.in"
+    },
+    {
+      "title": "Restoring Basilica of Bom Jesus, and the Role of Archaeological Survey of India",
+      "url": "https://www.epw.in/engage/article/restoring-basilica-bom-jesus-and-archaeological-survey-india",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Economic and Political Weekly"
+    },
+    {
+      "title": "Basilica of Bom Jesus",
+      "url": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Basilica of Bom Jesus coordinates",
+      "url": "https://latitude.to/articles-by-country/in/india/9781/basilica-of-bom-jesus",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "latitude.to"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "UNESCO, Incredible India and North Goa district website (official), plus Britannica, Scroll and EPW (secondary). Wikipedia and a private tourism portal used as leads for the foundation and consecration dates. Coordinates from Wikipedia and latitude.to differ by about 500 m, so accuracy is approximate. Xavier's death year (1552) comes from a private tourism portal and general knowledge; the Catholic feast day (3 December) was not verified and is omitted. Seed deity 'Infant Jesus' was not confirmed by any source read (one account links the Bom Jesus title to the Ecce Homo), so it was changed to 'Bom Jesus'. Recommend keeping it in Christian Pilgrimage Sites.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The church is built of locally sourced laterite and timber by Goan artisans, and the EPW article says its craftsmen adapted European architectural and ornamental vocabulary. The granite facade, described by the Ministry of Tourism as black granite, combines Doric, Ionic, Corinthian and Composite orders; the church is said to be about 183 feet long, 55 feet wide and 61 feet high, with a main altar 54 feet tall. Sources differ on the plan: the North Goa district site and Scroll describe a single nave, whereas Britannica describes a cruciform plan. The tomb of St Francis Xavier, a Florentine work of the seventeenth century, stands in a chapel with a silver casket, and the church has an attached art gallery.",
+  "rebuilding": "The church has been repeatedly repaired. Scroll and EPW record a major overhaul of the roof and the addition of buttresses in the 1860s after an exposition of the relics in 1859 that drew more than 200,000 pilgrims, and the removal of external plaster in the 1950s by the Portuguese architect Baltazar Castro, which left the laterite walls exposed. The EPW article reports damage to the roof in 2020 and continuing debate about conservation by the Archaeological Survey of India and about whether the walls should be replastered. The casket of St Francis Xavier was reported to have been restored in 2021.",
+  "significance": "UNESCO inscribed the Churches and Convents of Goa under criteria (ii), (iv) and (vi) and cites the tomb of St Francis Xavier as a place of universal significance. For Catholics the basilica is a shrine of the patron saint of Goa, and a pilgrimage place for people from many countries. Scroll's interviewee notes that its image has also become an emblem of Goan identity.",
+  "ritualsNote": "The basilica is a working church in which Mass is celebrated regularly, and it is also visited as a heritage monument. Pilgrims come to pray before the tomb, and every decade the casket is brought down for public veneration during the Exposition.",
+  "variants": "The construction period is given as 1594 to 1605 (Britannica), 1595 to 1605 (North Goa district site) and, in other accounts, from a foundation stone of November 1594 to consecration in May 1605. The plan is described as a single nave by the district site and Scroll, and as cruciform by Britannica. The tomb of St Francis Xavier is said by UNESCO to have been commissioned in 1665 and by Britannica to have been completed in 1698."
+}

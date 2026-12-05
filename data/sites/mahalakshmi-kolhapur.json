@@ -1,0 +1,176 @@
+{
+  "id": "mahalakshmi-kolhapur",
+  "slug": "mahalakshmi-kolhapur",
+  "name": "Mahalakshmi Temple, Kolhapur",
+  "altNames": [
+    "Ambabai Temple",
+    "Karvir Nivasini",
+    "Karveer Nivasini Ambabai",
+    "Mahalaxmi Temple, Kolhapur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Mahalakshmi",
+    "Ambabai"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Mapcarta (OSM-derived) listing for the Mahalaxmi Temple car park beside the temple (16.69407 N 74.22306 E)",
+      "Wikipedia infobox / GeoNames landmark entry (16.7 N 74.2333 E, rounded to the arc-minute, about 1.3 km away)"
+    ],
+    "state": "Maharashtra",
+    "city": "Kolhapur",
+    "district": "Kolhapur",
+    "lat": 16.6941,
+    "lng": 74.2231,
+    "note": "Approximate: the first point is the car park next to the shrine, the second is a rounded town-scale value; no surveyed shrine point was found."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Mahalakshmi or Ambabai Temple in Kolhapur, Maharashtra, is the city's principal shrine, dedicated to the goddess as Mahalakshmi and locally called Karvir Nivasini. It is a stone temple in the Hemadpanti manner and is counted among the important Shakta pilgrimage sites of the Deccan.",
+  "legend": [
+    {
+      "text": "Local tradition, repeated on the Government of India tourism page and the Maharashtra state tourism page, says that the goddess Mahalakshmi appeared here to kill the demon Kolhasura, and that the demon, before dying, asked that the place be named after him, which is the origin of the name Kolhapur. The goddess is said by the state page to be self-manifested.",
+      "attributedTo": "Local tradition as given by Incredible India and Maharashtra Tourism"
+    },
+    {
+      "text": "The temple is spoken of in Shakta tradition as one of the 'three and a half' great Shakti Peethas of Maharashtra; the Government of India tourism page instead says it is one of 108 Shakti Peethas. These counts differ between traditions and texts, and the sources opened do not name a Sanskrit text or a body part of Sati for Kolhapur, so none is stated here.",
+      "attributedTo": "Shakta tradition; counts vary across published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before the 9th century",
+        "text": "A scholarly digest of the Shilahara inscriptions says the builder of the temple is not definitely known, that the goddess was already famous before the 9th century, and that a Rashtrakuta king, Amoghavarsha I, is reported in tradition to have offered a finger of his left hand to her to avert a public calamity. The same digest suggests the temple may have been raised by the Sinda kings before the Shilahara conquest.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "Shilahara period",
+        "text": "The Shilahara rulers of Kolhapur were devoted to the goddess and stated in their grants that they had obtained their kingdom through her favour. These are the earliest firm records linking the ruling house with the shrine, and by that time it was already regarded as a renowned Shakta site.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "7th century (traditional attribution)",
+        "text": "Maharashtra Tourism states that the temple was built in the 7th century by the Chalukya ruler Karandev, and a secondary account gives the year 634 CE. Inscriptions for this were not opened, and it conflicts with the scholarly digest's statement that the builder is unknown, so the date and attribution are given as tradition.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Medieval expansion",
+        "text": "The state tourism page reports that the Yadavas later expanded the temple, and that it survived invasions. Published accounts differ on the building phases, and this record does not assign firm dates to them.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Question of earlier use",
+        "text": "A scholar of Jain studies, Paul Dundas, is cited in a secondary account as noting a claim that the site was once a Jain temple dedicated to Chandraprabha. Other sources opened do not mention this, and the record presents it only as a claim recorded in published scholarship.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri, the most widely celebrated festival",
+    "Kirnotsav, the Festival of Rays, held twice a year when sunlight is said to fall on the image (around the end of January or early February and in early to mid November according to the state tourism page)"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the more pleasant period, according to the state tourism page; weekdays are quieter.",
+    "howToReach": "The temple is in the old town of Kolhapur. Kolhapur has an airport about 10 km away and a railway station, Chhatrapati Shahu Maharaj Terminus, a few kilometres from the temple; the city is linked by road to Pune (about 240 km) and Mumbai (about 380 km)."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shree Mahalaxmi Ambabai Mata (Karveer, Kolhapur)",
+      "url": "https://maharashtratourism.gov.in/temple/mahalaxmi/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Department of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Visit the divine Mahalaxmi Temple in Kolhapur",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/kolhapur/mahalaxmi-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)"
+    },
+    {
+      "title": "Mahalakshmi Temple, Kolhapur",
+      "url": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Detail Map of Temple, Mahalaxmi Temple Kolhapur",
+      "url": "https://ambabai.com/detail-map-of-temple.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Ambabai devotees' website"
+    },
+    {
+      "title": "Mahalaxmi Temple Car Parking Map",
+      "url": "https://mapcarta.com/W441378337",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Bhavani Mandap",
+      "url": "https://en.wikipedia.org/wiki/Bhavani_Mandap",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Silahara inscriptions: religious condition (Mahalakshmi temple at Kolhapur)",
+      "url": "https://whatisindia.com/inscriptions/silaharas/religiouscondition3.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "The Indian Analyst (online digest citing Epigraphia Indica vol. 18 and Silahara inscriptions)"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified at approximate coordinate accuracy. Two official tourism pages agree on the Kolhapur legend, Hemadpanti style and festivals, and a scholarly digest of Shilahara inscriptions (primary) confirms the shrine's fame before the 9th century, the triple-shrine plan and Shilahara devotion. Coordinates: Mapcarta car-park point beside the shrine and a rounded Wikipedia/GeoNames value agree within the rounding (about 1.3 km), so only approximate accuracy is claimed. Still missing: an ASI or inscription source for the 7th-century Chalukya date (kept traditional), a shrine-level coordinate, and any Sanskrit text naming a Sati body part (none stated). Shilahara and Adil Shahi periods: Shilahara now supported by the digest; Adil Shahi only by a devotees' website, hedged. Jain-origin claim rests on one secondary citation. | Exact-data pass 2026-10-04: stotra (primary) 'Kolhapure Mahalakshmi'; Peetha Nirnaya list names Karavira with eyes, Mahishamardini, Krodhisha. Coordinates unchanged (approximate, car park beside the shrine).",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is described as Hemadpanti in style, a Deccan manner of dry-fitted stone masonry without mortar, with carved stone. The scholarly digest describes the shrine as a star-shaped triple shrine, with Mahalakshmi in the central sanctum and Mahakali and Mahasaraswati in the shrines to her right and left. The sanctum houses a crowned black stone image of the goddess about three feet tall, with a serpent hood in the crown, a stone lion nearby and, in her hands, a citron, a mace, a shield and a drinking bowl. A Shri Yantra is carved on a wall of the temple. The Ambabai devotees' website plan shows over seventy numbered shrines and structures, four main gates, a Garuda Mandap, a Navagraha Mandap and the Kashi Kund, and the Government of India page adds shrines of Vishnu, Shiva and Ganesha in the complex.",
+  "rebuilding": "No firm dated record of rebuilding was found in the official sources opened. A devotees' website, which is not an official trust page, says that the image was hidden during the Adilshahi period and ceremonially reinstalled in 1715 at Vijayadashami, and that the Garuda Mandap was built between 1838 and 1842; these dates are reported here as tradition only. The temple stands in the old centre of Kolhapur, and the Bhavani Mandap, the former royal court building of the Kolhapur rulers, lies nearby.",
+  "significance": "Mahalakshmi of Kolhapur, worshipped locally as Ambabai, is one of the principal goddess shrines of Maharashtra and is regarded in devotion as the goddess of wealth and prosperity. Its place in the 'three and a half' Peetha reckoning makes Kolhapur a stop on Shakta pilgrimage routes in the Deccan.",
+  "ritualsNote": "Morning and evening worship and aarti are held daily, and the temple is busiest during Navratri. Timings change and are best checked with the temple administration before a visit.",
+  "variants": "Sources give the Peetha count as 'three and a half' or as 108 and name no text or body part for Kolhapur. The stotra names Mahalakshmi at Kolhapur. The Peetha Nirnaya list names Karavira (Kolhapur) with the three eyes, the goddess Mahishamardini and the Bhairava Krodhisha; the stotra table at Hindupedia gives the eyes. The 7th-century foundation by a Chalukya ruler is dated to 634 CE in one secondary account and only to the 7th century by the state page, whereas a scholarly digest of inscriptions says the building is earlier than the 9th century."
+}

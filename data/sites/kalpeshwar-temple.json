@@ -1,0 +1,148 @@
+{
+  "id": "kalpeshwar-temple",
+  "slug": "kalpeshwar-temple",
+  "name": "Kalpeshwar Temple",
+  "altNames": [
+    "Kalpnath",
+    "Kalpeshwar Mahadev",
+    "Kalpeshwar cave temple",
+    "Kalpanath",
+    "Kalpeshwar Mahadev Temple",
+    "Kalpeshwar Shiva Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Kalpeshwar, worshipped as the matted hair or jata)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 9608375892 'Kalpeshwar Mandir' (dedicated temple feature, mapped 2022): 30.5503745, 79.4490536",
+      "Wikidata Q6354398 coordinate 30.548807, 79.449765, about 190 m south-west",
+      "OpenStreetMap node 7834445154, hamlet 'Kalpeshwar' 30.5489227, 79.4547646, about 570 m east (supporting)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Urgam",
+    "district": "Chamoli",
+    "lat": 30.55037,
+    "lng": 79.44905,
+    "altitudeM": 2200,
+    "note": "The pin is the mapped temple feature in the upper Urgam valley. The previous pin, 30.5771, 79.4229, came from the English Wikipedia infobox alone and lies about 3.9 km north-west, contradicting the Wikipedia sister item on Wikidata and both OSM features; it is treated as an erroneous outlier. GeoNames has no entry for the temple."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Kalpeshwar is a small rock-cut Shiva shrine in the Urgam valley of Chamoli district, Uttarakhand, where Shiva is venerated in the form of his matted hair (jata). It is honoured as the fifth of the Panch Kedar temples and is the only one of the five that remains open to pilgrims through the winter, reached by valley road and a short walk.",
+  "legend": [
+    {
+      "text": "In the Panch Kedar tradition the Pandavas, burdened by the killing of kin at Kurukshetra, sought Shiva in Garhwal; Shiva hid as a bull, and seized by Bhima it sank into the earth and reappeared in parts - hump at Kedarnath, arms at Tungnath, face at Rudranath, navel at Madhyamaheshwar and hair here at Kalpeshwar - with temples arising at each place. A variant says Bhima held the bull so hard it tore into five pieces.",
+      "attributedTo": "Panch Kedar tradition of the Kedarkhand: the Pandava sin-removal motif is recorded in Atkinson's 1884 gazetteer summary, the five-part division as told in lead accounts"
+    },
+    {
+      "text": "The sage Durvasa is said to have performed austerities here beneath a kalpa tree, which gives the shrine its particular sanctity.",
+      "attributedTo": "Local tradition, recorded by Incredible India and already in Atkinson's 1884 gazetteer summary of the Kedarkhand"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Origin undocumented",
+        "text": "No construction date, inscription or documented builder exists in any opened source - the lead account itself records the completion date as unknown - and the shrine's sanctity rests wholly on tradition.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "Late 19th century",
+        "text": "The Himalayan Gazetteer of 1884 already records Kalpeswar as an established tirtha, glossing the Kedarkhand's 'Kalpetha' as the place of Durvasa's austerities beneath a kalpa tree and footnoting its location in Patti Urgam, Urgam village. The Pandavas, the gazetteer summarises, came to the Himalaya to remove the sin of killing their brethren, and the Kalpetha of that tradition was identified with this shrine.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Priesthood",
+        "text": "The shrine is served by Dasnami Gosains, an ascetic order traced to Adi Shankara; the sources give no date for the arrangement.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "Spring and autumn are most comfortable; the shrine itself is reachable in all seasons.",
+    "howToReach": "From Rishikesh follow the Badrinath road about 253 km to Helang, then the Urgam valley road towards Devgram, from which the shrine is a walk of roughly 300 metres (older accounts describe a 10-12 km trek from Helang through Urgam village). Nearest airport Jolly Grant, Dehradun; nearest railhead Rishikesh.",
+    "closedSeason": "None - the only Panch Kedar open year-round per Incredible India - though the side road may be disrupted in the monsoon.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/chamoli/kalpeshwar-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kalpeshwar - Shri Badarinath-Shri Kedarnath Temple Committee (archived 2011 page)",
+      "url": "https://web.archive.org/web/20110721155713/http://www.badrinath-kedarnath.gov.in/content-kedar.aspx?id=37",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Badarinath-Shri Kedarnath Temple Committee, Government of Uttarakhand (live page returns a transport error; 2011 archive used)"
+    },
+    {
+      "title": "Kalpeshwar Temple, Chamoli - Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/chamoli/kalpeshwar-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Atkinson, E. T., The Himalayan Gazetteer Vol. II Part I (1884), page 330",
+      "url": "https://archive.org/details/1882himalayangazetteervol2pt1/page/n347",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government of the North-Western Provinces and Oudh (via Internet Archive; OCR text read)"
+    },
+    {
+      "title": "Kalpeshwar",
+      "url": "https://en.wikipedia.org/wiki/Kalpeshwar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Wikidata item Q6354398 (Kalpeshwar)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6354398.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    },
+    {
+      "title": "OpenStreetMap node 9608375892: Kalpeshwar Mandir",
+      "url": "https://www.openstreetmap.org/api/0.6/node/9608375892",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "OpenStreetMap node 7834445154: Kalpeshwar (hamlet)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7834445154",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Badarinath-Kedarnath Temple Committee's Kalpeshwar page via its 2011 archive (official: jata worship in the rock sanctum, cave passage, 2,134 m, Urgam valley, 12 km trek), the Ministry of Tourism's Incredible India page (official: Panch Keder membership, year-round access, Durvasa tradition, timings), and Atkinson's 1884 Himalayan Gazetteer on Internet Archive (primary: Kalpetha as Durvasa's austerity site in Patti Urgam, Pandava sin-removal context) - the Durvasa tradition is now corroborated by a nineteenth-century scholarly gazetteer rather than tourism pages alone. Major coordinate correction: the old pin was the English Wikipedia infobox value, an outlier about 3.9 km north-west that contradicts Wikidata and both OSM features; the new pin is the mapped temple node, with Wikidata 190 m away and the hamlet node 570 m away as supporting witnesses (exact, identified temple). Live badrinath-kedarnath.gov.in and chamoli.nic.in returned transport errors, uttarakhandtourism.gov.in rendered an empty JS shell (the known trap), and a Google Books page was unreadable - all recorded; none is cited. No construction date or inscription exists in opened sources, so origin stays traditional; the fifth position in the sequence rests on lead accounts (Incredible India confirms membership without an ordinal).",
+    "lastChecked": "2026-11-14"
+  },
+  "nameDevanagari": "कल्पेश्वर मंदिर",
+  "architecture": "A modest stone temple in the Himalayan idiom. Pilgrims pass through a short natural cave passage to reach the sanctum, where the deity is enshrined in rock - a natural formation revered as Shiva's matted locks, in the temple committee's description - and the shrine sits among terraced fields and forest at roughly 2,200 metres (the committee gives 2,134 metres).",
+  "rebuilding": "No rebuilding or restoration is recorded in the sources opened. The visible change is in access: the temple committee's archived page describes a trek of about 12 km from Helang, Incredible India currently describes about 10 km, and lead accounts report that a road now reaches Devgram leaving a walk of roughly 300 metres, on a side road that is rough and monsoon-affected.",
+  "significance": "In the Panch Kedar sequence - with Kedarnath, Tungnath, Rudranath and Madhyamaheshwar - Kalpeshwar is the seat of Shiva's hair, and its practical distinction is accessibility: the other four shrines close for the winter half-year, their deities worshipped at winter seats - Ukhimath for Kedarnath and Madhyamaheshwar, Makkumath for Tungnath and Gopeshwar for Rudranath, per lead accounts - while worship here continues all year, making Kalpeshwar the one shrine of the five that winter travellers can always reach. Lead accounts note that wider body-lists add Kedarkantha as the throat and Pashupatinath in Nepal as the head.",
+  "ritualsNote": "Daily worship is carried on throughout the year, with the temple open roughly 06:00-18:00 per Incredible India, served by Dasnami Gosain priests of the ascetic order traced to Adi Shankara.",
+  "variants": "Elevation is given as approximately 2,200 metres by Incredible India and 2,134 metres by the temple committee. Approach distance varies with road development: about 12 km trek from Helang (committee page archived 2011), about 10 km (Incredible India), or road to Devgram plus a 300-metre walk (lead accounts). Panch Keder body-lists differ, some adding Kedarkantha (throat) and Pashupatinath in Nepal (head) to the five Garhwal shrines."
+}

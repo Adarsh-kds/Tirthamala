@@ -1,0 +1,151 @@
+{
+  "id": "thirucherai-saranatha-perumal",
+  "slug": "thirucherai-saranatha-perumal",
+  "name": "Saranatha Perumal Temple, Thirucherai",
+  "altNames": [
+    "Tirucherai",
+    "Thirucherai Saranathan Temple",
+    "Saranathan Temple",
+    "Pancha Sara Kshetram",
+    "Saram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Saranatha Perumal (Vishnu)",
+    "Saranayaki Thayar (Sara Nayaki)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 757306736 'Sri Saranatha Perumal Koil (Thirucherai)' (amenity=place_of_worship, denomination=vaishnavism): the pin 10.87874, 79.45437 lies inside the mapped footprint (10.8784274-10.879186 N, 79.4537419-79.4549141 E) - the grounded basis",
+      "The TN Temples Project field pin 10.878867, 79.454566 - about 27 m north-east, an independent field witness",
+      "The Wikipedia infobox value 10.87861, 79.45417 - about 23 m south-west, agreeing closely"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirucherai",
+    "district": "Thanjavur",
+    "note": "Exact, now on a proper basis: the seed's 'exact' rested on lead-only agreements; this pass grounds it inside the mapped temple footprint with two independent witnesses within about 50 m - the Vellarai configuration. The pin does not move. Separations a validation script asserts: about 4.23 km from thirunaraiyur-nambi-nachiyar-koil (10.91583, 79.44567 - independently corroborated: the field account's own 'about 4 km from Nachiyar Koil') and about 9.52 km from thiruvinnagar-oppiliappan (10.96134, 79.43161) - distinct Divya Desams of one dense delta - and >100 m from every other record. The seed-era village-page coordinate (10.9322, 79.5328, about 10 km east) belongs to the Shiva temple of the village, not this one, and stays discarded.",
+    "lat": 10.87874,
+    "lng": 79.45437
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Divya Desam at Thirucherai in the Kaveri delta, where Vishnu is worshipped standing as Saranatha Perumal with Saranayaki Thayar. Thirumangai Alvar sang it in eleven verses - the Periya Thirumozhi 7.4 decad, every verse returning to 'cool Cherai', plus one further verse (10.1.5) - verified in the opened corpus e-text. Tradition makes this the place whose mud alone could hold Brahma's pot of Vedas through the deluge, the Pancha Sara Kshetram of five sacred essences, and one of the very few Vishnu temples with a shrine for the river Kaveri herself.",
+  "legend": [
+    {
+      "text": "As the world dissolved before this Kali age, Brahma sought a way to keep the Vedas and the seeds of creation safe. No pot would serve until Vishnu directed him to the clay of this village; the pot held, creation resumed, and the place was called Sara Shetram, the essence-place. A continuation telling maps Brahma's celestial pot: its corner at Kumbakonam, its mouth at Kudavasal, its contents - the saram - here, giving Vishnu his name Saranatha.",
+      "attributedTo": "Temple tradition, told by the TN Temples Project field account (linked to the Brahmanda Purana) and the encyclopaedic article"
+    },
+    {
+      "text": "The rivers disputed which was holiest; Brahma judged for Ganga, whose waters had washed Vamana's foot. Kaveri performed penance; Vishnu came to her as a child on her lap, granted her Ganga's status - pre-eminence in the month of Tula - and her wish that he stay here for ever. Kaveri sits in the sanctum at his left, a separate shrine among the rarest in Vishnu temples.",
+      "attributedTo": "Temple tradition (the TN Temples Project, Dinamalar and the encyclopaedic article)"
+    },
+    {
+      "text": "The Thanjavur ruler's minister Narasa Bhoopalan, carting stone to build Rajagopalar's temple at Mannargudi, diverted one stone from each cart and built this temple overnight; seeing Rajagopalar himself enshrined here, the king relented and paid for the completion.",
+      "attributedTo": "Temple tradition (the TN Temples Project, the encyclopaedic article and Dinamalar)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar corpus (about the 6th-9th centuries) onward",
+        "text": "Thirumangai Alvar's mangalasasanam, verified in the opened e-texts: the Periya Thirumozhi 7.4 decad, ten verses with the 'cool Cherai' refrain, signed in the poet's Kaliyan name, plus verse 10.1.5 - eleven verses in all, matching the traditional listings (and the negative check: no cerai decad anywhere in the earlier part of the corpus).",
+        "confidence": "certain",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "9th-18th centuries",
+        "text": "The field account dates the temple superstructure to the 9th century (Chola), with Vijayanagara and Nayak additions; the encyclopaedic article reports two inscription grants - Chola Parakesari Varman (906-946) and Babasahib of Madavipallam (1728-38). No inscription was opened; the dynasty layer stays traditional.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Chittirai chariot festival (March-April), the most prominent of the year",
+    "The Thai Poosam ten-day festival (January-February), with a car festival on the final day",
+    "The once-in-twelve-years Guru transit on Thai Poosam, when a dip in the Sara Pushkarini is held to equal the Mahamaham bath"
+  ],
+  "visiting": {
+    "howToReach": "At Thirucherai, about 15 km from Kumbakonam and 4 km from Nachiyar Koil on the Tiruvarur-Kodavasal-Kumbakonam road; all Kumbakonam-Tiruvarur buses pass the village. Kumbakonam is the railhead and Trichy the airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi, part 2 (decads 6-10)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the K. Kalyanasundaram e-text - the decisive primary: the 7.4 decad read in the Tamil, the 'cool Cherai' refrain, the poet's signature, and the eleventh verse 10.1.5)"
+    },
+    {
+      "title": "Periya Thirumozhi, part 1 (decads 1-5)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the negative check, opened and searched: no cerai decad in the earlier decads - the attribution proof's other half)"
+    },
+    {
+      "title": "Saranatha Perumal, Tirucherai, Thanjavur",
+      "url": "https://tntemplesproject.in/2017/12/25/saranatha-perumal-tirucherai-thanjavur/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "TN Temples Project (the substantive field account, opened and upgraded from the seed's lead tier: the deluge-pot puranam, the Pancha Sara, the Kaveri shrine, the Mannargudi stone telling, the 9th-century superstructure figure, the field coordinate)"
+    },
+    {
+      "title": "Saranathan Temple",
+      "url": "https://en.wikipedia.org/wiki/Saranathan_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the legends, the inscription reports, the architecture, the 'eleven hymns' figure the corpus now confirms, the coordinate witness)"
+    },
+    {
+      "title": "Sri Saranatha Perumal temple (Dinamalar)",
+      "url": "http://temple.dinamalar.com/en/new_en.php?id=385",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Dinamalar temple pages (the five consorts, the festivals, the timings, the address - and the Oppiliappan no-salt retelling noted in variants as a crossover not adopted)"
+    },
+    {
+      "title": "OpenStreetMap way 757306736: Sri Saranatha Perumal Koil",
+      "url": "https://www.openstreetmap.org/api/0.6/way/757306736",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple footprint - the exact-class basis)"
+    },
+    {
+      "title": "Photon geocoder: Thirucherai Perumal temple",
+      "url": "https://photon.komoot.io/api/?q=Thirucherai%20Perumal%20temple&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (locating the same way with its extent - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Divya Desams (devotional list with Alvar attributions)",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "lead",
+      "accessed": "2026-10-05",
+      "publisher": "Prapatti.com (retained from the seed, not re-opened - disclosed; the Thirumangai attribution agreement)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's own stated need - no primary or official source, only leads - closes on the Project Madurai corpus e-texts opened at decad level (the primary literary layer, with the negative check that completes the attribution proof) plus the field account upgraded to a substantive secondary with its field coordinate. The seed's 'exact' coordinate class is now EARNED: the pin lies inside the mapped temple footprint with two independent witnesses 23-27 m away. The Matsya lead is declined with the correction recorded; the sthala tellings are attributed; the district divergence is disclosed rather than adjudicated.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A granite-walled Dravidian temple with a five-tiered rajagopuram and the Sara Vimana over the east-facing standing Perumal. Its distinctive company: five consorts - Sridevi, Bhoodevi, Mahalakshmi, Neeladevi and Saranayaki - shrines of Kaveri with the child on her lap, of Markandeya, of Rajagopala with Rukmini and Satyabhama, of Rama after the forest years, and of Andal, the Alvars and Ramanuja; the Sara Pushkarini east of the temple is as large as the temple itself (the measurements diverge across the accounts and are not asserted).",
+  "significance": "The Pancha Sara Kshetram - five essences of Perumal, Thayar, Vimana, Teertham and the place itself; a Kaveri-bank Divya Desam where worship is said to equal a hundred baths in the river and, in tradition, the festival Vishnu himself comes from Srirangam to watch. A standard member of this atlas's Divya Desams circuit at order 15 (Chola Nadu), per the circuit's regional-sequence framing.",
+  "ritualsNote": "Six daily rituals; open roughly 6 to 11 in the morning and 5 to 8 in the evening. Worshippers seek relief from the fruits of past sins; thanks are given as Tirumanjanam and vastras.",
+  "variants": "THE ALVAR LAYER IS NOW CORPUS-VERIFIED at verse level: Thirumangai Alvar alone, the Periya Thirumozhi 7.4 decad (ten verses with the 'cool Cherai' refrain, the spelling the strong-ra serai) plus 10.1.5 - exactly matching the listings' 'eleven hymns', with the negative check of the earlier decads closing the attribution. THE MATSYA AVATARA CONNECTION IS DECLINED: the context lead appeared in no opened source - the only avatar layer is the 'ten avatars revealed to Kaveri' telling, carried as part of the river legend only as the encyclopaedic article gives it. Dinamalar's no-salt retelling here is a crossover of the Oppiliappan sibling's legend and is not adopted into this record's summary. The district divergence is disclosed: the encyclopaedic infobox says Thiruvarur while the two secondary field sources say Thanjavur - the seed's Thanjavur stands on the 2-to-1 majority (Thirucherai lay in Thanjavur district before the 1997 Tiruvarur carve-out); no official source was opened. The measurements diverge (380x380 ft with a 120-ft gopuram against 380x234 ft with 90 ft) and are not asserted. The dynasty layer (the 9th-century superstructure, the Parakesari and Babasahib inscription reports) stays traditional - no inscription was opened. Etymology variants, all carried as tradition: seru/cheru 'mud' (the field account), the fertile-soil 'Saram' with Tirucharam to Tirucherai (Dinamalar), the five-essence Pancha Sara (the field account and the encyclopaedic article). The seed's generic Divya Desam list leads are superseded by the corpus primary and not carried forward. Failed fetches: none this pass."
+}

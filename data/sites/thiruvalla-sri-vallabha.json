@@ -1,0 +1,172 @@
+{
+  "id": "thiruvalla-sri-vallabha",
+  "slug": "thiruvalla-sri-vallabha",
+  "name": "Sri Vallabha Temple, Thiruvalla",
+  "altNames": [
+    "Thiruvallavazh",
+    "Thiruvalvazh",
+    "Thiruvalla Sreevallabha Temple",
+    "Sreevallabha Temple",
+    "Kolapiran Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sri Vallabha (Kolapiran)",
+    "Selva Thirukozhunthu Nachiyar (Vatsalya Devi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 684832328 'Sree Vallabha Temple' (amenity=place_of_worship, wikidata Q3595367 - the identity certain): centroid 9.37372, 76.56243 - the adopted pin",
+      "The Wikipedia infobox value 9.37373, 76.56244 - about 3 m away, agreeing almost exactly",
+      "The DTPC Pathanamthitta page's embedded map value 9.373713, 76.562725 - about 30 m east, inside the precinct (the seed's source; an echo caveat applies - the page may reuse encyclopaedic text - so it is corroboration, not the independent witness)"
+    ],
+    "state": "Kerala",
+    "city": "Thiruvalla",
+    "district": "Pathanamthitta",
+    "lat": 9.37372,
+    "lng": 76.56243,
+    "note": "Exact: the mapped temple building of certain identity with the infobox witness 3 m away - the load-bearing independence resting on the mapped feature, with the DTPC value's echo caveat disclosed (the seed's own worry about its independence, resolved by grounding on the map instead). The pin moves about 30 m west from the seed's DTPC value onto the mapped temple. Separations a validation script asserts: about 3.90 km from thiruvanvandoor-pambanaiyappan (a needs-review sibling, untouched this batch - a different temple of the same Malai Nadu group) and 14.67 km from aranmula-parthasarathy (verified) - distinct Malai Nadu Divya Desams - and >100 m from every other record. Thiruvalla is NOT among the Pandava-linked five of aranmula's verified list - never conflated with them."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "On the Manimala river at Thiruvalla in Pathanamthitta district stands one of Kerala's great Vaishnava temples, a Malai Nadu Divya Desam the alvars called Tiruvallavazh. Uniquely in the corpus, two seers sang it: Nammalvar's Tiruvaymozhi 5.9 names the place in every verse, and Thirumangai Alvar returns to it through the refrain of Periya Thirumozhi 9.7 - 'heart, learn to utter Vallava'. Vishnu is worshipped here as Sri Vallabha, the hymns' own Kolapiran (the name verified in the hymn text itself), standing within a round copper-roofed sreekovil. The temple's signatures are a monolithic granite Garuda flagpost credited to the legendary architect Perumthachan, the Jalavanthy tank, and a Kathakali stage: this is the great temple where the dance-drama is itself a nightly votive offering.",
+  "legend": [
+    {
+      "text": "Vishnu appeared as Sri Vallabha before Durvasa and Khandakarnan; Durvasa and the saptarishis still worship here at midnight, in the tradition. The idol passed from Sagara to Krishna, Satyaki and Garuda, and was hidden in the Netravati until Cheraman Perumal installed it - the 57 BC datings of the telling are tradition's own chronology.",
+      "attributedTo": "Temple tradition, via the DTPC page and the encyclopaedic account"
+    },
+    {
+      "text": "Vilwamangalam Swamiyar found Vishnu himself watching the Kathakali as a young spectator in the assembly - hence the nightly performance as offering.",
+      "attributedTo": "Temple tradition, via the lead account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar age (about the 6th-9th centuries)",
+        "text": "The double mangalasasanam, verified in the opened corpus e-texts: Nammalvar's Tiruvaymozhi 5.9 - eleven verses with every verse naming Tiruvallavazh and the signature closing 'these ten on Tiruvallavazh' - and Thirumangai's Periya Thirumozhi 9.7 with its Vallava refrain and Kaliyan signature; the negative checks find no other Kerala Valla-form in the corpus (the Tiruvallikkeni of part 1 being the Triplicane false positive, identified and excluded).",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "12th century: the inscriptions",
+        "text": "The Thiruvalla inscriptions - carried as among the earliest Malayalam prose, dated to the first half of the twelfth century - were removed from the temple in 1915; the temple is reported a Vedic centre of some 1,500 students by about 1100 CE. Lead-reported; the dedicated copper-plates study was not opened.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1752-53 to the present",
+        "text": "Marthanda Varma of Travancore took the temple from the Pathillathil Pottimar in 1752-53; it is administered today under the Travancore Devaswom Board.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The ten-day utsavam of Kumbham (February-March)",
+    "Uthra Sreebali in Minam (March-April) - the largest, the goddesses' festival",
+    "Vishu"
+  ],
+  "visiting": {
+    "howToReach": "On SH-12 at Thiruvalla, about 2-4 km from the railway station and bus stand; Thiruvananthapuram airport about 126 km. Open roughly 4.30 am to noon and 5 to 8 pm.",
+    "bestSeason": "The festival months of Kumbham and Minam (February-April)."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sree Vallabha Temple (DTPC Pathanamthitta)",
+      "url": "https://dtpcpathanamthitta.com/destination/sree-vallabha-temple",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "District Tourism Promotion Council, Pathanamthitta (re-opened: the legend, the 54-ft single-block Garuda flagpost, the Kathakali votive offering, the timings and distances - the official layer, with its embedded map value's echo caveat disclosed)"
+    },
+    {
+      "title": "Sreevallabha Temple",
+      "url": "https://en.wikipedia.org/wiki/Sreevallabha_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the detailed history and architecture - the 1752-53 annexation, the inscriptions and the 1915 removal, the Vedic centre, the precinct's measurements, the Vilwamangalam Kathakali telling, the infobox coordinate)"
+    },
+    {
+      "title": "Tiruvaymoli, part 1 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the Kalyanasundaram e-text - the 5.9 decad read in the Tamil: all eleven verses naming Tiruvallavazh, the Kolapiran name in 5.9.6, the signature in 5.9.11)"
+    },
+    {
+      "title": "Tiruvaymoli, part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the negative check: no Valla-form in decads 6.1-10.10)"
+    },
+    {
+      "title": "Periya Thirumozhi, part 1 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the negative check: the only Valla-form is the Tiruvallikkeni of 2.3 - the Triplicane false positive, identified and excluded)"
+    },
+    {
+      "title": "Periya Thirumozhi, part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the 9.7 decad read in the Tamil: the Vallava refrain across the ten verses, the tenth naming the place and signing Kaliyan)"
+    },
+    {
+      "title": "OpenStreetMap way 684832328: Sree Vallabha Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/684832328",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building of certain identity - the exact-class basis)"
+    },
+    {
+      "title": "Photon geocoder: Sri Vallabha Temple Thiruvalla",
+      "url": "https://photon.komoot.io/api/?q=Sri%20Vallabha%20Temple%20Thiruvalla&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the way's centroid - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Thiruvalvaazh - Sri Kolapira Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/kerala/tiruvalvazh-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "Divyadesam.com (retained from the seed, not re-opened - disclosed; its 'Nammalvar only' attribution is the variant the corpus now CORRECTS - both alvars sang it)"
+    },
+    {
+      "title": "GeoNames search: Thiruvalla",
+      "url": "https://www.geonames.org/search.html?q=Thiruvalla&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the town point 1.6 km away, superseded by the mapped temple)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's stated gap - no primary source - closes on FOUR Project Madurai corpus files opened at verse level (the double decad verification with its two negative checks, the Triplicane false positive identified and excluded) - the strongest alvar-layer grounding of this batch alongside Thirukannapuram. The official layer is the DTPC page re-opened with its echo caveat resolved by grounding coordinates on the mapped temple instead (the seed's own independence worry, answered). The 1752-53 annexation and the inscription layer carried as lead-reported probable; the Kathakali votive stage grounded on the official page. Coordinates: exact on the mapped building with the 3 m infobox witness; the thiruvanvandoor and aranmula separations asserted at 3.90 and 14.67 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "nameNative": "திருவல்லவாழ்",
+  "significance": "The Kerala Divya Desam with a double mangalasasanam - the only one two alvars sang so fully, with the hymn-deity name Kolapiran part of the living iconography and the Kathakali votive stage the temple's signature. A standard member of this atlas's Divya Desams circuit at order 80 (Malai Nadu).",
+  "variants": "THE ALVAR ATTRIBUTION IS CORRECTED BY THE CORPUS: both Nammalvar (Tiruvaymozhi 5.9 - eleven verses, the signature 'these ten on Tiruvallavazh' explaining the listings' ten) and Thirumangai (Periya Thirumozhi 9.7 - the Vallava refrain and Kaliyan signature) sang it - the devotional directory's 'Nammalvar only' is the wrong variant, and the seed's variants note is resolved. KO-LA-PI-RAN IS VERIFIED FROM THE HYMN ITSELF (5.9.6: 'Tiruvallavazh mankural Kolapiran') - the deity's hymn-name part of the living iconography. The measurements diverge and are carried, not adjudicated: the flagpost 54 ft (DTPC) against 53.5 (the lead); the idol about 7 ft against 8; the opening 4 am against 4.30. DECLINED: the 'tallest flagpost' superlative (in no opened source); the 'Garuda mandapa at the tank's centre' (found nowhere - the mandapa stands in the precinct, the copper flagstaff on the tank's south bank); the 57 BC datings (tradition's own chronology, attributed). The 'Thiruvazhmarban' name of some lists belongs to the Thiruvanparisaram deity - a different Divya Desam, never conflated here. The dedicated Tiruvalla-copper-plates study and one art-historical paper were not opened (budget - disclosed); the inscription layer is carried as lead-reported. No failed fetches this pass.",
+  "architecture": "A Kerala-style precinct of about 8.5 acres within a 566-foot red-granite compound wall and four two-storey gopurams. The single-block granite Garuda flagpost stands about 54 ft (53.5 by another measure) with Garuda atop; a 16-pillared copper-roofed Garuda mandapa carries a ten-foot bali stone; a 54-pillar black-stone corridor rings the round sreekovil with its three concentric walls - Sri Vallabha facing east, Sudarshana west - under the Chaturanga Kola vimana; the Jalavanthy tank lies east of the wall, its 1.5-acre pond with a copper flagstaff on the south bank.",
+  "ritualsNote": "Kathakali is one of the four main daily offerings - performed every night as devotees book it, the story matched to the boon sought; the pantheerayiram offering runs to 12,001 bananas; five daily pujas under the Pancharatra vidhanam dress the deity as brahmachari, grihastha and sanyasi through the day."
+}

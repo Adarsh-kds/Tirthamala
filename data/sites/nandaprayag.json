@@ -1,0 +1,151 @@
+{
+  "id": "nandaprayag",
+  "slug": "nandaprayag",
+  "name": "Nandaprayag",
+  "altNames": [
+    "Nandprayag",
+    "Nand Prayag"
+  ],
+  "kind": "confluence",
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "deities": [
+    "Nanda (the king of the yajna tradition)",
+    "Gopal (Krishna)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap waterway junction node 299472833 - where the Nandakini river way ends and the Alaknanda resumes: 30.3321300, 79.3153617, the meeting of waters itself (the karnaprayag sibling convention)",
+      "The Panch Prayag account's confluence point 30.3321, 79.3154 - about 3 m away",
+      "Atkinson 1886 latitude 30 deg 19 min 56 sec = 30.3322 - about 10 m north; his longitude runs about 4.3 km east of all modern witnesses, the known colonial longitude offset (same pattern as karnaprayag), and is not used"
+    ],
+    "state": "Uttarakhand",
+    "city": "Nandaprayag",
+    "district": "Chamoli",
+    "lat": 30.33213,
+    "lng": 79.31536,
+    "note": "The pin is the surveyed confluence node with two further witnesses within 10 m (exact). The record's previous pin (30.33, 79.33) was a two-decimal town value that placed the confluence about 1.4 km east-north-east of its true position - the correction moves the pin 1.4 km west-north-west onto the sangam. The OSM town node lies about 440 m east-south-east; no shrine at Nandaprayag is mapped in OpenStreetMap."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Nandaprayag in Chamoli district, Uttarakhand, is the second of the five Panch Prayag - the sacred confluences that build the Alaknanda on the pilgrim road to Badrinath, after Vishnuprayag and before Karnaprayag, Rudraprayag and Devprayag. Here the Nandakini, rising in the glaciers on Trishul's western slopes below the Nanda Devi range, joins the Alaknanda roughly 190 km up the road from Rishikesh and 21 km downstream from Karnaprayag. The town, a nagar panchayat, takes its name from a King Nanda said to have performed a great yajna here, and the Gopalji temple to Krishna stands at the sangam. Atkinson's 1886 Himalayan Gazetteer already recorded Nandprayag as a small trading mart at the junction of the two rivers.",
+  "legend": [
+    {
+      "text": "The name honours the pious and truthful King Nanda, who performed a great yajna at the confluence and gave gifts to the brahmins; a Nand Raj shrine stands on the yajna spot. A second version identifies the eponym with the Yadava king Nanda, foster-father of Krishna - the two traditions are both old and both retained.",
+      "attributedTo": "Pilgrimage tradition per the Garhwal Mandal Vikas Nigam's official account (the yajna) and the Panch Prayag corpus (the Yadava variant)"
+    },
+    {
+      "text": "The Nandakini was born where Shiva struck the ground with his trident for Sati; the stream rose at the Trishul massif and flows on as Shiva's gift.",
+      "attributedTo": "Local tradition as recounted in the opened Panch Prayag account (after Shanku Maharaj)"
+    },
+    {
+      "text": "The sage Kanva is said to have done penance here, and the wedding of King Dushyanta and Shakuntala is placed at this confluence; the same tale is told of Karnaprayag downstream, and is asserted at neither.",
+      "attributedTo": "Legend as given in the Panch Prayag accounts (after Bansal's Hindu Pilgrimage)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Colonial record (1886)",
+        "text": "Atkinson's gazetteer records Nandprayag as a small trading mart of British Garhwal at the junction of the Alaknanda and Nandakini, crossed by an iron suspension bridge on the Badrinath road; from mid-November to April the Mana and Niti Bhotiyas came down to trade their Tibetan salt and borax, and an 1857 landslip at Jak Rina had dammed the Nandakini for three days.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Traditional attributions",
+        "text": "The town is said to have been the capital of a Yadu kingdom and linked to Kalidasa's Shakuntala; neither claim rests on a dated source opened here.",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Makara Sankranti",
+    "Uttarayani",
+    "Basant Panchami",
+    "Rama Navami - the holy-dip days of the prayags"
+  ],
+  "visiting": {
+    "howToReach": "On the Rishikesh-Badrinath highway about 190 km from Rishikesh and 21 km from Karnaprayag; buses and shared taxis run from Rishikesh and Haridwar, the nearest rail is Rishikesh and the nearest airport Jolly Grant, Dehradun.",
+    "bestSeason": "Spring and autumn are generally clear; the road is open year-round but the monsoon brings landslide risk and deep winter is avoided."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Himalayan Gazetteer Vol. III Part II (Atkinson, 1886), full text",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.95854/2015.68310.The-Himalayan-Gazetteer--Vol-3-Part-2_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government of the North-Western Provinces (via Internet Archive: the Nandprayag mart entry - the junction situation, the suspension bridge, the Bhotiya salt-and-borax trade, the 1857 landslip, the latitude)"
+    },
+    {
+      "title": "Prayags (Garhwal Mandal Vikas Nigam, archived)",
+      "url": "https://web.archive.org/web/20090520150732/http://www.gmvnl.com/newgmvn/districts/chamoli/prayags.aspx",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "GMVN, Government of Uttarakhand enterprise (via Wayback: the Nanda yajna tradition and the Gopalji temple at the sangam; the page's 'Mandakani' slip for the Nandakini is not copied)"
+    },
+    {
+      "title": "Auli (Incredible India)",
+      "url": "https://incredibleindia.gov.in/en/uttarakhand/badrinath/auli",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (the confluence identity: 'Nandaprayag, where the rivers Nandakini and Alaknanda merge')"
+    },
+    {
+      "title": "Panch Prayag",
+      "url": "https://en.wikipedia.org/wiki/Panch_Prayag",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (citing Rawat, Lochtefeld, Bisht, Kishore and Bansal: the cascade sequence, the Yadava-Nanda variant, the Kanva-Shakuntala legend, the dip days)"
+    },
+    {
+      "title": "Nandaprayag",
+      "url": "https://en.wikipedia.org/wiki/Nandaprayag",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the nagar panchayat and the Yadu-capital claim it carries unreferenced)"
+    },
+    {
+      "title": "Forgotten Stories of Uttarakhand's Famous Panch Prayag",
+      "url": "https://indiahikes.com/blog/uttarakhand-panch-prayag-forgotten-stories",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Indiahikes (drawing on Shanku Maharaj's Panch Prayag: the temple cluster and stairs, the trident origin of the Nandakini, the day's-halt custom)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Nandaprayag confluence",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.3080,30.3230,79.3360,30.3430",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the waterway junction node and the river ways)"
+    },
+    {
+      "title": "OpenStreetMap node 245769841: Nandaprayag (town)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/245769841",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's two-lead-source weakness is closed with a primary and two officials: Atkinson's 1886 gazetteer opened in full (the mart, the bridge, the Bhotiya trade, the 1857 landslip), the GMVN Prayags page via Wayback (the official Nanda-yajna and Gopalji-temple line), and Incredible India's Auli page confirming the confluence identity - with Indiahikes promoted to secondary for the shrine cluster and customs. The deities field is corrected to the sibling convention (the traditional eponym plus the enshrined Gopalji deity; the bare 'Vishnu' of the seed was the prayag-wide framing). Coordinates: the pin moves 1.4 km from the two-decimal town value onto the surveyed OSM waterway junction - the meeting of waters itself, per the karnaprayag convention - with the Panch Prayag point 3 m and Atkinson's latitude 10 m away (exact; his offset longitude excluded). The four Panch Prayag siblings all exist in this atlas and none is absorbed. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Second of the Panch Prayag. Pilgrims bathe at the sangam - the older custom required a day's halt and a ritual bath here before going on to Badrinath - and some ablute at all five prayags before worshipping Vishnu at Badrinath.",
+  "architecture": "The sangam holds a cluster of shrines: the Gopalji temple to Krishna at the confluence, the Bashishteshwar (Vasishteshwar) Mahadev temple, the Nand Raj shrine on the yajna spot and the Takshak Nag temple, with a short flight of stairs beside the Chandika Devi temple descending to the sangam ghat. The Nandakini bridge here was already an iron suspension span in 1886; the gazetteer of that year records no Gopal temple, the shrine cluster being later.",
+  "ritualsNote": "Bathing at the sangam is the core act, with shraddha offerings customary; as everywhere on the Alaknanda the river's level governs the ghat.",
+  "variants": "Two Nanda traditions are retained side by side - the pious king of the yajna (the official GMVN line) and the Yadava foster-father of Krishna (the Panch Prayag corpus) - with the rishi derivation of the seed era not found in any opened source and dropped. The Shakuntala-Dushyanta wedding is told of both Nandprayag and Karnaprayag and is asserted at neither; the Yadu-capital and Kalidasa claims stay traditional and unreferenced. Atkinson's 1886 longitude carries the known roughly-4 km colonial offset (the karnaprayag pattern) and only his latitude is used as a witness. Elevations conflict across sources (2,805 ft; 914 m; 1,358 m) and none is asserted. The GMVN page's 'Mandakani' for the Nandakini is a slip, not copied. Name variants: Nandaprayag / Nandprayag / Nand Prayag; Atkinson's 'Nandprayag'; his 'Takshaprayag' belongs to Pursarinagar a mile and a half beyond, not this confluence. Failed fetches: the Chamoli district page (transport error), two Incredible India URL forms (404 - no dedicated Nandaprayag page; the Auli page carries the confluence), euttaranchal (410 Gone)."
+}

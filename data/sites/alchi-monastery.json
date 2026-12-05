@@ -1,0 +1,99 @@
+{
+  "id": "alchi-monastery",
+  "slug": "alchi-monastery",
+  "name": "Alchi Monastery",
+  "altNames": [
+    "Alchi Choskor"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha",
+    "Avalokiteshvara",
+    "Manjushri",
+    "Maitreya"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap place-of-worship node1830707170, via Mapcarta34.22374,77.17541; https://mapcarta.com/N1830707170, checked2026-10-31.",
+      "Bernard Gagnon original photograph of monastery sign,11May2018: camera34.223744,77.175206, approximately19m away; https://commons.wikimedia.org/wiki/File:Alchi_Monastery_01.jpg, checked2026-10-31."
+    ],
+    "state": "Ladakh",
+    "city": "Alchi",
+    "district": "Sham",
+    "lat": 34.22374,
+    "lng": 77.17541,
+    "note": "Monastery-site point, independently corroborated by a geotagged original photograph. Replaces the old coarse point roughly1km southwest. Exact identifies the complex, not any particular temple doorway."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Alchi Choskor is a Buddhist temple complex in Alchi village, Ladakh, celebrated for its early Himalayan paintings and sculpture. The village is now in Sham district, established in 2026. [1, 2]",
+  "legend": [
+    {
+      "text": "Local tradition attributes Alchi to the translator Rinchen Zangpo. Art-historical research distinguishes this attribution from the date of the surviving Sumtsek and does not treat it as a demonstrated construction record. [1]",
+      "attributedTo": "Alchi foundation tradition discussed by Christian Luczanits"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early thirteenth century: Sumtsek",
+        "text": "Christian Luczanits supports an early-thirteenth-century date for the Sumtsek through its painted teachers' lineage and inscriptions. His study identifies the assembly hall and Sumtsek with named monastic patrons, rather than treating the whole complex as the work of one legendary founder. [1]",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Alchi village lies in western Ladakh beside the Indus, reached by road from Leh. The map identifies the historic monastic complex within the village. [3]"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Alchi Sumtseg Reconsidered: art-historical and inscriptional analysis",
+      "url": "https://ladakhstudies.org/wp-content/uploads/2021/08/3.2.luczanits.-alchi-sumsteg.pdf",
+      "type": "primary",
+      "publisher": "Christian Luczanits / International Association for Ladakh Studies",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Ladakh Gazette S.O.180,27April2026: Sham district includes Alchi",
+      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/04/202604271425803221.pdf",
+      "type": "primary",
+      "publisher": "Revenue Department, Administration of UT Ladakh",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alchi Monastery: OpenStreetMap place-of-worship point",
+      "url": "https://mapcarta.com/N1830707170",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap contributors",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alchi Monastery01: original geotagged sign photograph,11May2018",
+      "url": "https://commons.wikimedia.org/wiki/File:Alchi_Monastery_01.jpg",
+      "type": "primary",
+      "publisher": "Bernard Gagnon / Wikimedia Commons",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Replaced Wikipedia-only basis with readable Luczanits research paper and2026official gazette. Corrected district from Leh to Sham per S.O.180,27April2026, explicitly listing Alchi revenue village. Primary study supports early13th-century Sumtsek dating and distinguishes foundation tradition; no exact foundation year asserted. OSM temple point and independent original sign photograph agree within19m, replacing coarse34.217,77.167. Specialist2023book PDF and Ladakh tourism page were inaccessible and not claimed read; adopted chronology limited to accessible study. Administration statement explicitly attributed to time of study. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The complex includes the Dukhang assembly hall and the three-storey Sumtsek. Its paintings connect western Himalayan traditions with Kashmir and Central Tibet, while clay sculpture forms an important part of the interiors. [1]",
+  "rebuilding": "Luczanits describes the monument as under the jurisdiction of Likir Monastery and the Archaeological Survey of India at the time of his study. [1]",
+  "significance": "Alchi preserves evidence for Buddhist artistic and religious exchange around 1200. The surviving art, inscriptions and architectural spaces are central to scholarly understanding of this period. [1]",
+  "ritualsNote": "Respect the caretakers' arrangements for access to the historic interiors. [1]",
+  "variants": "The traditional Rinchen Zangpo foundation attribution is retained as tradition. For the surviving Sumtsek, this record follows specialist art-historical research supporting an early-thirteenth-century date. [1]"
+}

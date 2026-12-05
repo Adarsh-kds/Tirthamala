@@ -1,0 +1,178 @@
+{
+  "id": "varadaraja-perumal-kanchipuram",
+  "slug": "varadaraja-perumal-kanchipuram",
+  "name": "Varadaraja Perumal Temple, Kanchipuram",
+  "altNames": [
+    "Hastigiri",
+    "Attigiri",
+    "Attiyur",
+    "Varadharaja Perumal Temple",
+    "Devarajaswami Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Varadaraja Perumal (Devaraja, Vishnu, standing and facing west)",
+    "Perundevi (Mahadevi) Thayar, in a separate shrine"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre tentative-list entry 6528 (12 49 9 N, 79 43 31 E)",
+      "OpenStreetMap way 102270134 (temple feature; centroid about 60 m from the UNESCO point)",
+      "Mapcarta's OpenStreetMap-derived temple feature (12.81927, 79.72556)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kancheepuram",
+    "lat": 12.8192,
+    "lng": 79.7255,
+    "note": "Three concordant witnesses within about 60 m; the pin is exact. The temple stands on Hastigiri (the elephant hill) in Chinna (Little) Kanchipuram."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Varadaraja Perumal temple on the Hastigiri hill of Chinna Kanchipuram is one of the great Divya Desams, where the standing Varadaraja faces west from his hilltop sanctum within a temple whose building history runs from the Chola rebuild of the tenth and eleventh centuries through Vijayanagara's hundred-pillared hall, and whose wooden Athi Varadar image rises from the temple tank once in forty years.",
+  "legend": [
+    {
+      "text": "The sthala tradition tells of Brahma's ashvamedha sacrifice in the fig forest of Kanchi, interrupted when Saraswati, in her quarrel with Brahma, rushed at the sacrifice as the river Vegavati aided by asuras; Vishnu arose from the sacrificial fire and lay himself across the river's course to hold it back. The deity is then said to have appeared from within an athi (fig) tree as Varadaraja, the giver of boons, and Vishvakarma is said to have carved the wooden image; the temple stands atop the elephant hill where the deity chose to abide.",
+      "attributedTo": "Temple sthala tradition, as told in the Athi Varadar coverage of The Hindu (2019)"
+    },
+    {
+      "text": "The Athi Varadar tradition holds that the wooden image made from the athi tree rests in the Anantasaras (the temple tank) in a granite tub and is brought out for public worship once in forty years.",
+      "attributedTo": "Temple tradition, documented in the 2019 darshan coverage"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "About the 7th century (the hymn's horizon)",
+        "text": "The UNESCO entry records that an early Alvar hymn of about the seventh century praises the deity under the name Attiyur, the older name of the place, while no evidence of a building of that period survives; the entry suggests the earliest image may have been of athi wood.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "10th to 13th centuries",
+        "text": "The temple was comprehensively rebuilt in the Chola period (about the tenth to eleventh centuries per the UNESCO entry); its earliest inscription, of about 1050 in the reign of Rajadhiraja I, records a gift of an ear ornament and a perpetual lamp on the Narasimha shrine; a shrine was added about 1129 under Vikrama Chola (the Kariamanikka Perumal shrine); and the Kakatiya king Prataparudra is credited with the two-storeyed thousand-pillared hall. The western gopuram belongs to the thirteenth century and the eastern one to a later builder named Alagia Manavala Jiyar.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "14th to 16th centuries (Vijayanagara)",
+        "text": "Vijayanagara patronage added the hundred-pillared Kalyana mandapa of the sixteenth century with its painted ceilings, and the Vahana mandapa of the sixteenth to seventeenth centuries; further inscriptions of the Chola and Vijayanagara periods record grants. Ramanuja studied in Kanchi under Yadava Prakasa, and Tirukkachchi Nambi, the tradition's interlocutor of the deity, belongs to this city's Sri Vaishnava memory.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Brahmotsavam (May), a ten-day festival with the Garuda Sevai",
+    "Purattasi Navaratri, Vaikunta Ekadasi and the Adhyayanotsavam",
+    "The Athi Varadar darshan, held once in forty years (2019 held; 2059 expected)"
+  ],
+  "visiting": {
+    "bestSeason": "October to February.",
+    "howToReach": "In Chinna Kanchipuram, with the town's railway station and road links to Chennai (airport about 62 km). HR&CE darshan 07:30 to 12:30 and 15:30 to 20:00 (Incredible India gives different hours - the official HR&CE timings are used).",
+    "officialUrl": "https://kanchivaradarajar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1864"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Varadaraja Perumal Temple (UNESCO tentative list 6528, Temples of Kanchipuram)",
+      "url": "https://whc.unesco.org/en/tentativelists/6528/",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "UNESCO World Heritage Centre (nomination submitted by India)"
+    },
+    {
+      "title": "Arulmigu Devarajaswamy Temple, Little Kancheepuram (HR&CE, TM001864)",
+      "url": "https://kanchivaradarajar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1864",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Sri Varadharaja Perumal Temple (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/sri-varadharaja-perumal-temple",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Retrieval of Kanchi Athivaradar: a deity's tryst with history (The Hindu, 2019)",
+      "url": "https://www.thehindu.com/society/history-and-culture/retrieval-of-kanchi-athivaradar-a-deity-tryst-with-history/article28182955.ece",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "The Hindu"
+    },
+    {
+      "title": "Athi Varadar festival: all you need to know (The Indian Express, 2019)",
+      "url": "https://indianexpress.com/article/cities/chennai/athi-varadar-festival-all-you-need-to-know-about-the-event-5854090",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "The Indian Express"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt II (Periya Thirumozhi; Thirukkuruntandakam)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham (Thiruvandhadhis and Thiruneduntandakam)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Irandamayiram index (Periya Thirumozhi decads)",
+      "url": "http://acharya.org/dp/svDp.php?dp=2",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "Divya Desam 43: Atthigiri (Indian Heritage)",
+      "url": "https://indian-heritage.org/temple/divyadesams/divya43.html",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Indian Heritage"
+    },
+    {
+      "title": "OpenStreetMap way 102270134 (Varadharaja Perumal temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/102270134",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Tier A verified from the re-opened UNESCO tentative-list entry 6528 (the chronology's backbone: ~1050 Rajadhiraja I inscription, 1129 Vikrama Chola shrine, Kakatiya thousand-pillared hall, gopuram attributions, 16th-century mandapas), the HR&CE subdomain page (TM001864, Arulmigu Devarajaswamy Temple - its history/inscription/speciality subpages return empty templates, content AJAX-loaded - recorded), Incredible India (used only for Kanchipuram-specific facts: its page carries text copied from a DIFFERENT temple, flagged and not trusted for borrowed passages), The Hindu's and The Indian Express's 2019 Athi Varadar coverage (48-day darshan 1 Jul-17 Aug 2019, prior 1979/1939, next 2059, Madras High Court's 48-day ruling), and the Project Madurai e-texts with the acharya.org index and Indian Heritage as corpus witnesses. CORPUS RESOLVED at verse level: seven pasurams across three Alvars with PM numbers recorded; NO dedicated PT decad for Atthigiri (a nine-pasuram devotional variant recorded); Bhoothathalvar's Irandaam Thiruvandhadhi 95-96 are the only verses naming 'the one of Attiyur'; Poigai's taniyan and Peyalvar's Tiruvekka verse excluded. POSTURE CONFIRMED: standing, facing west. The 1709 tank-recovery date is lead-only and dropped; temple-scale figures carried as encyclopedic lead-level. Coordinates unchanged (UNESCO + OSM + Mapcarta, exact).",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "The sanctum is rectangular under a sala-shikhara, the Punyakoti vimana, on the crest of Hastigiri reached by steps; two tall outer gopuras (the thirteenth-century western and the later eastern) frame the approach. The hundred-pillared Kalyana mandapa of the sixteenth century carries Ramayana and Mahabharata sculpture; the complex's scale (23 acres, some 32 shrines, 19 vimanas, the chain-and-ring monolith and the gilded lizards) circulates in encyclopedic accounts and is carried at that level only.",
+  "rebuilding": "The temple was rebuilt in the Chola period and enlarged under the Vijayanayas; the Athi Varadar image was displayed from 1 July to 17 August 2019 (48 days, half reclining and half standing) after prior emergences in 1979 and 1939, with the next expected in 2059 - the Madras High Court having upheld the 48-day limit that year. The 1709 recovery-from-the-tank date circulates in encyclopedic accounts without an opened source and is not carried.",
+  "significance": "One of the 108 Divya Desams (Thirukkachi, Atthigiri) and a component of India's UNESCO tentative-list entry 'Temples of Kanchipuram' (6528), which stresses its living heritage of festivals and rituals sustained across generations. Corpus verified at verse level - seven pasurams by three Alvars: Bhoothathalvar's Irandaam Thiruvandhadhi 95-96 (the only verses that name the deity 'the one of Attiyur'), Thirumangai Alvar's Periya Thirumozhi 6.10.4, Thirukkuruntandakam 19, and the Tiruneduntandakam verses 1.9 and 2.15 that call him 'the elephant-lord who grazes at Kachi', and Peyalvar's Moondraam Thiruvandhadhi 26 ('in the long Kachi'); there is NO dedicated Periya Thirumozhi decad for Atthigiri (the Kanchi decads belong to other shrines). The temple follows the Pancharatra agama and the Vadakalai tradition of Sri Vaishnavism, with Ramanuja and Vedanta Desika associations carried by tradition.",
+  "ritualsNote": "Worship follows the Pancharatra agama; the Vaikasi Brahmotsavam's Garuda Sevai is the city-wide May festival of Kanchipuram.",
+  "variants": "CORPUS: the traditional count is seven pasurams (Bhoothathalvar 2, Thirumangai 4, Peyalvar 1) with Project Madurai verse numbers 2276-2277, 1541, 2050, 2060, 2066 and 2307; one devotional count makes it nine by adding two more verses - recorded. No dedicated PT decad exists for Atthigiri (the Kanchi decads are 2.9 Parameswara Vinnagaram and 6.10 Thirunaraiyur); Poigai Alvar's Kanchi taniyan and Peyalvar's Tiruvekka verse do not belong here. The 1709 tank-recovery date and the temple-scale figures (23 acres, 32 shrines, 19 vimanas, the stone chain and gilded lizards) are encyclopedic lead-level and carried as such or omitted; 'Perarulalan' is an epithet shared with Thirusemponsaikoil's deity and stays out of altNames; Vedanta Desika's connection is lead-level tradition. The seed's '1053 renovation' reading is recorded against UNESCO's ~1050 inscription.",
+  "related": [
+    {
+      "siteSlug": "kanchipuram",
+      "relation": "part-of",
+      "note": "Temple within the Kanchipuram town record."
+    }
+  ]
+}

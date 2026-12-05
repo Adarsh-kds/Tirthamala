@@ -1,0 +1,151 @@
+{
+  "id": "maya-devi-haridwar",
+  "slug": "maya-devi-haridwar",
+  "name": "Maya Devi Temple, Haridwar",
+  "altNames": [
+    "Mayadevi Mandir",
+    "Maya Devi Mandir, Haridwar",
+    "Mayapuri Devi Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Maya Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Incredible India attraction page, schema.org TouristAttraction 'Maya Devi Temple' JSON-LD geo pin: 29.94971, 78.16186 (15-decimal precision, the Ministry of Tourism's own dataset - not a Wikipedia import)",
+      "Wikipedia infobox 29.95, 78.16194 - the record's previous, single value, about 33 m north-east of the official pin",
+      "Negative checks reconfirmed: the OpenStreetMap map extracts of the old town and the wider grid contain no Maya Devi feature (the only place_of_worship in the wider extract is Mansa Devi), and photon returns nothing in four query forms"
+    ],
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "district": "Haridwar",
+    "lat": 29.94971,
+    "lng": 78.16186,
+    "note": "Approximate: two independent witnesses now exist - the official Incredible India pin (which the record adopts) and the earlier Wikipedia lineage - agreeing within about 33 m, but OpenStreetMap still lacks a named feature for the temple, so the exact class is not claimed. The pin moves 33 m south-west onto the official coordinate; it remains in the old-town grid east of the station and south of Har ki Pauri, consistent with every textual description. Distinctness: Mansa Devi's Bilwa Parvat node lies about 0.93 km north-east and Chandi Devi's Neel Parvat node about 2.5 km east-south-east."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "In the lanes of Haridwar's old town stands the temple of Maya Devi, the presiding goddess to whom the city's ancient name Mayapuri pays homage. Counted with Mansa Devi and Chandi Devi among Haridwar's three Siddha Peethas, the shrine draws pilgrims who believe the heart and navel of Sati fell on this ground. Its sanctum enshrines Maya flanked by Kali and Kamakhya, making a compact catalogue of Shakta worship, and it survives beside two of Haridwar's other ancient shrines, the Narayana-shila and Bhairava temples.",
+  "legend": [
+    {
+      "text": "Sati's heart and navel are believed to have fallen where the temple stands, making the place a Shakti Peetha.",
+      "attributedTo": "Local and modern tradition, as stated by Incredible India, the archived district listing and the press; notably NOT the classical pitha lists, which give Haridvara the belly (the Sivacarita's Jathara, with Bhairavi and Vakra), assign the heart to Vaidyanatha and the navel to Utkala, and omit Haridwar from the Pithanirnaya's fifty-one altogether"
+    },
+    {
+      "text": "The goddess Maya resides at Haridwar: the Rudrayamala, a text dated considerably before 1052 CE, already lists Mayavati near Hardwar among the ten principal pithas - the earliest canonical trace of Maya's seat here.",
+      "attributedTo": "Tantric pitha lists as studied in D. C. Sircar, The Sakta Pithas"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "By the 11th century (textual)",
+        "text": "The Rudrayamala, dated by Sircar considerably before 1052 CE, lists Mayavati near Hardwar among the ten principal pithas - the earliest trace of Maya's pitha at Haridwar, though it names the region's goddess, not this temple.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "11th century (traditional)",
+        "text": "Tourism and encyclopedic accounts describe the temple as established in the eleventh century; no inscription or archaeological evidence supports a date, and the claim stays tradition.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri",
+    "Kumbh Mela"
+  ],
+  "visiting": {
+    "howToReach": "In the old town near Har ki Pauri, a short walk or auto ride east of Haridwar Junction (HW); the nearest airports are Jolly Grant, Dehradun and Delhi.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/maya-devi-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Maya Devi Temple, Haridwar",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/maya-devi-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Maya Devi Temple, Haridwar",
+      "url": "https://en.wikipedia.org/wiki/Maya_Devi_Temple,_Haridwar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the 11th-century claim is weakly cited there and stays tradition)"
+    },
+    {
+      "title": "Tourist Places in Haridwar district (archived 22 February 2010)",
+      "url": "https://web.archive.org/web/20100222195621/http://haridwar.nic.in/touristplaces.htm",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "haridwar.nic.in (archived district listing; live page not used - Maya Devi as the Adhisthatri deity, the Siddhpeetha claim and the heart-and-navel tradition)"
+    },
+    {
+      "title": "Maya Devi Temple - Haridwar Tourism",
+      "url": "https://www.mapsofindia.com/haridwar/tourism/maya-devi-temple.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Maps of India (travel site; the 11th-century 'historical records' framing)"
+    },
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Rudrayamala's Mayavati-near-Hardwar entry, the Sivacarita's Haridvara-Jathara row, the Pithanirnaya's omission of Haridwar, and the index equating Maya/Mayapura/Mayapuri/Mayavati with the Hardwar region)"
+    },
+    {
+      "title": "Devotion and harmony by the Ganga (The Hindu, 25 June 2006)",
+      "url": "https://web.archive.org/web/20080318175940/http://www.hindu.com/mag/2006/06/25/stories/2006062500440800.htm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu Magazine (archived copy; 'ancient shrine... heart and navel')"
+    },
+    {
+      "title": "OpenStreetMap map extract: Haridwar old town (negative geowitness)",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=78.1585,29.9465,78.1655,29.9535",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; no Maya Devi feature exists in the old-town grid)"
+    },
+    {
+      "title": "Wikidata item Q6796681 (Maya Devi Temple, Haridwar)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6796681.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (P625 imported from the English Wikipedia - not an independent witness)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one outstanding item from the 2026-11-14 content pass is closed by a targeted coordinate recheck: the official Incredible India page for the temple carries a shrine-level GeoCoordinates pin in its structured data (schema.org TouristAttraction 'Maya Devi Temple', 29.94971, 78.16186), clearly distinct from the page's separate Haridwar city-map centre and unmistakably not a Wikipedia import (15-decimal precision, 33 m from the rounded Wikipedia value). Two independent witnesses therefore agree at shrine level, and the record is verified and published; accuracy stays honestly approximate because OpenStreetMap has no named feature for the temple - reconfirmed in two fresh map extracts, with photon empty in four query forms and Wayback CDX checks finding no coordinates on any archived official page (the uttarakhandtourism site never had a Maya Devi page archived at all; haridwar.nic.in only photos). The pin adopts the official value. All content, sources and the pitha findings (the classical limb at Haridvara is the belly per the Sivacarita; heart at Vaidyanatha, navel at Utkala; Haridwar absent from the Pithanirnaya's fifty-one; the Rudrayamala's pre-1052 Mayavati entry the earliest grounding) stand as verified in the earlier pass. Failed/empty checks disclosed: search integration returned no results for all three official-site queries; Google/Bing maps not attempted once the official witness landed, to spare the rate limit.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A traditional North Indian temple of modest scale in the old town. The inner sanctum holds Maya Devi at the centre with Kali to her left and Kamakhya to her right - the goddess described as three-headed and four-armed - with a metal Chamunda image and a Sheetala Devi sub-shrine nearby; the Narayana-shila and Bhairava temples stand beside it, described as among Haridwar's three ancient temples still intact.",
+  "significance": "Maya Devi is the Adhishthatri deity of Haridwar, and the town's ancient name Mayapuri preserves her memory. With Chandi Devi and Mansa Devi she forms the city's Siddha Peetha trio, and the shrine stays busy through Navratri and the Kumbh.",
+  "related": [
+    {
+      "siteSlug": "haridwar",
+      "relation": "part-of",
+      "note": "Temple within the Haridwar town record."
+    }
+  ],
+  "ritualsNote": "The temple is open 06:30-12:00 and 15:00-21:00; wish-fulfilment devotion is its stated draw.",
+  "variants": "The heart-and-navel limb tradition is local and modern: the classical lists give Haridvara the belly (the Sivacarita's Jathara with the goddess Bhairavi and the Bhairava Vakra), assign the heart to Vaidyanatha and the navel to Utkala, and omit Haridwar from the Pithanirnaya's fifty-one entirely; the earliest canonical grounding of Maya at Haridwar is the Rudrayamala's Mayavati (pre-1052 CE), and Sircar's index equates Maya, Mayapura, Mayapuri and Mayavati with the Hardwar region, with the Matsya Purana's 108-list giving Mayapuri the goddess Kumari and the Gangadvara entries naming Narayani/Vaisnavi or Ratipriya/Haripriya. Spelling variants: Siddh/Siddha Peeth; Mayadevi/Maya Devi. The 11th-century temple date rests on tourism and encyclopedic accounts with no opened primary evidence. The festival entries (Navratri, Kumbh) are lead-sourced only and marked as such. Distinct from the Mansa Devi (Bilwa Parvat, 0.93 km) and Chandi Devi (Neel Parvat, 2.5 km) records."
+}

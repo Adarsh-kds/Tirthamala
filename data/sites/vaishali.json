@@ -1,0 +1,146 @@
+{
+  "id": "vaishali",
+  "slug": "vaishali",
+  "name": "Vaishali",
+  "altNames": [
+    "Vesali"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist",
+    "jain"
+  ],
+  "deities": [
+    "Buddha",
+    "Mahavira"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 4362804299 (Ashoka Pillar, Kolhua; the monuments' core of the site)",
+      "Wikipedia infobox and Wikivoyage marker for ancient Vaishali (26.0137 to 26.01399; lead-family corroboration)"
+    ],
+    "state": "Bihar",
+    "city": "Basarh",
+    "district": "Vaishali",
+    "lat": 26.01399,
+    "lng": 85.10904,
+    "note": "The pin marks the Kolhua monuments cluster (the Ashokan pillar, relic stupa and monastery); the Vaishali Museum and Vishwa Shanti Stupa lie about 2.3 km southwest and the Basarh citadel mound (Raja Vishal ka Garh) about 4 km west - a multi-mound site, so the accuracy stays approximate by design."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Vaishali, the ancient Vesali in Bihar's Vaishali district, was the capital of the Licchavi-led Vajjika republic in the Buddha's day and is revered in both traditions: the Buddha's last rains retreat and his announcement of the approaching parinibbana belong here, and Mahavira is said to have been born at nearby Kundagrama.",
+  "legend": [
+    {
+      "text": "Buddhist tradition tells of the courtesan Amrapali, who donated her mango grove to the sangha and became a renunciant, and of the monkey chief who offered the Buddha a bowl of honey, commemorated by the Kolhua stupa; the tank called Markat-Hrad is said to have been dug by monkeys. Jain tradition places Mahavira's birth at Kundagrama (Kundupur), a suburb of Vaishali, to the king's sister Trishala; and the legendary king Vishal, after whom the city is named, belongs to the Puranic telling.",
+      "attributedTo": "Buddhist and Jain tradition, as recorded by the district administration and Bihar Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "6th to 5th centuries BCE",
+        "text": "Vaishali was the capital of the Licchavi-led Vajjika gana-sangha, a republic of the mahajanapada age; the official pages call it among the world's earliest republics (a claim on the town's own tradition of assembly rule), and Ajatashatru of Magadha annexed it in the fifth century BCE. Buddhist tradition places the Buddha's last rains retreat here, his announcement of his approaching parinibbana some three months before it, and the founding of the nuns' order; the Second Buddhist Council is traditionally held here about a century after his passing. Jain tradition places Mahavira's birth at Kundagrama beside the city.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "3rd century BCE to 7th century CE (monuments)",
+        "text": "The Archaeological Survey of India's excavation record describes the polished sandstone pillar at Kolhua with its single seated lion, un-inscribed, of the Mauryan age; a brick stupa of the Buddha-relic tradition with Maurya, Kushan and Gupta phases; the Kutagarshala's three building phases; and a swastika-plan monastery of twelve cells, probably for nuns, unique in India. The 1957-58 excavation of the relic stupa by the K.P. Jayaswal Research Institute found a mud core of about the fifth century BCE and a soapstone casket - the Licchavis' share of the Buddha's relics.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          6
+        ]
+      },
+      {
+        "era": "1861 (identification)",
+        "text": "Alexander Cunningham identified the villages of Basarh and Kolhua with ancient Vaishali in 1861, working from the Chinese pilgrims Faxian's and Xuanzang's accounts; the identification is standard, though this date rests on lead-level sources here (the officials confirm the identification without the year).",
+        "confidence": "probable",
+        "sources": [
+          5,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "September to April.",
+    "howToReach": "About 48 to 65 km north of Patna on SH-74, with Hajipur Junction about 41 km; Muzaffarpur lies to the northwest. The site and museum are open 9 am to 6 pm, free (Bihar Tourism)."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vaishali (Bihar Tourism)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/vaishali",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Bihar Tourism"
+    },
+    {
+      "title": "Ashokan Pillar, Kolhua (Bihar Tourism)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/vaishali/ashokan-pillar-kolhua-vaishali",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Bihar Tourism"
+    },
+    {
+      "title": "Vishwa Shanti Stupa (Bihar Tourism)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/vaishali/vishwa-shanti-stupa",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Bihar Tourism"
+    },
+    {
+      "title": "Vaishali district: Ashoka Pillar and About District",
+      "url": "https://vaishali.nic.in/tourist-place/ashoka-pillar/",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Vaishali District Administration"
+    },
+    {
+      "title": "Vaishali district: History",
+      "url": "https://vaishali.nic.in/about-district/history/",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Vaishali District Administration"
+    },
+    {
+      "title": "Silk Road Sites in India (UNESCO tentative list 5492)",
+      "url": "https://whc.unesco.org/en/tentativelists/5492",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "UNESCO World Heritage Centre (submission by ASI)"
+    },
+    {
+      "title": "OpenStreetMap node 4362804299 (Ashoka Pillar, Kolhua)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/4362804299",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vaishali (ancient city)",
+      "url": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
+      "type": "lead",
+      "accessed": "2026-11-22",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Relaunched after a rate-limit death; completed on the single relaunch. Verified from Bihar Tourism's three pages (destination, Kolhua pillar, peace pagoda), three vaishali.nic.in pages, and the ASI-authored UNESCO tentative-list entry 5492 (opened - the primary archaeological record: relic-stupa excavation detail, single-lion pillar, swastika-plan monastery), plus the mapped OSM pillar node. ASI's own live and archived alphabetical lists were unfetchable (the >5 MB live page and the archive both failed) - the ASI-authored UNESCO text stands in, recorded. COORDINATE: pinned to the Kolhua monuments core (OSM node + lead-family agreement), approximate and disclosed as a multi-mound site. DUAL-TRADITION FRAMING kept: Buddhist events and the Second Council carried as tradition; the Mahavira birth at Kundagrama attributed to Jain tradition and stated neutrally. Honest negatives: no festival record; PIB 403 twice; the peace-pagoda inauguration date and Cunningham's 1861 year are lead-sourced (recorded); Bihar Tourism's own peace-pagoda page mixes in Rajgir content (not imported); Incredible India has no Vaishali page (not forced).",
+    "lastChecked": "2026-11-22"
+  },
+  "significance": "An ASI-protected site ('Ruins of Ancient Vaishali') within India's UNESCO tentative-list entry 'Silk Road Sites in India' (submitted by the ASI in 2010); the ASI's text calls the relic stupa among the earliest known stupas and the pillar an early, un-inscribed Ashokan pillar. The place is a station of the Buddhist Circuit and a Jain pilgrimage of the Mahavira birth-tradition, one of the few ground sacred to both.",
+  "architecture": "The Kolhua cluster holds the 18.3-metre sandstone pillar (the ASI gives an 11-metre shaft - recorded as a variant) with its single seated lion on a square abacus; the relic stupa enlarged to 17.1 metres across; the Kutagarshala monastery; and the seven-tiered brick tank of about 65 by 35 metres. At Basarh stands the Raja Vishal ka Garh citadel mound, and the Vaishali Museum (ASI, opened 1971) keeps the excavated antiquities. The modern Vishwa Shanti Stupa of the Nipponzan Myohoji tradition, with relics in its foundation and crown, completes the pilgrim's circuit.",
+  "ritualsNote": "Relic veneration and pilgrimage keep the site alive; no festival specifics are given by the opened sources and none is invented.",
+  "variants": "The site has two clusters about 4 km apart - the Kolhua monuments (pinned) and the Basarh mound with the museum and peace pagoda beside it - which the pin's note records. Pillar height: 18.3 m (tourism pages) against an 11 m shaft (ASI). The peace pagoda's 1996 inauguration date circulates in lead-level accounts only. Cunningham's 1861 year is lead-sourced here. The Jataka's 7,707 Licchavi kings and the 'world's first republic' formulation are carried as official-tourism claims, not as established history."
+}

@@ -1,0 +1,141 @@
+{
+  "id": "tiruvaimur-temple",
+  "slug": "tiruvaimur-temple",
+  "name": "Tiruvaimur Vaimurnathar Temple",
+  "altNames": [
+    "Thiruvaimur",
+    "Thiruvaimoor",
+    "Vaimurnathar Temple",
+    "Vaimoornathar Temple",
+    "Thiyagaraja Swami Temple, Thiruvaimoor"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Vaimurnathar)",
+    "Parvati (Paalinum Nanmozhiyal, also called Ksheeropavachani)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 672536535 (Hindu place of worship, the only one mapped in Thiruvoimoor village; centroid)",
+      "OpenStreetMap node 11139080837 (village of Thiruvoimoor, Thirukkuvalai taluk; 13 m from the way)",
+      "Institut Francais de Pondichery Tevaram site gazetteer: 10 deg 36 min N, 79 deg 44 min E"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tiruvaimur",
+    "district": "Nagapattinam",
+    "lat": 10.6025,
+    "lng": 79.7349,
+    "note": "The seed's Wikipedia coordinate (10.617, 79.717) is about 2.5 km away and is judged wrong; the mapped village temple and the IFP gazetteer agree within about 350 m, so the pin is exact at village-temple precision (the OSM way is unnamed; IFP is minutes-precision)."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Vaimurnathar or Thiyagaraja Swami temple at Tiruvaimur (Thiruvaimoor) in Nagapattinam district is a Paadal Petra Sthalam sung by Sambandar and Appar and the third of the seven Sapta Vidanga shrines, whose Vitanka lingam Neela Vidangar is said to dance the Kamala natanam.",
+  "legend": [
+    {
+      "text": "The Muchukunda story is told here as at the other Sapta Vidanga shrines: Shiva, hunted on a Shivaratri, granted the king darshan among the Vilvaranyam rishis, and Indra's Vidanga lingam reached the temple after the defeat of the asura Valasura in a flood of light.",
+      "attributedTo": "HR&CE temple history (sthala purana)"
+    },
+    {
+      "text": "Periya Puranam hagiography tells of Shiva appearing in Appar's dream at Vedaranyam and calling him to Tiruvaimur for Thiruvathirai, where Appar and Sambandar sang and saw the god dance.",
+      "attributedTo": "Periya Puranam tradition, as summarised by Shaivam.org"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "11th to 12th centuries",
+        "text": "HR&CE records the temple's oldest inscriptions as of the 11th century, including one of Jatavarman Sundara Pandya (Tribhuvana Chakravartin), with 11th-12th century epigraphs styling local rulers 'Tiruvaimoor Udaiyar'; the village appears in inscriptions as Vandalai Velur Kuttam, Rajendra Chola Valanadu and later a Chaturvedi Mangalam. The Institut Francais de Pondichery lists the epigraphic corpus as ARE 1960-61 nos 298-309 and 1962-63 nos 579-620, and temple guides add grants of Rajadiraja II, Kulottunga III and Rajaraja III.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "era": "About 1130",
+        "text": "Templenet records the tradition that the brick temple was rebuilt in stone in the time of Vikrama Chola just before 1130.",
+        "confidence": "traditional",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Vasantotsavam, eighteen days",
+    "Panguni Surya puja, when sunlight is said to reach the sanctum"
+  ],
+  "visiting": {
+    "howToReach": "On the Thiruvaimoor-Vedaranyam main road in Thirukkuvalai taluk (pin 610204), about 28 km from Tiruvarur. Darshan 06:00 to 12:30 and 16:30 to 20:30 (HR&CE).",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14584"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Thiyagaraja Swamy Temple, Thiruvaimoor (HR&CE, TM014584)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14584",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "HR&CE temple history page (tid 14584)",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=14584",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "IFP Digital Tevaram: vaymur (gazetteer and patikams)",
+      "url": "https://ifpindia.org/digitaldb/site/digital_tevaram/U_TEV/ALPH_253.HTM",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Institut Francais de Pondichery"
+    },
+    {
+      "title": "Thiruvaaimur Vaaimurnathar temple (Shaivam.org sthalam page)",
+      "url": "https://www.shaivam.org/hindu-hub/temples/place/273/thiruvaaimur-vaaimurnathar-temple/",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Shaivam.org"
+    },
+    {
+      "title": "Tiruvaimur Shivastalam (Templenet)",
+      "url": "http://www.templenet.com/Tamilnadu/s252.html",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Templenet"
+    },
+    {
+      "title": "OpenStreetMap node 11139080837 and way 672536535 (Thiruvoimoor)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/11139080837",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Project Madurai works index",
+      "url": "https://www.projectmadurai.org/pmworks.html",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from HR&CE (TM014584: index and history opened), the IFP Digital Tevaram (primary, verse-level corpus), Shaivam.org and Templenet as independent witnesses, and OSM. COORDINATE RESOLUTION: the seed's two conflicting pins (Wikipedia 10.617/79.717 vs a blog 10.603/79.728) are superseded by the only Hindu place of worship mapped in the village (OSM way 672536535), which sits 13 m from the village node and about 350 m from the IFP gazetteer point - accuracy exact, with the way's unnamedness and IFP's minutes-precision disclosed. CORPUS: three patikams verified (Sambandar 2.111; Appar 5.50 and 6.77) with IFP and Shaivam independent; HR&CE's '2nd Thirumurai' label corrected to Appar. SAPTA VIDANGA: Neela Vidangar and the Kamala natanam confirmed; per the opened lists (Thirunallar temple trust, Shiva Temples of South India 1995, TNTP) the seven are Tiruvarur, Tirunallar, Nagapattinam, Tirukkaravasal, Tirukkuvalai (variant name Tirukkolili), Tiruvaimur and Vedaranyam. Project Madurai's Tevaram e-text files 404 for this sthalam (recorded); the corpus was verified through IFP instead. Distinctness: not Tirukkuvalai's Brahmapureeswarar (a sibling Sapta Vidanga shrine) and not Mayiladuthurai's Thiruvalangadu.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "A three-tiered eastern rajagopuram leads into a single prakaram of about two acres. The Navagrahas are set in a straight line as at Tiruvarur, and there is a shrine of Rishabha Dakshinamurti. The Bhairava shrines are counted as eight in the tradition (as at Kashi), with sources disagreeing on the present number (four per HR&CE, seven per Templenet). The sacred tree is the jackfruit and the tank the Surya Theertham; a bronze of Karaikkal Ammaiyar is kept at the temple.",
+  "significance": "The 124th Paadal Petra Sthalam on the Kaveri's south bank (188th of the 274) in HR&CE's listing, and the third of the Sapta Vidanga shrines. Corpus verified at verse level: Sambandar's patikam 2.111, Appar's 5.50 and 6.77 (the last quoted verbatim in the HR&CE history), with the place also named in Sundarar 7.47.2, Kapiladeva Nayanar 11.21.17 and the Periya Puranam. During Panguni the sun's rays are said to fall on the sanctum (12th to 15th per HR&CE; 12th to 13th per Templenet).",
+  "variants": "District: HR&CE, the IFP gazetteer and OSM all place Thiruvaimoor in Thirukkuvalai taluk, Nagapattinam district; Wikipedia's Tiruvarur is outdated and is overridden. The Bhairava count differs by source (eight traditionally; four or seven now). HR&CE labels Appar's quoted patikam '2nd Thirumurai' by error - the text is Appar's 6.77. The seed's 'seven Bhairavas' and 'two corridors' (the temple has one prakaram) and its Pradosham observance (unconfirmed in any opened source) are corrected or dropped.",
+  "rebuilding": "The stone rebuilding under Vikrama Chola (about 1130) rests on the Templenet account, consistent with HR&CE's 11th-12th century inscription window, which names no king.",
+  "ritualsNote": "Five daily poojas per HR&CE; worship at the Neela Vidangar shrine carries the Kamala natanam tradition, the dance compared to a lotus swaying in the breeze."
+}

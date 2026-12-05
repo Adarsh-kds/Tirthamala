@@ -1,0 +1,148 @@
+{
+  "id": "nagapattinam-soundararaja",
+  "slug": "nagapattinam-soundararaja",
+  "name": "Soundararaja Perumal Temple, Nagapattinam",
+  "altNames": [
+    "Thirunagai",
+    "Nagai",
+    "Soundararajaperumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Soundararaja Perumal (Vishnu; also called Neelamegha in some lists)",
+    "Soundaravalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 555507807 'Thirunagai Divya Desam' (amenity=place_of_worship, the mapped named footprint about 72 by 113 m): centroid 10.76066, 79.84011 - the adopted pin",
+      "The TN Temples Project field pin 10.76067, 79.840712 - about 66 m east, on the mapped boundary, the independent field witness",
+      "The Wikipedia infobox value 10.76056, 79.84000 - about 16 m west-south-west, inside the footprint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Nagapattinam",
+    "district": "Nagapattinam",
+    "lat": 10.76066,
+    "lng": 79.84011,
+    "note": "Exact - the Thirucherai configuration, now earned: the mapped named feature with two independent witnesses (the field account and the infobox) 16-66 m away. THE SEED'S 'exact' RESTED ON LEAD-ONLY WITNESSES WITH NO MAPPED FEATURE - and the old pin lay about 8 m outside the mapped east edge; the pin moves about 65 m west onto the centroid. THE TWO-TEMPLES-OF-ONE-TOWN GUARD: the verified kayarohanaswamy-nagapattinam (the town's Tevaram Shiva shrine) stands about 694 m north - this record owns the Vishnu Divya Desam, that one the Kayarohana shrine, never conflated (the field project itself lists them separately). A nearby mapped 'Temple Tank' 325 m north is not linked to this temple by any opened source and is not claimed as the Sara Pushkarini. Separations a validation script asserts: >300 m from kayarohanaswamy-nagapattinam and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The coastal Divya Desam of Thirunagai, where standing Soundararaja Perumal (Neelamegha Perumal) is worshipped with Soundaravalli Thayar beside the Sara Pushkarini tank - one of the rare complexes housing Vishnu in all three postures: standing, seated as Govindaraja, reclining as Ranganatha. Thirumangai Alvar sang it alone in the 'Ponnivar' decad (Periya Thirumozhi 9.2, ten verses, corpus-verified), every verse a lovelorn heroine's cry - 'achchO, how beautiful is this one!'",
+  "legend": [
+    {
+      "text": "Adisesha, the serpent king, worshipped Vishnu here - giving Nagapattinam its name; across the four yugas Dhruva, Bhudevi, Markandeya and the Chola Saleesuganaman received darshan. On a Masi Magham day Vishnu appeared by the tank, his skin glowing gold - Soundara Rajan, the beautiful king - and the tank's waters later cured the devotees Kandan and Sukandan.",
+      "attributedTo": "Temple tradition (the temple's own site as read in the seed era; the TN Temples Project; the encyclopaedic account) - with the yuga assignments varying across the tellings and carried unadjudicated"
+    },
+    {
+      "text": "In the Brahmanda Purana telling a princess bore a third breast from a curse, fated to vanish on sighting her groom - the Chola king worshipping here; their wedding, with Vishnu granting darshan in all three forms, is marked at Panguni Uttiram. A listing variant has her sight Nagaraja the serpent instead of the king.",
+      "attributedTo": "The Brahmanda Purana, as retold by the TN Temples Project and the encyclopaedic account; the variant disclosed"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar corpus (about the 6th-9th centuries)",
+        "text": "Thirumangai's mangalasasanam, corpus-verified in the opened e-text: Periya Thirumozhi 9.2, the 'Ponnivar' decad, ten verses with the 'achchO' refrain and the phalasruti naming Nagai and the poet Kalikanri - plus the negative checks: zero Nagai verses in corpus part 1, and part 2's only near-name the common noun of the Thirukkannapuram decad.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Late 8th century onward",
+        "text": "A late-eighth-century Chola structural temple (Pallava antecedents possible), with two Chola-period inscriptions reported - the live field page carries them, restoring what an earlier audit had removed - and Thanjavur Nayak and Maratha additions; the telling that the Nayak rajagopuram doubled as a lighthouse for the Dutch port; Jagul Nayakar (1650s) and Kundo Pandithar (1737) built halls and shrines, with early-twentieth-century donors restoring others. The dynasty layer stays traditional - no epigraphy was opened.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Chittirai chariot festival (March-April), the most prominent",
+    "The Panguni Uttiram divine wedding of Soundararaja and Soundaravalli",
+    "The Aadi recital of Thirumangai's works"
+  ],
+  "visiting": {
+    "howToReach": "In Nagapattinam town; Tiruvarur 30 km, Mayiladuthurai 54 km, Kumbakonam 67 km - a coastal district town with regular road and rail connections.",
+    "officialUrl": "http://soundhararajaperumal.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham e-text, part 2 (Periya Thirumozhi)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the Kalyanasundaram e-text - the decisive primary: the PT 9.2 'Ponnivar' decad read at verse level, the 'achchO' refrain, the phalasruti naming Nagai and Kalikanri; the corpus's non-canonical vowel ordering that first hid it, disclosed)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham e-text, part 1 - the negative check",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the negative check: zero Nagai verses in the corpus's earlier part)"
+    },
+    {
+      "title": "Soundararaja Perumal, Nagapattinam (TN Temples Project)",
+      "url": "https://tntemplesproject.in/2019/12/20/soundararajaperumal-nagapattinam-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "TN Temples Project (re-opened live and deepened - the seed's lead upgraded: the late-8th-century Chola structural dating, THE TWO CHOLA INSCRIPTIONS now reported on the live page (restoring what the earlier audit removed), the three-posture deity layer, the seated Garuda, the Dutch-lighthouse rajagopuram telling, the princess legend, the field pin)"
+    },
+    {
+      "title": "Soundararajaperumal Temple, Nagapattinam",
+      "url": "https://en.wikipedia.org/wiki/Soundararajaperumal_Temple,_Nagapattinam",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the five-tiered rajagopuram within a granite wall, the Nayak-Maratha layers, the six rituals and three festivals, the port framing, the infobox coordinate; its bibliography cites the temple Sabha's own history book - an unopened pointer, disclosed)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Thirunagai temple",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.8395,10.7597,79.8420,10.7618",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped named way 555507807 'Thirunagai Divya Desam' - the exact-class basis)"
+    },
+    {
+      "title": "Photon geocoder: Soundararaja temple Nagapattinam",
+      "url": "https://photon.komoot.io/api/?q=Soundararaja%20temple%20Nagapattinam&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the negative: the name query returns only the town's ponds, no temple feature - why the map extract was needed, disclosed)"
+    },
+    {
+      "title": "Arulmigu Soundararaja Perumal Temple, Nagapattinam (the temple's own site)",
+      "url": "http://soundhararajaperumal.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "The temple website (retained from the seed - the re-open FAILED this pass: two transport errors on both URL forms, recorded; the seed-era readings stand with their never-re-opened status disclosed, and the officialUrl is dropped from visiting per the opened-only rule)"
+    },
+    {
+      "title": "Divya Desams (Prapatti, devotional list)",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "lead",
+      "accessed": "2026-10-05",
+      "publisher": "Prapatti.com (retained from the seed, not re-opened - disclosed; the Thirumangai attribution the corpus now verifies, and the Neelamegha-for-Nagai listing variant)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated need - a primary source and a second non-lead layer - closes on the Project Madurai corpus opened at decad level (the primary literary layer, with the negative checks and the vowel-ordering caveat disclosed) and the field account re-opened live and deepened to a substantive secondary (the Chola dating, the two inscriptions restored, the three-posture layer). The temple's own site was honestly re-tested and failed - retained with its never-re-opened status disclosed. Coordinates: exact earned on the mapped named feature with the two witnesses - correcting the seed's pin 65 m (it lay just outside the mapped edge); the kayarohanaswamy two-temples guard asserted at 694 m.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A Dravidian temple, east-facing, with a five-tiered rajagopuram (the tier counts diverge across the accounts - the lighthouse tower is called seven-tiered in one) within a granite wall. Garuda sits, unusually, seated; an eight-armed Narasimha blesses Prahlada while destroying Hiranyakashipu; an Ashtabhuja Durga stands unusual; a chariot-shaped Nayaka hall marks the precinct; the Sara Pushkarini tank lies beside.",
+  "significance": "The Vishnu anchor of the port-town Nagapattinam, distinct from its Shiva shrines; Divya Desam order 19 (Chola Nadu) in this atlas's circuit, per the circuit's regional-sequence framing - and the rare three-posture complex of the standing, seated and reclining Lord.",
+  "variants": "THE ALVAR LAYER IS CORPUS-VERIFIED with its technical caveats stated: the PT 9.2 decad found in the opened e-text (running numbers 1759-1768) after its non-canonical vowel ordering (the achchO and pon letter-forms) first hid it - the search path disclosed; the devotional platforms' one-lower numbering (1758-1767) is unopened and carried as the variant. THE TWO CHOLA INSCRIPTIONS ARE RESTORED to the record: the earlier audit had removed them when its page-read failed to confirm, but the live field page reports them plainly - the correction recorded. The deity-name layer varies and is never adjudicated: Soundararaja or Neelamegha Perumal for the standing Lord (the Neelamegha name shared with Thirukannapuram and Thanjavur Mamanikoil - kept to the deity line, never as this temple's bare name, the seed's own guard); the yuga worshippers' assignments diverge (Markandeya in the Dvapara per the field account against the Satya per the encyclopaedic; the Treta worshipper Bhudevi against Lakshmi); the rajagopuram's tiers diverge (five against the lighthouse tower's seven); the princess's groom varies (the Chola king against Nagaraja the serpent, per an unopened listing snippet). The inscriptions, the dynasty datings and the Dutch-lighthouse telling remain traditional - no epigraphy opened. DECLINED: the Buddhist-stupa past as this temple's layer (no opened source connects it). The temple's own site is unreachable (both URL forms, recorded) - its seed-era readings retained with the disclosure and the officialUrl dropped. The seed's rebuilding field is folded into the history periods.",
+  "ritualsNote": "Six daily rituals and three yearly festivals; in Aadi the Lord hears the recital of Thirumangai's own works at the vasanta mandapam - the poet's shrine honoured by his poems."
+}

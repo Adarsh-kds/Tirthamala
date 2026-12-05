@@ -1,0 +1,173 @@
+{
+  "id": "akal-takht-amritsar",
+  "slug": "akal-takht-amritsar",
+  "name": "Akal Takht, Amritsar",
+  "altNames": [
+    "Akal Takht Sahib",
+    "Sri Akal Takht Sahib",
+    "Akal Bunga",
+    "Akal Takhat"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Granth Sahib"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (31 37 14 N, 74 52 31 E)",
+      "Mapcarta (OpenStreetMap-based; 31.6207 N, 74.8754 E)"
+    ],
+    "state": "Punjab",
+    "city": "Amritsar",
+    "district": "Amritsar",
+    "lat": 31.6207,
+    "lng": 74.8754
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Facing Harmandir Sahib across the causeway in Amritsar, the Akal Takht (the 'Throne of the Timeless One') is the first and highest of the five Sikh takhts, founded by Guru Hargobind as the seat of the community's temporal authority.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Early 17th century: foundation by Guru Hargobind",
+        "text": "The sixth Guru, Guru Hargobind, founded the seat opposite Harmandir Sahib. The SGPC's account of the Guru dates its establishment to 1609 and calls it the seat of preaching and prayer, where he delivered sermons and where disputes of the community were settled. Several other Sikh accounts give the date as 15 June 1606, and describe a raised platform built by the Guru with Baba Buddha and Bhai Gurdas; that account is reported here as tradition because the two dates differ. Tradition says the platform was made deliberately high, about 3.5 metres, and slightly lower than Harmandir Sahib to show that worldly power serves the spiritual.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "era": "Miri and Piri",
+        "text": "The Guru is remembered for wearing two swords, one for spiritual authority (piri) and one for temporal or military authority (miri). The SGPC presents these as the foundation of the Sikh idea of the saint-soldier, and the pairing of Harmandir Sahib and the Akal Takht expresses the same idea in architecture: the first stands for spiritual guidance, the second for justice and the ordering of community life.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          6
+        ]
+      },
+      {
+        "era": "18th to 19th century",
+        "text": "Sikh histories record that the building was attacked more than once during the Afghan invasions, including under Ahmad Shah Abdali in the eighteenth century, and that under Maharaja Ranjit Singh it was enlarged with additional storeys and marble inlay, giving the five-storey form later seen.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "era": "20th century: SGPC and the modern Takht",
+        "text": "The Shiromani Gurdwara Parbandhak Committee (SGPC) held its inaugural meeting on 12 December 1920 at the Akal Takht, and the Sikh Gurdwaras Act came into force on 1 November 1925, giving the SGPC its legal framework. The SGPC states that it works under the directives of the Akal Takht.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "June 1984",
+        "text": "In June 1984 the Indian Army carried out Operation Blue Star, ordered by the Prime Minister to remove armed militants who had occupied the Golden Temple complex, an event Sikhs also remember as the Teeja Ghallughara, the 'Third Massacre'. The Akal Takht was severely damaged in the operation. Accounts of the operation and its human cost differ widely and are not adjudicated here.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          7
+        ]
+      }
+    ],
+    "notes": "The founding date (1606 or 1609) is given differently by different Sikh sources."
+  },
+  "festivals": [
+    "Bandi Chhor Divas and Vaisakhi, observed across the Darbar Sahib complex",
+    "Gurpurabs, the anniversaries of the Gurus"
+  ],
+  "visiting": {
+    "bestSeason": "Amritsar is generally most comfortable in the cooler months, roughly October to March; the complex is open year-round and is especially busy at Gurpurabs and Vaisakhi.",
+    "closedSeason": "Not closed seasonally.",
+    "howToReach": "The Akal Takht is within the Darbar Sahib complex in the old city of Amritsar, reached on foot through the entrances of the Golden Temple; Amritsar has rail, road and air links to Delhi and the rest of India."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Guru Hargobind Sahib Ji",
+      "url": "https://sgpc.net/ten-guru-sahibs/guru-hargobind-sahib/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee"
+    },
+    {
+      "title": "About SGPC",
+      "url": "https://sgpc.net/about-sgpc/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee"
+    },
+    {
+      "title": "Akal Takht",
+      "url": "https://www.britannica.com/topic/Akal-Takht",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Operation Blue Star",
+      "url": "https://www.britannica.com/event/Operation-Blue-Star",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Akal Takht",
+      "url": "https://en.wikipedia.org/wiki/Akal_Takht",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "History of Akal Takht (SikhiWiki)",
+      "url": "https://www.sikhiwiki.org/index.php/Akal_Takhat",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "SikhiWiki"
+    },
+    {
+      "title": "Sri Akal Takht Sahib",
+      "url": "https://www.discoversikhism.com/sikh_gurdwaras/sri_akal_takht.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Discover Sikhism"
+    },
+    {
+      "title": "History of the Akal Takhat",
+      "url": "https://sikhnet.com/pages/history-akal-takhat",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "SikhNet"
+    },
+    {
+      "title": "Akal Takht - Mapcarta",
+      "url": "https://mapcarta.com/W845155418",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official: SGPC pages on the Guru and on the SGPC. Secondary: Britannica (Akal Takht: meaning and status only; Operation Blue Star: date and neutral description). Most historical detail (1606 date, platform height, Afghan attacks, Ranjit Singh additions, 1986 rebuilding, night-time custody of the Guru Granth Sahib) comes from Sikh community encyclopedias and Wikipedia, which are leads, and is therefore worded as tradition or as reported. Coordinates from Wikipedia and Mapcarta agree within about 20 m. Seed circuit (Panj Takht) is correct.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The present building is a five-storey structure faced with marble and topped with a gilded dome, and it is usually described as having three storeys added to the original in Ranjit Singh's time. The Takht stands directly opposite Harmandir Sahib, and unusually it flies two Nishan Sahib flags, which published accounts read as the twin ideas of miri and piri. Sikh accounts say the shrine also holds historic weapons associated with the Gurus and other revered Sikhs.",
+  "rebuilding": "After the damage of June 1984 the building was rebuilt; a lead source reports that the damaged structure was taken down in early 1986 and replaced with modern materials, with loss of earlier decorative work. Because the events of 1984 and the rebuilding remain sensitive for Sikhs, this page records only what the cited sources state.",
+  "significance": "Britannica describes the Akal Takht as the chief centre of religious authority in Sikhism and the first of the five takhts. From it hukamnamas (edicts) are issued to the Panth and questions of discipline are considered by the Jathedar and Sikh leaders, and Sikh histories stress that no one, including a ruler, stands above it. Together with Harmandir Sahib it forms the two poles of the Darbar Sahib complex.",
+  "ritualsNote": "One Sikh educational source states that the Guru Granth Sahib is kept in Harmandir Sahib by day and brought to the Akal Takht for the night, and that Khalsa initiation and the issuing of hukamnamas take place here. Sikh practice at the Takht follows the reverence owed to the Guru Granth Sahib as living Guru, and visitors cover their heads and remove shoes as in any gurdwara.",
+  "variants": "Sikh sources differ on the founding date of the Akal Takht: the SGPC's account of Guru Hargobind gives 1609, while several other Sikh sources give 15 June 1606. Sources also differ on who currently holds the office of Jathedar, which is not treated here."
+}

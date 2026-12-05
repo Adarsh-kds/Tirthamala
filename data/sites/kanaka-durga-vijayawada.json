@@ -1,0 +1,156 @@
+{
+  "id": "kanaka-durga-vijayawada",
+  "slug": "kanaka-durga-vijayawada",
+  "name": "Kanaka Durga Temple, Vijayawada",
+  "altNames": [
+    "Indrakeeladri",
+    "Indrakiladri",
+    "Sri Durga Malleswara Swamy Varla Devasthanam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kanaka Durga",
+    "Malleswara (Shiva)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 12991880239 (Kanakadhurga Temple, checked 2025-07-10): 16.5153919, 80.6064951",
+      "OpenStreetMap way 1413444562 (kanaka durga temple building footprint, checked 2025-07-24), centroid 16.51541, 80.60653, about 5 m from the node",
+      "NTR district tourist-page map point 16.515683, 80.605885, about 70 m west on the same hilltop"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Vijayawada",
+    "lat": 16.51539,
+    "lng": 80.6065,
+    "district": "NTR",
+    "note": "The pin is the mapped temple building on Indrakeeladri; all opened witnesses cluster within about 75 m on the hilltop. The previous pin, taken from the Wikipedia infobox, lay about 1.65 km east near the railway station off the hill and is rejected."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Sri Durga Malleswara Swamy Varla Devasthanam stands on Indrakeeladri, the granite hill at the entrance to Vijayawada on the north bank of the Krishna river. Presided over by Kanaka Durga, regarded as swayambhu (self-manifested), with a Malleswara (Shiva) shrine, it is among Andhra Pradesh's principal goddess temples and the city's defining landmark; the district administration calls it the state's second-largest temple, and it is administered by the Endowments Department through an Executive Officer.",
+  "legend": [
+    {
+      "text": "Temple tradition tells that after the goddess slew Mahishasura in the Kritha yuga she shone on the hill in her eight-armed Mahishasura-mardini form, honouring a boon to the devotee Keela; Indra and the gods worshipped her there, giving rise to the names Kanaka Durga and Indrakeeladri.",
+      "attributedTo": "Temple tradition, as narrated on the NTR district religious-tourism page"
+    },
+    {
+      "text": "Local Mahabharata tradition holds that Arjuna performed penance on the hill to obtain the Pashupata weapon; an Arjuna shrine on the hill was already recorded in Robert Sewell's 1882 list of Vijayawada's antiquities.",
+      "attributedTo": "Local tradition; the Arjuna shrine is documented in Sewell's 1882 antiquities list"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th-12th century",
+        "text": "A pillar in the Malleswara temple carries an Eastern Chalukya inscription of Yuddhamalla (c. 890-950, among the earliest Telugu verse inscriptions) and a 41st-year record of Kulottunga I (c. 1111) naming the god of Vijayawada; the corpus is published in Epigraphia Indica volume XV as summarised in modern heritage documentation.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1229 CE",
+        "text": "A Telugu inscription of 1229 from Veligandla in Prakasam district records a gift to Bejawada Malleswaradeva at Indrakiladri, called Dakshina Varanasi; the record is transmitted here only through a lead-class account citing a government page that could not be opened, so the reading is consistent but unverified.",
+        "confidence": "probable",
+        "sources": [
+          8
+        ]
+      },
+      {
+        "era": "1518",
+        "text": "Two inscriptions of 1518 at the Kanaka Durga temple on the western hill record the eight-generation genealogy of a Kshatriya family, documented in Mackenzie's collections and the Kistna District Manual of 1883.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Dasara (Sharannavaratri): an eleven-day utsavam with a distinct alankaram each day, beginning with Sri Bala Tripura Sundari Devi in 2025, when about twenty lakh devotees were expected"
+  ],
+  "visiting": {
+    "howToReach": "A ghat road and a stepped path ascend Indrakeeladri within Vijayawada city; Vijayawada Junction railway station and the Pandit Nehru bus station are about 3 km away and Gannavaram airport about 20 km, and pilgrims traditionally bathe in the Krishna below the hill."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kanaka Durga Temple Vijayawada (Tourist Place)",
+      "url": "https://ntr.ap.gov.in/tourist-place/kanaka-durga-temple-vijayawada",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "NTR District Administration, Government of Andhra Pradesh (NIC)"
+    },
+    {
+      "title": "Religious Tourism (Kanaka Durga, Indrakeeladri)",
+      "url": "https://ntr.ap.gov.in/religioustourism/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "NTR District Administration, Government of Andhra Pradesh"
+    },
+    {
+      "title": "Endowments Department Information (Krishna district)",
+      "url": "https://krishna.ap.gov.in/endowments-department-information/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Krishna District Administration, Government of Andhra Pradesh"
+    },
+    {
+      "title": "Vijayawada (Bezwada) - Places",
+      "url": "https://teluguhistory.org/en/places/vijayawada/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Telugu History (heritage documentation citing Epigraphia Indica XV, Sewell 1882 and Mackenzie 1883)"
+    },
+    {
+      "title": "Inscriptions catalogue (Bezwada records)",
+      "url": "https://teluguhistory.org/en/inscriptions/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Telugu History (heritage documentation)"
+    },
+    {
+      "title": "Dasara festivities begin atop Indrakeeladri with grand Bala Tripura Sundari Devi alankaram (22 September 2025)",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/dasara-festivities-begin-atop-indrakeeladri-with-grand-bala-tripura-sundari-devi-alankaram/article70080973.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu"
+    },
+    {
+      "title": "OpenStreetMap node 12991880239: Kanakadhurga Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/12991880239",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "OpenStreetMap way 1413444562: kanaka durga temple (building)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1413444562",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Kanaka Durga Temple",
+      "url": "https://en.wikipedia.org/wiki/Kanaka_Durga_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened two NTR district pages (official: hilltop swayambhu identity, legend, Sri Chakra worship, reach details, map point), the Krishna district endowments page (official: devasthanam listing under the Endowments Department), two Telugu History heritage pages citing Epigraphia Indica XV, Sewell 1882 and Mackenzie 1883 for the inscription record, The Hindu's 2025 Dasara report, and two OSM features API-verified on the hill. The devasthanam's own site kanakadurgamma.org returns a JS shell to fetchers and could not be opened directly, so it is not cited and the previously listed officialUrl was removed; claims resting only on it (ghat road laid 1969, Bhavani Deeksha) are left out. Major coordinate correction: the old pin was the Wikipedia infobox point about 1.65 km east near the railway station, off the hill entirely; the new pin is the OSM-mapped temple building with the NTR district map point 70 m away as second witness (exact, identified complex on the hilltop). The 1229 Veligandla inscription is kept probable: it is transmitted via Wikipedia citing a government page that could not be opened. Seed festival entries (Varalakshmi Vratam, Sakambhari) and the standing-on-Mahishasura iconography detail lacked opened sources and are not asserted. District: NTR (formed 2022 from Krishna district); the Krishna endowments page still listing the temple is a stale official artifact noted for transparency.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian-style hill temple reached by steps and a ghat road, its gopuram crowning the terraced complex above the Krishna. The goddess is worshipped in her eight-armed Mahishasura-mardini form, and a Sri Chakra placed beside her image receives the worship; shrines of Malleswara and Nataraja stand to the north-east and of Subrahmanya with Valli and Devasena to the north.",
+  "significance": "Kanaka Durga is the presiding deity of Vijayawada and the hill a major Shakta-Shaiva kshetra; Sewell's 1882 survey already counted it among the Vengi temples with a large number of old inscriptions, and the Dasara festival is among the largest gatherings in Andhra Pradesh.",
+  "ritualsNote": "Worship of the goddess is offered through the Sri Chakra placed beside her image, per the district administration's religious-tourism account."
+}

@@ -1,0 +1,107 @@
+{
+  "id": "chintpurni-temple",
+  "slug": "chintpurni-temple",
+  "name": "Chintpurni Temple",
+  "altNames": [
+    "Chintpurni Mata",
+    "Chhinnamastika Dham",
+    "Chintpurni Devi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Chhinnamastika (Chintpurni)",
+    "Rudra Mahadeva (Bhairava, in some lists)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for Chintpurni (31.8086 N 76.1029 E)",
+      "GeoNames populated-place record for Chintpurni (31 deg 48 min 34 sec N, 76 deg 6 min 19 sec E)"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Chintpurni",
+    "district": "Una",
+    "lat": 31.8086,
+    "lng": 76.1029,
+    "altitudeM": 978
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "A hill shrine in the Una district of Himachal Pradesh to Chintpurni, regarded as Chhinnamastika; modern lists of the Shakti Peethas include it, but the Peetha Nirnaya Tantra stotra edition read does not name it.",
+  "legend": [
+    {
+      "text": "Local and Shakta tradition holds that this is a place where part of Sati's body fell, and that the goddess here is the severed-headed Chhinnamastika. Sources differ on the part: the national tourism page speaks of her head, while another account says her consciousness fell here.",
+      "attributedTo": "Shakta pitha tradition; local tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "About three centuries ago",
+        "text": "Local tradition credits a Saraswat Brahmin named Mai Das with founding the shrine, and his descendants are said to serve as its priests. No inscription confirming this was found.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navaratri (Chaitra, Shravan and Ashwin)"
+  ],
+  "visiting": {
+    "bestSeason": "Spring and autumn are comfortable; Navaratri is the busiest period.",
+    "howToReach": "Reached by road from Una, Dharamshala and Kangra region; nearest rail access is at Una district stations and Pathankot."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chintpurni (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chintpurni",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Chintpurni, Dharamshala",
+      "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/dharamshala/chintpurni",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: full list (Green Message edition)",
+      "url": "https://www.greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (online edition of the Peetha Nirnaya Tantra, Shakti Peetha Stotram)"
+    },
+    {
+      "title": "GeoNames record: Chintpurni",
+      "url": "https://www.geonames.org/search.html?q=chintpurni&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Shakta pithas (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "Sources opened: lead and secondary-level pages plus one official tourism page. Incredible India gives no coordinates or dates; coordinates have a single source (Wikipedia infobox), so approximate. Founding tradition (Mai Das) unverified. Needs a second independent source and a second coordinate source. | Exact-data pass 2026-10-04: Membership check: not in the Peetha Nirnaya Tantra stotra list (Green Message edition); present in a modern table of the 51 with the foot, Chhinnamastika and Rudra Mahadeva. Set to disputed (membership and body part). District Una (Bharwain area per GeoNames); Incredible India files it under Dharamshala. Coordinates: Wikipedia and GeoNames agree within about 300 m. Circuit note: keep as a variant/popular-list member.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The sanctum enshrines the goddess as a rounded stone (pindi). Four Shiva temples stand around the shrine in the cardinal directions, which local belief treats as its guardians.",
+  "significance": "One of the main Shakta pilgrimage sites of the Himachal foothills, visited largely by pilgrims from Punjab and Himachal.",
+  "variants": "Membership is not uniform. The Peetha Nirnaya Tantra stotra edition read (51 entries) has no Chintpurni or Chhinnamastika entry; a modern table of the 51 lists Chintpurni with the foot, Chhinnamastika and Bhairava Rudra Mahadeva. The part is given as the head (national tourism page), consciousness (Wikipedia article) or the foot (modern table)."
+}

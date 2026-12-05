@@ -1,0 +1,166 @@
+{
+  "id": "sanwaliya-seth-temple",
+  "slug": "sanwaliya-seth-temple",
+  "name": "Sanwaliya Seth Temple",
+  "altNames": [
+    "Sanwariya Seth",
+    "Sawariya Seth Temple",
+    "Sanwaliya Ji Temple",
+    "Sanwaliya Ji Dham"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna (Sanwaliya Seth)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 14094093001 'Shree Sanwaliya Seth Mandir, Mandphiya' (amenity=place_of_worship, religion=hindu, check_date 2026-08-14): 24.66118, 74.40164 - the adopted pin, the mapped named temple",
+      "The archived encyclopaedic article's coarse two-decimal value 24.66, 74.40 - about 210 m west-south-west, village-scale corroboration only (weak, disclosed as such)"
+    ],
+    "state": "Rajasthan",
+    "city": "Mandphiya",
+    "district": "Chittorgarh",
+    "lat": 24.66118,
+    "lng": 74.40164,
+    "note": "Approximate in the strong form this atlas has used before (the salasar pattern): the pin is the mapped named temple node itself, but the only independent corroboration is village-scale, so the exact bar's second temple-level witness is not met - the basis disclosed. Photon resolves the name uniquely to this node; no competing feature exists. The pin moves about 210 m east-north-east from the crude two-decimal area value onto the mapped temple - an improvement within the old value's precision, not a contradiction. Separations a validation script asserts: about 66.4 km from nathdwara-shrinathji (24.9333, 73.8167 - a needs-review sibling, untouched this batch; the two Krishna centres never conflated), 340.5 km from salasar-balaji and 246.0 km from dakor-ranchhodraiji - and >100 m from every other record. THE THREE SEATS ARE NEVER CONFLATED: Mandphiya (this record), Bhadsoda village, and the Prakatya Sthal discovery spot - distinct shrines a few km apart."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Sanwaliya Seth temple at Mandphiya village, Bhadesar, Chittorgarh district, Rajasthan - 'Sanwaliya Ji Dham' - stands on the Chittorgarh-Udaipur highway (NH 76), about 40 km south-west of Chittorgarh town. It is the chief of three seats of Sanwaliya Seth, 'the Dark One', a beloved regional form of Krishna: tradition holds that in 1840 three dark images of the god were unearthed near Bagund-Bhadsoda and enshrined at Mandphiya, at Bhadsoda village, and at the discovery spot itself, the Prakatya Sthal, all within a few kilometres of one another. The Mandfiya shrine draws millions of devotees each year in the state's telling - above all traders and businessfolk of Rajasthan, Madhya Pradesh and Gujarat - and a lead account ranks it second only to Nathdwara among the region's Vaishnava pilgrimage centres.",
+  "legend": [
+    {
+      "text": "In 1840, at Bagund on the Bhadsoda border, three dark images of Krishna were unearthed - in the state tourism telling after a dream revealed to the shepherd Bholanath Gurjar; in the Prakatya Sthal trust's own telling while an old Udaipur-Chittor road was being dug and a babool tree cut. One image was enshrined at Mandphiya, one at Bhadsoda, and one remained at the spot of finding, the Prakatya Sthal.",
+      "attributedTo": "Local tradition as told by Rajasthan Tourism and by the Prakatya Sthal temple trust; the dreamer's name varies (Bholanath Gurjar the shepherd against Bholaram the cowherd in the lead account)"
+    },
+    {
+      "text": "The images, it is said, had been consecrated by Naga sadhus and buried to hide them from invaders; a babool tree grew over the spot, and the householder saint Puraji Bhagat of Bhadsoda took custody of the finds, guiding temples built at Bhadsoda under the Bhinda thikana and at Mandphiya.",
+      "attributedTo": "The Prakatya Sthal trust's history page ('it is said' - the kivandanti framing is the trust's own)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1840 (traditional)",
+        "text": "The unearthing of the three images and their installation at the three villages - the founding event on which all opened sources agree, with the circumstances varying by teller.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "era": "Mid-19th century (traditional)",
+        "text": "Puraji Bhagat's custodianship and the raising of the first temples at Bhadsoda and Mandphiya; the Mandfiya shrine's fame spread far, in the trust's account.",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          0,
+          5
+        ]
+      },
+      {
+        "era": "1961-2011 (documented, at the sibling seat)",
+        "text": "The discovery spot itself stayed a wayside shrine until 1961, when Motilal Mehta and his circle began the great Prakatya Sthal temple - plinth raised 12 feet, the flag-hoisting of 1978, a 36-foot shikhar crowned with a gold-plated kalash in February 2011. This documented chronology belongs to the sibling seat and marks the cult's modern growth; no opened source dates the Mandfiya Dham's own buildings.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Contemporary",
+        "text": "Millions of devotees yearly at Mandfiya in the state's telling; the Mandfiya seat is run by the Shri Sanwariya Seth Trust with online darshan, accommodation and donation services, and a monthly dan-patra and mahaprasad cycle.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Devjhulni/Jaljhulni Ekadashi fair - Bhadrapad Shukla Dashami to Dwadashi, a three-day fair with joint processions from Bhadsoda and Bagund (documented at the Prakatya Sthal seat since 1961 and living in 2026)"
+  ],
+  "visiting": {
+    "howToReach": "On NH 76 between Chittorgarh and Udaipur: about 41 km from Chittorgarh railway station by the lead's figure; the nearest railhead is Chittaurgarh Junction and the nearest airport Maharana Pratap (Dabok), Udaipur, about 65 km. The trust's 28-km figure belongs to the Prakatya Sthal seat, not Mandphiya.",
+    "bestSeason": "Visited year-round; the Bhadrapad Ekadashi fair is the peak.",
+    "officialUrl": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chittorgarh.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chittorgarh (destination page, Sanwaliya ji Temple section)",
+      "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/chittorgarh.html",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Rajasthan (opened live: the 1840 founding with the shepherd's dream, the three idols and three seats, the Mandfiya primacy - 'the third grand temple... known as Sanwaliya ji Dham' - the darshan schedule and the trust contact that anchors the archived trust site's authenticity)"
+    },
+    {
+      "title": "Sanwaliya Ji Temple (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/chittorgarh/sanwaliya-ji-temple",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (the Krishna identity and the timings; its 'carved from a solitary massive rock', equinox-alignment and UNESCO phrasings are generic filler - the UNESCO listing belongs to Chittorgarh Fort nearby - and are declined, disclosed)"
+    },
+    {
+      "title": "Sri Sanwaliyaji Prakatya Sthal Mandir (trust home page)",
+      "url": "https://www.srisanwaliyaji.org/",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "The Bagund-Bhadsoda seat's trust (the road-digging founding telling, the 1961-2011 documented chronology of the Prakatya Sthal temple, the Ekadashi fair, the timings)"
+    },
+    {
+      "title": "Sanwaliyaji History (trust page)",
+      "url": "https://www.srisanwaliyaji.org/sanwaliyaji_history.php",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "The Prakatya Sthal trust (the Naga-sadhu burial legend, Puraji Bhagat's custodianship, the idols' distribution to Bhadsoda and Mandphiya)"
+    },
+    {
+      "title": "Shri Sanwariya Seth Trust (archived)",
+      "url": "https://web.archive.org/web/20250523145939/https://shrisanwariyaseth.org/",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "The Mandfiya seat's trust (the LIVE domain is squatted by a gambling site and must never be carried as officialUrl; the Wayback capture used - its authenticity double-attested by the phone number matching Rajasthan Tourism's own Mandfiya contact - carrying the timings, the trust identity and the Mandphiya 312027 address)"
+    },
+    {
+      "title": "Sawariya Seth Temple (archived encyclopaedia article)",
+      "url": "https://web.archive.org/web/20251029143502/https://en.wikipedia.org/wiki/Sawariya_Seth_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia via the Internet Archive (the LIVE article is deleted - both spellings 404 - so the Wayback capture is carried; the Bholaram cowherd variant, Mandfiya as the main shrine, the distances, the Nathdwara ranking)"
+    },
+    {
+      "title": "OpenStreetMap node 14094093001: Shree Sanwaliya Seth Mandir, Mandphiya",
+      "url": "https://www.openstreetmap.org/api/0.6/node/14094093001",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped named temple - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Sanwaliya Seth Mandphiya",
+      "url": "https://photon.komoot.io/api/?q=Sanwaliya%20Seth%20Mandphiya&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the name resolving uniquely to the mapped node - no competing feature)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead stub is rebuilt on the salasar pattern: the state tourism layer live (the destination page's own Sanwaliya section), the national portal's page with its unreliable prose declined where wrong, TWO trust primaries (the Prakatya Sthal seat's live site and the Mandfiya trust's archived one - the latter's authenticity double-attested by the phone match, its squatted live domain recorded as a never-cite), and the archived encyclopaedia article standing in for its deleted live version. The founding stays traditional with its variants carried; the documented 1961-2011 chronology is honestly assigned to the sibling seat; the Mandfiya Dham's undescribed architecture is left undescribed. Coordinates: the mapped named temple with village-scale-only corroboration - approximate in the strong disclosed form; the nathdwara/salasar/dakor separations asserted.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "The opened sources describe the sibling Prakatya Sthal seat in detail (the 12-foot plinth, the 36-foot shikhar, the gold kalash, inlay work, painted corridors) but no opened source describes the Mandfiya Dham's own structure - and it is not invented here.",
+  "significance": "The Dark One of the Chittorgarh-Udaipur road, famed among traders who credit him with their prosperity. A member of this atlas's Krishna Sites Beyond Braj grouping - an editorial collection of major Krishna centres outside Braj, a convenience of this atlas, not a traditional list - and entirely distinct from Nathdwara's Shrinathji 66 km west, to which a lead account ranks it second.",
+  "ritualsNote": "Mangla aarti 5.30 am; Rajbhog 10-11.15 am; afternoon aarti 2.30 pm; evening aarti 8-9.15 pm; bhajan 9.15-11 pm; darshan roughly 5.30 am to noon and 2.30 to 11 pm, with live online darshan. Each month on Krishna-paksha Chaturdashi the offering-pot (dan-patra) is opened and mahaprasad distributed the next evening.",
+  "variants": "THE THREE-SEAT STRUCTURE IS THE RECORD'S FRAME: Mandphiya (this record - the main shrine), Bhadsoda village, and the Prakatya Sthal discovery spot, all from the 1840 unearthing - never conflated. The discovery circumstances vary by teller (the shepherd's dream against the road-digging) and the dreamer's name (Bholanath Gurjar against Bholaram); 1840 and the three idols are unanimous. Incredible India's rock-carving, equinox and UNESCO phrasings are declined as filler. NOT CARRIED (unopened): television press donation figures, the 'business partner' lore of regional coverage, Janmashtami specifics, and the Mandfiya temple's own construction date (in no opened source). The archived trust-site authenticity is double-attested (the phone match with the state page); the live domain is a gambling squat - recorded so no future pass links it. Failed fetches (honest list): the live encyclopaedia article (both spellings 404 - the capture used), a guessed state-tourism destination URL (falls to homepage), and the live squatted trust domain."
+}

@@ -1,0 +1,175 @@
+{
+  "id": "thiruneeragam-jagadeesha",
+  "slug": "thiruneeragam-jagadeesha",
+  "name": "Thiruneeragam Temple, Kanchipuram",
+  "altNames": [
+    "Thiruneeragam",
+    "Tiruneeragam",
+    "Thiru Neeragam",
+    "Neeragam",
+    "Jagadeesha Perumal Shrine",
+    "Neeragathan"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Jagadeesha Perumal (Neeragathan, festival image)",
+    "Nilamangai Valli (Nilamangai Nachiyar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 1157063806 'Ulagalantha Perumal Temple' (12.8390957, 79.7051469) — the host complex; no shrine-level OSM object exists (photon returns an unrelated Chengalpattu temple for the name)",
+      "Wikipedia infobox (12.83917, 79.705) and the Divya Desam list's row 47 for this shrine (12.839122, 79.705185), all complex-level points within about 20 m",
+      "TN Tourism map point (12.838999, 79.705003)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.8391,
+    "lng": 79.70515,
+    "note": "Shrine-within-complex: the pin moves ~15 m off the shared placeholder to the complex's OSM node and intentionally shares the Ulagalantha complex point with thirukkarvanam-neelamega (documented overlap — two shrines of one enclosure, no separately surveyed points). The point identifies the complex, not the second-precinct hall."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiruneeragam is one of the 108 Divya Desams of Sri Vaishnavism, counted as a distinct holy place even though it survives as a shrine within the Ulagalantha Perumal Temple complex at Kanchipuram — a complex that uniquely holds four Divya Desams (Thiruooragam, Thiruneeragam, Thirukkaragam, Thirukkarvanam). Vishnu is venerated here as Jagadeesha Perumal, also called Thiru Neeragathan, with Nilamangai Valli Thayar as consort. Its entire scriptural basis is a single verse of Thirumangai Alvar (Thirunedunthandakam 8), which invokes the Lord of Neeragam in one breath with six other holy places; encyclopedic and official accounts describe the shrine as having no permanent sanctum image — only a festival image of the four-armed Jagadeesha kept in a hall of the second precinct — while devotional directories record a standing moolavar; the disagreement is unresolved in published sources.",
+  "legend": [
+    {
+      "text": "'Neer' (water) is held to be the primary elixir of life, and Vishnu dwells here as Jagadeeswara to teach that just as water finds its way through the smallest opening, the Lord flows into a devotee's heart and fills it with devotion.",
+      "attributedTo": "Devotional temple literature as retold by a devotional travel guide — modern exposition; no puranic or scholarly source was opened for this etymology, and a long-running temple blog states plainly that there are no specific stories attached to these shrines"
+    },
+    {
+      "text": "A tradition recorded in the commentary layer holds that Vishnu revealed himself to a sage here in the form of a child lying on a banyan leaf.",
+      "attributedTo": "Pillai Perumal Aiyangar's Nurrettrutiruppatiyantati as reported via Wikipedia citing Vijayalakshmy (2001) — traditional"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally 6th to 9th century CE)",
+        "text": "Thirumangai Alvar sings Neeragam in Thirunedunthandakam 8 (pasuram 2059, opening 'nIrakaththAy') together with six other shrines — the tall mountain, Nilathingal Thundam, Kanchi-Ooragam, Thiruvekka, Karagam, Karvanam and Peragam. The verse itself does not locate Neeragam in Kanchi.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "9th to 16th century (complex-level)",
+        "text": "The shared Ulagalantha temple's earliest inscription is 846 CE (Nandivarman III); Nagaswamy judged it the oldest temple in Kanchipuram; Kulothunga Chola I's 1110 CE endowment and sixteenth-century Sambuvarayar gifts follow.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Consolidation (undated) and present",
+        "text": "At some unrecorded point Thiruneeragam — like Karagam and Karvanam — was brought into the Ulagalantha complex, 'believed to have once been independent temples'; the temple is administered by the Tamil Nadu HR&CE. (The seed's worry about Wikipedia's 'inconsistent assignment' of shrine names is retired: the live article assigns the festival-image Jagadeesha to Neeragam and 'Kalvar with Kamalavalli' to the separate Karvanam subsection.)",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "No festival specific to the shrine is attested; the complex celebrates Brahmotsavam in Thai (January-February) and Vamana Jayanthi in Avani (August-September), with Vaikuntha Ekadasi in Margazhi (December-January) noted grandly on the Dinamalar entry keyed to this shrine"
+  ],
+  "visiting": {
+    "howToReach": "Visited as part of a darshan round of the Sri Ulagalantha Perumal Temple, Kamakshi Amman Sannidhi Street, Kanchipuram — ask for the Jagadeesha (Neeragathan) shrine in the second precinct; the same visit covers the Thiruooragam, Thirukkaragam and Thirukkarvanam Divya Desams. Published hours split between 6-12 / 4-8 and 7-12 / 4-8; arrive after about 7 a.m. to be safe. Kanchipuram railway station about 2 km; Chennai airport 63 km; October-February the comfortable season.",
+    "bestSeason": "October to February; Vaikuntha Ekadasi per the complex calendar."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, part 4 (2032-2790, both Thandakams, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 2 English (Periya Thirumozhi 948-2081)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Ulagalantha Perumal Temple, Kanchipuram",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/sri-ulagalantha-perumal-temple",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Ulagalandha Perumal Temple (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/sri-ulagalandha-perumal-temple",
+      "type": "official",
+      "publisher": "Tamil Nadu Tourism",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Ulagalantha Perumal Temple, Kanchipuram",
+      "url": "https://en.wikipedia.org/wiki/Ulagalantha_Perumal_Temple,_Kanchipuram",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiru Neeragam (Neeragathaan)",
+      "url": "https://www.divinetraveller.net/2024/02/thiru-neeragam.html",
+      "type": "secondary",
+      "publisher": "Divine Traveller (devotional travel)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiru Neeragam, Thiru Kaaragam, Thiru Kaarvannam (2007)",
+      "url": "https://prtraveller.blogspot.com/2007/11/108-divya-desam-kanchipuram-thiru.html",
+      "type": "secondary",
+      "publisher": "PR Traveller (temple-travel blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Ulagalanda Perumal temple (entry id 1076, keyed to the Neeragam sub-shrine)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=1076",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 1157063806 (Ulagalantha Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1157063806",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). IDENTIFICATION SETTLED: every opened source that addresses the question — including two officials (Incredible India, TN Tourism) — places the Jagadeesha/Neeragathan shrine in the SECOND PRECINCT OF THE ULAGALANDHA COMPLEX; the alternative Kamakshi placement is REFUTED for this shrine (the Divya Desam inside Kamakshi is Thirukkalvanur, per two opened sources), the confusion arising from the complex's address on Kamakshi Amman Sannidhi Street. The seed's 'inconsistent Wikipedia assignment' note is retired with the live revision. CORPUS: exactly one verse — Thirunedunthandakam 8 (2059, 'nIrakaththAy') — names Neeragam, and the verse names SEVEN places, not four (adding Nilathingal Thundam, Thiruvekka, Peragam to the batch's earlier four-place framing); full-corpus negative check run across PM parts 1-4000 (the string occurs nowhere else). DISAGREEMENTS CARRIED: festival-image-only (Wikipedia + Incredible India, tracing to Vijayalakshmy 2001, unopened — carried as 'Wikipedia citing') vs standing moolavar (Dinamalar, devotional guide); orientation east vs south; opening hours 6 vs 7 a.m. The undocumented relocation of a probably-independent shrine is flagged by the official text itself. Coordinates: approximate, complex-level — no shrine-level OSM object exists; the intentional shared point with thirukkarvanam-neelamega is documented. IN-BATCH GUARD HELD: three separate Divya Desams of one complex, never conflated.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "The shrine is not a separate building: it exists within the roughly 60,000 sq ft Ulagalantha Perumal complex (three-tiered rajagopuram of seven kalasas). Per Wikipedia and Incredible India, the Thiruneeragam shrine has no sanctum image of its own — the four-armed, east-facing festival image of Jagadeesha is housed in a hall in the second precinct — while Dinamalar and a devotional guide instead list a standing moolavar 'Thiru Neeragathan', and one temple blog records the utsavar as south-facing; the disagreement is carried, not resolved. The shrine's vimana is called the Jagadishvara Vimanam and its water-body the Akrura Tirtham.",
+  "significance": "A Divya Desam on the strength of exactly one mangalasasana by Thirumangai Alvar — the only mention of Neeragam in the whole 4,000-verse Nalayira Divya Prabandham (verified corpus-wide across Project Madurai's complete e-texts). Its interest is also historiographical: the verse names Kanchi only in connection with Ooragam, and the Ministry of Tourism's own text admits the four shrines of the complex 'are believed to have once been independent temples' whose unification 'remains shrouded in history' — the shrine may originally have stood elsewhere, consolidated into the complex at an unrecorded date.",
+  "related": [
+    {
+      "siteSlug": "thirukkaragam-karunakara",
+      "relation": "same-complex",
+      "note": "Both lie inside the Ulagalandha Perumal complex."
+    },
+    {
+      "siteSlug": "thirukkarvanam-neelamega",
+      "relation": "same-complex",
+      "note": "Both lie inside the Ulagalandha Perumal complex."
+    }
+  ],
+  "rebuilding": "No shrine-specific rebuilding is documented in any opened source. Complex-level: believed Pallava-built, extended under the medieval Cholas, with later modifications claimed by TN Tourism and Wikipedia's lead though Wikipedia's own history section notes the temple received no Vijayanagara donations — the tension is carried. The relocation of the (probably independent) Neeragam shrine into the complex is unexplained in the sources.",
+  "ritualsNote": "The complex follows the Pancharatra Agama with six daily worships by Vaishnava priests — alangaram, neivethanam and deepa aradanai to nagaswaram and tavil. Since the Jagadeesha image is (on the official reading) a festival image, its worship is woven into the complex's cycle rather than a standalone sanctum cult."
+}

@@ -1,0 +1,152 @@
+{
+  "id": "jageshwar-dham",
+  "slug": "jageshwar-dham",
+  "name": "Jageshwar Temple Complex",
+  "altNames": [
+    "Jageshwar Dham",
+    "Yageshwar",
+    "Jageshwar Temple Complex",
+    "Jageshwar Jyotirlinga",
+    "Jageshwar Group of Temples",
+    "Jageshwar Temples, Almora"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Jageshwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "National Monuments Authority heritage bye-laws, printed page23/PDF page30, section3.1 and Bhuvan map: 29°38′15.17″N,79°51′15.83″E = 29.63754722,79.85439722; https://www.nma.gov.in/showfile.php?lang=2&level=2&lid=1647&ls_id=1381&nma_type=0",
+      "OpenStreetMap mapped Jageshwar temple complex, way484251650: 29.63750,79.85428; https://mapcarta.com/W484251650 (temple compound, not village node342106691)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Jageshwar",
+    "district": "Almora",
+    "lat": 29.63755,
+    "lng": 79.8544,
+    "altitudeM": 1870,
+    "note": "Reference point for the main Jageshwar temple enclosure, independently identified in the NMA/Bhuvan heritage map and OSM temple feature. It is not a surveyed doorway or a pin for Dandeshwar or Vriddha Jageshwar. The wider sacred valley contains separate temple groups."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Jageshwar Temple Complex is a Shaiva pilgrimage centre in Almora district, Uttarakhand, with a dense ensemble of stone shrines beside the Jataganga stream. Its main enclosure is distinct from the neighbouring Dandeshwar group. The temples combine living worship with nationally protected archaeological heritage.",
+  "legend": [
+    {
+      "text": "Regional religious accounts revere Jageshwar as a jyotirlinga. The Nagesha tradition is associated with Darukavana, but the old sacred name has several modern geographical identifications. This living association does not by itself prove that every textual reference designates the Almora complex.",
+      "attributedTo": "Kumaon and Almora administration accounts; Nagesha text and geographical traditions distinguished below"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Eighth-century evidence and later additions",
+        "text": "ASI reports inscriptions attesting shrines here in the eighth century. It assigns Jagnath and Mritunjaya approximately to that century on stylistic grounds, Chandika to the eighth–ninth centuries and the small Surya shrine to the fourteenth. These are component dates, not a single foundation date for the whole complex.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Protection since 1915",
+        "text": "The named Jageshwar monuments were protected by the notification of 28 May 1915. The NMA heritage document distinguishes the large temple ensemble from its specifically notified monuments and the nearby Kuber cluster.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ],
+    "notes": "General tourism statements that the temples are 2,500 years old are not adopted in place of ASI's component descriptions. The NMA's broad seventh–twelfth-century overview also has to be read alongside its later dating of the Surya shrine."
+  },
+  "festivals": [
+    "Shravan or Sawan Mela (Jageshwar Monsoon Festival)"
+  ],
+  "visiting": {
+    "howToReach": "Approach by road from Almora. Kathgodam provides rail access to the region and Pantnagar is an airport approach, followed by road travel. Allow separately for the main enclosure, museum and neighbouring temple groups. Confirm museum opening arrangements with ASI and follow worship and photography instructions at each shrine.",
+    "officialUrl": "https://almora.nic.in/tourist-place/jageshwar-dham-temples-almora/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Almora monuments: Jageshwar, Mritunjaya, Chandika and associated shrines",
+      "url": "https://www.asidehraduncircle.in/almora.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Archaeological Survey of India, Dehradun Circle"
+    },
+    {
+      "title": "Heritage Bye-Laws for Jageswar Group of Temples, sections 3.1–3.5, printed pages 23–28",
+      "url": "https://www.nma.gov.in/showfile.php?lang=2&level=2&lid=1647&ls_id=1381&nma_type=0",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "National Monuments Authority, Ministry of Culture; includes ASI material and Bhuvan map"
+    },
+    {
+      "title": "Jageshwar: regional account",
+      "url": "https://kumaon.gov.in/places-centres/jageshwar/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Kumaon Division, Government of Uttarakhand"
+    },
+    {
+      "title": "Jageshwar Monsoon Festival",
+      "url": "https://almora.nic.in/fairs-festivals/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Almora, Government of Uttarakhand"
+    },
+    {
+      "title": "Jageshwar Dham Temples, Almora: identity and regional access",
+      "url": "https://almora.nic.in/tourist-place/jageshwar-dham-temples-almora/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Almora, Government of Uttarakhand"
+    },
+    {
+      "title": "Archaeological Museum, Jageshwar",
+      "url": "https://asidehraduncircle.in/museums.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Archaeological Survey of India, Dehradun Circle"
+    },
+    {
+      "title": "Dwadasa Jyotirlingani: Sanskrit verse 2 and distinct modern place identifications",
+      "url": "https://www.greenmesg.org/stotras/shiva/dwadasa_jyotirlingani.php",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Green Message, devotional Sanskrit transcription and translation"
+    },
+    {
+      "title": "Shiva Purana, Shatarudra Samhita chapter42: list and geographical footnote11",
+      "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226438.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "J. L. Shastri translation, hosted by Wisdom Library"
+    },
+    {
+      "title": "Jageshwar temple complex: OSM way484251650",
+      "url": "https://mapcarta.com/W484251650",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified the main Jageshwar ensemble, not an exclusive jyotirlinga claimant. Opened ASI component inventory, full downloaded NMA document sections3.1–3.5 and actual Bhuvan map image, regional/district and museum accounts, original stotra and Purana translation. NMA repeats some ASI evidence: not independent dating corroboration. Corrected unqualified chronology and no-epigraphy claim; dated protection distinguished from foundation. NMA point and independently mapped temple compound within about13m support exact site reference; old village point and ASI repeated group coordinate lie farther north. Elevation1870m now supported by NMA, not inferred from old Wikipedia. Failed temple-committee URL and empty tourism page not treated as read. Ritual schedules not invented. No circuit changes. Evidence: research/five-sites-hinglaj-to-jageshwar-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The principal shrines have stone sanctums and curving Nagara spires. Jagnath faces west; Mritunjaya faces east. Chandika and Nanda Devi represent a different roof form, with rectangular plans and ridged superstructures. Smaller shrines and sculpted doorways give the enclosure its dense character. The ensemble includes goddess, solar and planetary shrines as well as Shiva temples.",
+  "significance": "Jageshwar is a major centre of Kumaoni Shaiva devotion. Its significance also lies in the different shrine forms and religious images preserved together. The ASI site museum holds sculptures recovered from the temples and their vicinity, helping place the living shrines within their wider artistic setting.",
+  "variants": "The Dwadasa Jyotirlingani verse names Nagesha in Darukavana, without naming the modern town of Jageshwar. Later identifications include Jageshwar, Aundha Nagnath and the Nageshwar shrine near Dwarka. The Shiva Purana translation's Himalayan geographical footnote refers to Garhwal near Kedara, not explicitly to Jageshwar in Kumaon. Regional veneration is retained without an exclusive textual identification.",
+  "nameDevanagari": "जागेश्वर धाम",
+  "related": [],
+  "rebuilding": "ASI and the NMA document later roof replacements, including metal sheeting over parts of the principal temples. Such alterations distinguish surviving medieval stonework from subsequent repairs. A traditional association with Shankaracharya is not used here as a securely dated conservation campaign.",
+  "ritualsNote": "Almora's festival account describes the Sawan gathering as a major season of Shiva worship and local religious life; the NMA document also records Shravan Mela. Check the current programme with the custodians rather than treating older visitor estimates or Gregorian date ranges as a permanent schedule."
+}

@@ -1,0 +1,173 @@
+{
+  "id": "pavagadh-mahakali",
+  "slug": "pavagadh-mahakali",
+  "name": "Mahakali Temple, Pavagadh",
+  "altNames": [
+    "Kalika Mata Temple",
+    "Kalika Mata Temple, Pavagadh",
+    "Kalikamata Temple",
+    "Shree Mahakali Mataji Temple, Pavagadh",
+    "Shree Kalika Mataji Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kalika Mata",
+    "Mahakali"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 186046389 ('Mahakali Temple' in English and Gujarati, hindu place_of_worship, 10-node summit building edited 2024): centroid 22.4637503, 73.5155816",
+      "Wikidata Q6352649 coordinate 22.461111, 73.511667 - about 0.5 km south-west, but it is the same Wikipedia import as the old pin and so not an independent witness"
+    ],
+    "state": "Gujarat",
+    "city": "Pavagadh",
+    "district": "Panchmahal",
+    "lat": 22.46375,
+    "lng": 73.51558,
+    "altitudeM": 800,
+    "note": "The pin sits on the mapped summit temple building, but with only one strong witness (the Wikidata point is a non-concurring Wikipedia import and the GeoNames record is a park-level point 3.2 km away) the class stays approximate. The old pin, reverse-geocoded, landed on Dudha Tank, a water body south-west of the shrine - a coarse Wikipedia coordinate now corrected by about half a kilometre."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The temple of Kalika Mata stands near the summit of Pavagadh Hill, a volcanic rise of nearly 800 m in Panchmahal district, Gujarat, at the heart of the Champaner-Pavagadh Archaeological Park inscribed by UNESCO in 2004. Gujarat Tourism calls it the oldest temple in the area, and pilgrims were climbing to it long before Champaner grew into a capital city. In living tradition the hill is a Shakti pitha where the right toes of Sati fell - though the shrine appears in none of the classical pitha lists compiled by Sircar, which set the right-foot toes at Kalighata.",
+  "legend": [
+    {
+      "text": "The right toes of Sati are believed to rest on Pavagadh's summit, making the hill a Shakti pitha where the goddess is worshipped as Kalika, with Lakulisha, a form of Shiva, honoured as Bhairava.",
+      "attributedTo": "Temple-trust and modern devotional tradition; notably absent from the classical pitha lists in Sircar's The Sakta Pithas, which assign the right-foot toes to Kalighata"
+    },
+    {
+      "text": "The seer Vishwamitra is said to have placed the goddess on the mountain top with his own hand.",
+      "attributedTo": "Local tradition, as told on the temple trust's website"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "10th-11th century",
+        "text": "Gujarat Tourism dates the temple to the 10th-11th centuries and holds that pilgrimage here predates the growth of Champaner as a major city; the ASI dates the earliest surviving temple on the hill's Mauliya plateau, a Lakulisa shrine, to the same period.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "13th-15th century",
+        "text": "The hill's other Hindu and Jaina temples belong to about the 13th-15th centuries, all in the Nagara style, under the Solanki kings and then the Khichi Chauhans who held the fortress.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "1484-1536",
+        "text": "Sultan Mahmud Begarah took the hill-fortress in 1484 and renamed it Muhammadabad, and Champaner remained Gujarat's capital until 1536. Trust tradition says the temple's spire and flag were destroyed in the invasion and that a dargah of Sadanshah Pir arose in the complex.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "2004",
+        "text": "The Champaner-Pavagadh Archaeological Park, with the Kalika Mata temple as its living shrine, was inscribed on the UNESCO World Heritage List under criteria (iii) to (vi), the last citing continuous Hindu pilgrimage.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "2022",
+        "text": "The first phase of the temple redevelopment was inaugurated in April 2022.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri, the great festival of the goddess"
+  ],
+  "visiting": {
+    "bestSeason": "Cooler months and Navratri.",
+    "howToReach": "Champaner is 45 km from Vadodara by road, with Vadodara on the Mumbai-Delhi Western Railway mainline and an airport at Vadodara; the nearest station, Champaner, is about 1 km away. The ropeway runs from Manchi Haveli, followed by a short climb to the shrine.",
+    "officialUrl": "https://www.gujarattourism.com/central-zone/panchmahal/pavagadh-hill---kalika-mata-temple.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Champaner-Pavagadh Archaeological Park (World Heritage listing)",
+      "url": "https://whc.unesco.org/en/list/1101",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Pavagadh Hill and Kalika Mata Temple",
+      "url": "https://www.gujarattourism.com/central-zone/panchmahal/pavagadh-hill---kalika-mata-temple.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Gujarat Tourism (Tourism Corporation of Gujarat)"
+    },
+    {
+      "title": "Champaner-Pavagadh Archaeological Park (ASI page)",
+      "url": "https://asi.nic.in/pages/WorldHeritageChampanerPavagadhArchaeologicalPark",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (full text)",
+      "url": "https://archive.org/download/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Motilal Banarsidass / Royal Asiatic Society of Bengal (via Internet Archive; opened for the negative finding - no Pavagadh entry in any surveyed list)"
+    },
+    {
+      "title": "Shree Mahakali Mataji Temple, Pavagadh (trust site: about, trust, darshan, how-to-reach)",
+      "url": "https://www.pavagadhtemple.in/about",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Shree Kalika Mataji Mandir Trust (the temple's own trust, with named trustees; its historical narratives are treated as tradition)"
+    },
+    {
+      "title": "OpenStreetMap way 186046389: Mahakali Temple, Pavagadh",
+      "url": "https://www.openstreetmap.org/api/0.6/way/186046389/full",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q6352649 (Kalika Mata Temple, Pavagadh)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6352649.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (coordinate is a Wikipedia import and does not concur with the mapped building)"
+    },
+    {
+      "title": "Kalika Mata Temple, Pavagadh (devotional directory entry)",
+      "url": "https://devomsa.com/temple/kalika-mata-temple-pavagadh",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Devomsa (documents the modern pitha tradition, including Lakulisha as Bhairava)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the UNESCO listing page (official: the 2004 inscription with criteria, the guardian-goddess framing, the 14th-century hill-fortress capital to 1536, the ownership by temple and Jaina trusts), Gujarat Tourism's page (official: the 10th-11th-century dating, pilgrimage predating Champaner, the mukhwato sanctum description, fortifications, altars, path and ropeway), the ASI page (official: the Solanki-Khichi Chauhan fortress history, the 1484 conquest, the plateau temples' datings and Nagara style, the ~800 m height), the temple trust's own site (institutional official: the right-toes tradition, the Vishwamitra legend, the spire-destruction tradition, the 1986 ropeway and 2022 phase-one), and Sircar's Sakta Pithas in full text - the key negative finding being that Pavagadh appears in none of the classical pitha lists he surveys, so the pitha claim is now honestly attributed to living tradition rather than the canon (the seed's generic 'Shakti Peetha tradition' attribution is corrected). Wikipedia's unsupported 16th-century reconstruction is not repeated; the 2022 redevelopment is now trust-sourced. Coordinates: the pin moves about half a kilometre north-east onto the mapped summit building - the old Wikipedia pin, reverse-geocoded, landed on Dudha Tank south-west of the shrine - but with the only other point being the same Wikipedia import via Wikidata, the class stays approximate with the single-witness limitation disclosed. Failed fetches recorded: the district site (not-found page), four guessed Gujarat Tourism URLs (404; the real URL found via search), one archive.org identifier variant (404).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A fortified summit shrine with an open chowk before it, large fortifications and two sacrificial altars. The sanctum holds the mukhwato - only the goddess's head, painted red - with full idols of Mahakali and yantras of Bahuchara, and a dargah shares the complex. The hill is reached by a roughly five-kilometre jungle footpath or by the Udan Khatola ropeway of 774 metres, opened in 1986 and run by Usha Breco, rising 297 metres from Manchi Haveli.",
+  "rebuilding": "The temple complex has been redeveloped in recent years, with the first phase inaugurated in April 2022 per the temple trust.",
+  "significance": "Among Gujarat's most visited goddess shrines and a kuladevi for countless Gujarati families; UNESCO's criterion (vi) cites the hill's continuous Hindu pilgrimage, and the Jaina temple trusts on the same hill mark its multi-faith sacredness.",
+  "ritualsNote": "Darshan runs 06:00-19:30 with the Mangla Aarti at opening and the Sandhya Aarti at 19:00.",
+  "variants": "The fallen part is given as the right toes (plural) in the living tradition - the seed's singular 'toe' is corrected - but the claim belongs to modern regional tradition, not the classical canon: Sircar's full text has no Pavagadh entry in any list, and his Pithanirnaya table sets the right-foot toes at Kalighata (with the right big toe at Ksiragrama). The Bhairava name Lakulisha appears in devotional directories, tying the tradition to the hill's 10th-11th-century Lakulisa temple. Names: Kalika Mata (UNESCO, Gujarat Tourism), Kalikamata, Mahakali (the trust and OSM local name), and the Gujarati form of Mahakali temple. Distances differ between Gujarat Tourism's 45 km from Vadodara and the trust's figures; the official page is followed. Wikipedia's 762 m hill height is an outlier against the ~800 m of ASI, UNESCO and Gujarat Tourism (kept as 800). The hill's Jaina temples are attested by UNESCO and ASI as separate monuments and are not folded into this record."
+}

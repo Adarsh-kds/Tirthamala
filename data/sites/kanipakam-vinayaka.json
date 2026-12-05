@@ -1,0 +1,147 @@
+{
+  "id": "kanipakam-vinayaka",
+  "slug": "kanipakam-vinayaka",
+  "name": "Kanipakam Vinayaka Temple",
+  "altNames": [
+    "Sri Varasidhi Vinayaka Swamy Temple",
+    "Sri Varasiddhi Vinayaka Swamy Temple",
+    "Svayambhu Varasiddhi Vinayaka Temple",
+    "Kanipakam Temple",
+    "Kanipakam Vinayaka Vari Devasthanam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Varasiddhi Vinayaka)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 243711653 (named 'Sri Varasidhi Vinayaka Swamy Temple', tagged wikidata Q6363266, edited 2024): 13.2770099, 79.0335616",
+      "Wikidata Q6363266 coordinate 13.276944, 79.035278, about 185 m east, within the cluster of village nodes whose provenance may be village-derived"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Kanipakam",
+    "district": "Chittoor",
+    "lat": 13.27701,
+    "lng": 79.03356,
+    "note": "The pin is the OpenStreetMap feature explicitly named for the temple, at the south end of Kanipakam Cheruvu; the village's populated-place nodes, and the Wikidata point, all cluster 150-300 m further east. The previous pin was the GeoNames village centre, about 305 m east of the temple."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Sri Varasiddhi Vinayaka Swamy Temple at Kanipakam, a village in Irala mandal of Chittoor district, Andhra Pradesh, is one of the state's best-known Ganesha shrines, about 11 km from Chittoor town and 68 km from Tirupati. Its presiding image is a swayambhu (self-manifested) Vinayaka that sits inside a well which, by tradition, never runs dry, and the temple is administered under the Endowments Department of Andhra Pradesh.",
+  "legend": [
+    {
+      "text": "Three brothers - blind, deaf and mute - were digging a well to water their field when an iron spade struck a stone-like object and blood gushed out; the brothers were instantly cured. Villagers digging further found a self-manifested Ganesha whose base could not be reached, and the idol remains in the well, which stays full of water.",
+      "attributedTo": "Temple tradition, as told by the Chittoor district administration's religious-tourism page and press accounts"
+    },
+    {
+      "text": "A pilgrim named Likhita plucked a mango at Kanipakam and, confessing before the deity, lost both arms for the theft; bathing in the river restored them, and the river is called Bahuda - giver of arms - from that mercy.",
+      "attributedTo": "Local legend reported in press accounts"
+    },
+    {
+      "text": "The village name is explained from coconut water flowing over a wetland: kani (wetland) and pakam (flow of water).",
+      "attributedTo": "Local etymology reported in press accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "11th century CE (traditional)",
+        "text": "Temple accounts credit the Chola emperor Kulottunga I with constructing the temple and the Vijayanagara rulers with expanding it, with 1336 traditionally given for the enlargement. No inscription was examined in this pass and the dating sits awkwardly with Kulottunga I's known reign, so the whole chronology is treated as tradition.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "Under the Endowments Department the temple gained a new prakaram, a donated gali gopuram and a queue complex in 2008, and its Brahmotsavam drew arrangements for some fifteen lakh devotees by 2016.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Varasiddhi Vinayaka Brahmotsavam, twenty-one days from Vinayaka Chavithi (August-September), opening with abhishekam, gramotsavam and dhwajarohanam, with daily vahana processions"
+  ],
+  "visiting": {
+    "howToReach": "About 11 km from Chittoor town by road in Irala mandal, and 68 km from Tirupati, with state road-transport specials run during the festival.",
+    "officialUrl": "http://www.kanipakam.com/home.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The shocking history of Kanipakam Ganesha Temple (31 August 2017)",
+      "url": "https://timesofindia.indiatimes.com/travel/destinations/the-shocking-history-of-kanipakam-ganesha-temple-is-a-must-know-this-ganesha-chaturthi/articleshow/60307086.cms",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Times of India (travel)"
+    },
+    {
+      "title": "Kanipakam temple to be developed (28 April 2008, via Wayback)",
+      "url": "https://web.archive.org/web/20080501164638/http://www.hindu.com/2008/04/28/stories/2008042857370300.htm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (original link dead; archived page opened)"
+    },
+    {
+      "title": "All set for Kanipakam temple fest (5 September 2016)",
+      "url": "http://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-09-04/All-set-for-Kanipakam-temple-fest/252289",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hans India"
+    },
+    {
+      "title": "Religious Tourism - Chittoor District",
+      "url": "https://chittoor.ap.gov.in/religious-tourism/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Chittoor District Administration, Government of Andhra Pradesh"
+    },
+    {
+      "title": "Kanipakam Vinayaka Vari Devasthanam",
+      "url": "http://www.kanipakam.com/home.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Kanipakam Vinayaka Vari Devasthanam (the temple's own site; its history subpage returned 404)"
+    },
+    {
+      "title": "OpenStreetMap node 243711653: Sri Varasidhi Vinayaka Swamy Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/243711653",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q6363266 (Vinayaka Temple, Kanipakam)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6363266.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    },
+    {
+      "title": "Vinayaka Temple, Kanipakam",
+      "url": "https://en.wikipedia.org/wiki/Vinayaka_Temple,_Kanipakam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Chittoor district religious-tourism page (official: name, Ganesha identity, the three-brothers well legend, distances) and the devasthanam's own site (official: Irala mandal, Chittoor district, 11 km), plus three press accounts (Times of India 2017, The Hindu 2008 via Wayback after the original died, The Hans India 2016) covering the growing-idol and oath traditions, the Bahuda legend, the etymologies and the Brahmotsavam. District confirmed as Chittoor after the 2022 Andhra reorganization (Irala mandal remains in present Chittoor district). The Chola/Vijayanagara dating stays traditional - no inscription was opened, and the press dating conflicts with Kulottunga I's reign; the previously flagged 'monolithic' claim remains unsourced and is omitted. Coordinates: the pin is the OpenStreetMap node named for the temple; the Wikidata point 185 m east lies within the village-node cluster and may be village-derived, so the OSM feature is preferred (exact, with the witness situation disclosed; the old GeoNames village-centre pin was about 305 m east). WebSearch returned no results all session (recorded); endowmentsap.gov.in and aptourism.gov.in transport-errored and the Endowments TMS page renders only a JS shell - none cited beyond what opened.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Revered regionally as pramanala devudu, the deity of testimonies, with a living tradition of disputants bathing in the temple tank and swearing declarations before the idol.",
+  "architecture": "A Dravidian-style temple whose garbhagriha centres on the well that enshrines the swayambhu idol, with a tank (koneru) in front; only the idol's knees and abdomen remain visible today, the rest staying below the well-water.",
+  "ritualsNote": "In the monsoon the overflowing well-water is offered to devotees as theertham, and arjita sevas are suspended during the Brahmotsavam in favour of darshan.",
+  "variants": "The founding chronology is traditional and internally strained - press accounts say Kulottunga I built the temple 'in the early 11th century', though his reign began in 1070, and the 1336 Vijayanagara enlargement is likewise uncited to any inscription. The Brahmotsavam lasts twenty-one days in 2016 press coverage but twenty in the 2017 account. The common 'monolithic idol' description was not found in any opened source (only that the idol's base was never reached) and is not asserted; spellings vary between Varasiddhi and Varasidhi."
+}

@@ -1,0 +1,137 @@
+{
+  "id": "thiruppadagam-pandavadootha",
+  "slug": "thiruppadagam-pandavadootha",
+  "name": "Thiruppadagam Temple, Kanchipuram",
+  "altNames": [
+    "Thiruppadagam",
+    "Thirupadagam",
+    "Tiruppadagam",
+    "Pandava Dhoodha Perumal Temple",
+    "Pandavathoothar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Pandavadootha Perumal (Vishnu as Krishna, the Pandavas' envoy, seated, about 25 ft; sources give 25-28 ft)",
+    "Rukmini and Satyabhama"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 5471058722 (temple)",
+      "UNESCO Tentative List 6528 (~20 m agreement)",
+      "Wikipedia infobox"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "note": "Periya (Shiva) Kanchipuram, on the street opposite the Ekambareswarar temple; the seed carried no coordinates.",
+    "lat": 12.84271,
+    "lng": 79.69686
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Pandava Dhoodha Perumal temple of Kanchipuram enshrines a great seated Krishna as Vishnu's envoy to the Kaurava court, and is the Divya Desam of Thirupadagam, sung by four Alvars in six verses.",
+  "legend": [
+    {
+      "text": "Krishna came here as the Pandavas' envoy (doodha) to the Kaurava court, showed his universal form, and is said to have granted the same darshan to Janamejaya and to the sage Harita; the temple's name is read as 'the great residence' (pada + agam).",
+      "attributedTo": "Mahabharata-based sthala tradition of Kanchipuram"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola period (inscriptions)",
+        "text": "UNESCO's tentative-list documentation records Chola-period inscriptions here, including a fifth-year gift of Kulottunga's reign, a thirty-ninth-year land purchase for offerings, and an endowment of thirty-two cows for a perpetual lamp; the donor reign is given as Rajaradhiraja Chola (1163-1167) in that account and as Rajadhiraja II in another.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          6
+        ]
+      },
+      {
+        "era": "Late Pallava origin (tradition)",
+        "text": "Local tradition counts Thirupadagam among the three oldest Vishnu shrines of Kanchipuram, with the Ulagalandha and Yathothkari temples, and believes a late eighth-century Pallava origin.",
+        "confidence": "traditional",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Krishna Jayanthi in Avani",
+    "Vaikuntha (Mukkotti) Ekadasi",
+    "Panguni Uthiram",
+    "Deepavali"
+  ],
+  "visiting": {
+    "howToReach": "In Periya (Shiva) Kanchipuram on the street opposite the Ekambareswarar temple, about 1 km from the bus stand; Kanchipuram railway station and Chennai airport serve the town.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=2758"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Pandavathutha Perumal Temple (HR&CE, TM002758)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=2758",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Temples of Kanchipuram (UNESCO Tentative List 6528)",
+      "url": "https://whc.unesco.org/en/tentativelists/6528",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "UNESCO World Heritage Centre / Government of India"
+    },
+    {
+      "title": "Nalayira Divya Prabandham e-texts (Thiruchchanda Viruttam, Thiruvandhadhikal, Periya Thirumozhi, Thirumadal)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Thirupadagam Divya Desam",
+      "url": "https://www.prabhandham.in/divya-desams/thirupadagam",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "prabhandham.in"
+    },
+    {
+      "title": "Pandava Dhoodha Perumal Temple",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=1375",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "OpenStreetMap node 5471058722 (Pandava Dooda Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/5471058722",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Pandava Thoothar Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Pandava_Thoothar_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE temple page (TM002758), the UNESCO tentative-list dossier for Kanchipuram's temples, and the Divya Prabandham e-texts. Corpus: the six pasurams and their four-Alvar spread were checked in Project Madurai with prabhandham.in as an independent witness; Poigai Alvar's claimed hymn (one devotional directory) and Nammalvar's (one encyclopedia) are corpus-absent and excluded, honest negatives. Coordinates: OSM node 5471058722 and UNESCO's 12°50'34\"N 79°41'48\"E agree within about 20 m (exact); Wikipedia corroborates. Seed corrections: 'Thirumangai (6 pasurams)' misattributed the temple-wide total to one Alvar; the consort shrine holds Rukmini AND Satyabhama; the seed's greenmesg source is robot-blocked and dropped.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "An east-facing Dravidian temple with a four-tier rajagopuram, a granite wall enclosing the shrines and two water bodies, and a Bhadra vimana over the sanctum. The moolavar is a seated two-armed Krishna in ardha-padmasana about 25 feet tall (older directories say 28), with a shrine for Rukmini and Satyabhama and the Matsya Tirtham to the north-east.",
+  "rebuilding": "The maha mandapa is attributed to the Cholas and an adjacent hall to the Vijayanagara period; the temple is administered by the HR&CE Department of Tamil Nadu.",
+  "significance": "The image is among the largest seated Krishna icons of the region, and the temple is one of the fourteen Divya Desams of Kanchipuram: Thirumazhisai Alvar (Thiruchchanda Viruttam 63-64), Bhoothathalvar (Irandam Thiruvandhadhi 94), Peyalvar and Thirumangai Alvar (Periya Thirumozhi 6.10.4 and a Thirumadal verse) sang it, six pasurams in all, verified in the Project Madurai text with prabhandham.in concurring. Tradition also places the eighteen-day debate between Ramanuja and Arulala Perumal Emperumanar here.",
+  "ritualsNote": "Six daily rituals are observed; the sattrumurai of Arulala Perumal Emperumanar is kept in Karthikai."
+}

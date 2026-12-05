@@ -1,0 +1,105 @@
+{
+  "id": "hazratbal-shrine",
+  "slug": "hazratbal-shrine",
+  "name": "Hazratbal Shrine",
+  "altNames": [
+    "Hazratbal",
+    "Dargah Hazratbal",
+    "Assar-e-Sharief"
+  ],
+  "kind": "dargah",
+  "traditions": [
+    "islamic"
+  ],
+  "deities": [],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OSM mosque building way 517005631: 34.12896,74.84253; https://mapcarta.com/15204916",
+      "Tamjeed Ahmed original photograph, 5 September 2023, EXIF camera 34°07′43.68″N 74°50′34.53″E = 34.128800,74.842925; https://commons.wikimedia.org/wiki/File:A_closeup_view_of_Hazratbal_mosque,_Srinagar.jpg (camera, not surveyed mosque centre)"
+    ],
+    "state": "Jammu and Kashmir",
+    "city": "Srinagar",
+    "district": "Srinagar",
+    "lat": 34.12896,
+    "lng": 74.84253,
+    "note": "Approximate reference for the identified mosque-shrine building beside Dal Lake. Nearby original photographic GPS corroborates the setting; it is a camera position, not a surveyed relic chamber or visitor entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Hazratbal is a mosque-shrine beside Dal Lake in Srinagar, revered for the Moi-e-Muqaddas, a relic devotees believe to be a hair of the Prophet Muhammad. Its religious life includes congregational prayer and special public viewings of the relic.",
+  "legend": [
+    {
+      "text": "The relic's arrival is associated with the Kashmiri merchant Khwaja Nuruddin Eshai and his family. Historical retellings connect its journey with Bijapur and place its arrival in Kashmir around 1699–1700. The relic's identification as the Prophet's hair is a matter of religious veneration.",
+      "attributedTo": "Custodial tradition discussed by Idrees Kanth and Jammu and Kashmir Tourism Development Corporation"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Seventeenth-century antecedents",
+        "text": "The tourism corporation traces the site to Sadiq Khan's Ishrat Mahal and records its conversion to a prayer house under Shah Jahan in 1634. These antecedents should be distinguished from the later relic shrine and the present marble building.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1963–1964",
+        "text": "Historian Idrees Kanth documents the relic's theft on the night of 26–27 December 1963 and the resulting protests. Its recovery was announced on 4 January 1964, followed by further public and custodial procedures concerning its identification.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "The shrine can be approached by road through Srinagar or by a shikara journey on Dal Lake. It remains a place of worship; follow the instructions given at the shrine for dress, entry and prayer areas.",
+    "officialUrl": "https://www.jktdc.co.in/Hazratbal-Shrine.aspx"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Hazratbal Shrine in Kashmir",
+      "url": "https://www.jktdc.co.in/Hazratbal-Shrine.aspx",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Jammu and Kashmir Tourism Development Corporation"
+    },
+    {
+      "title": "The Social and Political Life of a Relic: The Episode of the Moi-e-Muqaddas Theft in Kashmir, 1963–1964",
+      "url": "https://journals.ed.ac.uk/himalaya/article/download/7908/9869",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Idrees Kanth, HIMALAYA 38(2), 2018"
+    },
+    {
+      "title": "Hazratbal Shrine, OSM building way 517005631",
+      "url": "https://mapcarta.com/15204916",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    },
+    {
+      "title": "A closeup view of Hazratbal mosque, Srinagar: original photographic EXIF",
+      "url": "https://commons.wikimedia.org/wiki/File:A_closeup_view_of_Hazratbal_mosque,_Srinagar.jpg",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Tamjeed Ahmed / Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Independent scholarly study and official tourism corporation account opened. Religious provenance attributed; modern rebuilding separated from earlier site, and 1699/1700 inconsistency disclosed. Removed Moi-e-Muqaddas from deities because it is a relic, described in the narrative rather than a deity. OSM building identity checked against original nearby camera EXIF; image endpoint failed, so no claimed visual inspection or exact survey. Approximate map accuracy retained. NMMA JK06000839 search lead concerns Anantnag, not this shrine, and was excluded. Evidence: research/five-sites-haji-ali-to-hemis-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The present shrine has a prominent dome and a white marble exterior facing the lakeside setting. This modern building should not be mistaken for an unchanged survival of the seventeenth-century structure.",
+  "significance": "Kanth's study describes the relic as a major focus of Kashmiri Muslim collective devotion. Public deedar, the viewing of the relic, draws worshippers to the shrine on special occasions.",
+  "rebuilding": "Jammu and Kashmir Tourism Development Corporation dates construction of the present marble shrine to 1968–1979 under the Muslim Auqaf Trust led by Sheikh Mohammad Abdullah.",
+  "ritualsNote": "Friday congregational prayer and special relic viewings are recorded by the tourism corporation. Check current shrine announcements for occasions and visitor arrangements.",
+  "variants": "The tourism corporation's page gives both 1699 and 1700 for the relic's arrival in Kashmir. Kanth's scholarly account uses 1699. The narrative therefore retains an approximate turn-of-the-eighteenth-century date rather than asserting a uniquely established year."
+}

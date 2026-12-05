@@ -1,0 +1,181 @@
+{
+  "id": "mathura",
+  "slug": "mathura",
+  "name": "Mathura",
+  "altNames": [
+    "Madhupuri",
+    "Madhura",
+    "Madhuvan",
+    "Thiruvadamadurai",
+    "Thiruvadamathurai",
+    "Tiruvadamadurai"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna (Govardhana Nesan / Govardhanagiridhari Perumal)",
+    "Sathyabama Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap place=city node for Mathura (postcode 281001) via the photon geocoder: 27.4955539, 77.6855554",
+      "OpenStreetMap node 6362356581 Vishram Ghat (wikidata Q7936013): 27.5057188, 77.6854393 - about 1.1 km north, the riverside old-city witness",
+      "Mathura Junction station node: 27.4801125, 77.6737596 - about 1.8 km south-west, the transport witness"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Mathura",
+    "district": "Mathura",
+    "lat": 27.49555,
+    "lng": 77.68556,
+    "altitudeM": 174,
+    "note": "Town-level pin on the OpenStreetMap city node, approximate by design for a town record (the same convention as the Kanchipuram record); the ghat and station witnesses disclose the town's natural spread of 1.1 to 1.8 km, and no single shrine is pinned. The old value sat on the station's longitude, west of the mapped town feature, and moves about 1.2 km east-north-east."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Mathura, on the Yamuna in western Uttar Pradesh, is the hub of Braj and one of the seven moksha-puris of Hindu tradition - the birth-place and abiding home of Vaishnava Hinduism, as a Victorian district memoir put it. The reputed birthplace of Krishna, capital of the ancient Surasena kingdom, a great centre of Buddhist and Jain art under the Kushans, and a living temple city of the Yamuna ghats, it anchors a pilgrimage landscape shared with Vrindavan, Govardhan, Gokul, Barsana and Nandgaon, each of which has its own record in this atlas.",
+  "legend": [
+    {
+      "text": "Krishna, of the Yadu line, was born in the prison of the tyrant Kamsa at the site venerated as the Krishna Janmabhoomi; a cell by Potara Kund is shown as the prison, and the infant was carried across the Yamuna to Gokul.",
+      "attributedTo": "Bhagavata Purana and Puranic tradition, as framed by the District Mathura official pages"
+    },
+    {
+      "text": "The city's older names Madhuvan and Madhupura recall the legend of Shatrughna slaying the demon Lavanasura and clearing the Madhu forest.",
+      "attributedTo": "Ramayana tradition as cited by District Mathura (an ASI plaque at the Mathura Museum)"
+    },
+    {
+      "text": "After killing Kamsa, Krishna rested on the Yamuna bank at Vishram Ghat - the ghat of rest - which remains the pivot of the town's riverside worship.",
+      "attributedTo": "Braj tradition and the District Mathura parikrama page"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "6th century BCE to 3rd century CE",
+        "text": "Mathura was the capital of the Surasena kingdom; Megasthenes (c. 300 BCE) names Methora and notes Herakles' especial honour among the Sourasenoi. Under Kushan rule it was an imperial capital, and the Mathura school of sculpture - Buddhist, Jain and Brahmanical - flourished with, in the gazetteer's phrase, an essentially Indian character. Xuanzang (634 CE) counted twenty Buddhist monasteries alongside five Brahmanical temples.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "1018 to 1669",
+        "text": "Mahmud of Ghazni sacked the city in 1018, and Sikandar Lodi (1489-1517) utterly destroyed many places of worship, the shrines of Muttra among them. Raja Bir Singh Deo of Orchha built the Keshav Dev temple at Katra under Jahangir - Tavernier in 1665 deemed it one of the most sumptuous buildings in all India - before it was demolished in 1669 under Aurangzeb's orders and an Idgah mosque raised on the site.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Archaeology of the Katra",
+        "text": "The Katra mound, centre of the ancient city, has yielded painted grey ware, Gupta inscriptions and a Buddha of the Yasa Vihara monastery - a documented Buddhist layer beneath the venerated birth-site.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "18th century onward",
+        "text": "The Dwarkadhish temple was built in 1815, and the present Keshava Deva complex and the Yamuna ghats with their carved chhatris developed as Mathura resumed its place as Braj's hub. The present status of the Janmasthan site is a matter of public dispute, which this record does not adjudicate.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Krishna Janmashtami, the great festival of the birth",
+    "Holi, Braj's spring festival - Mathura's Holi Gate quarter is named for it"
+  ],
+  "visiting": {
+    "bestSeason": "Winter, October to March, is the most comfortable; Janmashtami and Holi bring very large crowds.",
+    "howToReach": "Rail: Mathura Junction (MTJ) and Mathura Cantt; road: regular buses on the Delhi-Agra axis, about 145 km from Delhi and 56 km from Agra; air: Agra Kheria (AGR, about 46 km) or Delhi IGI (about 136 km).",
+    "officialUrl": "https://mathura.nic.in/tourist-places/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History, District Mathura",
+      "url": "https://mathura.nic.in/history/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Mathura, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Brij Parikrama",
+      "url": "https://mathura.nic.in/brij-parikrama/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Mathura (the 15 km Mathura Parikrama and the 84-kos circuit)"
+    },
+    {
+      "title": "Tourist Places, District Mathura",
+      "url": "https://mathura.nic.in/tourist-places/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Mathura (the anchor shrines)"
+    },
+    {
+      "title": "Shri Krishna Janambhumi",
+      "url": "https://mathura.nic.in/tourist-place/shri-krishna-janambhumi/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Mathura (the birthplace framing and access details)"
+    },
+    {
+      "title": "Uttar Pradesh District Gazetteers: Mathura (1968)",
+      "url": "https://archive.org/details/dli.ministry.08760",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "UP District Gazetteers Department (via Internet Archive, OCR text read: the seven holy cities, Katra Keshava Deva, the 1669 demolition and Idgah, Tavernier, Vishram Ghat, the Mathura school, Megasthenes, the Dwarkadhish temple of 1815)"
+    },
+    {
+      "title": "F. S. Growse, Mathura: A District Memoir (1883)",
+      "url": "https://archive.org/details/mathurdistrict00growrich",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government Press, North-Western Provinces (via Internet Archive, djvu text read: the Sapta Puri couplet, the Kesava Deva destruction chapter, the 1880s Janmabhumi state)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham e-texts (works index and five works)",
+      "url": "https://projectmadurai.org/pmworks.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (Mathura-naming verses read in the original across pmuni0005_01, pmuni0005_02, pmuni0006_02, pmuni0007 and pmuni0008_02: Periyalvar's Tiruppallandu 10, Andal's Tiruppavai, Tondaradippodi's Tirumalai, Thirumangai's Periya Tirumozhi 6.7.4 and Nammalvar's Tiruvaymozhi 8.5.9)"
+    },
+    {
+      "title": "OpenStreetMap node 6362356581: Vishram Ghat",
+      "url": "https://www.openstreetmap.org/api/0.6/node/6362356581",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Photon geocoder: Mathura city and Vishram Ghat queries",
+      "url": "https://photon.komoot.io/api/?q=Mathura&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot / OpenStreetMap (the city node, station node and ghat coordinates)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Replaced the seed's official-plus-lead base with four opened District Mathura pages (official: history, parikrama, tourist places, Janambhumi) and two gazetteer primaries read in full text - the 1968 UP District Gazetteer and Growse's 1883 memoir (the Sapta Puri couplet, the Bir Singh Deo construction, Tavernier's 1665 estimate, the 1669 demolition and Idgah sequence, the Katra archaeology, Vishram Ghat's five arches, the 1815 Dwarkadhish). The Divya Desam claim is now text-verified as scattered verses across five opened Project Madurai e-texts (Periyalvar, Andal, Tondaradippodi, Thirumangai, Nammalvar), with the absence of a dedicated decad stated and no decad numbers invented; the deity attribution stays flagged as devotional-listing. The disputed-site handling is unchanged: the record states the documented sequence per gazetteers and keeps the district's own non-adjudicating line. Hub scope maintained - the neighbouring records (vrindavan, govardhan, gokul, barsana, nandgaon and others) are referenced, not absorbed, and the retired mathura-govardhana-perumal record is not resurrected. Coordinates: the pin moves 1.2 km onto the OSM city node under the town-record convention (approximate by design), with the ghat and station nodes as disclosed witnesses of the town's spread. Failed fetches recorded: Britannica (403), two UP Tourism URLs (404), an ASI circles page (payload too large), one wisdomlib page (opened but irrelevant, discarded); one web-search call returned empty.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "One of the seven moksha-giving cities - Growse quotes the traditional couplet naming Kashi, Kanchi, Maya, Ayodhya, Dvaraka, Mathura and Avantika, and the 1968 gazetteer classes it among the seven holy cities - and the gateway to Braj's Krishna landscape. By Sri Vaishnava reckoning it is the Divya Desam of Thiruvadamadurai, its deity Govardhanagiridhari with Satyabhama per devotional listing; Alvar verses naming Mathura run from Periyalvar's Tiruppallandu and Andal's Tiruppavai through Tondaradippodi's Tirumalai and Thirumangai's Periya Tirumozhi to Nammalvar's Tiruvaymozhi - scattered verses across the corpus rather than a single dedicated decad. The city's museum preserves the Kushan-era sculpture that gave the Mathura school its name.",
+  "nameNative": "திருவடமதுரை",
+  "architecture": "A town-scale sacred geography rather than a single monument: the Krishna Janmasthan complex with its modern cloistered Keshava Deva shrine, the adjacent Idgah and Potara Kund; the 1815 Dwarkadhish temple by the Askunda ghat; and the string of Yamuna ghats, chief among them Vishram Ghat with its five carved arches erected by different rajas, flanked by the Bengali, Madan Mohan, Dauji, Rama, Sati and other ghats.",
+  "ritualsNote": "The 5-kos (about 15 km) Mathura Parikrama links Vishram Ghat, Kankali Devi, Bhuteshwar Mahadev, Rangeshwar Mahadev and Saraswati Kund, walked traditionally at Akshaya Navami and Devotthan Ekadashi; the 84-kos Braj circuit of about 252 km traditionally opens from Vishram Ghat, thronged day and night.",
+  "variants": "Name derivations per the district and gazetteer: Madhuvan, Madhupura, then Mathura; the Divya Desam name appears as Thiruvadamadurai and Thiruvadamathurai; classical foreign attestations as Methora (Megasthenes) and Mo-tu-lo (Xuanzang). The altName 'Mathurapuri' was unverified in any opened source and is dropped, as is the 'Yama Dwitiya' festival entry (no opened source). The Divya Desam ordinal ('102') and exact decad citations for the Andal and Periyalvar entries are lead-level only and are not asserted - the Alvar evidence is carried as quoted verses read in the opened e-texts, with no Mathura-specific decad found; the shrine identity of the deities Govardhanagiridhari and Satyabhama remains a devotional-listing attribution. Janmashtami is gazetteer-attested district-wide. The Dwarkadhish temple of Mathura (1815) has no separate atlas record (the dwarkadhish record is Gujarat's)."
+}

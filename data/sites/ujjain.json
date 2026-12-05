@@ -1,0 +1,154 @@
+{
+  "id": "ujjain",
+  "slug": "ujjain",
+  "name": "Ujjain",
+  "altNames": [
+    "Avantika",
+    "Ujjayini",
+    "Avanti",
+    "Ujjaini",
+    "Ujain",
+    "Vishala",
+    "Kushasthati",
+    "Padmavati",
+    "Bhogwati",
+    "Amravati",
+    "Kumudwati",
+    "Pratikalpa"
+  ],
+  "kind": "town",
+  "traditions": [
+    "shaiva",
+    "other"
+  ],
+  "deities": [
+    "Shiva (Mahakala)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "GeoNames populated place Ujjain (23 10 56 N, 75 46 35 E)",
+      "Wikivoyage page header (23.18278, 75.77722; about 100 m, lead-family corroboration)"
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "district": "Ujjain",
+    "lat": 23.1822,
+    "lng": 75.7764,
+    "note": "City-centre pin for a town record (correct by design; the Mahakaleshwar temple lies about 0.7 km east and has its own record). The district site's own 23.11/75.50 figure is about 30 km off and unusable."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Ujjain on the Shipra in Madhya Pradesh is the ancient Ujjayini, capital of the Avanti mahajanapada and one of the seven sacred cities, a Simhastha Kumbh site whose Mahakaleshwar temple holds one of the twelve jyotirlingas and whose observatory marks the first meridian of Hindu astronomy.",
+  "legend": [
+    {
+      "text": "In the tradition of the Mahakaleshwar temple, the young devotee Shrikhar prayed when the city of King Chandrasena was threatened, and Shiva appeared as Mahakala to protect Ujjain; drops of amrita from the churning of the ocean are said to have fallen here, sanctifying the city. The ashram of Sandipani, where Krishna, Balarama and Sudama are said to have studied, is shown in the city, and tradition makes Ujjain the capital of Vikramaditya with his nine gems of court poets - among them, tradition holds, Kalidasa, whose Meghaduta devotes verses to the city's glories. The Vikram Samvat era of 57 BCE is traditionally tied to Vikramaditya of Ujjain.",
+      "attributedTo": "Puranic and literary tradition, as summarised by Incredible India, MP Tourism and the district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "6th century BCE onward",
+        "text": "Ujjain, then Ujjayini, was the capital of the Avanti kingdom, one of the sixteen mahajanapadas of early Indian tradition (Incredible India; the district administration's history), later flourishing under Mauryan and post-Mauryan rule; the Periplus-era name Ozene records its trade in the first centuries CE, and punch-marked coins of the region are among the earliest evidence at the Mahakaleshwar page.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "era": "9th to 13th centuries",
+        "text": "The Paramaras ruled from the Ujjain area between the 9th and 12th centuries (the Harsola grant records the dynasty near the Mahakala wood); the district history records the sack of the city's temples by Iltutmish's forces in 1234 (a date given as 1235 in the culture page - the discrepancy is noted).",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "1725 onward",
+        "text": "Sawai Jai Singh II built the Ved Shala observatory at Ujjain in 1725, one of his five observatories, with thirteen instruments kept in use - a standing mark of the city's place as the zero meridian of Hindu astronomy, through which the first meridian of longitude is traditionally taken to pass (Incredible India; MP Tourism). The Marathas rebuilt the city's temples, Scindia rule followed from 1750, and the capital moved to Gwalior in 1810; Akbar's city wall and gates survive in parts.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Simhastha Kumbh Mela every twelve years (2016 held; 2028 announced)",
+    "Maha Shivaratri and the Kartik mela"
+  ],
+  "visiting": {
+    "bestSeason": "October to March.",
+    "howToReach": "Ujjain Junction is a main-line station of central India; Devi Ahilyabai Holkar Airport at Indore is about 55 km away."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ujjain (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/ujjain",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Mahakaleshwar Temple (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/ujjain/mahakaleshwar-temple",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Mahakal Lok Corridor (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/ujjain/mahakal-lok-corridor",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Ujjain (Madhya Pradesh Tourism)",
+      "url": "https://www.mptourism.com/destination-ujjain.php",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Madhya Pradesh Tourism"
+    },
+    {
+      "title": "The Legend of Simhastha (Madhya Pradesh Tourism)",
+      "url": "https://www.mptourism.com/blog/the-legend-of-simhastha.html",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Madhya Pradesh Tourism (2020)"
+    },
+    {
+      "title": "Ujjain district: History and Culture-Heritage pages",
+      "url": "https://ujjain.nic.in/about-district/history/",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "District Administration, Ujjain (NIC)"
+    },
+    {
+      "title": "Wikivoyage: Ujjain",
+      "url": "https://en.wikivoyage.org/wiki/Ujjain",
+      "type": "lead",
+      "accessed": "2026-11-22",
+      "publisher": "Wikivoyage"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Town record verified from seven official pages: four Incredible India pages (Ujjain city, Mahakaleshwar, Mahakal Lok, temple-city spotlight), two MP Tourism pages (destination; the dated 2020 Simhastha legend piece) and three ujjain.nic.in pages (home, history, culture-heritage), with Wikivoyage as lead. SIMHASTHA CORRECTED: the most recent Ujjain Simhastha was 2016 and the next is 2028 (announced) - not 2024/2036; the 2024-25 Kumbh was Prayagraj's. The Garuda Purana Sapta Puri verse is now quoted from the district site itself (with the Puri/Dwaravati variant recorded), and the zero-meridian claim rests on two officials. Puranic altNames added from the district culture page. Vikramaditya, Kalidasa, the 57 BCE Vikram Samvat epoch, the Mahakala protection story and Sandipani's ashram are all carried as attributed tradition. Ashoka's viceroyalty stays out (lead-only). The 2028 Simhastha's exact dates were corroborated only through search renders plus Wikipedia (disclosed here; not load-bearing). Temple-specific facts stay with the separate mahakaleshwar-ujjain and harsiddhi-ujjain records.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "Town-level monuments frame the pilgrim city: the Mahakal Lok corridor with its 108 trishul pillars and statuary beside the Rudrasagar lake, the Ved Shala with its 1725 instruments, the Maratha Gopal Mandir of Bayajibai Scindia, Harsiddhi's eleventh-century pillars with later deepastambhas, the restored Kaliadeh Palace on the Shipra and the Triveni Museum. The Mahakaleshwar and Harsiddhi temples themselves carry separate records.",
+  "significance": "One of the seven sacred cities (Sapta Puri) - the Garuda Purana verse quoted by the district administration names Ayodhya, Mathura, Maya (Haridwar), Kashi, Kanchi, Avantika and Puri/Dwaravati, the last pair being the traditional variant - and a Simhastha Kumbh city every twelve years when Jupiter enters Leo: the most recent Simhastha was held in 2016 and the next is announced for 2028. The city ranks with Kashi, Gaya and Kanchi in the tradition, was long a centre of Sanskrit learning and astronomy, and hosts the Kalidas Samaroh festival and Kalidasa Akademi.",
+  "ritualsNote": "The Simhastha's shahi snan processions centre on Ram Ghat, where the evening aarti is the city's daily ritual; Sawan Mondays, the Kartik mela and Navratri lamps fill the year.",
+  "nameDevanagari": "उज्जैन",
+  "related": [],
+  "variants": "Simhastha dating corrected: the most recent Simhastha at Ujjain was 2016 (22 April to 21 May) and the next is announced for 2028 - the 2024-25 Kumbh was Prayagraj's. The Sapta Puri verse names both Puri and Dwaravati in the seventh place; the conventional list used here names Dwarka. Iltutmish's sack is dated 1234 in one district page and 1235 in another. Puranic names of the city (Vishala, Kushasthati, Padmavati, Bhogwati, Amravati, Kumudwati, Pratikalpa) are added to altNames from the district administration's culture page. Ashoka's viceroyalty at Ujjain is lead-only and stays out."
+}

@@ -1,0 +1,154 @@
+{
+  "id": "lumbini",
+  "slug": "lumbini",
+  "name": "Lumbini",
+  "altNames": [
+    "Lumbini Gardens",
+    "Lumbini Sacred Garden",
+    "Lumbini, the birthplace of the Lord Buddha",
+    "Rummindei",
+    "Lumbinī"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha",
+    "Maya Devi"
+  ],
+  "location": {
+    "country": "Nepal",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre listing (N27 28 08 E83 16 34)",
+      "Wikivoyage page coordinates (27.46715 N, 83.27491 E), about 200 m from the UNESCO point"
+    ],
+    "state": "Lumbini Province",
+    "city": "Lumbini",
+    "district": "Rupandehi",
+    "lat": 27.4689,
+    "lng": 83.2761,
+    "altitudeM": 150,
+    "note": "UNESCO and Wikivoyage agree within about 200 m. A third published coordinate (27 28 53 N, 83 16 33 E) lies about 1.4 km further north and is not used; the point shown is the sacred garden area, not a surveyed shrine point."
+  },
+  "outsideIndia": true,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Lumbini, in the Rupandehi District of Nepal's western Terai, is the place that Buddhist tradition names as the birthplace of Siddhartha Gautama, marked by the Maya Devi Temple, the pond of Puskarini and an inscribed pillar of Emperor Ashoka.",
+  "legend": [
+    {
+      "text": "According to Buddhist tradition, Queen Maya, the mother of the future Buddha, gave birth to him in the grove of Lumbini while grasping the branch of a sal tree. Tradition also holds that she bathed in the sacred pond, Puskarini, before the birth, and that the infant was first bathed there.",
+      "attributedTo": "Buddhist tradition as summarised by Britannica; the Puskarini account as summarised by a lead source"
+    },
+    {
+      "text": "The Buddhist scriptures name Lumbini as the birthplace, though Britannica notes that the later Sanskrit texts that tell the story in detail, the Mahavastu and Lalitavistara, cannot be dated before the third or fourth century CE.",
+      "attributedTo": "Britannica, on the Buddhist textual tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "3rd century BCE: Ashoka's pillar",
+        "text": "UNESCO records that the Mauryan emperor Ashoka made a pilgrimage to Lumbini in 249 BCE and set up a sandstone pillar, with an inscription in Pali in Brahmi script. In the words of a widely quoted translation, the king came in the twentieth year of his anointing and worshipped the spot because the Buddha Shakyamuni was born there. Britannica notes that the inscription shows the tradition was established at least by the third century BCE.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "3rd century BCE to 15th century CE: shrines and monasteries",
+        "text": "UNESCO describes brick structures in the Maya Devi Temple area dating from the third century BCE onward, the remains of Buddhist viharas of the third century BCE to the fifth century CE and the remains of stupas from the third century BCE to the fifteenth century CE.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "5th and 7th centuries CE: Chinese pilgrims",
+        "text": "The Chinese pilgrims Faxian (early fifth century) and Xuanzang (seventh century) left accounts of Lumbini that scholars later used to identify the site.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1896: rediscovery",
+        "text": "The Ashoka pillar was identified in 1896. A lead source credits the German archaeologist Alois Anton Fuhrer and the Nepalese general Khadga Shamsher Rana with the discovery, and the inscription settled the location of the birthplace.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "2013: excavations",
+        "text": "A lead source reports that excavations at the Maya Devi Temple in 2013 revealed a sequence of early shrines beneath the brick temple, including timber structures that pre-date the Mauryan period. The dating of these earliest phases is a matter of continuing scholarly discussion and is not settled here; the published excavation report was not opened.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      }
+    ],
+    "notes": "The date of the Buddha's birth is not settled: UNESCO states 623 BCE, and other datings are proposed in scholarly discussion."
+  },
+  "festivals": [
+    "Buddha Jayanti and Lumbini Day, observed annually with celebrations organised by the Lumbini Development Trust (the Trust reported the 2569th Buddha Jayanti in 2025)"
+  ],
+  "visiting": {
+    "bestSeason": "The Terai is hot and humid in the summer and monsoon months; the cooler months from about October to March are generally more comfortable, and Buddha Jayanti in spring draws very large crowds.",
+    "closedSeason": "Not seasonally closed.",
+    "howToReach": "Lumbini lies in the Rupandehi District of Nepal's western Terai, roughly 30 minutes by road from Bhairahawa, at an elevation of about 150 m.",
+    "officialUrl": "https://www.lumbinidevtrust.gov.np/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Lumbini, the Birthplace of the Lord Buddha - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/666",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Lumbini Development Trust",
+      "url": "https://www.lumbinidevtrust.gov.np/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Lumbini Development Trust, Government of Nepal"
+    },
+    {
+      "title": "Lumbini",
+      "url": "https://www.britannica.com/place/Lumbini",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Lumbini",
+      "url": "https://en.wikipedia.org/wiki/Lumbini",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Lumbini (travel guide, page coordinates)",
+      "url": "https://en.wikivoyage.org/wiki/Lumbini",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikivoyage"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "UNESCO World Heritage Centre and the Lumbini Development Trust (both official) plus Britannica (secondary) support identity, Ashoka pillar and inscription, 249 BCE visit, 1896 identification and the 1997 inscription. Coordinates: UNESCO and Wikivoyage agree within about 200 m (accuracy kept approximate: sacred garden area). A third coordinate 1.4 km north is noted and not used. The 2013 excavation summary rests on a lead source only and the report was not opened, so it is hedged and marked traditional. Sites in Nepal are labelled neutrally by country. Alternative name Rummindei added (the name used for the village and the Ashokan pillar in older literature).",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The sacred garden is a small protected core of 1.95 hectares within a buffer zone of 22.78 hectares according to UNESCO. It contains the Maya Devi Temple, built over the excavated brick foundations of earlier shrines, the sandstone Ashoka pillar, the Puskarini pond, and the excavated remains of viharas and stupas. Beyond the sacred garden lies a wider area in which the Lumbini Development Trust has published a master plan, with a monastic zone in which monasteries and temples of many Buddhist countries have been built.",
+  "rebuilding": "The site was long overgrown and forgotten until the pillar was identified in 1896. In the twentieth century the Government of Nepal, through the Lumbini Development Trust, took responsibility for excavation, conservation and the surrounding master plan, and the Trust now also manages a wider area that includes Kapilavastu, Ramagrama and Devadaha. UNESCO inscribed the sacred garden in 1997.",
+  "significance": "UNESCO calls Lumbini one of the holiest places of a major world religion, and describes the site as evidence of the early development of a Buddhist pilgrimage centre. It is the first in the usual sequence of the four holy places associated with the Buddha's life, followed by Bodh Gaya, Sarnath and Kushinagar. The inscription of Ashoka, set up about two and a quarter millennia ago, gives the tradition of the birthplace an early written witness.",
+  "ritualsNote": "Lumbini is a living pilgrimage place where Buddhists visit the Maya Devi Temple and the pond of Puskarini. The Lumbini Development Trust publishes regulations for the monastic zone and organises the annual Buddha Jayanti observance; the sources opened do not describe specific rites, so none are given here.",
+  "variants": "The date of the Buddha's birth is given as 623 BCE by UNESCO but other datings are proposed in scholarly discussion. The dating of the earliest excavated shrine phases (reported in 2013) is debated. Two published coordinates for Lumbini differ by about 1.4 km."
+}

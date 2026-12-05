@@ -1,0 +1,159 @@
+{
+  "id": "thirumohur-kalamegha",
+  "slug": "thirumohur-kalamegha",
+  "name": "Kalamegha Perumal Temple, Thirumohur",
+  "altNames": [
+    "Thirumogur",
+    "Thirumohoor",
+    "Tirumohur",
+    "Kalamegaperumal Temple",
+    "Kalamega Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Kalamegha Perumal",
+    "Mohanavalli (Mohavalli) Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia/Wikidata temple landmark 9.951025, 78.2071",
+      "TN Temples Project map point 9.950914, 78.207202, about 17 m away; both are content-site points without survey provenance"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirumohur",
+    "district": "Madurai",
+    "lat": 9.95097,
+    "lng": 78.20715,
+    "note": "OpenStreetMap has no feature for this temple (three geocoder queries empty), so the pin is a temple-level reference midway between the two opened temple-specific points; the village centroid point 140 m south was excluded."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Mohanakshetram of the Madurai country, a Divya Desam about 10 km northeast of Madurai, where Vishnu is said to have appeared as Mohini; Kalamegha Perumal, the dark rain-cloud, stands with his consorts and Mohanavalli Thayar has a separate shrine, and the temple is celebrated for its Sudarshana shrine.",
+  "legend": [
+    {
+      "text": "The sthala purana tells that when amrita rose from the churning of the ocean of milk, Vishnu became Mohini and served it to the devas alone, and that a drop which fell here became the temple's Tiruppalakadal tank; the sage Pulastya is said to have obtained darshan of the same Mohini form at this place.",
+      "attributedTo": "Temple sthala purana, as retold by the HR&CE temple history"
+    },
+    {
+      "text": "Because the Lord himself took a female form here, Mohanavalli Thayar never crosses her threshold - she is called padi-thanda-pathini, and only Andal accompanies the processional deity.",
+      "attributedTo": "Local tradition, as recorded in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (6th-9th century)",
+        "text": "Nammalvar names Tirumohur in his shelter-seeking decad Tiruvaymoli 10.1 (verses 6 and 10), and Tirumangai Alvar sang a verse pairing it with Maliruncholai; the utsavar is called Tirumogur Aapthan, the trusted friend.",
+        "confidence": "certain",
+        "sources": [
+          5,
+          6,
+          4
+        ]
+      },
+      {
+        "era": "Later Pandya period (13th century)",
+        "text": "The structural temple belongs to the Pandya period, and an inscription of Later Pandya style is on the official register; a lead-class account adds a seventh-regnal-year inscription of Sadaiyavarman Sundara Pandiyan dated about 1259, not verified in a primary source here.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          3,
+          7
+        ]
+      },
+      {
+        "era": "Nayak and Marudu periods (16th-18th century)",
+        "text": "Later additions to the complex are ascribed to the Madurai Nayaks and to the Marudu brothers.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Brahmotsavam",
+    "Ani Chakkarathalvar tirunatchatram",
+    "Vaikuntha Ekadasi",
+    "Panguni Uttiram kalyanam and float festival",
+    "Masi Magam Mohini alankaram and Gajendra Moksham"
+  ],
+  "visiting": {
+    "howToReach": "On the Madurai-Melur road about 10 km from Madurai, a short way past Y. Othakadai toward Thiruvathavur, with city buses stopping near the gate.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=32061"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Kalamegaperumal Temple, Thirumohur [TM032061] (home, history and inscription pages)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=32061",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple History (sthala varalaru), Arulmigu Kalamegaperumal Temple, Thirumohur",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=32061",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu (Tamil page, read in full)"
+    },
+    {
+      "title": "Inscriptions, Arulmigu Kalamegaperumal Temple, Thirumohur",
+      "url": "https://hrce.tn.gov.in/hrcehome/inscription.php?tid=32061",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Kalamegaperumal, Tirumohur, Madurai",
+      "url": "https://tntemplesproject.in/2019/04/27/kalamegaperumal-tirumohur-madurai/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Kalameghap Perumal Temple, Thirumohur (temple page 86)",
+      "url": "https://temple.dinamalar.com/new.php?id=86",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Tiruvaymoli 10.1.10 (English translation)",
+      "url": "https://www.wisdomlib.org/hinduism/book/tiruvaymoli-english/d/doc1209347.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdomlib (Satyamurthi Ayyangar translation of the Tiruvaymoli)"
+    },
+    {
+      "title": "Tamil Virtual Academy digitized Divya Desa text, page 555",
+      "url": "http://www.tamilvu.org/slet/l4100/l4100pd4.jsp?bookid=74&pno=555",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Virtual University (cites Tiruvaymoli 10-1-10, global verse 3676)"
+    },
+    {
+      "title": "Thirumohoor Kalamegaperumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Thirumohoor_Kalamegaperumal_temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the HR&CE temple's home, Tamil history and inscription pages (official, TM032061), TN Temples Project, Dinamalar, the wisdomlib translation of Tiruvaymoli 10.1.10 and the Tamil Virtual Academy text page - the Alvar attribution (Nammalvar, Tiruvaymoli 10.1.6 and 10.1.10, with Tirumangai Alvar) replaces the earlier unverified attribution. The Chakkarathalvar description, padi-thanda-pathini tradition, Mohini legend and festivals follow the HR&CE history and Dinamalar. The 1259 inscription date rests on a lead-class source and is flagged as unverified; ordinal 46th is the HR&CE convention, with Dinamalar's 94th noted as a different list convention. The temple's own kalamegaperumaltemple.tnhrce.in site failed to fetch and is not cited. Coordinates: no OSM feature exists (three queries empty, recorded), so the pin is a temple-level midpoint of the two opened temple-specific points, 17 m apart, classified approximate under D15; the village-centroid point 140 m south was excluded. The old pin moved about 10 m.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Counted the 46th of the 108 Divya Desams in the HR&CE listing, and the Sudarshana shrine draws devotees who light the moksha deepa for ancestors; Dinamalar's numbering follows a different list convention.",
+  "nameNative": "திருமோகூர்",
+  "architecture": "A five-tiered rajagopuram and a rare square chaturmukha vimana amid paddy fields; the main deity stands in panchayudha kolam, a separate shrine holds Ranganatha in prarthana-sayana, and the famed Chakkarathalvar shrine shows Sudarshana with sixteen arms and weapons, 154 mantra letters in six circles and forty-eight attendant deities, with Narasimha on the reverse.",
+  "ritualsNote": "Daily worship is held in two sessions per the HR&CE page, and on Panguni Uttiram the deity visits the goddess's shrine for only three hours each year."
+}

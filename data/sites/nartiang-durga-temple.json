@@ -1,0 +1,141 @@
+{
+  "id": "nartiang-durga-temple",
+  "slug": "nartiang-durga-temple",
+  "name": "Nartiang Durga Temple",
+  "altNames": [
+    "Jayanti Shakti Peetha",
+    "Jayanteshwari",
+    "Jainteshwari",
+    "Nartiang Durga Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Jayanti (Jainteshwari)",
+    "Kramadishwara (Bhairava; also written Kamadishwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox / Wikidata Q17059185 P625: 25.567, 92.209 - a temple-tagged point of about 111 m precision",
+      "GeoNames Nartiang populated place: 25.5689, 92.2086 - the village point, about 210 m north of the temple value, consistent with a village-and-hillock settlement"
+    ],
+    "state": "Meghalaya",
+    "city": "Nartiang",
+    "district": "West Jaintia Hills",
+    "lat": 25.567,
+    "lng": 92.209,
+    "note": "Approximate: OpenStreetMap has no mapped feature for the temple (verified in two map extracts over the village), so the pin rests on the Wikidata/Wikipedia temple point with the GeoNames village point 210 m away as corroboration. The pin moves about 210 m south-west from the record's previous village point to the temple-specific value. The Nartiang monolith cluster - a separate OSM feature 1.1 km north-east, the companion megalithic heritage of the same village - is deliberately not the pin; Jowai lies 27 km by road (about 14 km straight-line)."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Nartiang Durga Temple, locally revered as Maa Jainteshwari Shakti Peeth, stands atop a hillock in Nartiang village in Meghalaya's West Jaintia Hills, about 27 km by road from Jowai. It is counted among the 51 Shakta pithas - locally identified with the classical Jayanti pitha, whose goddess is Jayanti and whose Bhairava the texts name Kramadishwara (popularly Kamadishwar), though Sircar's index places classical Jayanti in the Sylhet plains, so the hill identification is local tradition. For around four centuries it has been the spiritual centre of a royal cult that fused Hindu Shakta worship with Khasi-Jaintia custom: the goddess has no figurative image here, being represented instead by a plantain trunk. It is the holiest Hindu site of the Jaintia Hills.",
+  "legend": [
+    {
+      "text": "Sati's left thigh fell at Nartiang in the Jaintia Hills, and the goddess there became known as Jainteshwari, 'goddess of the Jaintias'. The classical Pithanirnaya instead assigns Jayanti the left shank (vama-jangha) with the goddess Jayanti and the Bhairava Kramadishwara; and Sircar's index places that pitha 'in the Sylhet District' - the plains seat of the Jaintia kings - so the hill-temple identification rests on local tradition, not the classical text.",
+      "attributedTo": "Local tradition (the left-thigh telling) as reported in the opened local-press and lead accounts; the classical row per the Pithanirnaya critical edition in D. C. Sircar, The Sakta Pithas"
+    },
+    {
+      "text": "One night the goddess appeared to King Jaso Manik in a dream, revealed the sanctity of the spot, and commanded a temple; the king's Koch princess consort Lakshmi Narayana had introduced Shakta Hindu worship at the Jaintia court.",
+      "attributedTo": "Local tradition as reported in the lead article and the local press"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "17th century",
+        "text": "Nartiang served the Jaintia kings - whose winter capital was Jaintiapur in the Sylhet plains, now Bangladesh - as a hill residence, and local accounts credit Jaso Manik with founding the temple. The temple's old cannons and the reputed sacrificial tunnel recall its royal-fort character; the priests were Maratha kshatriyas brought from Maharashtra, no local Brahmin being willing to serve where human sacrifice was offered.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1835 onward",
+        "text": "Human sacrifice was made at Nartiang until the advent of British rule; the practice fed the intervention that ended with the kingdom's annexation on 15 March 1835, after which sacrifice took substituted form - goats dressed in a human mask and dhoti are offered on Maha Ashtami to this day.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The Ramakrishna Mission of Sohra (Cherrapunjee) rebuilt the temple in 1987, and the Central Puja Committee of Meghalaya now acts as caretaker.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Durga Puja - a banana plant dressed as the goddess is worshipped for four days, given a gun salute, then ceremonially immersed in the Myntdu river"
+  ],
+  "visiting": {
+    "howToReach": "About 65 km from Shillong by road via Jowai (27 km); the nearest airports are Guwahati (about 177 km) and Shillong/Umroi (68 km). Open about 06:00-18:00.",
+    "bestSeason": "October to April; Durga Puja brings the greatest crowds."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Pithanirnaya's Jayanti row - vama-jangha, Jayanti, Kramadishwara - the Sivacarita Mahapitha variant, the Jayantika and Hastinapura recension variants, and the index gloss placing classical Jayanti 'in the Sylhet District, Assam')"
+    },
+    {
+      "title": "Nartiang Durga Temple (Meghalaya Tourism, archived)",
+      "url": "https://web.archive.org/web/20250120091855/https://rc-www.meghalayatourism.in/destinations/nartiang-durga-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Meghalaya (via Wayback - the live page 403s: the human-sacrifice history, the sacrificial tunnel, the Jowai 27 km distance, the hours)"
+    },
+    {
+      "title": "History lessons from Nartiang (Prasanta Talukdar)",
+      "url": "https://theshillongtimes.com/2020/09/13/history-lessons-from-nartiang/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Shillong Times (the Maratha priest lineage now in its 29th generation, the goat-with-mask substitute, the 1987 Ramakrishna Mission rebuild, the monoliths as the largest Khasi collection)"
+    },
+    {
+      "title": "Nartiang Durga Temple",
+      "url": "https://en.wikipedia.org/wiki/Nartiang_Durga_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Jaso Manik founding with the Koch consort, the plantain-trunk Durga and Myntdu immersion, the left-thigh telling)"
+    },
+    {
+      "title": "Jaintia Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Jaintia_Kingdom",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (citing Gait, Gurdon and Allen: the rulers, the Jaintiapur capital, the 15 March 1835 annexation, the Jayanti etymology as one theory)"
+    },
+    {
+      "title": "GeoNames: Nartiang",
+      "url": "https://www.geonames.org/search.html?q=nartiang&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the village point retained from the record's earlier sources; not re-opened this pass, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's robot-blocked Green Message primary is superseded by Sircar opened in full text: the Jayanti row verified (vama-jangha, Jayanti, Kramadishwara) with the recension variants recorded, and - the record's key classical correction - his index gloss placing the pitha in the Sylhet District, so the hill identification is now carried as local tradition. The official layer is the archived Meghalaya Tourism page (live 403, disclosed); the scholarly/local layer is the Shillong Times account (priest lineage, sacrifice substitute, 1987 rebuild) and the two lead articles carrying Gait/Gurdon/Allen-cited royal history. The founding attribution is corrected to Jaso Manik; the annexation (15 March 1835) and the human-sacrifice history are documented history, the dream-legend tradition. Coordinates: approximate honestly kept - OSM has no temple feature (two extracts checked), the pin resting on the Wikidata temple point with the GeoNames village point 210 m away; the monolith cluster 1.1 km north-east is recorded as the separate feature it is. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "variants": "The pitha variance is stated explicitly: the classical Pithanirnaya row is left shank (vama-jangha) - Jayanti - Kramadishwara (Sircar, opened in full, replacing the record's robot-blocked Green Message edition, whose reading his text independently corroborates); popular lists, the local press and the lead article give the left thigh; and Sircar's own index locates classical Jayanti 'in the Sylhet District' - the plains - so the Nartiang hill identification (and any cross-border Jaintiapur rival) is an unverified local tradition, flagged rather than asserted. The Bhairava is Kramadishwara in the text, Kamadishwar in popular spelling. The temple's age is inconsistically reported - '500 years' in the local press against '600' in some listings - and no date is asserted; the founding attribution is corrected to Jaso Manik (the seed-era 'Ram Singh' being a different, later Jaintia king). The Jayanti-to-Jaintia etymology is one of two theories (the other deriving the name from the Pnar seat of Sutnga). The 1832 Faljur sacrificial case is lead-only and no last-sacrifice date is pinned. The monoliths' ASI protection status was not verified; no monoliths record exists in this atlas and none is created. Failed fetches: the live Meghalaya Tourism page (403 - the Wayback snapshot opened and is cited), and no dedicated Incredible India or district page could be found.",
+  "architecture": "A low stone-and-timber structure with tin roofing, rebuilt in 1987 on the site of an older temple: a single canopied platform holds an ancient stone image of the goddess and an eight-armed metal Durga crushing Mahishasura, and old iron cannons and the reputed tunnel running toward the Myntang river survive from the royal period. A nearby Shiva temple and the ruins of a Jaintia kings' brick palace stand close by.",
+  "significance": "Counted among the three great Shakta pithas of the Northeast alongside Kamakhya and Tripura Sundari, and the ritual heart of Jaintia Hinduism. Its un-aniconic worship, its non-Brahmin priesthood and its remembered sacrificial past make it a rare living document of tribal-Hindu synthesis. The village's monolith cluster - the largest collection of Khasi megaliths, erected over the royal centuries - is a separate heritage of the same village, not part of the temple.",
+  "ritualsNote": "Rites blend Bengali Shakta and Khasi custom; the village Syiem (chieftain) is chief patron and offers the Maha Ashtami goat sacrifice."
+}

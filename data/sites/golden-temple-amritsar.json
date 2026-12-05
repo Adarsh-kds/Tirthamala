@@ -1,0 +1,176 @@
+{
+  "id": "golden-temple-amritsar",
+  "slug": "golden-temple-amritsar",
+  "name": "Harmandir Sahib (Golden Temple)",
+  "altNames": [
+    "Golden Temple",
+    "Darbar Sahib",
+    "Sri Harmandir Sahib",
+    "Harimandir Sahib"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Granth Sahib"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (31 37 12 N, 74 52 35 E)",
+      "Mapcarta (31.61998 N, 74.87653 E, elevation 233 m)",
+      "latlong.net (31.6201 N, 74.8761 E)"
+    ],
+    "state": "Punjab",
+    "city": "Amritsar",
+    "district": "Amritsar",
+    "lat": 31.62,
+    "lng": 74.8765,
+    "altitudeM": 233
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Harmandir Sahib, the 'Temple of God' at the centre of the Amrit Sarovar in Amritsar, is the chief gurdwara and most important pilgrimage place of the Sikhs; it was completed under Guru Arjan in 1604, when the first Guru Granth Sahib was installed in it.",
+  "legend": [
+    {
+      "text": "The SGPC's account of the shrine's history says that the foundation of the sanctum was laid in December 1588 by the Muslim saint Hazrat Mian Mir. Some published histories treat this tradition as unsubstantiated, and this page presents it as tradition, not as a documented fact.",
+      "attributedTo": "Shiromani Gurdwara Parbandhak Committee (SGPC) history of Sri Harmandir Sahib"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1570 to 1577: the Sarovar and the town",
+        "text": "The SGPC records that the excavation of the holy tank had been planned in the time of the third Guru, Guru Amar Das, and was carried out by the fourth Guru, Guru Ram Das, under the supervision of Baba Buddha. The tank and the town that grew around it (Amritsar, 'pool of nectar') were begun in 1570 and completed by 1577.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1588 to 1604: Guru Arjan and the first Harmandir",
+        "text": "The fifth Guru, Guru Arjan, is described by the SGPC as having conceived a central place of worship and designed it himself; construction is said to have been completed in August or September 1604. He then installed the newly compiled Adi Granth, the Guru Granth Sahib, and appointed Baba Buddha as its first granthi. The SGPC says this made the shrine Ath Sath Tirath, a pilgrimage centre in its own right.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "18th century: destruction and rebuilding",
+        "text": "Published Sikh histories record that Afghan forces under Ahmad Shah Durrani attacked and damaged the shrine between 1757 and 1762 and that the sanctum was rebuilt in 1764 under the leadership of Jassa Singh Ahluwalia.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          5
+        ]
+      },
+      {
+        "era": "Early 19th century: Ranjit Singh",
+        "text": "The SGPC notes that Maharaja Ranjit Singh took keen interest in the shrine's development and beautification. Published accounts date the renovation in marble and copper, and the gold-leaf overlay of the sanctum from which the English name 'Golden Temple' derives, to the first decades of the nineteenth century, with the gilding around 1830.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3,
+          5
+        ]
+      },
+      {
+        "era": "20th century",
+        "text": "The Sikh Gurdwaras Act of 1925 vested control of the shrine in the SGPC. In June 1984 Operation Blue Star, an Indian Army operation ordered to remove armed militants who had occupied the complex, damaged parts of the complex, most severely the Akal Takht; the complex was afterwards repaired through community kar seva. Accounts of the operation differ widely and are not adjudicated here.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          4,
+          5
+        ]
+      }
+    ],
+    "notes": "Dates before the 19th century come from the SGPC's own account and from encyclopaedic summaries; the Mian Mir foundation tradition is not independently documented."
+  },
+  "festivals": [
+    "Gurpurabs, the anniversaries of the Gurus",
+    "Vaisakhi",
+    "Bandi Chhor Divas, coinciding with Diwali"
+  ],
+  "visiting": {
+    "bestSeason": "Amritsar is most comfortable in the cooler months, roughly October to March; the complex is open throughout the year and is very busy around Gurpurabs, Vaisakhi and Diwali.",
+    "closedSeason": "Not closed seasonally.",
+    "howToReach": "The shrine lies in the old city of Amritsar, a short walk from the main entrances of the complex; Amritsar has rail, road and air connections with Delhi and other major cities."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History of Sachkhand Sri Harmander Sahib",
+      "url": "https://sgpc.net/sri-harmandir-sahib-2/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee"
+    },
+    {
+      "title": "Sri Harmandir Sahib",
+      "url": "https://sgpc.net/sri-harmandir-sahib/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee"
+    },
+    {
+      "title": "About SGPC",
+      "url": "https://sgpc.net/about-sgpc/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee"
+    },
+    {
+      "title": "Golden Temple",
+      "url": "https://www.britannica.com/topic/Golden-Temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Operation Blue Star",
+      "url": "https://www.britannica.com/event/Operation-Blue-Star",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Golden Temple",
+      "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Golden Temple - Mapcarta",
+      "url": "https://mapcarta.com/14887752",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Sri Harmandir Sahib coordinates",
+      "url": "https://www.latlong.net/place/sri-harmandir-sahib-amritsar-india-31543.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "latlong.net"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official SGPC pages (history, shrine page, About SGPC) plus Britannica (Golden Temple article returned only headline facts; Blue Star page gave date and neutral description). Eighteenth and nineteenth-century details (1757 to 1764 events, Ranjit Singh gilding around 1830, Adi Granth installation date) rest on a Wikipedia lead and a Wikipedia-derived summary and are worded as published accounts. Mian Mir tradition attributed to SGPC and flagged as unsubstantiated elsewhere. Coordinates from three sources agree within about 50 m. Hukamnama and langar details are general and not tied to a single page.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "According to the SGPC, the shrine stands on a 67-foot square platform in the middle of the sarovar, reached by a causeway 202 feet long, and the main structure is about 40.5 feet square with a dome and lotus-petal motif. It is built on a lower level than the surrounding ground, not raised on a mound as many temples are, and it has four doors, one on each side; the SGPC reads the four entrances as an invitation to people of every caste, creed, sex and religion. The SGPC describes the building as a harmony of Muslim and Hindu ways of construction. At the causeway's start stands the arched Darshani Deori gateway, and a path for circumambulation runs around the sanctum. The steps of Har ki Pauri, where recitation of the Guru Granth Sahib continues, lead down to the water.",
+  "rebuilding": "Beyond the eighteenth-century rebuilding and the nineteenth-century gilding described above, the shrine was repaired after 1984 through voluntary service. The SGPC administers it under the 1925 Act.",
+  "significance": "Britannica calls the Golden Temple the chief gurdwara of Sikhism and the Sikhs' most important pilgrimage site. Its four doors, its position below ground level and the reading of the Guru Granth Sahib within it express central Sikh ideas of humility and equality. Facing it across the causeway is the Akal Takht, the seat of temporal authority, and the two together form the Darbar Sahib complex.",
+  "ritualsNote": "The Guru Granth Sahib is installed in the sanctum, and the day begins with a hukamnama, the verse taken from a random opening of the scripture and read aloud. Kirtan (hymn singing) and recitation from the Guru Granth Sahib continue through the day. Guru ka langar, the free communal kitchen, feeds very large numbers of visitors of all backgrounds, and visitors cover their heads, remove shoes and observe the customary courtesies of a gurdwara.",
+  "variants": "The SGPC's history states that Hazrat Mian Mir laid the foundation in December 1588; other published histories describe that belief as unsubstantiated. Accounts also differ slightly on details of the 1570 to 1577 work on the tank and on the exact years of the gold-plating."
+}

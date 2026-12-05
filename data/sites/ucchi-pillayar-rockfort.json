@@ -1,0 +1,129 @@
+{
+  "id": "ucchi-pillayar-rockfort",
+  "slug": "ucchi-pillayar-rockfort",
+  "name": "Ucchi Pillayar Temple, Rockfort",
+  "altNames": [
+    "Ucchi Pillaiyar Temple",
+    "Uchi Pillayar Koil",
+    "Uchippillaiyar Temple",
+    "Malaikottai Ucchi Pillayar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya",
+    "shaiva"
+  ],
+  "deities": [
+    "Ganesha (Ucchi Pillayar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 6837828790 (Arulmigu Uchi Pilayar Temple, amenity place_of_worship, Tamil name tag)",
+      "Wikipedia infobox (10.828528, 78.697056; about 35 m away, lead-family corroboration)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tiruchirappalli",
+    "district": "Tiruchirappalli",
+    "lat": 10.82839,
+    "lng": 78.69726,
+    "note": "The seed's coordinate (10.8333, 78.6975) is the GeoNames whole-rock point, about 500 m north of the shrine, and is replaced by the mapped summit-shrine node. Accuracy approximate: no non-Wikidata coordinate witness was opened (GeoNames has no temple entry - search returned empty), disclosed."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Ucchi Pillayar temple is the Ganesha shrine at the summit of the 83-metre Rockfort (Malaikottai) rock at the centre of Tiruchirappalli, reached by more than four hundred rock-cut steps and overlooking the Kaveri and the island of Srirangam.",
+  "legend": [
+    {
+      "text": "Rama, the tradition runs, gifted the Ranganatha image to Vibhishana, warning that it must not touch the ground; at the Kaveri bank Ganesha appeared as a cattle-herd boy, offered to hold it, set it down, and could be caught only at the hilltop, where he revealed himself - and so the image stayed between the Kaveri's banks at Srirangam. Retellings of the Sri Ranga Mahatmya give the boy as a young Brahmin instead.",
+      "attributedTo": "Sri Ranga Mahatmya tradition, as retold in the temple's official sthala puranam (HR&CE)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th century (the rock's Pallava caves)",
+        "text": "Two Pallava rock-cut caves were hewn into the rock in the seventh century, the upper one the Lalitankura-Pallavesvara-griham of Mahendravarman I, and the Archaeological Survey of India's protected-monument list for Tamil Nadu covers the Lower and Upper caves with their paths and the fort gateway. The living shrines on the rock are administered by the HR&CE Department under the Thayumanaswamy temple (TM025705).",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "Summit shrine and fortifications",
+        "text": "The summit Ganesha shrine's own date is not established by any opened source - the claim that it is a seventh-century temple is encyclopedic lead only and is not adopted. The Madurai Nayaks and Vijayanagara patrons expanded and fortified the rock (Tamil Nadu Tourism), with HR&CE recording tiruppani under the Cholas, Pandyas, Nayaks and Vijayanagara; stone for the works is said to have been brought from Kodumbalur.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vinayaka Chaturthi, with the city procession"
+  ],
+  "visiting": {
+    "howToReach": "In the city centre, about 1 km from Chathram bus stand and about 5 km from the central bus stand and rail junction; Tiruchirappalli airport is about 10 km. The sannidhi is open 6 am to 8 pm daily (HR&CE); a steep stair climb is required.",
+    "bestSeason": "December to March.",
+    "officialUrl": "https://malaikottaithayumanavar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25705"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Thayumanaswamy Temple, Rock Fort (HR&CE, TM025705)",
+      "url": "https://malaikottaithayumanavar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25705",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "HR&CE temple history page (tid 25705)",
+      "url": "https://malaikottaithayumanavar.hrce.tn.gov.in/hrcehome/history.php?tid=25705",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Rockfort Temple, Tiruchirappalli (Tamil Nadu Tourism)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/tiruchirappalli-rockfort-temple",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Tiruchirappalli (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Alphabetical List of Monuments: Tamil Nadu (archived)",
+      "url": "https://web.archive.org/web/20131004220445/http://asi.nic.in/asi_monu_alphalist_tamilnadu.asp",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Archaeological Survey of India, Chennai Circle"
+    },
+    {
+      "title": "OpenStreetMap node 6837828790 (Uchi Pilayar Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/6837828790",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE subdomain portal (TM025705: index, history and location pages opened - the temple is administered under the Thayumanaswamy Rockfort listing, with the Ucchi Pillayar sannidhi at the summit), Tamil Nadu Tourism's Rockfort page, Incredible India's Tiruchirappalli page and the archived ASI alphabetical list (the caves and fort gateway are the ASI entries; the living shrines are HR&CE's). COORDINATE CORRECTION: the seed's GeoNames whole-rock point (~500 m north) is replaced by the mapped summit-shrine node; accuracy approximate (only Wikipedia-family corroboration), disclosed; GeoNames has no temple entry (negative, opened). HONEST LIMITS: the summit shrine's own foundation date is unestablished (lead-only claims rejected); step counts recorded as a 417-437 range; the '3rd-century-BCE inscriptions' and '3.8-billion-year rock' claims circulating in tourism snippets are unverified and omitted; Carnatic-war siege coverage is lead-only and kept to the complex's fortification history. Corpus negative: no Tevaram/Divya Prabandham hymn attaches to the Ganesha shrine (the Appar/Sambandar claims belong to Thayumanavar). Complex guard: this record stays the summit shrine; Thayumanavar facts are context only.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "The shrine stands at the top of the rock, a rectangular sanctum with a pillared hall, approached by rock-cut steps counted at 417 by HR&CE and 437 by Tamil Nadu Tourism; a gopuram crowns it (encyclopedic accounts alone describe the tiers), and the summit gives wide views of the city, Srirangam and the rivers. The rock rises 83 metres (273 feet) over the city.",
+  "rebuilding": "HR&CE records tiruppani (renovation-service) under the Cholas, Pandyas, Nayaks and Vijayanagara; an encyclopedic completion note of the twentieth century suggests modern reconstruction and is recorded as lead-level only.",
+  "significance": "The landmark Ganesha pilgrimage of Tiruchirappalli atop the city's defining rock, among the oldest surviving monument-complexes of Tamil Nadu (the Pallava caves) and a cultural symbol of the city; the flagstaff and bali pitha at the summit honour the Vibhishana tradition. No Tevaram or Divya Prabandham hymn is attached to the Ganesha shrine itself - the Appar and Sambandar associations of the complex belong to the mid-rock Thayumanavar Shiva temple, a separate temple.",
+  "ritualsNote": "The Ucchi Pillaiyar sannidhi is open from 6 am to 8 pm daily (HR&CE).",
+  "variants": "The summit shrine's foundation date is unestablished (the '7th-century temple' claim is lead-only; the 7th-century Pallava caves on the rock are certain). Step counts differ (417 HR&CE, 437 Tamil Nadu Tourism). The shrine is administered as part of the Arulmigu Thayumanaswamy Temple, Rock Fort (HR&CE TM025705), which spans the three-tier hill complex: Manikka Vinayakar at the foot, Thayumanavar at mid-rock and Ucchi Pillayar at the summit. GeoNames has no temple entry (search returned empty)."
+}

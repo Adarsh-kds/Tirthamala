@@ -1,0 +1,113 @@
+{
+  "id": "hemis-monastery",
+  "slug": "hemis-monastery",
+  "name": "Hemis Monastery",
+  "altNames": [
+    "Hemis Gompa",
+    "Hemis Jangchub Choling"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha",
+    "Padmasambhava"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OSM monastery node 342116668: 33.91269,77.70315; https://mapcarta.com/N342116668",
+      "Treasury of Lives Hemis institution reference: 33.912676,77.702969; https://treasuryoflives.org/institution/Hemis (coordinate provenance unspecified)",
+      "Stanzin1945 original 29 April 2026 photograph EXIF: 33°54′41.99″N 77°42′13.25″E = 33.911663,77.703681; https://commons.wikimedia.org/wiki/File:17th_century_Hemis_Monastery_in_Ladakh.jpg (nearby camera reference, not monastery centre)"
+    ],
+    "state": "Ladakh",
+    "city": "Hemis",
+    "district": "Leh",
+    "lat": 33.91269,
+    "lng": 77.70315,
+    "note": "Approximate monastery-complex reference. Nearby photographic GPS and published institutional point corroborate the setting without establishing a surveyed entrance or individual shrine position."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Hemis is a Drukpa Kagyu Buddhist monastery in Ladakh, approached from Karu across the Indus. Its seventeenth-century establishment is associated with Stagtsang Raspa and King Sengge Namgyal, and its annual Tsechu honours Padmasambhava.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Seventeenth century",
+        "text": "The National Culture Fund associates the foundation with Stagtsang Raspa under royal patronage. Conservator Sanjay Dhar, discussing historian Luciano Petech, places the main temple in 1630 and the assembly hall's consecration in 1638; competing readings of a later inscription give different dates.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ],
+    "notes": "Dates for individual phases should not be treated as a single securely established foundation year."
+  },
+  "festivals": [
+    "Annual Hemis Tsechu honouring Padmasambhava, with masked cham dances"
+  ],
+  "visiting": {
+    "howToReach": "Approach by road from Karu on the Leh–Manali corridor, crossing the Indus and continuing into the valley to Hemis. The monastery is a separate destination from Hemis National Park. Follow local instructions for access to worship spaces and photography.",
+    "officialUrl": "https://leh.nic.in/tourism/festivals/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Monuments of Leh Ladakh, Hemis Gumpha (PDF page 31)",
+      "url": "https://ncf.nic.in/assets/images/Leh%20Ladakh.pdf",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "National Culture Fund, Ministry of Culture"
+    },
+    {
+      "title": "Hemis Monastery",
+      "url": "https://www.sahapedia.org/hemis-monastery",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Sanjay Dhar / Sahapedia"
+    },
+    {
+      "title": "Festivals of Ladakh: Hemis Tsechu and thangka display",
+      "url": "https://leh.nic.in/tourism/festivals/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Leh"
+    },
+    {
+      "title": "Hemis institution entry",
+      "url": "https://treasuryoflives.org/institution/Hemis",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Treasury of Lives"
+    },
+    {
+      "title": "Hemis Monastery, OSM node 342116668",
+      "url": "https://mapcarta.com/N342116668",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    },
+    {
+      "title": "17th century Hemis Monastery in Ladakh: original photographic EXIF",
+      "url": "https://commons.wikimedia.org/wiki/File:17th_century_Hemis_Monastery_in_Ladakh.jpg",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Stanzin1945 / Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official NCF monument account, independent conservator study, Leh festival account and institutional entry opened. Revised unqualified 1672 foundation to supported seventeenth-century establishment and documented chronology variants; distinguished annual Tsechu from twelve-year Padmasambhava thangka. No claim to have inspected original inscription or Petech's book. Unsupported precise painting date, wealth superlative and dzong label removed. Actual OSM monastery feature, institutional coordinates and nearby original camera EXIF inspected: approximate complex reference retained. Evidence: research/five-sites-haji-ali-to-hemis-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The multi-storeyed complex gathers temples, assembly halls and living quarters around a courtyard. Its traditional materials include stone, sun-dried mud brick, poplar timber and mud plaster. Painted interiors and collections of religious objects belong to different phases of the monastery's development.",
+  "significance": "Hemis is an important seat of the Drukpa Kagyu tradition in Ladakh. Its religious heritage includes a large embroidered thangka of Guru Padmasambhava, associated with special display in the Tibetan calendar's monkey year, once in twelve years.",
+  "rebuilding": "Dhar records repeated repairs and repainting following water damage. The buildings and paintings therefore require attention to their individual histories rather than a blanket seventeenth-century date.",
+  "ritualsNote": "The annual Tsechu and the exceptional twelve-year thangka display are distinct observances. The dances take place within the monastery's ritual setting; consult current announcements for the relevant dates and visitor arrangements.",
+  "variants": "Published chronologies differ. Dhar explains Petech's 1630/1638 chronology and Schlagintweit's alternative 1644/1664 reading; in the latter account 1672 concerns prayer installations. The older 1672 foundation statement is therefore not retained as a settled date. The National Culture Fund uses the broader seventeenth-century attribution."
+}

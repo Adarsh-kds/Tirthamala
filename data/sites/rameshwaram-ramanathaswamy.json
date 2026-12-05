@@ -1,0 +1,184 @@
+{
+  "id": "rameshwaram-ramanathaswamy",
+  "slug": "rameshwaram-ramanathaswamy",
+  "name": "Ramanathaswamy Temple, Rameshwaram",
+  "altNames": [
+    "Rameswaram",
+    "Rameshwaram",
+    "Ramalingeswarar",
+    "Ramanathaswamy Temple",
+    "Arulmigu Ramanathaswamy Temple",
+    "Ramanathar",
+    "Ramanathaswami Temple",
+    "Rameshwara"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "vaishnava"
+  ],
+  "deities": [
+    "Shiva (Ramanathaswamy)",
+    "Parvati (Parvathavardhini)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Coordinates in a general encyclopedia entry for the temple (9.28811, 79.31728)",
+      "Mapcarta entry for the town of Rameswaram (9.2845, 79.3126)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Rameswaram",
+    "district": "Ramanathapuram",
+    "lat": 9.2881,
+    "lng": 79.3173,
+    "note": "The town-centre point lies about 600 m from the temple point, so the marker is treated as approximate."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Ramanathaswamy Temple on Rameswaram island in Tamil Nadu is a Shiva temple linked in tradition with Rama's worship of Shiva after the war with Ravana. It is counted among the twelve Jyotirlingas and among the four Char Dham pilgrimage sites, and is known for its very long pillared corridors.",
+  "legend": [
+    {
+      "text": "After defeating Ravana, Rama is said to have wished to worship Shiva on the coast in atonement. Hanuman was sent to fetch a linga from Kailash or Kashi but was delayed, and before the auspicious hour passed a linga was made from sand on the shore. That linga is worshipped here as the Ramalinga (Ramanatha, 'Lord of Rama'). When Hanuman returned, the linga he brought, the Vishvalinga, was installed beside it and is by custom worshipped first.",
+      "attributedTo": "Ramayana-based Shaiva and Vaishnava tradition, as told by Tamil Nadu Tourism and Incredible India"
+    },
+    {
+      "text": "Accounts differ on who shaped the sand linga. The Tamil Nadu Tourism page says that Sita made it while Hanuman was away, while other accounts say that Rama fashioned it. The variation is a mark of the story's oral and devotional character.",
+      "attributedTo": "Local and devotional tradition; versions recorded by Tamil Nadu Tourism and other published accounts"
+    },
+    {
+      "text": "The temple stands on the island from which, according to the Ramayana tradition, Rama's army crossed to Lanka by a bridge of stones, and the chain of reef islands nearby is called Rama's Bridge in popular and encyclopedic usage.",
+      "attributedTo": "Ramayana tradition, as noted by Britannica"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tevaram tradition",
+        "text": "The temple is counted among the Paadal Petra Sthalams, the shrines praised in the Tamil Shaiva hymns of the Nayanars Appar, Sambandar and Sundarar. It is therefore a place of Shaiva worship known from the early medieval Tamil devotional literature, though the present buildings are far later.",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "era": "11th to 12th centuries",
+        "text": "The municipal history of Rameswaram says the Chola king Rajendra Chola I (1012 to 1040) held the town for a short period. Incredible India dates the shrine's history to the 12th century, and published accounts credit the Sinhalese king Parakramabahu I (reigned from 1153, to 1186 or 1188 depending on the account) with building the sanctum, which tradition says he reached by crossing the sea strait.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          6,
+          7
+        ]
+      },
+      {
+        "era": "13th to 16th centuries",
+        "text": "The same municipal history says the Jaffna kings, who took the title Setukavalan, meaning protector of the Setu, claimed guardianship of the shrine from 1215 to 1624, and that in 1520 the town came under Vijayanagara rule. A magazine article reports that the Jaffna king Jeyaveera (1380 to 1410) sent black granite for pillars and other work, including a figure of 1,212 pillars, which should be treated as a reported tradition. A later renewal of the sanctum is also credited to him in other accounts, with stone said to have come from a temple at Trincomalee.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          7,
+          3
+        ]
+      },
+      {
+        "era": "17th to 19th centuries",
+        "text": "Britannica assigns the present great shrine to the 17th century, and the municipal history and other accounts name the Sethupathi rulers of the Ramnad region, especially Muthu Kumara Ragunatha and Muthu Ramalinga Sethupathi, as the most important builders. The famous third corridor is attributed to Muthuramalinga Sethupathi, who ruled from 1763 to 1795, and an unfinished second set of corridors is said to have been started earlier. In 1795 the town passed to the British East India Company and was attached to the Madras Presidency. Because these accounts differ by a century or more in places, the dates should be read as approximate.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Mahashivaratri (festival names to be confirmed from the temple administration)"
+  ],
+  "visiting": {
+    "bestSeason": "Tamil Nadu Tourism gives October to March as the best season, when temperatures are more favourable.",
+    "howToReach": "Rameswaram railway station is about 1 km from the temple and the bus station about 2 km, according to Tamil Nadu Tourism. Madurai, about 179 km away, has the nearest large airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Rameswaram Temple, Tamil Nadu Tourism",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/rameswaram-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tamil Nadu Tourism Development Corporation"
+    },
+    {
+      "title": "Sri Ramanathaswamy Temple, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/rameswaram/sri-ramanathaswamy-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Rameswaram",
+      "url": "https://www.britannica.com/place/Rameswaram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "The Ramanathaswamy Temple and its Infinite Corridors",
+      "url": "https://www.ancient-origins.net/ancient-places-asia/ramanathaswamy-temple-and-its-infinite-corridors-009649",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Ancient Origins"
+    },
+    {
+      "title": "Ramanathaswamy Temple",
+      "url": "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Rameswaram, Mapcarta",
+      "url": "https://mapcarta.com/Rameswaram",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "About Rameswaram",
+      "url": "https://www.tnurbantree.tn.gov.in/rameswaram/about-us/",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Government of Tamil Nadu urban local body portal (Rameswaram)"
+    },
+    {
+      "title": "Rameswaram's links with Sri Lanka",
+      "url": "https://madrasmusings.com/vol-26-no-1/rameswarams-links-with-sri-lanka/",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Madras Musings"
+    },
+    {
+      "title": "Ramanathaswamy Temple (GeoNames)",
+      "url": "https://www.geonames.org/search.html?q=Ramanathaswamy+Temple&country=IN",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified at approximate coordinate accuracy. Four official or encyclopedic sources (Tamil Nadu Tourism, Incredible India, the Rameswaram municipal portal and Britannica) agree on identity, the Ramayana legend, the Sethupathi building phase, the 22 tirthams and the corridor; the Sinhalese and Jaffna patronage rests on a magazine article and the municipal history and is shown as probable with differing regnal years noted. Coordinates: temple-level point (Wikipedia infobox, same value in GeoNames, so not independent) and the independent OSM-derived Mapcarta town point agree within about 600 m, so only approximate accuracy is claimed. Wikipedia and a travel essay are leads only. HR&CE site could not be opened; Char Dham membership and festival names remain unconfirmed by an official source and are hedged. Seed accurate on name and state. One record covers temple and town; no duplicate in the atlas (Dhanushkodi is a separate place). 4A-1 EXACT-DATA PASS 2026-10-04: removed altName Ramalingeswara Swamy Temple (the same name is borne by many unrelated temples in Andhra Pradesh and Tamil Nadu). Stotra: Setubandhe tu Rameshan; membership confirmed. EXACT-DATA PASS 2026-10-04 (agent 4A-2): Removed altNames \"Setubandha Rameshwara\" (unconfirmed in opened sources) and \"Ramalingeswara Swamy Temple\" (that name belongs to other temples, e.g. in Andhra Pradesh). Official administrator: HR&CE Department, Government of Tamil Nadu; Ramanathapuram district, Char Dham (south) and Jyotirlinga membership confirmed on Wikipedia (HR&CE site did not load).",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "रामेश्वरम",
+  "architecture": "The temple is a large example of Dravidian architecture, with towering gateways (gopurams), a big Nandi and several shrines. Its best known feature is its set of pillared corridors: Incredible India gives the dimensions of the outer complex as about 197 m east to west and 133 m north to south, while Britannica speaks of pillared halls about 213 m (700 feet) long, and popular accounts count over 1,200 carved pillars. Figures vary between sources, and the details are not exact. Tamil Nadu Tourism records a Nandi statue about 17.5 feet tall. Within the complex are 22 sacred wells and tanks (tirthams), traditionally likened to the 22 arrows in Rama's quiver, where pilgrims bathe before worship.",
+  "rebuilding": "The temple has been renewed in stages by many patrons, from the medieval Sinhalese and Jaffna rulers to the Sethupathis, as set out above. It is now administered by the Tamil Nadu Hindu Religious and Charitable Endowments Department, whose own website could not be opened for this record, so no modern restoration history is given here.",
+  "significance": "Rameswaram is one of the twelve Jyotirlingas, and is also traditionally counted as the southern seat of the Char Dham of Badrinath, Puri, Dwarka and Rameswaram. Its double affiliation is unusual: Britannica notes that both Vaishnavas and Shaivas revere it, and it is a Tevaram Paadal Petra Sthalam. Britannica describes it as the most holy place for Hindus in India after Varanasi.",
+  "ritualsNote": "According to tradition the Vishvalinga brought by Hanuman is worshipped before the Ramalinga. Incredible India describes the 22 tirthams as sacred waters believed to have healing power, and pilgrims bathe in them as part of the visit. Detailed ritual schedules are not recorded here and should be taken from the temple administration.",
+  "variants": "Traditions differ on who made the sand linga (Rama or Sita) and on where Hanuman fetched the second linga (Kailash or Kashi). Sources differ on the dimensions and pillar count of the corridors and on the dates of building phases. Rameswaram is listed both among the twelve Jyotirlingas and among the Char Dham; the Char Dham membership comes from a general reference source and was not confirmed in a religious or official text.",
+  "nameNative": "இராமநாதசுவாமி கோயில்"
+}

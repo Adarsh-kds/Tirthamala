@@ -1,0 +1,151 @@
+{
+  "id": "thrikkakara-vamana",
+  "slug": "thrikkakara-vamana",
+  "name": "Thrikkakara Vamana Temple",
+  "altNames": [
+    "Thirukkakkarai",
+    "Thirukkatkarai",
+    "Thrikkakara Appan",
+    "Thrikkakara Vamanamoorthy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vamana (Thrikkakarayappan, Katkarai Appan)",
+    "Perunchelvanayagi (Vathsalyavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 798721875 (Thrikkakara Vamana Moorthi Temple)",
+      "Kerala Tourism temple listing (~25 m)",
+      "Wikipedia infobox"
+    ],
+    "state": "Kerala",
+    "city": "Thrikkakara",
+    "district": "Ernakulam",
+    "lat": 10.03542,
+    "lng": 76.32948,
+    "note": "Thrikkakara locality between Edappally and Pookattupady on Kochi's eastern side, Ernakulam district."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thrikkakara near Kochi is Kerala's principal Vamana temple and the epicentre of Onam, the ten-day festival of Mahabali; it is also the Divya Desam of Thirukkakkara, where Nammalvar sang a full decad.",
+  "legend": [
+    {
+      "text": "Vishnu came as the dwarf Vamana to Mahabali's sacrifice and took the three worlds in three strides; Mahabali offered his own head for the third step and was granted the netherworld. Kerala tradition adds that he returns to his people each Onam with Thrikkakara as the seat of the celebration, and reads the place-name as 'the place of the holy foot'.",
+      "attributedTo": "Bhagavata Purana and Kerala Onam tradition, as presented by Kerala Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "10th to 13th century (inscriptions)",
+        "text": "Kerala Tourism's history page records temple inscriptions of the 10th to 13th centuries, royal Onam-age assemblies under the Chera king Cheraman Perumal (Bhaskara Ravi Varma), decline from the 12th century, and the Samoothiris' Athachamayam procession until 1756.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The temple was refurbished in 1921 under Sreemoolam Thirunal. A dated Onam record of 861 CE belongs, by The Hindu's feature, to Thiruvalla rather than Thrikkakara, so the seed's 861 CE claim is dropped as a misattribution.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Thiruvonamahotsavam, the ten-day Onam festival from Atham to Thiruvonam in Chingam",
+    "Vishu",
+    "Navaratri"
+  ],
+  "visiting": {
+    "bestSeason": "The Onam season (August-September) is the temple's great time.",
+    "howToReach": "Between Edappally and Pookattupady on Kochi's eastern side; Aluva railway station is about 9 km away and Kochi airport about 15 km.",
+    "officialUrl": "https://www.keralatourism.org/temples/ernakulam/thrikakkara-vamanamoorthy"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History of Thrikkakara",
+      "url": "https://keralatourism.org/onam/history/thrikkakara-charitham",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "Thrikkakara Vamanamoorthy Temple, Ernakulam",
+      "url": "https://www.keralatourism.org/temples/ernakulam/thrikakkara-vamanamoorthy",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "Thiruvonamahotsavam at Thrikkakkara (Kerala 365)",
+      "url": "https://www.keralatourism.org/campaigns/kerala365/thiruvonamahotsavam-thrikkakkara",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "tiruvAimozi part 2 (Tiruvaymozhi 9.6)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0517_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "thiruvAimozhi 9.6 urugumAl (decad)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2019/08/thiruvaimozhi-9-6-urugumal/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "koyil.org"
+    },
+    {
+      "title": "Thiru kAtkarai (Divya Desam)",
+      "url": "http://acharya.org/dd/k/thiru-kAtkarai.html",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "The many shades of Onam",
+      "url": "https://www.thehindu.com/features/metroplus/society/the-many-shades-of-onam/article7565964.ece",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "The Hindu"
+    },
+    {
+      "title": "Thrikkakara Temple",
+      "url": "https://en.wikipedia.org/wiki/Thrikkakara_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "OpenStreetMap way 798721875 (Thrikkakara Vamana Moorthi Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/798721875",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from three Kerala Tourism pages (Onam history, temple listing with map data, and the Kerala365 festival page), the Tiruvaymozhi e-text and koyil.org. KEY CORRECTION: the seed's 'earliest Onam record of 861 CE kept at the temple' is a MISATTRIBUTION — The Hindu feature from which it came places the 861 CE record at SREE VALLABHA TEMPLE, THIRUVALLA; the claim is removed and the historical record now rests on Kerala Tourism's official history (10th-13th century inscriptions, Cheraman Perumal's Onam-age assemblies). Corpus: eleven pasurams (TVM 9.6, 3728-3738), not the seed's ten. Coordinates: OSM way 798721875, Kerala Tourism's own listing and Wikipedia agree within about 30 m — exact. Parashurama founding remains lead-level and unasserted; 'two millennia old' marketing phrasing is not used; Vamanajayanthi appears in no opened source and is omitted.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "Two temples stand in a ten-acre wooded enclosure: the east-facing Vamana shrine and a Shiva shrine, with the Mahabali statue, the Kapila tirtham and a second pond for the Aarattu, and the ring of lamps (chuttuvilakku) around the wall.",
+  "significance": "One of the 108 Divya Desams: Nammalvar's Tiruvaymozhi 9.6 ('urugumal') holds its eleven verses, each naming Thirukkakkara, verified in the Project Madurai text with koyil.org as witness and acharya.org concurring on the count. Kerala Tourism calls the temple the epicentre of Onam celebrations across Kerala, and the clay pyramid placed in Onam pookalams statewide takes the name Thrikkakara-appan from the deity here.",
+  "nameNative": "திருக்காட்கரை",
+  "rebuilding": "Refurbished in 1921 under Sreemoolam Thirunal, with the Shiva shrine renovated around 2014; Travancore Devaswom Board administration is reported but was not verified against a Board page.",
+  "ritualsNote": "The Onam sadya (feast) is served through the festival days; Vamana worship here anchors the state's Onam observance."
+}

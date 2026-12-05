@@ -1,0 +1,158 @@
+{
+  "id": "udupi-krishna-matha",
+  "slug": "udupi-krishna-matha",
+  "name": "Sri Krishna Matha, Udupi",
+  "altNames": [
+    "Udupi Krishna Temple",
+    "Krishna Matha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 133179873 'Krishna Matha Udupi' (the Kannada-tagged mapped matha on Rathabidi, postcode 576101 - matching the matha's own official address 'Car Street, Thenkpete... 576101'): centroid 13.34117, 74.75200 - the adopted pin",
+      "The OpenStreetMap node 1464247021 of the same matha - about 5 m away, one witness family with the way, disclosed as such",
+      "The matha's own official site address (Car Street, Thenkpete, Udupi 576101) - the postcode-and-street corroboration of the mapped feature's identity"
+    ],
+    "state": "Karnataka",
+    "city": "Udupi",
+    "district": "Udupi",
+    "lat": 13.34117,
+    "lng": 74.752,
+    "note": "Approximate, with a correction recorded: THE SEED'S PIN WAS A LEAD-SOURCE ERROR - the Wikipedia infobox value (13.33222, 74.74611, and its Wikidata import, one lineage) sits about 1.18 km south-west in the bus-stand quarter, OFF Car Street; the mapped matha on Rathabidi with its postcode matching the official address is the feature, and the pin moves about 1.18 km north-east onto it. The class stays approximate honestly: the OSM way and node are one witness family, the address is a corroboration not a coordinate, and the only other value (the encyclopaedic lineage) is the displaced one - so the exact bar's second independent coordinate witness is not met. GeoNames carries no record (a negative). Separations a validation script asserts: about 58.6 km from mookambika-kollur, 54.7 km from sringeri-sharada-peetham and 80.9 km from dharmasthala-manjunatha - the Karnataka peers - and >100 m from every other record; no other atlas record exists in the Udupi area."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Krishna temple and matha at Udupi, on coastal Karnataka's Car Street (Ratha Beedhi), is the mother shrine of the Dvaita (Tattvavada) school. Its founder Madhvacharya consecrated the small image of the butter-churning child Krishna - Kadagolu Bala Krishna, the churning rod in his right hand and the cord in his left - in the 13th century; uniquely, the west-facing deity is beheld only through the nine-holed silver Navagraha Kindi in the west wall. Eight monasteries founded from Madhva's disciples, the Ashta Mathas, administer the shrine in two-year turns under the paryaya system, and the matha's free kitchen - the Anna Brahma - feeds thousands daily, held to be the wellspring of Udupi's famed vegetarian cuisine.",
+  "legend": [
+    {
+      "text": "The image was sculpted by Vishwakarma and worshipped by Rukmini in Dvaraka, and was carried as gopichandana ballast on a merchant ship caught in a tempest off the Malpe coast; Madhva calmed the storm with his ochre shawl, declined the cargo's price, washed the clay in the Madhva Sarovara - and the image emerged, which he consecrated on a Makara Sankranti day.",
+      "attributedTo": "The matha's own telling (shrikrishnamatha.org)"
+    },
+    {
+      "text": "Kanaka Dasa, kept outside by the social barriers of the day, sang at the west wall; the west-facing image is said to have turned to him and split the stone, and Vadiraja Tirtha set the silver Navagraha Kindi in the opening - the Kanakana Kindi through which devotees still see the Lord. The turning is tradition: it was first written down in the 1860s, and historians mostly treat it as a later folk story, the image having faced west from its consecration.",
+      "attributedTo": "Temple tradition (first recorded by H. F. Mogling in the 1860s); the historians' folk-story reading carried via the lead account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "13th century CE",
+        "text": "Madhvacharya, founder of the Dvaita school, consecrated the image and established the matha - the century is agreed by the institution's own account and the encyclopaedic one; the '750-year uninterrupted tradition' framing is the matha's own.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "1522 CE: the paryaya reform",
+        "text": "Vadiraja Tirtha reformed the worship from the old two-month turns into the biennial paryaya - the eight mathas administering the shrine in two-year cycles from each Makara Sankranti of the even years, with the Akshaya Patra transferred - an institution that completed five hundred years by 2021.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "era": "2026: the present cycle",
+        "text": "The Shiroor Matha's Vedavardhana Tirtha ascended the Sarvajna Peetha on 18 January 2026 in his first paryaya, receiving the charge from Sugunendra Tirtha of the Puttige Matha; the Sodhe Matha follows in 2028 by the fixed rotation.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Paryaya - 18 January of the even years (the Shiroor Matha's turn 2026-2028; the Sodhe Matha next, in 2028)",
+    "Sri Krishna Janmashtami",
+    "Makara Sankranti - also the consecration day of the image",
+    "Madhva Navami",
+    "The Ratha Saptami rathotsava on Car Street"
+  ],
+  "visiting": {
+    "howToReach": "Udupi is about 400 km from Bengaluru; Mangaluru's airport is the nearest at 60 km, with the Konkan-line railway and the coastal roads per Karnataka Tourism.",
+    "bestSeason": "October to March.",
+    "officialUrl": "https://shrikrishnamatha.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Udupi Shri Krishna Matha (the matha's own site)",
+      "url": "https://shrikrishnamatha.org/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Sri Krishna Matha, Udupi (opened live - the primary: the 13th-century consecration by Madhvacharya, the Kadagolu Bala Krishna iconography, the ship-and-tempest telling, the 1522 Vadiraja paryaya reform, the fourteen poojas and the Anna Dasoha, the Car Street address with postcode)"
+    },
+    {
+      "title": "Udupi Paryaya Festival",
+      "url": "https://karnatakatourism.org/en/events/udupi-paryaya-festival",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Karnataka (opened live: the eight mathas' rotational administration - the state's own framing of the paryaya)"
+    },
+    {
+      "title": "Udupi (destination page)",
+      "url": "https://karnatakatourism.org/en/destinations/udupi/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Karnataka (opened live: the season and the coastal-spiritual framing)"
+    },
+    {
+      "title": "Udupi gears up for grand Sheeruru Paryaya",
+      "url": "https://www.mangaloretoday.com/main/Udupi-gears-up-for-grand-Sheeruru-Paryaya-Festival.html",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Mangalore Today, 17 January 2026 (the dated press: Vedavardhana Tirtha's first paryaya, the outgoing Sugunendra Tirtha - the present cycle's documentation)"
+    },
+    {
+      "title": "Udupi Sri Krishna Matha",
+      "url": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the Anna Brahma name, the Mogling record and the historians' folk-story reading of the turning, the 500-years-by-2021 reckoning, the dress code; its infobox coordinate is the DISPLACED value the location note corrects)"
+    },
+    {
+      "title": "OpenStreetMap way 133179873: Krishna Matha Udupi",
+      "url": "https://www.openstreetmap.org/api/0.6/way/133179873",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped matha on Rathabidi with the postcode-matching tags - the pin basis)"
+    },
+    {
+      "title": "Wikidata Q2044395: Udupi Sri Krishna Matha",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q2044395.json",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Wikidata (opened to establish the lineages: the official-domain verification P856 matching shrikrishnamatha.org, and the coordinate as the enwiki import - the displaced value's provenance)"
+    },
+    {
+      "title": "Photon geocoder: Krishna Matha Udupi",
+      "url": "https://photon.komoot.io/api/?q=Krishna%20Matha%20Udupi&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (resolving the matha way and its node - OSM-derived, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt on exactly the layers it lacked: the matha's OWN official site opened live (the primary voice for the founding, the iconography, the paryaya reform and the liturgy), two Karnataka Tourism pages as the state's official layer, and the dated January 2026 press documenting the present paryaya cycle. The 1522 reform and the 13th-century founding are carried probable on the institution's and the encyclopaedic agreement; the Kanakadasa turning stays tradition with the historians' caveat beside it. Coordinates: the seed's displaced encyclopaedic value is corrected 1.18 km onto the mapped, postcode-corroborated matha - approximate honestly with the witness-family structure disclosed. The three Karnataka peer separations asserted.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "A Kerala-style shrine with the Suvarna Gopura golden dome, the Madhva Sarovara stepped tank, and the Navagraha Kindi - the nine-holed silver-plated window of the Navagrahas - set in the west wall behind the Kanakana Kindi of the Kanaka Dasa telling; the Kanaka Gopura marks the saint's spot. The matha opens onto Car Street, where the Chandramouleshwara and Anantheshwara temples stand as the separate neighbouring shrines the pilgrim traditionally visits first (name-checks only - this atlas holds no separate records for them).",
+  "significance": "The paryaya-centre of Dvaita and a cradle of the Dasa Sahitya tradition; its biennial paryaya is among Indian temple culture's great living institutions. A standard member of this atlas's Krishna Sites Beyond Braj grouping - an editorial collection of major Krishna centres outside Braj, a convenience of this atlas, not a traditional list.",
+  "ritualsNote": "Fourteen daily poojas run from the Nirmalya at 4 a.m. to the Ekanta Seva, with the Maha Pooja 10.30-11.30; darshana roughly 5-13 and 15.30-21, and the Anna Dasoha (the free kitchen) serving 11.30-14.30 and 19.30-21.30. A dress code has applied since 19 January 2026 per the lead account.",
+  "variants": "THE ICONOGRAPHY IS CORRECTED from the context leads: the image is Kadagolu Bala Krishna (churning rod and cord) - the term 'Navavidha' was wrong and appears in no opened source; the window is the NAVAGRAHA Kindi (nine holes for the Navagrahas), not a 'Navavidha' kindi. The kitchen's names are the matha's own ('Nitya Anna Dasoha', 'Anna Brahma') - 'Anna Santarpane' appears in no opened source and is not carried. THE KANAKADASA TURNING IS CARRIED AS TRADITION WITH ITS SCHOLARLY CAVEAT: first written down in the 1860s, the historians' reading (the image always faced west) stated beside it. The Kanakadasa-exclusion debate (a 2018 piece cited by the lead, unopened) is not carried beyond the caveat. The paryaya rotation: the 2028 Sodhe succession comes from the fixed rotation as the lead reports it (its table seen via search, not opened - disclosed). '750-year uninterrupted tradition' is the matha's own framing, attributed. THE COORDINATE CORRECTION IS THE PASS'S FINDING: the encyclopaedic lineage's value sits 1.18 km off Car Street in the bus-stand quarter - the mapped, postcode-corroborated matha supersedes it. Failed fetches (honest list): two Karnataka Tourism attraction-page URL forms (404s - the events and destination pages used instead) and the GeoNames query (no results - the negative recorded). paryaya.org and udupisrikrishnamatha.com were not opened; the verified official domain is shrikrishnamatha.org."
+}

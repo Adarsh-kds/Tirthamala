@@ -1,0 +1,189 @@
+{
+  "id": "thiruvellakulam-srinivasa",
+  "slug": "thiruvellakulam-srinivasa",
+  "name": "Srinivasa Perumal Temple, Thiruvellakulam",
+  "altNames": [
+    "Thiruvellakkulam",
+    "Tiruvellakkulam",
+    "Annan Koil",
+    "Annan Perumal Temple",
+    "Annankoil"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Srinivasa Perumal (Annan Perumal, Vishnu)",
+    "Alarmelmangai Thayar (Padmavathi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 3760176134 'Annan Perumal' (11.1901324, 79.7648374)",
+      "Wikipedia infobox (11°11′24″N 79°45′54″E)",
+      "TN Temples Project (11.190264, 79.764897) — agreement within about 35 m"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvellakulam (Annan Koil)",
+    "district": "Mayiladuthurai",
+    "note": "Sirkazhi taluk; Annan Koil village near Thirunangur; Mayiladuthurai district (older sources say Nagapattinam, pre-dating the district bifurcation).",
+    "lat": 11.19013,
+    "lng": 79.76495
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Srinivasa Perumal Temple at Thiruvellakulam — better known as Annan Koil, the 'elder brother's temple' — is one of the 108 Divya Desams and one of the eleven Thirunangur Tirupatis around Sirkazhi in Mayiladuthurai district, Tamil Nadu. Thirumangai Alvar sang it in ten verses (Periya Thirumozhi 4.7, pasurams 1308-1317), addressing the Lord in the opening refrain as 'anna', elder brother, whence the temple's name and its popular identity as Then Tirupati, the southern Tirupati.",
+  "legend": [
+    {
+      "text": "The name Thiruvellakulam is explained from the white tank (Sweta Pushkarani): flood waters once receded and left a permanent sacred pond. King Dundumaran's son Swetan was fated to die at nine; on Sage Vasishtha's advice the boy bathed in the tank for a month worshipping Srinivasa with the Mrityunjaya mantra, and the Lord granted him long life — why devotees still celebrate 60th, 70th and 80th birthdays here and offer tulabharam.",
+      "attributedTo": "Sthala purana of Thiruvellakulam as retold by TN Temples Project, the Dinamalar temple guide and published temple guides"
+    },
+    {
+      "text": "A celestial maiden left behind while gathering lotuses was raised by a local physician as Kumudavalli; the chieftain Neelan — the future Thirumangai Alvar — sought her hand and accepted her conditions of Vaishnava initiation and feeding a thousand devotees daily; she is honoured with a shrine here as Kumudavalli Nachiyar. The shared legend of the eleven Thirunangur temples tells that Vishnu took eleven forms at Shiva's request to still his dance of fury after Uma's death at Daksha's sacrifice.",
+      "attributedTo": "Thirumangai hagiography and the Thirunangur sthala purana, as retold in the Srivaishnava devotional corpus and published accounts"
+    },
+    {
+      "text": "The temple's popular identity as Then Tirupati, the southern Tirupati, understands the 'anna' (elder brother) whom Thirumangai addressed here as the elder brother of Venkateswara of Tirupati; the tradition adds that only two Perumals are so addressed in the hymns.",
+      "attributedTo": "Temple tradition, as reported by TN Temples Project, Dinamalar and a 2016 press account of the shrine"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (conventional dating circa 6th to 9th century CE)",
+        "text": "The shrine enters the record through Thirumangai Alvar's Periya Thirumozhi 4.7 — ten verses with the Alvar's signature closing — placing it tenth in the eleven-decad Thirunangur run; no dated inscription was found in any opened source, and 'Chola' architectural labels and pre-7th-century estimates remain unproven attributions.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "era": "Maratha period",
+        "text": "The ardha mandapam is attributed to the Maratha period in the 'Vavval nethi' style by a visiting heritage account; single-source, uncorroborated by epigraphy.",
+        "confidence": "traditional",
+        "sources": [
+          9
+        ]
+      },
+      {
+        "era": "1983, 1999 and 2016",
+        "text": "Samprokshanams (reconsecrations) recorded in September 1983 and June 1999, and most recently June 2016 after a restoration that raised the compound wall from 13 to 16 feet and added a neerazhi mandapam at the centre of the tank, a vahana mandapam, car shed and yagasala.",
+        "confidence": "certain",
+        "sources": [
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Puratasi (September-October) Brahmotsavam on the Tirupati pattern",
+    "Vaikasi vasantha utsavam",
+    "Thirukalyanam on the last Friday of Aadi",
+    "Thirumangai Alvar Mangalasasana Utsavam with the Thirunangur Garuda Sevai (Thai amavasya and the following day)"
+  ],
+  "visiting": {
+    "howToReach": "At Annan Koil village (Thiruvellakulam), just northwest of Thirunangur and roughly 5 to 8 km east of Sirkazhi in Mayiladuthurai district; buses from Sirkazhi toward Nagapattinam pass nearby, the nearest railway station is Sirkazhi, and the nearest airports are Tiruchirappalli and Chennai. Lodging is at Mayiladuthurai or Sirkazhi.",
+    "bestSeason": "Thai (January-February) for the eleven-temple Garuda Sevai; Puratasi (September-October) for the Brahmotsavam."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Divya Desams (Prapatti, devotional list with Alvar attributions)",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "lead",
+      "publisher": "Prapatti.com",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Divya Desam (list of 108)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Thiruvellakkulam",
+      "url": "https://en.wikipedia.org/wiki/Thiruvellakkulam",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Srinivasa Perumal (Annan Koil), Tirunangur",
+      "url": "https://tntemplesproject.in/2018/12/27/srinivasa-perumal-annan-koil-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Nalayira Divya Prabandham Part 2: Periya Thirumozhi 948-2081 (Kausalya Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Periya Thirumozhi - Fourth Centum (decad index)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2022/11/periya-thirumozhi-4/",
+      "type": "primary",
+      "publisher": "divyaprabandham.koyil.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "ThiruveLLakkuLa Thiruppathi (Oppiliappan list, V. Sadagopan)",
+      "url": "http://ibiblio.org/sripedia/oppiliappan/archives/1999/msg00105.html",
+      "type": "primary",
+      "publisher": "ibibloo SriPedia / oppiliappan list",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Annan Koil temple samprokshanam performed",
+      "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/Annan-Koil-temple-samprokshanam-performed/article14412345.ece",
+      "type": "secondary",
+      "publisher": "The Hindu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Srinivasa Perumal (Annan Perumal) temple (id 307)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=307",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Annan Perumal Temple, Thiruvellakulam (site visit, May 2019)",
+      "url": "https://veludharan.blogspot.com/2019/05/sri-annan-perumal-temple-srinivasa.html",
+      "type": "secondary",
+      "publisher": "Veludharan (heritage blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "108 Tirupathi Anthathi, verse 39: Thiruvellakulam",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876050.html",
+      "type": "secondary",
+      "publisher": "wisdomlib.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 3760176134 (Annan Perumal)",
+      "url": "https://api.openstreetmap.org/api/0.6/node/3760176134",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). Corpus method at verse level across three independent corpus families: Project Madurai's Kausalya Hart e-text (decad 37 = Thiruvellakulam-Nangur, pasurams 1308-1317, ten verses with the Kaliyan signature), koyil.org's fourth-centum index (4.7 = 'kaNNAr kadal'), and the Srivaishnava corpus (Sadagopan's PTM-4.7 with the 'anna' refrain text; esivaa's 'Periya Thirumozhi 4-7, 10 pasurams'; the published guide's 'Tirumangai 1308-17'). CORRECTION: the seed-era 'Thirumangai hymns' count is TEN pasurams (PT 4.7), not two. The Thirunangur-eleven question is resolved: the eleven are sung in consecutive decads 3.8-4.8 and Thiruvellakulam is the TENTH (4.7); Sadagopan's list adds Thiruvali-Thirunagari before the run and contains a known typo (Parthanpalli as 4.7). Positive check: the temple DOES participate in the Thirunangur Garuda Sevai (Thai amavasya), receiving the returning Alvar the next morning — no mis-attribution. A dated The Hindu report (2016) independently anchors the 'anna' hymn etymology and the reconsecration record. Coordinates: exact — the OSM node is a genuinely independent mapped witness and agrees with the other two within about 35 m; TNTP's possible dependence on Wikipedia disclosed. Vimana-name disagreement (Tatvatyodaka vs 'Swetha Vimana') carried. Road distances from Sirkazhi vary 5-11 km across sources (route conventions differ) — a range is given. Same-name pair guard held: no opened source conflates this record with perunkulam-srinivasa (Thirukkulandai, Thoothukudi district, Nava Tirupati, about 300 km away); near-name corpus hazards (Thiruvelliyankudi 4.10, Thiruvellarai 5.3, Thirukannamangai) documented as distinct. Access failures: the koyil.org individual 4.7 page 404s (centum index used); a guessed blog URL 404ed (label page used).",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "The tenth of the eleven Thirunangur Divya Desams, sung in the tenth of eleven consecutive Periya Thirumozhi decads (3.8 through 4.8), bracketed by Thirukkavalampadi (4.6) and Thiruppaarththanpalli (4.8) — verified decad-by-decdec across the Project Madurai e-text (Kausalya Hart translation), the koyil.org decad index and the Srivaishnava devotional corpus. The temple is the prarthana sthalam of the region for longevity and marriage, keeps a shrine for Kumudavalli Nachiyar — the wife tradition gives Thirumangai Alvar — and participates in the Thirunangur Garuda Sevai, receiving the returning Alvar the following morning. Its epithet Then Tirupati rests on Periya Thirumozhi 1312, where the Lord of Vellakulam is hailed as a light upon the Venkata hills.",
+  "architecture": "A small east-facing temple with a three-tier rajagopuram, a single prakaram in a rectangular granite wall, and the temple tank — with its mid-water neerazhi mandapam — opposite the entrance. The sanctum chain of garbhagriha, antarala and ardha mandapam rests on an adhistana of upana, jagathi and kumudam, beneath the Tatvatyodaka vimana (a visiting account alternatively records 'Swetha Vimana' with a vesara-style sikaram). The Moolavar Annan Perumal stands east-facing with Sridevi and Bhoodevi; the processional deity is Srinivasa, and Thayar Alarmelmangai (Padmavathi) has her shrine, as do Kumudavalli Nachiyar, Nammalvar and Manavala Mamunigal, with a Hanuman shrine outside. Paintings of the 108 Divya Desam sthala puranas line the prakara walls.",
+  "rebuilding": "Restored and reconsecrated most recently in June 2016 — earlier 1983 and 1999 — the 2016 works rebuilding the tank embankment and steps, adding the mid-tank mandapam, vahana mandapam, car shed and yagasala, and re-laying the prakaram in stone slabs.",
+  "ritualsNote": "Five daily rituals are held by Vaishnava priests. Devotees celebrate shashtiabdapoorthi, bhimaratha shanthi and sadhabhishekam birthdays here and offer tulabharam for marriage obstacles and freedom from the fear of death; tradition holds that Vishnu gave darshan here to Rudra, Sweta Maharaja and, later, Manavala Mamunigal."
+}

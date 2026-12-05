@@ -1,0 +1,126 @@
+{
+  "id": "hinglaj-mata",
+  "slug": "hinglaj-mata",
+  "name": "Hinglaj Mata Temple",
+  "altNames": [
+    "Hinglaj Devi",
+    "Hinglaj Mata",
+    "Hingula Devi",
+    "Hingula",
+    "Nani Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Hinglaj Devi (Kottari)",
+    "Bhimalochana (Bhairava)"
+  ],
+  "location": {
+    "country": "Pakistan",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OSM named temple node 4081039770: 25.51271,65.51546; https://mapcarta.com/N4081039770",
+      "Pakistan DOAM heritage inventory 9186: 25.513889,65.515278; https://doam.gov.pk/public/sites/9186 (published reference, survey provenance unstated)",
+      "Abrar Alam Khan cave-entrance photograph, Panoramio annotation: 25.512710,65.515605; https://commons.wikimedia.org/wiki/File:Hinglaj_Mata_Mandir_Cave_entrance,_Pakistan_-_panoramio.jpg (no EXIF GPS; not independent survey)"
+    ],
+    "state": "Balochistan",
+    "city": "Hinglaj",
+    "district": "Lasbela",
+    "lat": 25.51271,
+    "lng": 65.51546,
+    "note": "Approximate reference for the identified cave-shrine area. The wider Hingol landscape, nearby locality points and separate mapped temple features are not interchangeable with a surveyed cave entrance."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Hinglaj Mata is a living Hindu cave shrine in the Hingol landscape of Balochistan, Pakistan. Venerated as a Shakti Peetha, it is also known locally as Nani Mandir and belongs to a pilgrimage geography of ravines, river crossings and sacred mud volcanoes.",
+  "legend": [
+    {
+      "text": "Verse 4 of the Peetha Nirnaya text associates Hingula with Sati's brahmarandhra, the aperture at the crown of the head, naming the goddess Kottari and the Bhairava Bhimalochana. Its identification with Hinglaj is a religious and geographical tradition, rather than an archaeological account of the shrine's foundation.",
+      "attributedTo": "Peetha Nirnaya Tantra, Shakti Peetha Stotram 4, Sanskrit text and translation presented by Green Message"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Modern pilgrimage",
+        "text": "The publisher's account of Jürgen Schaflechner's ethnographic study distinguishes the older shrine from the relatively recent establishment of its large annual festival. Improved access through the Makran Coastal Highway helped connect the formerly remote pilgrimage place with urban communities.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ],
+    "notes": "No precise foundation date or dated rebuilding sequence is established by the evidence used here."
+  },
+  "festivals": [
+    "Annual Hinglaj Yatra, traditionally associated with spring"
+  ],
+  "visiting": {
+    "howToReach": "The Makran Coastal Highway provides the regional approach from Karachi, followed by travel into the Hingol landscape. Arrange the final shrine approach locally. Confirm current travel permissions, road access and pilgrimage arrangements with the responsible authorities rather than treating an atlas pin as complete journey guidance.",
+    "officialUrl": "https://doam.gov.pk/public/sites/9186"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Hingol Cultural Landscape, Pakistan Tentative List submission, 12 April 2016",
+      "url": "https://whc.unesco.org/en/tentativelists/6109/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Government of Pakistan, Directorate General of Archaeology; hosted by UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Hinglaj Devi: Solidifying Hindu Identity at a Hindu Temple in Pakistan — abstract",
+      "url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1111/aman.13348",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Jürgen Schaflechner, American Anthropologist 122(3), 2020"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram, verse 4",
+      "url": "https://greenmesg.org/stotras/durga/shakti_peethas.php",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Green Message, devotional transcription and translation"
+    },
+    {
+      "title": "Hinglaj Devi — publisher description of Schaflechner's study",
+      "url": "https://oup.com.pk/academic-generalbooks/anthropology/hinglaj-devi.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Oxford University Press Pakistan"
+    },
+    {
+      "title": "Hinglaj Mandir / Nani Mandir, heritage inventory 9186",
+      "url": "https://doam.gov.pk/public/sites/9186",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Archaeology and Museums, Pakistan"
+    },
+    {
+      "title": "Hinglaj Mata Temple, OSM node 4081039770",
+      "url": "https://mapcarta.com/N4081039770",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    },
+    {
+      "title": "Hinglaj Mata Mandir cave entrance, 23 April 2008",
+      "url": "https://commons.wikimedia.org/wiki/File:Hinglaj_Mata_Mandir_Cave_entrance,_Pakistan_-_panoramio.jpg",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Abrar Alam Khan / Panoramio / Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened official landscape submission/inventory, original peetha stanza, scholarly abstract and publisher's study summary. No claim to reading full paywalled book/article; those two summaries are one research family. Tentative List submission is not UNESCO World Heritage inscription. Unsupported exact antiquity and festival crowd totals omitted. Cave-shrine node, official inventory point and original photographic annotation compared; latter lacks EXIF GPS and inventory survey provenance is unstated, so approximate retained under D15. Landscape coordinates and nearby GeoNames locality excluded as actual cave pin. Evidence: research/five-sites-hinglaj-to-jageshwar-2026-11-14.md.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Schaflechner's research describes Hinglaj as a major religious centre for Pakistan's Hindu communities, attracting pilgrims from varied backgrounds. Pakistan submitted the wider Hingol Cultural Landscape to UNESCO's Tentative List in 2016; that submission is distinct from inscription on the World Heritage List.",
+  "variants": "The peetha text uses Hingula and Kottari; the living shrine is widely called Hinglaj Mata or Nani Mandir. These names express related traditions. The cave shrine, the wider sacred landscape and different mapped locality references should be distinguished.",
+  "architecture": "The sacred focus is a natural cave with a small stone worshipped as the goddess. Pakistan's landscape submission describes an altar, flags and narrow passages through the rock; its importance rests in the relationship between worship and the natural setting rather than monumental stone architecture.",
+  "ritualsNote": "The landscape submission records cave passage, river bathing and offerings at the sacred mud volcanoes. These are distinct stops within the pilgrimage, rather than features contained in a single temple building. Local Muslim veneration is also recorded, without implying identical practices among all visitors."
+}

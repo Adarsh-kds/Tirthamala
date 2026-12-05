@@ -1,0 +1,166 @@
+{
+  "id": "srimushnam-bhuvarahaswamy",
+  "slug": "srimushnam-bhuvarahaswamy",
+  "name": "Bhuvarahaswamy Temple, Srimushnam",
+  "altNames": [
+    "Bhu Varaha Swamy Temple",
+    "Srimushnam Bhuvaraha Perumal",
+    "Adi Varaha Perumal Temple",
+    "Bhoovaraha Swamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Bhuvaraha",
+    "Ambujavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named Bhuvaraha Swamy temple, OpenStreetMap way 573012795 via https://mapcarta.com/W573012795: 11.40187,79.40593",
+      "Liesbethpankaja's illustrated 2010 visit, https://www.megalithic.co.uk/article.php?sid=27732: 11.401888,79.406463, about 58m east; accuracy 4 means scaled from a detailed map and the entry covers both adjacent Vishnu and Shiva temples, not a shrine-specific survey",
+      "Wikipedia temple coordinate 11d24m7sN,79d24m19sE = 11.4019444,79.4052778 (https://en.wikipedia.org/wiki/Bhu_Varaha_Swamy_temple), about 72m west of the chosen OSM reference; origin independence not established"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Srimushnam",
+    "district": "Cuddalore",
+    "lat": 11.40187,
+    "lng": 79.40593,
+    "note": "Approximate reference for the mapped Bhuvaraha temple, replacing the old temple-and-town comparison. The neighbouring Nityesvara Shiva temple and sacred tank are separate features. Published temple and combined-complex points differ by tens of metres; no surveyed entrance or sanctum is claimed."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Bhuvarahaswamy Temple at Srimushnam in Cuddalore district honours Vishnu as Varaha, the boar incarnation, with Ambujavalli Thayar. It is revered as a self-manifest Swayam Vyakta shrine. Its medieval references, Vijayanagara-period endowments and carved halls represent different layers of its history.",
+  "legend": [
+    {
+      "text": "Vaishnava tradition associates this place with Varaha rescuing Bhudevi from Hiranyaksha and resting here. Devotees regard the principal image as self-manifested. Local tradition also connects the Nitya Pushkarani with Varaha's exertion after the battle.",
+      "attributedTo": "Temple traditions recorded by Cuddalore district and historian Chithra Madhavan"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola-period cross-reference",
+        "text": "S. R. Balasubrahmanyam discusses a record of Kulottunga I's thirtieth year, around 1100, on the neighbouring Nityesvara temple. It records village gifts to both the Shiva deity and Srivaraha Alvar. This supports an earlier Varaha cult but does not date the surviving Varaha building to that year.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Vijayanagara-period endowments, 1584",
+        "text": "South Indian Inscriptions XVI, nos. 294-295, records tax remissions on 38 endowed villages and honours for Achyutappa Nayaka, son of Bayyappa Nayaka. The published summaries credit him with gateways, enclosures, halls, irrigation works, ornaments and ritual equipment. They name Sriranga I's reign and distinguish building patronage from the original foundation.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Continuing Vaishnava worship, 2026",
+        "text": "Sri Uttaradi Math documented a February 2026 reception at the temple and a procession of Yajnavaraha and Bhudevi to the Math. This provides a dated institutional account of the shrine's continuing Madhva connection.",
+        "confidence": "certain",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Masi Brahmotsavam and Masi Magam sea-bathing procession towards Killai",
+    "Chithirai Brahmotsavam",
+    "Vaikasi chariot festival (usually May-June)",
+    "Vaikuntha Ekadashi"
+  ],
+  "visiting": {
+    "howToReach": "Srimushnam is reached by road from Virudhachalam, Chidambaram and Cuddalore. Virudhachalam is a useful rail gateway identified by the district administration. Ask for Bhuvaraha Perumal rather than the adjacent Shiva temple, and confirm current worship access and procession arrangements locally.",
+    "bestSeason": "Cooler months are generally more comfortable; check the current festival calendar before planning a procession visit.",
+    "officialUrl": "https://cuddalore.nic.in/tourist-place/bhu-varaha-swamy-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Bhu Varaha Swamy Temple, Srimushnam",
+      "url": "https://cuddalore.nic.in/tourist-place/bhu-varaha-swamy-temple/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Cuddalore District Administration, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temples in Srimushnam, Later Chola Temples, S. R. Balasubrahmanyam, 1979",
+      "url": "https://www.wisdomlib.org/south-asia/book/later-chola-temples/d/doc211968.html",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Wisdom Library, reproduction of a scholarly temple study"
+    },
+    {
+      "title": "South Indian Inscriptions XVI, nos. 294-295 and 298: published epigraphic summaries",
+      "url": "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_16/stones_276_to_300.html",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "What Is India, transcription of Archaeological Survey of India publication"
+    },
+    {
+      "title": "The deity appeared by itself at this temple, Chithra Madhavan, November 2018",
+      "url": "https://www.newindianexpress.com/opinions/2018/nov/08/the-deity-appeared-by-itself-at-this-temple-1895303.html",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "The New Indian Express"
+    },
+    {
+      "title": "Architecture of Bhuvaraha Temple in Srimushnam, B. Sureshkrishnan, 2012: abstract",
+      "url": "https://architexturez.net/doc/az-cf-175807",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Architexturez South Asia, Golden Research Thoughts 2(6)"
+    },
+    {
+      "title": "Sri Mahaswamigalu at Srimushnam Sri Bhoovaraha Swami Temple, 18 February 2026",
+      "url": "https://uttaradimath.org/feeds/434",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sri Uttaradi Math"
+    },
+    {
+      "title": "Hindus and Muslims participate in a procession, 15 February 2014",
+      "url": "https://www.business-standard.com/article/pti-stories/hindus-and-muslims-participate-in-a-procession-114021500551_1.html",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Press Trust of India via Business Standard"
+    },
+    {
+      "title": "Bhuvaraha Swamy: mapped temple feature",
+      "url": "https://mapcarta.com/W573012795",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap way 573012795"
+    },
+    {
+      "title": "Srimushnam, Bhuvaraha-Vishnu and Shiva temple: illustrated visit and mapped complex, 2010",
+      "url": "https://www.megalithic.co.uk/article.php?sid=27732",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "The Megalithic Portal, contributor liesbethpankaja"
+    },
+    {
+      "title": "Bhu Varaha Swamy temple: coordinate comparison only",
+      "url": "https://en.wikipedia.org/wiki/Bhu_Varaha_Swamy_temple",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened official district description, Balasubrahmanyam's scholarly chapter, SII XVI nos.294-295/298 transcription, Madhavan, research abstract, Uttaradi Math original 2026 report, PTI original reporting and map evidence. Distinguish Chola cross-references on neighbouring Shiva temple from dates of surviving Varaha fabric; do not assert 1068 without original evidence. SII genealogy is not silently equated with Thanjavur ruler despite simplified district wording. PDF original exceeded web size limit; HTML epigraphic summaries were read, not estampages or full Telugu text. Lesser-gateway orientation varies and is omitted; correct Vaikasi from April-May to May-June. Shared Killai observance is sourced to dated reporting, not an exclusive communal-access claim. Original visitor point covers two temples and is map-scaled, not GPS: chosen OSM actual Varaha feature remains approximate. No circuits or images changed. Evidence: research/five-sites-thirunindravur-to-pushkar-brahma-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The principal image has a west-facing human body and a boar face turned south. Madhavan describes the sixteen-pillared Purusha Sukta hall, donor sculptures, a tall Garuda column and a seven-storey main gateway. The deity's consort has a separate identity as Ambujavalli Thayar. The present complex reflects substantial Vijayanagara and Nayaka work.",
+  "significance": "Srimushnam is honoured among the eight self-manifest Vishnu shrines and as an Abhimana Kshetram. This classification differs from a Divya Desam association with Alvar hymns. Both Srivaishnava and Madhva communities preserve connections with its worship.",
+  "ritualsNote": "PTI reported Hindu and Muslim participation in the Killai procession in February 2014, including the local Jamaath's reception of the deity. This supports a documented shared observance. Origin stories and land-grant explanations vary, so no single founding date or unbroken annual performance is asserted.",
+  "rebuilding": "The 1584 records explicitly include renovation and construction. Madhavan associates the carved hall with Thanjavur's Achyutappa Nayak; the inscription summaries name a patron with a specific different genealogy. Their individual contributions should not be collapsed into one unquestioned builder biography.",
+  "variants": "The 1584 inscription summaries identify Achyutappa as Bayyappa's son and Timmi Nayaka's grandson. Modern accounts also credit the Thanjavur ruler Achyutappa. These attributions are reported with their provenance rather than assuming every Achyutappa reference denotes the same patron. Published descriptions differ on which lesser gateway opens at Vaikuntha Ekadashi, so a compass direction is omitted."
+}

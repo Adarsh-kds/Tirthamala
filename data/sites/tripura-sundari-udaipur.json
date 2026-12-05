@@ -1,0 +1,130 @@
+{
+  "id": "tripura-sundari-udaipur",
+  "slug": "tripura-sundari-udaipur",
+  "name": "Tripura Sundari Temple, Udaipur (Tripura)",
+  "altNames": [
+    "Matabari",
+    "Tripureshwari Temple",
+    "Kurma Peeth",
+    "Tripura Sundari Temple, Matabari"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Tripura Sundari (Tripureshwari)",
+    "Tripuresha (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 656848966 (Tripura Sundari Temple, Matabari; centroid)",
+      "GeoNames locality record for Matarbari (23.5067, 91.4967; about 300 m southwest, locality-level agreement)",
+      "Official temple-trust and Incredible India pages place the shrine at Matabari, about 5 km from Udaipur town"
+    ],
+    "state": "Tripura",
+    "city": "Matabari, near Udaipur",
+    "district": "Gomati",
+    "lat": 23.50908,
+    "lng": 91.498,
+    "note": "The pin moves from the seed's Matarbari locality area-point to the mapped OSM temple feature on the hillock above Kalyan Sagar. Udaipur here is Udaipur, Tripura (Gomati district) - never Udaipur, Rajasthan."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Tripura Sundari (Tripureshwari) temple at Matabari near Udaipur in Tripura's Gomati district, founded in 1501 by Maharaja Dhanya Manikya, is the foremost Shakta shrine of the state, counted among the 51 pithas as the place where Sati's right foot is said to have fallen.",
+  "legend": [
+    {
+      "text": "The Shakti Pitha tradition holds that Sati's right foot fell here, making this the Tripura peetha, with Tripurasundari as the goddess and Tripuresha as her Bhairava. The hillock is said to resemble a tortoise, giving the name Kurma Peeth; and Dhanya Manikya, having begun a temple for Vishnu, is said to have dreamed that the goddess ordered her own installation on the spot - a tradition told to explain the Vaishnava and Shakta images honoured side by side.",
+      "attributedTo": "Shakti Pitha tradition (Peetha Nirnaya Tantra verse, opened in an archived edition) and temple tradition, as told by the temple trust and Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1501 CE",
+        "text": "The temple's own trust site and Incredible India state that Maharaja Dhanya Manikya of the Manikya dynasty built the temple in 1501 CE. A scholarly variant is recorded by D.C. Sircar (The Sakta Pithas, 1948), who cites the tradition that the temple was built by king Dharmamanikya in Saka 1423 - a year that converts to 1501 CE, though Sircar's printed equivalent '1601' is internally inconsistent; no inscription substantiates any date, and the trust records that the temple's manuscripts were destroyed.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "1896 to 1909 (present structure)",
+        "text": "The temple trust records that the present temple structure was constructed during the reign of Maharaja Radhakishore Manikya Bahadur (1896-1909); the state has managed the shrine since the Merger Agreement, with the District Magistrate of Gomati as sevait and the Chief Minister chairing the trust. The seed's 1689 fire-and-rebuild claim found no opened source and is dropped.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Diwali Mela every October to November, the temple's great annual fair",
+    "Kalyan Sagar aarti and Durga Puja observances"
+  ],
+  "visiting": {
+    "bestSeason": "October to March.",
+    "howToReach": "About 55 km south of Agartala by road; the nearest airport is Maharaja Bir Bikram Airport, Agartala.",
+    "officialUrl": "https://tripurasundari.tripura.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tripura Sundari Temple, Agartala/Matabari",
+      "url": "https://www.incredibleindia.gov.in/en/tripura/agartala/tripura-sundari-temple",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "Mata Tripura Sundari Temple Trust official site (home, history, Diwali Mela)",
+      "url": "https://tripurasundari.tripura.gov.in/",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Mata Tripura Sundari Temple Trust, Government of Tripura"
+    },
+    {
+      "title": "OpenStreetMap way 656848966 (Tripura Sundari Temple, Matabari)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/656848966",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "D.C. Sircar, The Sakta Pithas (1948), full text",
+      "url": "https://archive.org/stream/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Journal of the Asiatic Society of Bengal / Motilal Banarsidass, at archive.org"
+    },
+    {
+      "title": "Peetha Nirnaya (Sanskrit text, Tripura pitha verse; archived)",
+      "url": "https://web.archive.org/web/20150819235813/www.shaktipeethas.org/panchasat/topic196.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "archived shaktipeethas.org (Sabdakalpadruma-based edition)"
+    },
+    {
+      "title": "Bibek Debroy, The Realm of the Goddess",
+      "url": "https://openthemagazine.com/columns/the-realm-of-the-goddess",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "OPEN Magazine"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from two officials (the temple trust's own site - home, history and Diwali Mela pages - and Incredible India, re-opened), the mapped OSM temple way, and two opened primary scholarly texts: Sircar's The Sakta Pithas at archive.org and an archived Sanskrit edition of the Peetha Nirnaya carrying the Tripura verse (right foot, Tripurasundari, Tripuresha). COORDINATE UPGRADE: area locality point replaced by the mapped temple feature, with GeoNames Matarbari as locality witness - exact. CORRECTIONS: the dead Tripura Tourism source and the robot-blocked greenmesg edition are replaced by opened sources; the 1689 fire-rebuild claim found no source and is dropped, replaced by the trust's Radhakishore Manikya (1896-1909) present structure; a scholarly founder variant (Dharmamanikya, Saka 1423 = 1501 CE) is recorded in variants. The 'two lakh pilgrims' and road-distance figures from unfetchable tourism PDFs are omitted. Same-name guard: distinct from tripura-sundari-banswara; Incredible India files this temple under its Agartala URL, but the city stays Udaipur/Matabari, Gomati district.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "The sanctum is square, about 24 by 24 feet outside and 16 by 16 within, with eight-foot walls rising about 75 feet to a conical dome of the Bengal hut idiom set with seven pitchers and a flag, four corner pillars and a Buddhist-style dome. Two images of the goddess are kept inside - the larger of kasti stone, and the smaller Chhoto-Ma which tradition says the kings carried on campaign. The Kalyan Sagar lake east of the temple is home to sacred tortoises and has its own aarti.",
+  "significance": "The best-known Shakta shrine of Tripura, counted among the 51 pithas in the tradition followed by the state's official pages; Sircar dates the Peetha Nirnaya's composition to about 1690-1720 and notes that the Tripura Rajamala quotes its verse under the name Pithamala Tantra. Worship here customarily honours Vaishnava and Shakta images together.",
+  "variants": "Founder: Dhanya Manikya 1501 (trust and Incredible India) against Sircar's Dharmamanikya in Saka 1423 - the Saka year converts to 1501 CE and Sircar's printed '1601' is internally inconsistent, so the two traditions may be one; both are recorded. Bhairava: Tripuresha in the editions opened (Sircar's manuscripts also give a variant reading). The seed's dead Tripura Tourism source is replaced by the temple trust's official site; the greenmesg edition of the Peetha Nirnaya (robot-blocked) is replaced by an archived Sanskrit text, Sircar's study and a magazine treatment.",
+  "rebuilding": "The present structure belongs to the Radhakishore Manikya reign (1896-1909) per the temple trust; a complex-development scheme for the precinct was reported in September 2025. The 1689 fire-rebuild claim is unsupported by any opened source and has been removed.",
+  "ritualsNote": "Daily worship per the trust site: Mangal Arati at 4:00, Snan at 8:00, Sandhya Arati at 19:00 and Mayer Nidra at 22:00; darshan runs from about 5:00 to 21:00 in summer and 5:30 to 20:30 in winter. The trust records that animal sacrifice is offered daily except on Dashami - stated neutrally as the temple's recorded practice."
+}

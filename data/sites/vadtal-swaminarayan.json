@@ -1,0 +1,120 @@
+{
+  "id": "vadtal-swaminarayan",
+  "slug": "vadtal-swaminarayan",
+  "name": "Vadtal Swaminarayan Temple",
+  "altNames": [
+    "Vadtal Dham",
+    "Shri Swaminarayan Mandir, Vadtal"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Laxminarayan Dev",
+    "Ranchhod",
+    "Radha Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 321002336 (temple building footprint, with name and Tamil/English tags; centroid)",
+      "MandirFinder place record (22.591389, 72.873889; about 20 m, an independent directory witness)"
+    ],
+    "state": "Gujarat",
+    "city": "Vadtal, Kheda district",
+    "lat": 22.59154,
+    "lng": 72.87398,
+    "note": "The mapped OSM building and an independent directory agree within about 25 m, so the pin is exact. Vadtal village, Nadiad taluk, Kheda district, Gujarat."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Swaminarayan temple at Vadtal in Gujarat's Kheda district, consecrated in 1824 with the Laxminarayan Dev image installed by Swaminarayan himself, is the parent shrine of the Swaminarayan Sampraday's Laxmi Narayan Dev Gadi and the traditional place of the Shikshapatri's writing.",
+  "legend": [
+    {
+      "text": "The temple's own site preserves the memory of Joban Pagi, the reformed dacoit whose 'Jobanpagi ni Medi' is shown in Vadtal, in the episode of his mare Manki; the official account credits the Patidar community with the land of the Gomati lake beside the temple, while the temple plot's donation is remembered in his name.",
+      "attributedTo": "Swaminarayan Sampraday tradition, as preserved on the temple's official site"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1822 to 1824",
+        "text": "The district administration records construction from Chaitra Vikram Samvat 1878 to Kartik VS 1881, with sadhus and devotees carrying the labour and about nine lakh bricks in the base; the temple trust says the temple rose in fifteen months (a claim in tension with the VS year-span, recorded), and that Swaminarayan personally carried thirty-seven bricks, thirty-five of them placed under the Laxminarayan image's seat. Swaminarayan installed Laxminarayan Dev on 3 November 1824, the construction having been supervised by the poet-architect Brahmanand Swami.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          0
+        ]
+      },
+      {
+        "era": "1826 onward (the Gadi)",
+        "text": "Vadtal became the seat of the Laxmi Narayan Dev Gadi, the southern diocese of the Sampraday, under the dual acharyaship established by the Desh Vibhag Lekh; the first acharya was Raghuvirji Maharaj (1826 - the official table's 10 November date sits beside an internally inconsistent VS reading, recorded).",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vasant Panchami, the Shikshapatri anniversary",
+    "Fuldol (Holi) celebrated in the Gyan Baug"
+  ],
+  "visiting": {
+    "howToReach": "In Nadiad taluk of Kheda district: about 12 km from Anand railway station and 15 km from Nadiad, with buses from Ahmedabad, Vadodara and Anand; Vadodara is the nearest airport.",
+    "bestSeason": "October to March.",
+    "officialUrl": "https://vadtalmandir.org/about/view/dham"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vadtal Dham (official temple site)",
+      "url": "https://vadtalmandir.org/about/view/dham",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Shree Swaminarayan Mandir Vadtal trust"
+    },
+    {
+      "title": "Tirthrajshree Swaminarayan Temple, Vadtal",
+      "url": "https://kheda.nic.in/tourist-place/tirthrajshree-swaminarayan-temple-vadtal/",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "District Kheda, Government of Gujarat"
+    },
+    {
+      "title": "Shikshapatri (Vadtal Gadi)",
+      "url": "https://svg.org/literature/scripture/shikshapatri/",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Swaminarayan Vadtal Gadi"
+    },
+    {
+      "title": "OpenStreetMap way 321002336 (Swaminarayan Mandir, Vadtal)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/321002336",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Shri Swaminarayan Mandir Vadtal (MandirFinder)",
+      "url": "https://mandirfinder.com/temple/shri-swaminarayan-mandir-vadtal",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "MandirFinder"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the temple's own official site (opened; the dham page carries the installation, the deity arrangement, the fifteen-month build, Jobanpagi ni Medi and the aarti schedule), the Kheda district administration's page (VS-date construction record), the Vadtal Gadi's Shikshapatri page, the mapped OSM building and MandirFinder as an independent coordinate witness - exact. CORRECTIONS: the seed's 'Ranchhod' flank replaced by the official arrangement (variant recorded); 'wooden pillars' corrected to stone per the official site (variant recorded); the 2001-earthquake damage claim dropped (all dated quake sources concern Bhuj mandir); Gujarat Tourism has no Vadtal page (404 - recorded); utsav.gov.in transport error (not cited); the PM's 2024 bicentenary page 403s (not cited). NEUTRALITY: diocesan structure (Laxmi Narayan Dev Gadi, Desh Vibhag Lekh, dual acharyaship) stated factually from official sources with no branch commentary. Joban Pagi and the Shikshapatri's writing carried as attributed tradition.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "The temple rises from a lotus-shaped plinth with nine domes; the pillars carry colourful stone carving (one encyclopedic account says wooden pillars - recorded as a variant; the separate teak Sabha Mandap of VS 1925 is a later structure), and the walls bear Ramayana paintings. A dharamshala stands on the site and the Gyan Baug garden lies northwest of the gate.",
+  "significance": "One of the principal temples built in Swaminarayan's own lifetime and the headquarters of the Laxmi Narayan Dev Gadi; the Shikshapatri is traditionally held to have been written at Vadtal's Hari Mandap and is commemorated each Vasant Panchami - a tradition consistent across the Sampraday's branches, with the VS 1882 (1826 CE) reading recorded as tradition.",
+  "rebuilding": "No temple-specific rebuilding record was opened; the widely repeated 2001-earthquake damage claim belongs to the Bhuj temple, not Vadtal, and is not carried here.",
+  "ritualsNote": "Five daily aartis are kept from about 5:30 in the morning per the temple's schedule.",
+  "variants": "Deity arrangement per the official site: Laxminarayan Dev at the centre, Radha-Krishna with Harikrishna Maharaj on the right, and Vasudev, Dharmadev and Bhaktimata on the left; the 'Ranchhodrai' flanking image of encyclopedic accounts is recorded as a variant. Construction duration: 'fifteen months' (official) against the VS 1878-1881 year-span (district site); the 1824 completion is common ground. Pillars: stone (official) against wood (encyclopedic). The temple's own rail halt (Vadtal Swaminarayan, VTL) appears on the official contact page. The 2001 earthquake claim is Bhuj's, not Vadtal's."
+}

@@ -1,0 +1,144 @@
+{
+  "id": "naina-devi-bilaspur",
+  "slug": "naina-devi-bilaspur",
+  "name": "Naina Devi Temple, Bilaspur",
+  "altNames": [
+    "Naina Devi Shakti Peeth",
+    "Sri Naina Devi Ji",
+    "Mahishapeeth",
+    "Mahishalya Peeth"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Naina Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 1123949178 (the mapped temple compound, amenity=place_of_worship with landuse=religious, a 32-node polygon of roughly 540 by 320 m): centroid 31.30622, 76.53667",
+      "District Bilaspur's official page embeds a temple coordinate in its Google Maps direction link: 31.306417, 76.535818 - about 84 m north-west, an independent lineage well inside the same compound"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Naina Devi",
+    "district": "Bilaspur",
+    "lat": 31.30622,
+    "lng": 76.53667,
+    "note": "The pin is the centroid of the mapped hilltop compound, with the district page's own embedded temple point 84 m away (exact; the disclosure is that no third witness exists - the Wikipedia/Wikidata value is the same English-Wikipedia import as the record's previous town pin and is excluded as non-independent). The old pin moves 34 m north-east onto the compound centroid, resolving the old 'town coordinate, not the shrine' caveat. One OSM town node for 'Naina Devi' is misplaced about 11 km north-north-west and was rejected."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A hilltop Shakti shrine at Naina Devi town in Bilaspur district, Himachal Pradesh, standing about 1,177 m above sea level on a triangular hill above the Gobind Sagar lake, reached by road, by flights of concrete steps or by ropeway. Devotional tradition counts the shrine among the 51 Shakti Peethas as the place where Sati's eyes fell - but the classical pitha lists edited by Sircar carry no Naina Devi row in any recension (the eye limb belongs elsewhere in his corpus, and the region's classical pitha is Jalandhara), so the claim rests on modern devotional tradition, stated here as the Mansa Devi and Maya Devi records of this atlas state theirs. The temple trust's own tradition adds an older stratum: the hill is Mahishalya Peeth, where the goddess slew Mahishasura and was hailed with the cry 'Jai Maa Naina'.",
+  "legend": [
+    {
+      "text": "Sati's eyes fell on this hill - the temple trust names the hill Trikut Mountain, and one popular account specifies the right eye - giving the goddess her name, Naina, 'eyes'.",
+      "attributedTo": "Shakti Peetha tradition as told by the temple trust, Incredible India and the district administration (with the classical variance stated in the history)"
+    },
+    {
+      "text": "The trust's Puranic account, reading the Devi Bhagavata and Vamana Puranas, makes this the hill where Adishakti - worshipped by the gods on the banks of the Sutlej - slew Mahishasura and was hailed with the cry 'Jai Maa Naina': hence Mahishalya Peeth, the seat of the Mahisha-slaying, and the goddess's title Naina Mahish Mardini. A rival popular telling instead has the goddess pluck out the demon's two eyes.",
+      "attributedTo": "Temple trust's account; the plucked-eyes variant from devotional literature (the verbatim overlap of two secondary sources suggests one circulating text, not independent corroboration)"
+    },
+    {
+      "text": "A cowherd named Naina saw a royal cow pour its milk daily over a stone on the hill; the ruler dreamt of the pindi and raised the temple. The trust calls the herder an Ahir; travel literature makes him a Gujjar boy.",
+      "attributedTo": "Local tradition, via the temple trust and published accounts (the community attribution varies)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "8th century (traditional)",
+        "text": "The temple trust places 'Prince Virchand of Chanderi' here in the middle of the eighth century and credits him with raising the temple after the cow-milk discovery; travel literature gives the name as Raja Bir Chand. No inscription supports any date - the whole founding chronology stays tradition. (An 1840s renovation sometimes mentioned could not be verified in any opened source.)",
+        "confidence": "traditional",
+        "sources": [
+          3,
+          5
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The shrine is run by the Shri Naina Devi Ji Temple Trust; a ropeway and the stepped path serve the hill, and the site stands among Himachal's most visited temples.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shravan Ashtami fair",
+    "Chaitra Navratri",
+    "Ashwin Navratri"
+  ],
+  "visiting": {
+    "bestSeason": "March to October; the Navratras and Shravan Ashtami bring the heaviest crowds.",
+    "howToReach": "About 100 km by road from Chandigarh (the airport), roughly 350 km from Delhi, and 20-30 km from Anandpur Sahib (the railhead, with Kiratpur Sahib an alternative); buses run from Punjab and Himachal towns, and the ropeway serves the hill.",
+    "officialUrl": "https://srinainadevi.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Naina Devi Ji",
+      "url": "https://hpbilaspur.nic.in/tourist-place/sri-naina-devi-ji/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Bilaspur, Government of Himachal Pradesh (re-opened live: the Shaktipeeth claim, the fairs, the access - and the embedded temple coordinate used as a witness)"
+    },
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; no Naina Devi row in any recension - the eye limb belongs to Tara and Ugratara in his corpus, and Jalandhara is the region's classical pitha)"
+    },
+    {
+      "title": "Shree Naina Devi Temple",
+      "url": "https://www.incredibleindia.gov.in/en/himachal-pradesh/bilaspur/shree-naina-devi-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India: the eyes tradition, the ropeway, Navratri, timings, access)"
+    },
+    {
+      "title": "History / Mythology & Legends (temple trust site)",
+      "url": "https://srinainadevi.com/history/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Shri Naina Devi Ji Temple Trust (both the history and mythology-legends pages opened: Mahishalya Peeth, the Virchand of Chanderi founding, the Ahir cowherd, the 1,177 m elevation, the timings)"
+    },
+    {
+      "title": "Naina Devi",
+      "url": "https://en.wikipedia.org/wiki/Naina_Devi",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the right-eye variant, the Mahishapeeth plucked-eyes variant; its 2008 stampede account lacks an opened primary and stays out)"
+    },
+    {
+      "title": "Naina Devi Temple (CPREEC eco-heritage)",
+      "url": "https://ecoheritage.cpreec.org/naina-devi-temple/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "CPREEC (the Raja Bir Chand form and the 8th-century dating; the page imports Nainital lake material into the Bilaspur shrine - the conflation flagged, not followed)"
+    },
+    {
+      "title": "OpenStreetMap way 1123949178: Naina Devi temple compound",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1123949178/full",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped hilltop compound)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Re-opened the district page live (official) - which yielded an unexpected coordinate witness: the page embeds a temple-level Google Maps point 84 m from the OSM compound centroid, resolving the record's old 'town coordinate, not the shrine' weakness (exact, with the single-independent-witness disclosure). Added the temple trust's own site (official: the Mahishalya Peeth stratum, the Virchand founding, timings) and Incredible India's page, and settled the pitha question from Sircar opened in full text: no Naina row anywhere, eyes to Tara/Ugratara, Jalandhara the regional classical pitha - the claim now reads as modern devotional tradition, exactly as the atlas's Mansa and Maya records carry theirs. The founding stays traditional with the name variance recorded; the 1840s renovation, ropeway operator and 2008 stampede are left out as unverified. Failed checks recorded honestly: four web searches (all returned no results), an archive.org gazetteer search (no HP Bilaspur gazetteer available), and one contentless commercial site.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A walled hilltop compound reached by road, by concrete steps or by the ropeway from the hill base. Two lion statues flank the main gate; an old peepal tree stands in the complex; the sanctum shows Kali on the left, Naina Devi at the centre and Ganesha on the right, with a small cave shrine nearby.",
+  "significance": "One of Himachal's most visited hill shrines, drawing pilgrims from Punjab, Haryana, Delhi and beyond; its pitha standing rests on devotional tradition rather than the classical lists, and the trust also counts it among the 'nine divine powers' of Himachal.",
+  "variants": "The pitha tradition's classical verdict is stated plainly: Sircar's lists carry no Naina Devi row in any recension, the eye limb in his corpus belongs to Tara (Trinetra) and Ugratara in Bengal, and the region's classical pitha is Jalandhara - so the 51-pitha standing is modern devotional tradition (the district page itself says 51, the trust 52). Variants kept: eyes against the right eye; the trust's Mahishalya Peeth (the kill-site, 'Jai Maa Naina') against the plucked-eyes telling - noting that two secondary sources carry verbatim-identical text, one circulating account rather than independent corroboration; the cowherd an Ahir (trust) against a Gujjar (travel literature); the founder 'Prince Virchand of Chanderi' (trust) against 'Raja Bir Chand' (secondary sources). Unverified and not asserted: any 1840s renovation, the ropeway operator, the Nai-community priesthood (lead only), and the 2008 stampede (no opened primary). The CPREEC page's Nainital material (a 'Naina Lake' near the temple) is a conflation with the separate Nainital shrine and is excluded; Incredible India's own Nainital page confirms the two are distinct places.",
+  "ritualsNote": "Darshan runs about 04:00-22:00 normally, extending to roughly 02:00-24:00 through the Navratras, per the trust's timings."
+}

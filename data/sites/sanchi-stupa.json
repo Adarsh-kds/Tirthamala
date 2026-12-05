@@ -1,0 +1,149 @@
+{
+  "id": "sanchi-stupa",
+  "slug": "sanchi-stupa",
+  "name": "Sanchi Stupa (Great Stupa, Sanchi)",
+  "altNames": [
+    "Sanchi",
+    "Great Stupa of Sanchi",
+    "Stupa No. 1, Sanchi",
+    "Buddhist Monuments at Sanchi"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre listing for Buddhist Monuments at Sanchi (23 28 46 N, 77 44 23 E)",
+      "Megalithic Portal entry for Sanchi (23.4793 N, 77.7398 E)"
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Sanchi",
+    "district": "Raisen",
+    "lat": 23.4793,
+    "lng": 77.7398
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Great Stupa at Sanchi, on a hill in Raisen district of Madhya Pradesh, is a hemispherical Buddhist monument traditionally linked to the emperor Ashoka and later enlarged and enclosed by carved gateways. It stands within a hilltop group of stupas, temples and monasteries that was in use from the Mauryan period to about the 12th century CE.",
+  "legend": [
+    {
+      "text": "Buddhist tradition holds that the original Sanchi stupa was raised by Ashoka as a simple brick dome over relics of the Buddha, part of the emperor's wider act of honouring the Buddha's remains after he turned away from warfare. The account belongs to the later Buddhist narrative of Ashoka's conversion and is not documented in detail by the monument itself.",
+      "attributedTo": "Buddhist tradition about Ashoka and the relics of the Buddha"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "3rd century BCE (Mauryan period)",
+        "text": "The Archaeological Survey of India and UNESCO both place the founding of the sanctuary in the Mauryan age, when an Ashokan stupa and a polished monolithic pillar were set up on the hill. Britannica notes that Ashoka probably began the Great Stupa in the mid-3rd century BCE, so the attribution to the emperor is a scholarly likelihood rather than something stated in an inscription on the dome.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "2nd to 1st century BCE (Sunga period)",
+        "text": "In the Sunga period the original brick stupa was enlarged and given a stone facing, along with balustrades and other ornament. UNESCO dates this phase to roughly 184 to 72 BCE, and one popular account describes the dome as being expanded to nearly twice its first size.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "era": "1st century BCE or 1st century CE (Satavahana period)",
+        "text": "The four sculpted gateways, or toranas, at the cardinal directions were added under the Satavahanas (the Andhras). Sources disagree on the century: the Archaeological Survey of India says 1st century BCE, while UNESCO gives the 1st century CE. The gateways carry scenes from the life of the Buddha and from the Jataka stories.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Gupta period to about the 12th century CE",
+        "text": "Buddha images were placed facing the four entrances of the Great Stupa in the Gupta age, and temples and monasteries continued to be built on the hill. Britannica describes monasteries dating from the 4th to the 11th century, and the Archaeological Survey of India says additions went on into the 7th to 12th centuries. More than four hundred inscribed records from the site are noted in published accounts.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "notes": "The Archaeological Survey of India records ancient names of the place including Kakanaya and Bota-Sriparvata."
+  },
+  "festivals": [
+    "Buddha Purnima (May)",
+    "Dharma Chakra Day, recalling the first sermon",
+    "Sanchi music festival and Buddhist conclaves held in some years"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from November to February are the most comfortable.",
+    "howToReach": "Sanchi lies on a hill roughly 40 to 55 km from Bhopal (published distances vary), close to the town of Vidisha. Bhopal has the nearest airport and main railway junction, with road and rail links onward to Sanchi.",
+    "officialUrl": "https://whc.unesco.org/en/list/524"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Buddhist Monuments at Sanchi (World Heritage)",
+      "url": "https://asi.nic.in/pages/WorldHeritageBuddhistMonumentsatSanchi",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Buddhist Monuments at Sanchi",
+      "url": "https://whc.unesco.org/en/list/524",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Sanchi (historical site, India)",
+      "url": "https://www.britannica.com/place/Sanchi-historical-site-India",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Sanchi Stupa travel guide",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/bhopal/sanchi-stupa",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)"
+    },
+    {
+      "title": "Sanchi Ancient Temple",
+      "url": "https://www.megalithic.co.uk/article.php?sid=14505",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "The Megalithic Portal"
+    },
+    {
+      "title": "Sanchi Stupa",
+      "url": "https://en.wikipedia.org/wiki/Sanchi",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Name, state, district and deity confirmed against ASI, UNESCO and Britannica; seed was correct. Coordinates: UNESCO (23.4794, 77.7397) and Megalithic Portal (23.4793, 77.7398) agree within about 100 m; a third web coordinate page (findlatitudeandlongitude) gave 23.4873, 77.7418, about 900 m off, and was not used. Sources disagree on the century of the gateways (ASI 1st c. BCE, UNESCO 1st c. CE) and on Gupta dating, recorded in the text. Distance from Bhopal varies by source (46 to 56 km), so given as a range. Incredible India page says Cunningham restored the site; not repeated since ASI gives only 1818 rediscovery. Audit 2026-09-30: re-opened ASI, UNESCO, Britannica. Mauryan founding, 1818, gateways (ASI 1st c. BCE), Gupta images, 7th-12th c. additions, ancient names, mid-3rd c. BCE, 400+ records, 1989 confirmed. UNESCO gives about 40 km from Bhopal, so the range was widened to 40-55 km. Could not re-check: UNESCO's 1st c. CE gateway date, Sunga 184-72 BCE, Indian currency remark, festivals.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The Great Stupa is a solid hemispherical dome on a circular base, crowned by a square railed element and a mast carrying parasols. Britannica explains the design in cosmic terms, with the dome standing for the vault of heaven over the earth and the mast for the world axis. A massive stone railing encloses the monument and a path for circumambulation, and four sculpted gateways at the cardinal directions, covered in narrative relief, are among the best-known examples of early Indian sculpture. The wider complex includes smaller stupas, an assembly hall, a structure numbered Temple 40 by archaeologists, and monasteries, together with an inscribed Ashokan pillar.",
+  "rebuilding": "Published accounts agree that the site was rediscovered by Europeans in 1818 after centuries of disuse. Since then it has been studied, conserved and repaired, and it is now protected as a monument in the care of the Archaeological Survey of India. UNESCO inscribed the Buddhist Monuments at Sanchi on the World Heritage List in 1989, describing them as the oldest Buddhist sanctuary still surviving.",
+  "significance": "Sanchi is valued as one of the best-preserved groups of early Buddhist monuments in India and as a rare place where several centuries of continuous development can be read in stone. Its gateway reliefs give a detailed picture of how early Buddhists visualised the life of the Buddha, often through symbols such as the tree, the wheel and the stupa rather than a human figure. For living Buddhists it remains a pilgrimage place, and its outline appears on Indian currency.",
+  "ritualsNote": "Sanchi is now mainly a protected heritage site. Visitors and pilgrims traditionally walk clockwise around a stupa, and the monument is built with a path for this practice."
+}

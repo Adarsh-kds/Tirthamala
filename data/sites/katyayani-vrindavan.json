@@ -1,0 +1,171 @@
+{
+  "id": "katyayani-vrindavan",
+  "slug": "katyayani-vrindavan",
+  "name": "Katyayani Peeth, Vrindavan",
+  "altNames": [
+    "Uma Shaktipeeth Vrindavan",
+    "Katyayani Peeth",
+    "Vrindavana Shakti Peetha",
+    "Katyayani Temple, Vrindavan",
+    "Uma Katyayani Temple",
+    "Devi Katyayani Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Katyayani (Uma)",
+    "Bhutesha (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 7171865698 (amenity=place_of_worship, hindu; named in Russian 'Khram Katyayani'; edited 2024), reverse-geocoded to Mathura Road, Vrindavan: 27.5789043, 77.7037369 - the only numeric witness",
+      "Katyayani Trust contact page address, Keshav Ashram, Radha Bagh, Vrindaban; a Vrindavan guide places the temple by Bhaktivedanta Swami Marg at Goda Vihar/Radha Bagh, about 1 km from the station - qualitative corroboration only"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Vrindavan",
+    "district": "Mathura",
+    "lat": 27.5789,
+    "lng": 77.70374,
+    "note": "Approximate: a single numeric witness (the OSM node), with no Wikidata item and no second coordinate source extractable from any opened page; the address descriptions agree qualitatively. The previous pin was the GeoNames Vrindavan town centroid about 755 m west. Claims that the temple stands beside the Bhuteshwar Mahadev temple are unreliable: the physical Bhuteshwar Mahadev temple lies in Mathura city, about 9.5 km away; the Bhairava link is textual and traditional, not architectural adjacency."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Katyayani Peeth, also called the Uma Shakti Peeth, is a Devi temple in the Radha Bagh quarter of Vrindavan, Mathura district, Uttar Pradesh. Pitha-list tradition counts it the Braj seat among the 51 Shakti Peethas, where Sati's hair is said to have fallen, with the goddess Uma - worshipped here as Katyayani - and Bhutesha as Bhairava. The present white-marble temple was consecrated in 1923 by Swami Keshavanandaji and unusually enshrines the five sampradayas together.",
+  "legend": [
+    {
+      "text": "The Pithanirnaya lists Vrindavana among the pithas where Sati's hair-tresses (keshajala) fell, with the goddess Uma - worshipped here as Katyayani - and the Bhairava Bhutesha. Popular lists add the hair-ornament, the chudamani.",
+      "attributedTo": "Pithanirnaya (Mahapithanirupana), row 32, per Sircar's 1948 tabulation; temple tradition"
+    },
+    {
+      "text": "The gopis of Vrindavan are said to have worshipped Katyayani at this Peethsthan on the Yamuna's bank, praying for Krishna as their husband - the Katyayani Vrat of the Bhagavata Purana.",
+      "attributedTo": "Katyayani Trust history page, citing the Srimad Bhagavatam; Vrindavan guide tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "17th-18th century (text)",
+        "text": "The Pithanirnaya, the pitha-list that names Vrindavana with Uma and Bhutesha, was composed in eastern India after Krishnananda Agamavagisa's Tantrasara and before 1752, when Bharatacandra used it; Sircar also lists the same hair/Uma/Bhutesha complex as an unplaced upapitha.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1923",
+        "text": "Swami Keshavanandaji, said to have been directed to Vrindavan to locate the ancient Peethsthan, consecrated the main Katyayani temple on the Magh full moon of February 1923; an ashtadhatu idol cast at Kumartoli in Calcutta was installed by pandits from Bengal and Varanasi. One guide notes a 1929 variant date.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "era": "2020",
+        "text": "New murtis of Ganesha and Jagatdhatri, sculpted in Jaipur, were installed on 30 November 2020.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri (Chaitra and Ashvin), with two Durga Utsavs, Shatchandi Path and yajnas",
+    "Katyayani Vrat (Margashirsha and Navratri)",
+    "Krishna Janmashtami, Basant Panchami, Holi and Diwali"
+  ],
+  "visiting": {
+    "howToReach": "In Vrindavan off the Mathura Road side near Radha Bagh and Goda Vihar, about 1 km from Vrindavan station and about 13 km from Mathura Junction, with autos and e-rickshaws available.",
+    "officialUrl": "https://www.katyayanipeeth.org.in"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (full text)",
+      "url": "https://archive.org/download/in.ernet.dli.2015.367514/2015.367514.The-Sakta_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass reprint (via Internet Archive)"
+    },
+    {
+      "title": "Katyayani Trust: History of the Devi Peeth",
+      "url": "https://www.katyayanipeeth.org.in/untitled-cm9q",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Katyayani Trust (the temple's own trust)"
+    },
+    {
+      "title": "Katyayani Trust: Temple",
+      "url": "https://www.katyayanipeeth.org.in/untitled-c8de",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Katyayani Trust"
+    },
+    {
+      "title": "Katyayani Trust: Contact",
+      "url": "https://www.katyayanipeeth.org.in/contact",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Katyayani Trust (address: Keshav Ashram, Radha Bagh, Vrindaban)"
+    },
+    {
+      "title": "Katyayani Peeth (temple page)",
+      "url": "https://www.srimandir.com/en/temples/katyayani-peeth",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Sri Mandir (devotional)"
+    },
+    {
+      "title": "Katyayani Peeth Vrindavan | Uma Mandir",
+      "url": "https://www.templepurohit.com/hindu-temple/katyayani-peeth-vrindavan-uma-mandir/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TemplePurohit"
+    },
+    {
+      "title": "Katyayani Peeth guide (Experience My India)",
+      "url": "https://www.vrindavanmathuraguide.com/mathura-vrindavan-temples/katyayani-peeth-temple",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Vrindavan Mathura Guide"
+    },
+    {
+      "title": "OpenStreetMap node 7171865698: Khram Katyayani (Katyayani temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7171865698",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Shakta pithas",
+      "url": "https://en.wikipedia.org/wiki/Shakti_Pitha",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Sircar's The Sakta Pithas in full OCR (primary: the Pithanirnaya tabulation row 32 - Vrindavana, keshajala/kesha, Uma/Katyayani, Bhutesha - plus the 17th-18th-century dating of the list and the duplicate upapitha entry), and the temple trust's own site across three pages (official: the hair-fell-in-Braj claim, the gopis' Katyayani Vrat, the February 1923 Magh-purnima consecration by Swami Keshavanandaji, the Calcutta-cast ashtadhatu idol, the five-sampradaya arrangement, the Navratri utsavs, the 2020 murtis, the Radha Bagh address), supported by TemplePurohit and a Vrindavan guide as secondaries. The seed's greenmesg primary could not be re-opened (bot wall) and is replaced by Sircar's own tabulation - a stronger source; the greenmesg-era identification is retained as prior record context. Key disambiguation: web claims of adjacency to Bhuteshwar Mahadev are unreliable (the physical Bhuteshwar temple is in Mathura city, 9.5 km away); the Bhairava connection is textual, and this is stated. The Mathura district tourist list does not include the temple - a negative official finding recorded honestly. Coordinates: single numeric witness (OSM node on Mathura Road), so approximate with the limitation disclosed; the pin moves about 755 m from the town centroid to the shrine's quarter. The part-of relation to the Vrindavan town record is unchanged.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A white-marble temple with black-stone pillars and golden lion statues (the goddess's mount) at the entrance steps, in a style described as Rajasthani, its pillars carrying verses. Unusually it enshrines the five sampradayas together - Katyayani (Shakta), Chandra Shekhar Shiva (Shaiva), Lakshmi-Narayan (Vaishnava), Ganesha (Ganapatya) and Surya (Saurya) - besides Jagatdhatri Devi, and displays ten oil paintings of the Maha Avatars.",
+  "related": [
+    {
+      "siteSlug": "vrindavan",
+      "relation": "part-of",
+      "note": "Temple within the Vrindavan town record."
+    }
+  ],
+  "variants": "Within Sircar's manuscripts the body part reads keshajala or kesha (hair-tresses or hair), the goddess Uma or Katyayani, and the Bhairava Bhutesha or Krishnanatha; the place-name variant 'Umavana' appears in the OCR and needs verification before assertion; popular lists add the chudamani (hair-ornament). Sircar additionally lists the identical hair/Uma/Bhutesha complex as an unplaced upapitha, and the Kalika Purana's early four-pitha scheme pairs Katyayani with Odra (Puri) - a different, earlier association. The founding is dated 1923 by the trust and most guides, with a 1929 variant in one guide. Spelling variants: Bhotesh, Bhutesh, Bhuteshwar; Vrindaban, Vrindavana. Not the Mithila Uma peetha (left shoulder, Mahodara) - the separation stands.",
+  "significance": "Regarded as Braj's principal Shakti Peeth, where Shakta worship and Krishna-bhakti meet: the gopis' Katyayani Vrat links the goddess to Krishna, unmarried girls still keep the vrat here for a good marriage, and the daily Durga Saptashati (Chandi Path) recitation continues.",
+  "ritualsNote": "The temple opens about 7 a.m. and the morning session closes after the noon aarti (roughly 7-12); reported evening darshan hours vary by season and source (roughly 4-8 p.m.), and photography is reportedly not allowed."
+}

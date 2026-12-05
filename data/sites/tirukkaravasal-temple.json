@@ -1,0 +1,130 @@
+{
+  "id": "tirukkaravasal-temple",
+  "slug": "tirukkaravasal-temple",
+  "name": "Tirukkaravasal Kannayiranathar Temple",
+  "altNames": [
+    "Tirukkarayil",
+    "Thirukaravasal",
+    "Thirukkaravasal",
+    "Tirukkarayil (Tevaram form)",
+    "Kannayiranathar Temple",
+    "Kannayiramudayar Temple",
+    "Thiyagaraja Swami Temple, Thirukkaravasal"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Kannayiranathar)",
+    "Parvati (Kailasanayaki)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox",
+      "TN Temples Project",
+      "OpenStreetMap node 10959699567 (village point ~45 m, corroboration)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tirukkaravasal",
+    "district": "Tiruvarur",
+    "lat": 10.6688,
+    "lng": 79.6526,
+    "note": "Tirukkaravasal village on the Tiruthuraipoondi road, about 12-13 km south of Tiruvarur."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Tirukkaravasal near Tiruvarur is the Shiva temple of Kannayiranathar, a Tevaram shrine of Sambandar and the first of the seven Sapta Vidanga temples, whose Somaskanda bears the name Adi Vidangar with the Kukkuda dance.",
+  "legend": [
+    {
+      "text": "Indra, aided by the Chola king Muchukunda against the demon Valasura, offered him six copies of the original Somaskanda to test his judgement; Muchukunda picked the true image by the scent of the senkazhuneer flower, and all seven were set up in seven temples, this shrine's being the Adi Vidangar whose dance is Kukkuda. The two tanks are explained by Brahma bathing off a curse at the Brahma Tirtha and the serpent Adisesha regaining his sight at the Sesha Tirtha.",
+      "attributedTo": "Sapta Vidanga sthala purana as recorded by the HR&CE and TN Temples Project pages"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Tevaram era",
+        "text": "Sambandar's hymn for Tirukkarayil stands in the second Tirumurai (padigam 2.15, eleven verses in the Indalam mode opening 'Neerana neel sadai'), making the temple a Paadal Petra Sthalam; Dinamani counts it the 183rd shrine of the Tevaram canon, and Appar attributions found in directories are unsupported by the opened corpus.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Chola period",
+        "text": "The stone temple is described as Chola in date; the HR&CE inscription page for this temple is empty, and 'Pandya additions' remain unverified.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Visakam brahmotsavam"
+  ],
+  "visiting": {
+    "howToReach": "About 12-13 km south of Tiruvarur on the Tiruthuraipoondi road, with buses from both towns.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14477"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Thiyagaraja Swami Temple, Thirukkaravasal (HR&CE, index/history/inscription/consecrated, TM014477)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14477",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Tevaram, 2nd Tirumurai part 1 (padigam 2.15, Tirukkarayil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0157.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tirukkaravasal Kannayiranathar temple (feature)",
+      "url": "https://www.dinamani.com/religion/parigara-thalangall/2021/jul/30/thirukaravasal-kannyiranathar-temple-3669695.html",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Dinamani"
+    },
+    {
+      "title": "Kannayira Nathar, Tirukaravasal, Tiruvarur",
+      "url": "https://tntemplesproject.in/2018/12/26/kannayiranathar-tirukaravasal-tiruvarur/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "OpenStreetMap node 10959699567 (Thirukkaravasal village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/10959699567",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Kannayariamudayar Temple, Thirukkarayil",
+      "url": "https://en.wikipedia.org/wiki/Kannayariamudayar_Temple,_Thirukkarayil",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM014477: the register names kannayeranathar and kailasa nayagi; the inscription and consecration subpages are empty, disclosed), the Tevaram e-text itself (padigam 2.15 identified in Project Madurai's index, with Dinamani quoting the same hymn and naming the Kukkuda dance), and the TN Temples Project page. All fourteen Project Madurai Tevaram files were swept for name variants with only this padigam matching; Sambandar stands alone and Appar attributions are excluded. Coordinates: Wikipedia, TN Temples Project and the OSM village node agree within about 50 m — exact kept. SEED CORRECTIONS: the festivals are replaced (Vaikasi Visakam per Dinamani; the seed's Maha Shivaratri and Margazhi Thiruvathirai were unattested); 'five-tiered gopuram' is contradicted (no rajagopuram; a three-tier gopuram at the second entrance); 'Pandya additions' left unverified; the Kukkuda dance of the Adi Vidangar, which the seed recorded as unconfirmed, is now attested from two opened sources; the 'seyonriya nayanar' epithet is unverified and dropped. Honest negative: S. R. Balasubrahmanyam's Later Chola Temples full text was unreachable (archive.org search-inside failed three times).",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Dravidian temple without a rajagopuram: a three-tier gopuram stands at the second entrance. The sanctum's Chandrasekhara is carved fully in the round rather than in relief, the Dakshinamurti shows the kundalini coiled atop his head, and Mahalakshmi faces three Bhairavas; a four-legged standing Nandi and an armoured flagstaff complete the court.",
+  "significance": "First of the seven Sapta Vidanga shrines of the Tiruvarur belt (with Tiruvarur, Tirunallar, Nagapattinam, Tirukkuvalai, Tiruvaimur and Vedaranyam by Dinamani's list), the temple is also a parikara, remedy, shrine whose Sesha Tirtha full-moon ablution is sought for eye ailments.",
+  "variants": "Wikipedia still files the village under Nagapattinam district from before the split; the HR&CE header and the TN Temples Project place it in Tiruvarur district, which is used here. The Tevaram name is திருக்காறாயில் (Tirukkarayil), from which the modern Tirukkaravasal descends.",
+  "rebuilding": "The temple is administered by the HR&CE Department, whose register records Vidangar abhishekam six days a year; the consecration page carries no dated renovations.",
+  "ritualsNote": "Six daily pujas are observed; pradosham, full-moon, Sankatahara Chaturthi and Kalashtami Bhairava worship are listed by Dinamani."
+}

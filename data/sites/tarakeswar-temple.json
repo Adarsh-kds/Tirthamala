@@ -1,0 +1,180 @@
+{
+  "id": "tarakeswar-temple",
+  "slug": "tarakeswar-temple",
+  "name": "Tarakeswar Temple",
+  "altNames": [
+    "Baba Taraknath",
+    "Taraknath Temple",
+    "Tarakeswarnath Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Taraknath, Tarakeswar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 11662866903 'tarakeswar Shiva temple' (22.8854459, 88.0175560; place_of_worship, single local mapper edit 2024, independent of Wikipedia)",
+      "Wikipedia Taraknath temple infobox (22.8854, 88.0176), about 5-10 m apart"
+    ],
+    "state": "West Bengal",
+    "city": "Tarakeswar",
+    "district": "Hooghly",
+    "lat": 22.88545,
+    "lng": 88.01756,
+    "note": "The pin moves about 15 m north-east onto the mapped shrine node; the former point was a precinct estimate. The town-article coordinate is town-level and is not counted."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Baba Taraknath Temple at Tarakeswar in Hooghly district, West Bengal, enshrines a swayambhu (self-manifested) Shiva linga in an atchala temple of the classic Bengali form — four sloping roofs over the sanctum, a natmandir hall in front — and stands among the most important Shaiva pilgrimage centres of eastern India. Its Shravan-month walking pilgrimage, in which devotees carry Ganges water on foot some 35-40 kilometres from the Bhagirathi ghats at Baidyabati to pour over the linga, is one of Bengal's largest annual religious gatherings; the municipality estimates 1.5 to 2 million pilgrims a year.",
+  "legend": [
+    {
+      "text": "A herdsman named Mukunda Ghosh noticed one of his cows spontaneously shedding its milk over a stone in a dense forest; the stone proved to be a self-manifested Shiva linga. The local chieftain Raja Vishnu Das and his brother Bharamalla tried to dig the linga out, but it appeared bottomless (anadi), so they built a temple over it instead. The gazetteer notes the motif is common all over India.",
+      "attributedTo": "Local tradition recorded in the West Bengal District Gazetteers (Hooghly, 1972), following the settlement records"
+    },
+    {
+      "text": "A parallel version names the zamindar Rao Bharamalla alone — a Rajput whose father had come from Udaipur in Man Singh's train — and says Shiva appeared in Bharamalla's dream commanding the temple's building.",
+      "attributedTo": "Local tradition as reported in the Wikipedia temple article (uncorroborated by the opened official and scholarly sources)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "17th century",
+        "text": "A Shaiva centre at Tarakeswar predates the present temple: the place is mentioned in the Sivayana of Ramkrishna Das, an author who flourished in the first half of the seventeenth century. The Wikipedia article's estimate of an original temple in 1634 is uncorroborated and may reflect this early literary attestation.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "1729",
+        "text": "In a deed of 1729 the zamindar Bharamalla — brother and successor of Vishnu Das, of a Chhatri family settled at Baligari around the close of the seventeenth century — gifted rent-free lands to Taraknath and appointed the Dashanami sannyasi Mayagiri Dhumrapan as the first mohant of the Tarakeswar math. Official websites of the district and state tourism treat 1729 as the temple's construction date, and the municipality's 'about 280 years ago' agrees to a generation; the deed is the earliest firmly dated milestone in the shrine's documented history, though the deed itself was not seen.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          0,
+          1
+        ]
+      },
+      {
+        "era": "18th to 19th century",
+        "text": "The present atchala temple is attributed by the 1972 gazetteer to Gobardhan Rakshit of Paful-Sandhipur near Sealghala (one account dates this rebuilding to 1739), and the natmandir to Chintamani De of Howrah; the Wikipedia article adds Bardhaman-royal renovations of 1744 and 1800 and dates the natmandir to 1874 — dates not found in other opened sources and carried as traditional.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          7
+        ]
+      },
+      {
+        "era": "1824 to 1873",
+        "text": "The mohants repeatedly attracted scandal: Srimanta Giri was sentenced to death in 1824 for murder, and in 1873 the 'Tarakeswar affair' — the liaison between mohant Madhavchandra Giri and Elokeshi, young wife of the Calcutta printer Nabinchandra Banerji — ended with Nabin beheading her on 27 May 1873. The trials sent Nabin to imprisonment for life (sources differ on the sentence's form) and the mohant to three years with a fine; the affair became a sensation of Bengali print, theatre and Kalighat painting. Wikipedia's temple article gives 1874 for the affair — possibly the appeal year; the V&A, British Library-sourced essay and gazetteer all give 1873, which is adopted.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "era": "1924",
+        "text": "A satyagraha against mohant Satish Giri — supported by Chittaranjan Das, Subhas Chandra Bose and Swami Viswananda — and a suit in the court of the District Judge, Hooghly resulted in a verdict that the math was a public endowment managed by a committee of public and government representatives, with the mohant reduced to a removable executive head.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shravani Mela — the Mondays of Shravan (July-August), the great walking-pilgrimage season",
+    "Maha Shivaratri (February-March)",
+    "Gajan with Neel Puja, five days ending on Chaitra Sankranti (mid-April)",
+    "Annakut (Karttik) and the Dol of Lakshmi-Narayan (per the gazetteer)"
+  ],
+  "visiting": {
+    "bestSeason": "Year-round; the peak pilgrimages are Shravan Mondays, Shivaratri and Gajan — very crowded; winter suits a quiet visit.",
+    "howToReach": "Tarakeswar is about 58 km from Kolkata by rail on the Howrah line, with frequent Howrah-Tarakeswar local trains; the temple is roughly 500 m from the station beside the Arambagh-Tarakeswar road. Buses run from Dharmatala (Esplanade), Howrah and Chinsurah; Netaji Subhas Chandra Bose International Airport is about 61 km by cab. The state tourism department's Nataraj tourist lodge and a municipal guest house stand near the temple."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Baba Taraknath Temple (tourist place)",
+      "url": "https://hooghly.nic.in/tourist-place/baba-taraknath-temple/",
+      "type": "official",
+      "publisher": "District Administration Hooghly, Government of West Bengal",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tarakeshwar (religious tourism destination)",
+      "url": "https://wbtourism.gov.in/Religious%20Tourism/details?template_id=1&id=63d8d6d86327ed072c056a32",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of West Bengal",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tarakeswar Shrabani Mela — Introduction (archived official page)",
+      "url": "https://web.archive.org/web/2026id_/https://tarakeswarshrabanimela.wb.gov.in/Introduction",
+      "type": "official",
+      "publisher": "Tarakeswar Development Authority & District Administration Hooghly",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tarakeswar Municipality",
+      "url": "http://www.tarakeswarmunicipality.in/",
+      "type": "official",
+      "publisher": "Tarakeswar Municipality, Government of West Bengal",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Gazetteer of India, West Bengal: Hooghly (A. K. Banerji, State Editor, 1972)",
+      "url": "https://archive.org/details/dli.bengal.10689.18246",
+      "type": "primary",
+      "publisher": "West Bengal District Gazetteers, Government of West Bengal (archive.org scan)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Elokeshi and Madhavchandra Giri the Mahant (Kalighat painting, c. 1880)",
+      "url": "https://collections.vam.ac.uk/item/O71403/elokeshi-and-madhavchandra-giri-the-painting-unknown/",
+      "type": "secondary",
+      "publisher": "Victoria and Albert Museum",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Art and drama on a 19th-century Bengal scandal (16 June 2020)",
+      "url": "https://scroll.in/article/963576/art-and-drama-on-a-19th-century-bengal-scandal-reveal-the-gender-and-sexual-politics-of-the-time",
+      "type": "secondary",
+      "publisher": "Scroll.in (first published on the British Library's Early Indian Printed Books blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Taraknath temple",
+      "url": "https://en.wikipedia.org/wiki/Taraknath_temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 11662866903 (tarakeswar Shiva temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/11662866903",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). Four distinct government publishers opened (Hooghly district, WB Tourism, the mela portal via Wayback id_ after two 503s, the municipality) plus the 1972 District Gazetteer at archive.org as the scholarly-archival spine, and the V&A/British Library chain for the 1873 trial. KEY RESOLUTION: 1729 is documented as Bharamalla's endowment deed and first-mohant appointment (gazetteer, citing the deed — deed itself not seen, disclosed), which official sites use as the construction date; 1634 uncorroborated; 1739/1744/1800/1874 single-source and traditional. The seed's Jyotirlinga question resolved per the stated condition — WB Tourism (official) DOES assert it, but no scholarly source corroborates and standard lists exclude Tarakeswar: recorded in variants as an attributed claim of that department, never as identity. Nabin's sentence reported variously (transportation/life) — not asserted beyond 'imprisonment'. Wikipedia's '10 million' Shravan figure is citation-needed and rejected; municipality's 15-20 lakh/yr carried. Coordinates: exact — OSM node (independent local mapper) and the Wikipedia infobox agree within about 10 m. Honest gaps: McCutchion's Brick Temples of Bengal not found on archive.org; the Peter Lang pilgrimage chapter and O'Malley's 1912 gazetteer unreachable — follow-up reading, not cited.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Bengal atchala temple: a sanctum with the form's signature four sloping roofs, preceded by a natmandir congregational hall with extended galleries. The walled complex holds subsidiary shrines to Kali and Lakshmi-Narayan, and the Dudhpukur tank to the north, whose waters devotees believe fulfil wishes and possess medicinal properties; folklore dates the tank to the 1729 construction era.",
+  "significance": "The 1972 district gazetteer calls Tarakeswar a major place of Hindu pilgrimage in eastern India, and documents its institutional weight: the shrine's mohant traditionally headed a regional assembly of Dashanami mohants, and its nineteenth- and twentieth-century legal history — from the 1873 'Tarakeswar affair' trial to the 1924 satyagraha that converted the math into a court-supervised public endowment — made it a landmark in the religion-and-law history of colonial Bengal. The tank Dudhpukur ('milk pond') beside the temple is credited with wish-fulfilling and medicinal waters.",
+  "ritualsNote": "Pilgrims come through the year, especially on Mondays. In Shravan (mid-July to mid-August) 'jal jatris' walk roughly 35-40 kilometres, much of it barefoot, carrying Ganges water in pots slung from a pole — collected chiefly after a bath at Nimai Tirtha Ghat, Baidyabati — to pour over the Taraknath linga; bathing in Dudhpukur is believed to fulfil wishes. During Chaitra, devotees of the Gajan observance take temporary sannyasa in saffron clothes, fasting by day.",
+  "variants": "Founding-date variance, stated not resolved: 1729 (official sites and the gazetteer's deed date), 1634 (Wikipedia only, uncorroborated — likely a conflation with the early-17th-century Sivayana attestation) and 1739 (present structure, single source). Jyotirlinga claim: West Bengal Tourism's page asserts the shrine is 'considered among one of the 12 abodes of Lord Shiva or the Jyotirlinga temples in India' — recorded here as that department's attributed claim only; no opened scholarly source makes it and Tarakeswar appears in no standard enumeration of the twelve. Minor unresolved variances: the 1873 affair (V&A, British Library essay, gazetteer) vs Wikipedia's 1874; the railway's inauguration 1884 (municipality) vs 1885 (Wikipedia).",
+  "rebuilding": "The structure seen today is the eighteenth-century rebuilding attributed to Gobardhan Rakshit (1739 per one account), with later renovations attributed to the Maharajas of Bardhaman (1744, 1800 — single-source dates), a nineteenth-century refurbishment of Dudhpukur, and the natmandir by Chintamani De of Howrah (1874 per one account). These specific dates rest largely on single published accounts and are carried as traditional."
+}

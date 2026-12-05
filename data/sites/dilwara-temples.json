@@ -1,0 +1,144 @@
+{
+  "id": "dilwara-temples",
+  "slug": "dilwara-temples",
+  "name": "Dilwara Jain Temples, Mount Abu",
+  "altNames": [
+    "Delwada",
+    "Dilwara Jain Temples",
+    "Delwara (Mount Abu)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Adinatha (Rishabhanatha)",
+    "Neminatha",
+    "Parshvanatha",
+    "Mahavira"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (24 36 33.5 N, 72 43 23 E)",
+      "Consistency check against Mount Abu town centre (24.5925 N, 72.7083 E); the distance of about 2 to 2.5 km from the town could not be re-checked on the official pages"
+    ],
+    "state": "Rajasthan",
+    "city": "Dilwara, Mount Abu",
+    "district": "Sirohi",
+    "lat": 24.6093,
+    "lng": 72.723,
+    "altitudeM": 1200,
+    "note": "Mount Abu stands at about 1,220 m. Not to be confused with the village of Delwara in Rajsamand district."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Five marble Jain temples on the wooded plateau of Mount Abu in Rajasthan, built between the 11th and 16th centuries and famed for the delicacy of their carving, especially in the Vimal Vasahi and Luna Vasahi.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "11th century: Vimal Vasahi",
+        "text": "The oldest temple of the group, the Vimal Vasahi, is dedicated to Adinatha, also called Rishabhanatha, the first Tirthankara. The temple trust names the builder as Vimal Shah, a minister of the Chaulukya (Solanki) ruler Bhima of Gujarat. Published accounts differ on the date, giving 1031 CE in one and 1026 CE in another.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "13th century: Luna Vasahi",
+        "text": "The Luna Vasahi, dedicated to Neminatha, the 22nd Tirthankara, was built in 1230 by the brothers Vastupala and Tejpal (Tejahpala), ministers of the Vaghela rulers of Gujarat. A collection held by the University of Notre Dame's architecture library, which reproduces a c. 1910 photograph, describes it as following the pattern of the Vimala Vasahi but with a greater variety and density of sculptural ornament.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3,
+          5
+        ]
+      },
+      {
+        "era": "14th to 16th century: the later temples",
+        "text": "The other three temples are later. The Pittalhar, holding a large brass image of Adinatha, is credited to Bhima Shah, a minister of a Gujarat ruler; one published account gives its date as between 1316 and 1432. The three-storeyed Parshvanatha temple, dedicated to the 23rd Tirthankara, was built in 1458 to 1459 by Sangvi Mandlik according to the trust. The Mahavira temple, dedicated to the 24th Tirthankara, was completed in 1582 according to the trust and published accounts.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      }
+    ],
+    "notes": "Dates of the later temples come from the trust and encyclopaedic summaries; no inscription was read directly."
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "Mount Abu stands at about 1,200 m and is cooler than the plains; the Ministry of Tourism gives January as the coolest month and May as the warmest, and roughly October to March is generally the most comfortable time.",
+    "closedSeason": "Not seasonally closed; entry arrangements are set by the trust.",
+    "howToReach": "The temples lie about 2 to 2.5 km from Mount Abu town on the Aravalli hills. The nearest railway station is Abu Road, about 28 to 32 km below the hill, and the nearest airport is Udaipur, some 165 to 176 km away.",
+    "officialUrl": "https://www.dilwarajaintemple.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Dilwara Jain Temples (official site)",
+      "url": "https://www.dilwarajaintemple.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Kalyanji Parmanandji Pedhi, Sirohi"
+    },
+    {
+      "title": "Dilwara Jain Temple, Mount Abu, Sirohi",
+      "url": "https://www.kppedhi.org/dilwara-jain-temple-mount-abu-sirohi/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Seth Shri Kalyanji Parmanandji Pedhi, Sirohi"
+    },
+    {
+      "title": "Dilwara Jain Temples - Mount Abu, Rajasthan",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/mount-abu/dilwara-jain-temples",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Dilwara Temple Complex: Luna Vasahi Temple: Distant view of the temple complex",
+      "url": "https://marble.nd.edu/item/xg94hm54093",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Architecture Library, Hesburgh Libraries, University of Notre Dame"
+    },
+    {
+      "title": "Dilwara Jain Temple, Mount Abu",
+      "url": "https://www.mountabu.com/tourist_attractions/dilwara_jain_temple.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "mountabu.com"
+    },
+    {
+      "title": "Dilwara Temples",
+      "url": "https://en.wikipedia.org/wiki/Dilwara_Temples",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Mount Abu",
+      "url": "https://en.wikipedia.org/wiki/Mount_Abu",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official: the Pedhi's two websites and the Ministry of Tourism entry; secondary: Notre Dame architecture library record for the Luna Vasahi; Wikipedia and mountabu.com as leads. Coordinates come from Wikipedia only for the exact point; they were checked for consistency against the stated distance of 2 to 2.5 km from Mount Abu town, so accuracy is approximate. No inscription or ASI text was read. Seed deities listed only Adinatha and Neminatha; all five temples and their Tirthankaras are now listed. AUDIT 2026-09-30: Checked both trust sites, Incredible India, Notre Dame record, mountabu.com, Wikipedia. Luna Vasahi 1230, Parshvanatha 1458-59, Mahavira 1582, deities, Pedhi all supported. Corrected: Ministry of Tourism page does not name Vimal Shah or 1031 (trust does; 1031 from mountabu.com, Wikipedia says 1026); Pedhi second site says 11th-13th century (variants fixed); removed Wikipedia named in reader-facing prose; Arasuri marble now attributed to a tourist site. Could not re-check: 2 to 2.5 km distance on an official page.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "All five temples are built and carved in white marble. The trust describes ornate domes, intricate mandapas (pillared porches), gold-leaf work on ceilings and circular bands of 72 Tirthankara figures, and the Ministry of Tourism singles out lotus-patterned ceilings, filigree-like carving and scenes from Jain teaching; the Luna Vasahi is renowned for the richness of its ceilings. The Notre Dame collection notes stone screens in the cloister walk and the sculpted main dome of the Luna Vasahi. Published accounts name the Rang Mandap (the main hall of the Vimal Vasahi) and the Hathishala, the elephant hall. A tourist information site adds that the marble was carried up to the plateau from the Arasuri hills near Ambaji; this was not confirmed in an official source. The Ministry of Tourism notes that the work is often compared for its refinement with the Taj Mahal.",
+  "rebuilding": "The temples have been maintained and repaired over the centuries by Jain donors. Today they are administered by the Seth Kalyanji Paramanandji Pedhi of Sirohi, a Jain trust, which also runs a dharamshala and dining hall for pilgrims.",
+  "significance": "The Dilwara temples are among the most celebrated Jain temples of western India. The Ministry of Tourism describes them as among the finest of Rajasthan's Jain temples, and the trust says they are known the world over for their extraordinary architecture. Jain devotees come to worship the Tirthankaras here, and the temples also draw visitors from other faiths who come to see the carving. The patrons named for the earlier temples, Vimal Shah and the brothers Vastupala and Tejpal, were ministers of the rulers of Gujarat, which places the site in the history of medieval Gujarati Jain patronage.",
+  "ritualsNote": "The temples are living places of Jain worship. The Ministry of Tourism states that the morning is reserved for Jain devotees to worship and that visitors from other faiths are admitted later in the day; cameras, mobile phones and leather goods are not allowed inside and shoulders and knees must be covered. Visitors should check current arrangements with the trust.",
+  "variants": "The Ministry of Tourism groups the Vimal Vasahi and Pittalhar under Adinatha, while the trust lists the Vimal Vasahi as dedicated to Adinatha (Rishabhadeva) and the Pittalhar to Rishabhadeva, which are two names for the same first Tirthankara. Dates for the Pittalhar vary (1316 to 1432 in one account) the trust's main site and the Ministry of Tourism give the complex as built between the 11th and 16th centuries, while the Pedhi's second site says 11th to 13th century; the Vimal Vasahi date is given as 1026 or 1031."
+}

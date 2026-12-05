@@ -1,0 +1,140 @@
+{
+  "id": "girijatmaj-lenyadri",
+  "slug": "girijatmaj-lenyadri",
+  "name": "Girijatmaj Temple, Lenyadri",
+  "altNames": [
+    "Girijatmaj Ganpati",
+    "Girijatmaj Vinayak",
+    "Lenyadri Ganpati Temple",
+    "Girijatmaja Temple",
+    "Ganesh Lena, Cave 7"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Girijatmaj)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named Girijatmaj Ashtavinayak Ganpati place-of-worship feature, OpenStreetMap node8697407771, acquired through https://mapcarta.com/N8697407771 : 19.24339,73.88728. Identifies the temple rather than the whole hill or a generic cave entrance.",
+      "Bhakti Bharat's actual named temple entry publishes 19.2434595,73.8873103, https://www.bhaktibharat.com/mandir/lenyadri-ganapati-temple . It is close to the OSM temple point, but its original survey or mapping-provider provenance is unknown; agreement is not proof of two independent surveys."
+    ],
+    "state": "Maharashtra",
+    "city": "Lenyadri, near Junnar",
+    "district": "Pune",
+    "lat": 19.24339,
+    "lng": 73.88728,
+    "note": "Approximate reference for the Girijatmaj shrine in Cave 7 of the Lenyadri group. Other caves, the hill and the facilities at its foot are separate features; this point is not a surveyed visitor entrance."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Girijatmaj at Lenyadri is a living Ganesha shrine within Cave 7 of a Buddhist rock-cut monastic group north of Junnar. The temple belongs to the Ashtavinayak pilgrimage tradition and is approached by a substantial flight of hillside steps.",
+  "legend": [
+    {
+      "text": "The temple tradition tells of Parvati performing twelve years of penance here to obtain Ganesha as her son. He is revered as Girijatmaj, the son of Girija, a name of Parvati. Devotees regard the sacred form as self-manifested. This account expresses the shrine's religious identity rather than the archaeological date of the cave.",
+      "attributedTo": "Shree Lenyadri Ganpati Devasthan Trust's local tradition, also described by Maharashtra Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early centuries CE",
+        "text": "The Archaeological Survey of India places the Lenyadri group broadly in the first to third centuries CE. Vidya Dehejia's archaeological study proposes around 90–100 CE for the excavation of the Ganesha Lena vihara and adjoining main chaitya, using architectural and palaeographic evidence. These dates concern Buddhist excavation, not the beginning of Ganesha worship.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Later conversion, date unestablished",
+        "text": "ASI records that two central cells in the rear wall were joined to accommodate the Ganesha shrine. The sources checked do not establish when this change or the first consecration occurred.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhadrapada Ganesh Chaturthi",
+    "Magha Ganesh Jayanti",
+    "Sankashti Chaturthi"
+  ],
+  "visiting": {
+    "howToReach": "Approach through Junnar in Pune district and continue to the foot of Lenyadri hill. Visiting the shrine requires a long stair climb. Consult the Devasthan Trust for current access arrangements and distinguish the hilltop temple from accommodation and services below.",
+    "officialUrl": "https://shreelenyadriganpati.com/en/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Lenyadri Group of Caves, Junnar: archived ASI monument description",
+      "url": "https://web.archive.org/web/20090410125940/http://asi.nic.in/asi_monu_tktd_maha_junnarcaves.asp",
+      "type": "primary",
+      "publisher": "Archaeological Survey of India; 10 April 2009 archived capture",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Early Buddhist Rock Temples, conclusions on Lenyadri, printed pp180-181",
+      "url": "https://pahar.in/pahar/Books%20and%20Articles/Indian%20Subcontinent/1972%20Early%20Buddhist%20Rock%20Temples%20by%20Dehejia%20s.pdf",
+      "type": "primary",
+      "publisher": "Vidya Dehejia, 1972; public scan hosted by PAHAR",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shri Girijatmaj Lenyadri: Marathi temple account and festival reports",
+      "url": "https://shreelenyadriganpati.com/mr/a-homepage-section/",
+      "type": "official",
+      "publisher": "Shree Lenyadri Ganpati Devasthan Trust",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Lenyadri",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/lenyadri/",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Maharashtra",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Lenyadri Group of Caves, Junnar: heritage compilation",
+      "url": "https://ecoheritage.cpreec.org/lenyadri-group-of-caves-junnar/",
+      "type": "secondary",
+      "publisher": "CPR Environmental Education Centre; cites ASI and other accounts",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Girijatmaj Ashtavinayak Ganpati, OpenStreetMap node8697407771",
+      "url": "https://mapcarta.com/N8697407771",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devasthan Trust: current notices",
+      "url": "https://shreelenyadriganpati.com/en/",
+      "type": "official",
+      "publisher": "Shree Lenyadri Ganpati Devasthan Trust",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Lenyadri Ganapati Temple: published coordinates",
+      "url": "https://www.bhaktibharat.com/mandir/lenyadri-ganapati-temple",
+      "type": "lead",
+      "publisher": "Bhakti Bharat, devotional directory",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Directly read archived ASI detailed body, Dehejia1972 printed180-181, trust Marathi account, state tourism and CPREEC compilation. Live old ASI URL timed out; archived capture genuinely opened. ASI/trust resolve Cave7 against the old travel-guide Cave8 claim. ASI nearly40 total versus30 principal row is a scope distinction, not automatically a factual dispute; trust28 retained only as a different count in research. Dehejia's date concerns excavation, not first Hindu worship; conversion date unestablished. CPREEC largely inherits ASI and is not an independent archaeological witness. Removed whole-hill/cave-group aliases as interchangeable temple names, unsupported dated repainting claim and generic closed-season placeholder. Trust challenges the common rear-facing-image assertion; no exact icon orientation adopted from conflicting tourism material. Actual named OSM temple node replaces broad old19.2428,73.8856; generic cave entrance19.24279,73.88838 is a distinct nearby feature. D15 approximate: no independent surveyed entrance evidence. Stable slug, tier, kind, traditions, deity, images and circuit membership preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "Cave 7 has a large hall with monastic cells on three sides, entered from a pillared veranda. Its six veranda pillars and two pilasters frame an interior hall without central supporting columns. ASI notes traces of plaster and painting. The adjacent Cave 6 is a Buddhist chaitya with a stupa, distinct from the active Ganesha sanctuary.",
+  "significance": "The site brings an ancient monastic setting into the continuing practice of Ganesha pilgrimage. Girijatmaj is traditionally visited sixth in the Ashtavinayak sequence. The shrine and the wider archaeological cave group have overlapping histories but different identities.",
+  "variants": "The temple trust and ASI identify the shrine as Cave 7. Published stair counts differ: the trust gives 338 and Maharashtra Tourism 307, while another heritage compilation gives 283. A fixed count is therefore not used for planning. The total cave count also depends on whether only the principal row or outlying excavations are included."
+}

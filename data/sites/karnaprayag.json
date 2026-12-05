@@ -1,0 +1,132 @@
+{
+  "id": "karnaprayag",
+  "slug": "karnaprayag",
+  "name": "Karnaprayag",
+  "altNames": [
+    "Karn Prayag",
+    "Karanprayag",
+    "Karn Prayag Sangam"
+  ],
+  "kind": "confluence",
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "deities": [
+    "Karna (traditional association)",
+    "Uma Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap map call: the waterway junction node 299468966 where the Pindar river way ends and the Alaknanda resumes - the meeting of waters itself: 30.2629151, 79.2159821",
+      "OpenStreetMap way 484335405 'Karnaprayag ghat' (amenity=place_of_worship), about 40 m north-east",
+      "Wikipedia Panch Prayag article's Karnaprayag confluence point 30.2637, 79.2156, about 95 m north"
+    ],
+    "state": "Uttarakhand",
+    "city": "Karnaprayag",
+    "district": "Chamoli",
+    "lat": 30.26292,
+    "lng": 79.21598,
+    "note": "The pin marks the confluence - the sacred feature this record exists for - not the town centroid, which lies about 380 m south. The Uma Devi temple itself is not mapped in OpenStreetMap here. Atkinson's 1886 longitude runs about 4 km east of all modern witnesses (colonial longitudes are unreliable) and was not used."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Karnaprayag, in Chamoli district, Uttarakhand, is the third of the five Panch Prayag - the sacred confluences of the Alaknanda on the pilgrim road to Badrinath. Here the Pindar, which rises at the Pindari glacier below the Nanda Devi range, joins the Alaknanda roughly 170 km up the road from Rishikesh. The town, a tehsil headquarters that also gates the road into Kumaon, takes its name from Karna of the Mahabharata; the goddess Uma is enshrined beside the sangam. Atkinson's 1886 gazetteer already noted a temple of Karna here among the places of pilgrimage at the confluence of great rivers.",
+  "legend": [
+    {
+      "text": "Karna worshipped the Sun here in long austerities; pleased, Surya granted the impregnable kavach and kundal that made him formidable in war. The town and confluence bear his name.",
+      "attributedTo": "Mahabharata tradition, as summarised in the Panch Prayag accounts (after Lochtefeld's encyclopedia)"
+    },
+    {
+      "text": "In another telling, Krishna performed Karna's funeral rites at this confluence after his fall at Kurukshetra.",
+      "attributedTo": "Local tradition, versions reported in regional accounts"
+    },
+    {
+      "text": "Uma Devi directed a Dimri Brahmin in a dream to install her idol at this confluence; every twelve years her image processes from Karnaprayag to her maternal village of Dimar, in the manner of the Nanda Raj Jat.",
+      "attributedTo": "Local tradition recorded by a Uttarakhand travel writer"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Colonial record (1886)",
+        "text": "The Himalayan Gazetteer of 1886 describes Karnprayag as a village at the confluence in parganah Chandpur, with a dispensary, school, bazaar, an iron suspension bridge of 184.5 ft over the Pindar, a temple named after Karna, and the remains of small Turk's-cap shrines on each side of the junction.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Traditional attributions",
+        "text": "The Uma Devi stone temple is said to have been rebuilt by Adi Shankaracharya, and the present Karna temple building is of recent construction though the cult is old. Reports that Kalidasa mentions the place in the Meghaduta and that Swami Vivekananda meditated here for eighteen days remain unverified against any primary text.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Makara Sankranti - holy dip at the prayags (Garhwal regional practice)",
+    "Uttarayani - holy dip at the prayags",
+    "Basant Panchami - holy dip at the prayags",
+    "Ram Navami - holy dip at the prayags",
+    "Uma Devi Jat - twelve-yearly procession of the goddess to Dimar (local tradition)"
+  ],
+  "visiting": {
+    "bestSeason": "Regional pages suggest April to June and October to November, and advise against the monsoon because of landslides; another page prefers October to February.",
+    "howToReach": "On the Rishikesh-Badrinath national highway about 170 km from Rishikesh (six to seven hours), with buses and shared taxis from Rishikesh and Haridwar; nearest rail Rishikesh, nearest airport Jolly Grant, Dehradun. The sangam path leaves the main bridge at the town centre, past the Uma Devi temple."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Karnaprayag",
+      "url": "https://en.wikipedia.org/wiki/Karnaprayag",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Panch Prayag",
+      "url": "https://en.wikipedia.org/wiki/Panch_Prayag",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (cites Lochtefeld 2002, Bisht 1994, Nigam 2002)"
+    },
+    {
+      "title": "Atkinson, E. T., The Himalayan Gazetteer Vol. III Part II (1886), full text",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.95854/2015.95854.The-Himalayan-Gazetteer--Vol-3-Part-2_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government of the North-Western Provinces (via Internet Archive)"
+    },
+    {
+      "title": "Prayag at Karnprayag and the two ancient temples",
+      "url": "https://travelindevbhoomi.in/2021/05/08/karnprayag-alaknanda-pindar-temple/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Travel diaries from Uttarakhand (independent travel-writer documentation)"
+    },
+    {
+      "title": "OpenStreetMap map call: Karnaprayag confluence area (bbox extract)",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.2080,30.2520,79.2280,30.2660",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened Atkinson's 1886 Himalayan Gazetteer Vol. III Part II in full text via Internet Archive (primary: the village at the confluence, the Karna temple, the Turk's-cap shrine remains, the suspension bridge and parganah) and an independent Uttarakhand travel-writer's documentation (secondary: Uma Devi sanctum details, the twelve-yearly Dimar jat, the steps and Binayak Shila); the two Wikipedia articles remain leads. All official pages failed this pass and are recorded: uttarakhandtourism.gov.in renders an empty JS shell (the known trap), the old Badarinath-Kedarnath committee prayag page is dead, GMVN returned 403 and the Chamoli district site was not reachable. Coordinates: the pin is the OSM waterway junction node - the actual meeting of the waters - with the mapped ghat 40 m away and the lead confluence point 95 m away, so the confluence itself is precisely identified (exact); the old pin was a town-centroid point about 430 m south-west. The Karna cult is documented from 1886 while the present Karna temple building is recent - both stated. Kedarkhanda passage not located; no purana-derived claims added.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The Uma Devi temple near the sangam is a stone hill-temple whose sanctum holds Uma Devi with Parvati, Shiva and Ganesha, beside an image of Karna. A steep flight of steps descends a spur from the temple to the confluence, passing small shrines of Shiva and the Binayak Shila, believed to guard against danger. The Karna temple stands on the hillock adjacent to the sangam; the gazetteer recorded ruined Turk's-cap temples flanking the junction.",
+  "significance": "Third of the Panch Prayag, after Vishnuprayag and Nandprayag and before Rudraprayag and Devprayag. Pilgrims bound for Badrinath bathe at the sangam, where the Pindar's clear waters meet the Alaknanda, and some perform ablution at all five prayags before worshipping Vishnu at Badrinath. Karnaprayag also links the Garhwal yatra route with Kumaon and with Nauti, the source of the Nanda Devi Raj Jat.",
+  "ritualsNote": "Bathing at the sangam en route to Badrinath is the standing practice, with shraddha offerings customary at the prayags; rites depend on season and river level.",
+  "variants": "Spelling varies: Karnaprayag, Karn Prayag, Karanprayag; the Pindar is called Pindarganga in the prayag equations. The two Karna traditions - Surya penance here versus Krishna performing his funeral rites - are both retained and attributed. A Shakuntala-Dushyanta association appears at both Karnaprayag and Nandprayag in the lead accounts and is not asserted. Altitude figures conflict (788 m, 860 m, and the gazetteer's 2,270 ft), so none is given. The Adi Shankara rebuilding of Uma Devi, the Kalidasa reference and the Vivekananda meditation stay traditional; the Tagare translation of the Kedarkhanda exists but no Karnaprayag passage could be located in it this pass."
+}

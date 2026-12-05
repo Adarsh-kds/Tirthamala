@@ -1,0 +1,125 @@
+{
+  "id": "arunachaleswarar-tiruvannamalai",
+  "slug": "arunachaleswarar-tiruvannamalai",
+  "name": "Arunachaleswarar Temple, Tiruvannamalai",
+  "altNames": [
+    "Annamalaiyar Temple",
+    "Annamalaiyar",
+    "Arunachalesvara Temple",
+    "Arunachaleswarar",
+    "Arulmigu Annamalaiyar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Arunachaleswarar / Annamalaiyar)",
+    "Parvati (Unnamulai / Unnamalai Amman)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (12 13 53.76 N, 79 4 1.92 E)",
+      "TN Temples Project listing (12.23164, 79.067714)",
+      "Indian Heritage foundation entry (12.2312, 79.0678)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tiruvannamalai",
+    "district": "Tiruvannamalai",
+    "lat": 12.2316,
+    "lng": 79.0677
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "The Arunachaleswarar (Annamalaiyar) Temple stands at the foot of the sacred Arunachala hill in Tiruvannamalai, Tamil Nadu, and is the fire (agni) temple among the Panch Bhoota Sthalams. It is known for the Karthigai Deepam festival and the circuit of the hill on full-moon nights.",
+  "legend": [
+    {
+      "text": "According to Shaiva tradition, Brahma and Vishnu quarrelled over which of them was supreme, and Shiva appeared as an endless column of fire. Vishnu, as a boar, dug down and could not find its base; Brahma, as a swan, flew up and claimed falsely to have seen its top, for which Shiva cursed him. Shiva is then said to have taken the form of the linga at Arunachala, the hill of fire.",
+      "attributedTo": "Lingodbhava tradition of the Puranas, as related in accounts of the temple"
+    },
+    {
+      "text": "The Karthigai Deepam festival is understood as commemorating the goddess's union with Shiva, and the great beacon lit on the hilltop stands for the fiery linga merging with the sky.",
+      "attributedTo": "Local Tamil Shaiva tradition, as recorded in published accounts of the temple"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th century onward",
+        "text": "The saints Sambandar and Appar are recorded as praising the deity at Tiruvannamalai in the Tevaram hymns, and Manikkavacakar and Arunagirinathar are also linked to the town.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Chola to Vijayanagara periods",
+        "text": "The Indian Heritage entry notes inscriptions from the Chola, Pandya, Hoysala and Vijayanagara periods recording endowments and building. It credits Krishnadevaraya in the early sixteenth century with monumental gateways and the thousand-pillared hall, although another account gives the Vijayanagara additions as the tall eastern tower and the hall. Dates of individual structures are not settled in the sources consulted.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Karthigai Deepam (November to December)",
+    "Girivalam on full-moon nights"
+  ],
+  "visiting": {
+    "bestSeason": "November to February is the cool season and includes Karthigai Deepam, though the town is very crowded then.",
+    "closedSeason": "Open throughout the year.",
+    "howToReach": "Tiruvannamalai is connected by road to Chennai, Villupuram and Bengaluru; the nearest large railway junction is Villupuram."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arunachaleswarar Temple Tiruvannamalai (Indian Heritage Foundation)",
+      "url": "https://www.inheritage.foundation/heritage/arunachaleswarar-temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "INHERITAGE Foundation"
+    },
+    {
+      "title": "Arunachalesvara Temple",
+      "url": "https://en.wikipedia.org/wiki/Arunachalesvara_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Arunachaleswarar Temple, Tiruvannamalai (The Divine India)",
+      "url": "https://www.thedivineindia.com/temples/arunachaleswarar-temple-tiruvannamalai/7517",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "The Divine India"
+    },
+    {
+      "title": "Places of Interest, Tiruvannamalai (Annamalaiyar Temple)",
+      "url": "https://tiruvannamalai.nic.in/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Tiruvannamalai District Administration"
+    },
+    {
+      "title": "Arunachaleswarar, Tiruvannamalai, Tiruvannamalai",
+      "url": "https://tntemplesproject.in/2015/10/01/arunachaleswarar-tiruvannamalai-tiruvannamalai/",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "TN Temples Project"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The HR&CE official page and the Tiruvannamalai district page could not be fetched (robots.txt refused or timed out), so no official source was actually read, so none is listed. Opened: INHERITAGE entry, Wikipedia, Divine India. Coordinates agree between Wikipedia and INHERITAGE within about 100 m, but independence is uncertain, so accuracy is approximate. The legend and Tevaram mentions come from Wikipedia and need a primary text. Needed: an official or ASI source, an epigraphical reference for the Chola and Vijayanagara works, and confirmation of gopuram counts and heights. | Exact-data pass 2026-10-04: Tiruvannamalai district government page (official) opened: temple is 'Arulmigu Annamalaiyar Temple', deity Annamalaiyar with Unnamalai Amman, listed as the fire (agni) shrine of the pancha bhoota sthalams, east gopuram 217 ft (about 66 m), about 25 acres (about 10 ha), Karthigai Deepam; these match the record. HR&CE search title: 'Arulmigu Arunachaleswarar Temple, Tiruvannamalai 606601'. Coordinates now confirmed by three independent sources that agree within about 60 m: Wikipedia 12 13 53.76 N 79 4 1.92 E, TN Temples Project 12.23164, 79.067714, INHERITAGE 12.2312, 79.0678. Panch Bhoota membership confirmed. Upgraded to verified; contentState stays draft (word count and sourcing of legends not rechecked).",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple covers roughly ten hectares, with several gopurams; the eastern tower is the tallest, at about 66 m in the figures given by two published accounts. A thousand-pillared hall, with carved yali motifs, is among its notable features. The sanctum enshrines the fire linga, and the complex includes many shrines to other deities.",
+  "rebuilding": "The temple has been managed by the Hindu Religious and Charitable Endowments Department of Tamil Nadu since 1951, according to one published account.",
+  "significance": "Arunachaleswarar is the agni (fire) temple of the five elemental Panch Bhoota Sthalams. The hill itself is treated as an embodiment of Shiva, and the fourteen-kilometre girivalam circuit on full-moon nights draws large numbers of pilgrims. The sage Ramana Maharshi (1879 to 1950) lived on the hill and made the town widely known.",
+  "ritualsNote": "Published accounts say the temple follows a six-time daily worship pattern and holds around a dozen annual festivals, of which Karthigai Deepam is the most important."
+}

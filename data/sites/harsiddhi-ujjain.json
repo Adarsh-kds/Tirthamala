@@ -1,0 +1,178 @@
+{
+  "id": "harsiddhi-ujjain",
+  "slug": "harsiddhi-ujjain",
+  "name": "Harsiddhi Temple, Ujjain",
+  "altNames": [
+    "Harsiddhi Mata",
+    "Harsiddhi Mata Temple",
+    "Harsiddhi Devi Temple",
+    "Harsiddhi Shakti Peeth",
+    "Harsiddhi Mandir",
+    "Harsidhhi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Harsiddhi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Wikipedia infobox for Ujjain city (city centre, not the shrine)"
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Ujjain",
+    "district": "Ujjain",
+    "lat": 23.167,
+    "lng": 75.767
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "The Harsiddhi Temple in Ujjain, in the old city near Ram Ghat on the Kshipra and a short distance from the Mahakaleshwar Temple, is a goddess shrine known for its two tall lamp pillars lit during Navaratri. Tradition links it to the elbow of Sati and to the legendary king Vikramaditya.",
+  "legend": [
+    {
+      "text": "In the Sati narrative the elbow of Sati is said to have fallen at Ujjain and to be worshipped here. The Ujjain district page cites the Shiva Purana for this; one other account names the hand instead, and the sources consulted do not name a Bhairava.",
+      "attributedTo": "Shakti Peetha tradition; the Ujjain district page cites the Shiva Purana"
+    },
+    {
+      "text": "Incredible India, citing the Skanda Purana, says the goddess Chandi earned the name Harsiddhi, she who grants success, by defeating the demons Chanda and Prachanda, who had tried to disturb Shiva and Parvati on Mount Kailash.",
+      "attributedTo": "Skanda Purana, as retold by Incredible India (Ministry of Tourism) and the Ujjain district page"
+    },
+    {
+      "text": "The temple is popularly said to have been founded by the legendary king Vikramaditya, who regarded the goddess as his family deity; one account says he first visited her main temple in Gujarat and then established this one.",
+      "attributedTo": "Local tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Maratha period (18th century)",
+        "text": "The Ujjain district page and Incredible India both describe the present temple as a Maratha-era reconstruction and point to the Maratha character of the two lamp pillars. A devotional site names the queen Ahilyabai Holkar as a patron, and one published account names Ranoji Shinde, founder of the Scindia line, among those who renovated Ujjain's monuments. A devotional site gives the date 1447, which does not fit Maratha rule at Ujjain and is not relied on here. Britannica records that the Scindias took Ujjain in 1750, and general accounts note that Maratha rulers restored ruined temples in the city from the 1730s.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          7,
+          2
+        ]
+      },
+      {
+        "era": "Tradition of Vikramaditya",
+        "text": "Incredible India and the Madhya Pradesh tourism page report that the legendary king Vikramaditya worshipped here regularly; a published account adds the story that he invited the goddess from Miyani in Gujarat to Ujjain. This is local tradition, and no inscription or excavation report linking the king to the shrine was found.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navaratri",
+    "Maha Shivaratri"
+  ],
+  "visiting": {
+    "bestSeason": "Navaratri, when the lamps are lit, draws the largest gatherings; the cooler months are generally more comfortable.",
+    "howToReach": "The temple is in the old city of Ujjain, roughly 600 m from the Mahakaleshwar Temple and about 2.5 km from Ujjain Junction railway station."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Harsiddhi Temple, Ujjain",
+      "url": "https://www.mptourism.com/harsiddhi-temple-shakti-peetha-in-Ujjain.html",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Madhya Pradesh Tourism"
+    },
+    {
+      "title": "Harsiddhi Matha Temple, Ujjain",
+      "url": "https://santhipriya.com/2021/01/harsiddhi-matha-temple-ujjain.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Santhipriya Pages"
+    },
+    {
+      "title": "Harsiddhi Mata Temple Ujjain",
+      "url": "https://www.srimandir.com/articles/temple/harsiddhi-mata-temple-ujjain?lang=en",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Sri Mandir"
+    },
+    {
+      "title": "Shree Harsiddhi Temple Ujjain",
+      "url": "https://www.ujjaindarshan.com/ujjain-harsiddhi.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Ujjain Darshan"
+    },
+    {
+      "title": "Ujjain",
+      "url": "https://en.wikipedia.org/wiki/Ujjain",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ashta Dasa Shakthi Peetha Stotram",
+      "url": "https://www.hindupedia.com/en/Ashta_Dasa_Shakthi_Peetha_Stotram",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Hindupedia (text attributed to Adi Shankara)"
+    },
+    {
+      "title": "Harsidhhi Temple, Ujjain",
+      "url": "https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/ujjain/harsiddhi-temple.html",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Harsiddhi Temple, Ujjain district website",
+      "url": "https://ujjain.nic.in/?p=18656",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Ujjain district administration"
+    },
+    {
+      "title": "Mahakaleshwar Jyotirlinga (map feature)",
+      "url": "https://mapcarta.com/W373720479",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "Now three official pages opened (Madhya Pradesh Tourism, Incredible India, Ujjain district) and they agree on location, Maratha-era reconstruction, Vikramaditya tradition, lamp pillars (726) and Skanda Purana naming; text is therefore better supported. Still unverified: coordinates. No source gives the shrine's own position; the pin is the Ujjain city centre (area accuracy), and the Mapcarta point for Mahakaleshwar (23.18312, 75.76819) was opened only for orientation. Needs two independent shrine coordinates. Vikramaditya, Holkar and Shinde patronage and any date of foundation lack scholarly or ASI/State Archaeology support. Identity: a different Harsidhhi temple exists in Gujarat (not in the atlas, possible companion record, not a duplicate); this record is the Ujjain shrine. Alternate name Vahanvati Mata comes from a Wikipedia-derived account only. | Exact-data pass 2026-10-04: removed altNames 'Mahakali of Ujjain' and 'Vahanvati Mata' (no opened source ties them to this shrine; the Mahakali of the stotra is the disputed identity itself) and the co-shrine deities Annapurna, Mahalakshmi, Mahasaraswati from deities (they are resident idols, not the peetha goddess). Membership of the 18: Ujjain yes; temple identification disputed. Coordinates are Ujjain city centre (area): Madhya Pradesh Tourism puts the temple about 600 m from Mahakaleshwar but no shrine-level coordinate was found.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is laid out as an enclosure with four entrances, the main gate facing east, and a red sanctum. Its best-known feature is a pair of tall pillars, the deepmalas, carrying rows of lamps, described by the district and tourism pages as characteristic of Maratha work. The number of lamps is given differently in different sources: 726 by Madhya Pradesh Tourism and Incredible India, 1,008 by one devotional site, and about 1,111 on each pillar by another. An old well in the compound is topped by an ornamented pillar. The sanctum holds Harsiddhi with Annapurna, Mahalakshmi and Mahasaraswati, with a Sri Yantra near the entrance and an underground shrine of Mahamaya.",
+  "rebuilding": "Maratha-style sculptural influence is noted in the shrine. A precise rebuilding history is not documented in the sources opened.",
+  "significance": "Ujjain is named in the eighteen-site hymn attributed to Shankara, which lists Mahakali at Ujjain, and modern lists connect Harsiddhi with that Peetha. Lists of Peethas differ between texts, and some texts name other places or other body parts for Ujjain.",
+  "ritualsNote": "During Navaratri the lamp pillars are lit in the evenings, which is the temple's best-known observance.",
+  "variants": "The stotra names the goddess of Ujjain as Mahakali (Ujjainyam Mahakali) and does not name the Harsiddhi temple; identifying Harsiddhi with that Mahakali is a tradition of popular lists. The Peetha Nirnaya list gives two entries at Ujjain: Mangala Chandika with the elbow (Bhairava Kapilambara) and Avanti with the upper lip (Bhairava Lambakarna, at Bhairava Parvata). Official Madhya Pradesh Tourism and Ujjain district pages give the elbow for Harsiddhi; one source gives the hand. The stotra table at Hindupedia gives the upper lip for Ujjain. Lamp count on the pillars: 726, 1,008 or about 1,111 each. Rebuilding date: a Maratha-period renovation in most accounts, 1447 in one that is not consistent with the Maratha period.",
+  "related": [
+    {
+      "siteSlug": "ujjain",
+      "relation": "part-of",
+      "note": "Temple within the city of Ujjain."
+    }
+  ]
+}

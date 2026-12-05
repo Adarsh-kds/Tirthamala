@@ -1,0 +1,157 @@
+{
+  "id": "pillayarpatti-temple",
+  "slug": "pillayarpatti-temple",
+  "name": "Pillayarpatti Karpaga Vinayagar Temple",
+  "altNames": [
+    "Karpaka Vinayakar Temple",
+    "Pillaiyarpatti Pillaiyar Temple",
+    "Pillaiyarpatti"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Karpaga Vinayagar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap relation 12647868 'Pillayarpatti Karpaga Vinayagar Temple' (the mapped temple building polygon, wikidata-linked, on Siravayal Road): 10.11915, 78.66792 - the adopted pin",
+      "The Sivaganga district page's embedded Google-Maps link 10.1205 N, 78.6668 E - about 150 m south-south-west, inside the same temple precinct (the tank and complex), corroborating rather than competing"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Pillayarpatti",
+    "district": "Sivaganga",
+    "lat": 10.11915,
+    "lng": 78.66792,
+    "note": "Exact: the mapped temple building with an independent official-page witness inside the same precinct. The record's previous pin (10.1193, 78.6678, the GeoNames feature that draws on Wikipedia) already sat on the temple - the move of about 21 m onto the mapped polygon is a confirmation, and the class rises from approximate to exact. The village takes its name from the temple per the district page; the temple-vs-village distinction is clean (the mapped feature is the building itself). No other record exists in this atlas's Karaikudi/Sivaganga area - this shrine stands alone here."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Karpaga Vinayagar temple at Pillayarpatti, in Thirupathur taluk of Sivaganga district, Tamil Nadu, is one of the region's oldest rock-cut shrines, cut into a natural hillock on the Karaikudi-Thirupathur road - the village itself takes its name from the temple. Its cave sanctum holds a bas-relief Ganesha of rare form: about six feet tall, two-armed, the trunk curled to the right (valampuri), seated facing north - honoured as Karpaga Vinayagar, the 'wish-fulfilling' Vinayaka. Centuries of structural additions and the hereditary stewardship of the Nattukottai Nagarathar merchants have made it the religious heart of Chettinad.",
+  "legend": [
+    {
+      "text": "Kubera, the lord of wealth, is said to have worshipped Karpaga Vinayagar here, and devotees believe the valampuri darshan grants prosperity. Local tradition counts the shrine as the fifth of Vinayagar's six 'battle encampments' (padai veedu) and one of South India's four marudha-tree shrines.",
+      "attributedTo": "The temple trust's account and the Dinamalar temple traditions"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "About the 4th-7th century (disputed)",
+        "text": "The cave's date is contested and is presented with its attributions, not asserted. Scholarly accounts place the core in the 7th century - the early Pandya rock-cut phase, per the Census of India 1961 and epigrapher R. Nagaswamy's 1965 study as relayed by the lead article - while Nagaswamy argued that an archaic Tamil-Brahmi/Vatteluttu-style inscription pushes elements to between the 3rd and 7th centuries; Tamil press accounts call the temple 1,600 years old and attribute it to the 'Mahendra Pallava period' (a dating internally inconsistent with that king's c. 600-630 CE reign). The temple's own account cites only its more than fifteen inscriptions.",
+        "confidence": "probable",
+        "sources": [
+          7,
+          6
+        ]
+      },
+      {
+        "era": "8th-13th century",
+        "text": "Nagarathar tradition holds that the shrine was granted to the community in Kali year 3815 (about 714 CE) as one of their nine ancestral temples, and stone inscriptions of the 11th-13th centuries record later gifts.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          7
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "Panchaloha festival icons - recorded in the lead summary as 11th-century pieces found during 19th-century repairs - belong to the temple's layered history; a kumbhabhishekam performed after a twelve-year gap drew about 150,000 devotees on 1 May 2017.",
+        "confidence": "certain",
+        "sources": [
+          5,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vinayagar Chathurthi (Aavani; ten days - flag-hoisting on day one, daily vahana processions, the car festival on day nine, Theerthavari on day ten)",
+    "The Vaikasi ten-day festival for the village goddess Kongunachiamman (the trust's account; the lead article instead calls it the Brahmotsavam)",
+    "Thiruvadhirai Nataraja procession"
+  ],
+  "visiting": {
+    "howToReach": "On the Thirupathur-Karaikudi state highway, about 12 km from Karaikudi (Dinamalar prints 18 km), 9 km from Thirupathur and about 71 km from Madurai; Karaikudi junction is the railhead, with Madurai or Trichy the airports.",
+    "bestSeason": "Vinayagar Chathurthi (August-September).",
+    "officialUrl": "https://www.pillaiyarpattitemple.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Pillayarpatti Temple - History (the trust's account)",
+      "url": "https://www.pillaiyarpattitemple.com/english-index.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "P.K.NK. Trust, Pillayarpatti (the temple's own trust site: the iconography - two hands, valampuri, facing north - the fifteen-plus inscriptions, the three-stage growth account, the Kubera tradition)"
+    },
+    {
+      "title": "Pillayarpatti Temple - Festivals",
+      "url": "https://www.pillaiyarpattitemple.com/festivals.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "P.K.NK. Trust (the ten-day Chathurthi programme with the day-by-day vahana list, and the Vaikasi Kongunachiamman festival)"
+    },
+    {
+      "title": "History of Nagarathar",
+      "url": "https://www.pillaiyarpattitemple.com/nagarathar-history.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "P.K.NK. Trust (the community's own account: the Kali year 3815 grant of the nine ancestral temples)"
+    },
+    {
+      "title": "Pillayarpatti Karpaga Vinayagar Temple (trust home)",
+      "url": "https://www.pillaiyarpattitemple.com/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "P.K.NK. Trust (the official trust identity behind the temple's administration)"
+    },
+    {
+      "title": "Pillayarpatti Temple (tourist place)",
+      "url": "https://sivaganga.nic.in/tourist-place/pillayarpatti-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Sivaganga District Administration, Government of Tamil Nadu (opened live, no transport error: the six-foot valampuri deity, the fifteen-plus inscriptions, the festival, the village-named-for-temple note, the transport, and the embedded map coordinate)"
+    },
+    {
+      "title": "Scores of people witness Pillayarpatti temple kumbabhishekam",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/scores-of-people-witness-pillayarpatti-temple-kumbabhishekam/article18350725.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the 1 May 2017 kumbhabhishekam after a twelve-year gap, the 1.5-lakh devotee gathering)"
+    },
+    {
+      "title": "Pillaiyarpatti Karpaga Vinayagar Temple (Dinamalar)",
+      "url": "https://temple.dinamalar.com/news_detail.php?id=84005",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the '1,600 years / Mahendra Pallava period' dating - carried as a variant, flagged internally inconsistent; the Thirupathur-taluk address, the Nagarathar administration, the fifth-padai-veedu tradition, the giant kozhukattai offering)"
+    },
+    {
+      "title": "Karpaka Vinayakar Temple",
+      "url": "https://en.wikipedia.org/wiki/Karpaka_Vinayakar_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the relay of the Census of India 1961 and Nagaswamy's 1965 study for the 7th-century core and the 3rd-7th century possibility; the 11th-century panchaloha icons note; the enigmatic standing figure's readings after Nagaswamy)"
+    },
+    {
+      "title": "OpenStreetMap relation 12647868: Pillayarpatti Karpaga Vinayagar Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/12647868",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building polygon)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's three stated needs - a temple or HR&CE source, the epigraphical dating evidence, and two coordinate sources - are all met. The primary layer is the temple trust's own site (four pages opened: the iconography with the two-handed valampuri form, the inscriptions count, the festival programme, the Nagarathar grant tradition); the official layer is the Sivaganga district page opened live (with its embedded coordinate); the secondary layer is The Hindu's dated 2017 kumbhabhishekam report and Dinamalar's temple account; the lead relays the scholarly datings with attribution. The disputed dating is presented with all three attributions and no assertion; the unresolved hand-object detail is omitted; the trust-vs-lead festival naming variance is disclosed with the trust preferred. Coordinates: exact - the mapped OSM temple relation with the district page's embedded map link 150 m away inside the same precinct; the previous GeoNames pin already sat on the temple (a 21 m confirmation). The seed's rebuilding note is folded into history to avoid duplication.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A cave excavated into the hillock's southern and western faces: the Ganesha bas-relief on the south face, a rock-cut Shiva sanctum (Thiruveesar) with its linga on the west, and an enigmatic standing figure between them that has been read variously as Ardhanari, Harihara or a royal portrait. Later mandapas, twin gopurams, a temple kitchen and a large tank to the north were wrapped around the cave; three lingams - Thiruveesar, Marudhesar and Senchadeswarar - and three goddess shrines stand together in the complex.",
+  "significance": "The premier Ganesha shrine of Chettinad and one of the nine ancestral temples of the Nattukottai Nagarathar community - the community's own account names it among the nine kovils granted in Kali year 3815 - and a major pilgrimage draw of the district.",
+  "ritualsNote": "The monthly Sankata Hara Chathurthi is kept festival-style, and on Chathurthi a giant 18-padi kozhukattai (a huge steamed modaka) is offered to the god.",
+  "variants": "The dating question is presented as a dispute, never settled: a 7th-century early-Pandya core (Census 1961 and Nagaswamy 1965, relayed by the lead article), Nagaswamy's 3rd-7th-century possibility from the archaic inscription, and Dinamalar's '1,600 years, Mahendra Pallava period' - which is internally inconsistent (Mahendravarman I reigned c. 600-630 CE) and recorded as a variant only; the temple's own account asserts no date, only its fifteen-plus inscriptions. An unopened Deccan Chronicle report (2016) cites archaeologist Vedachalam for an early-Pandya c. 600 CE dating and a 1284 CE Nagarathar handover inscription - a candidate for a follow-up pass, not citable now. The deity's hand-object is left UNSTATED: the lead article (after Nagaswamy) says sweets in the right hand while unopened press snippets say a Shiva linga rests on the palm - the discrepancy is unresolved, so the detail is omitted rather than guessed. The Vaikasi festival's identity varies (the trust's village-goddess Kongunachiamman festival against the lead's 'Brahmothsavam') - the trust preferred. The Karaikudi distance varies (12 km per the district page and lead; 18 km per Dinamalar). Name variants: Karpaga Vinayagar / Karpaka Vinayakar; Pillayarpatti / Pillaiyarpatti / Pilliyarpatti; Tirupathur / Thirupathur / Tiruppattur taluk. The seed's separate 'rebuilding' note (Nagarathar stewardship, the 2017 kumbhabhishekam) is folded into the history periods. No failed fetches this pass; sivaganga.nic.in opened normally."
+}

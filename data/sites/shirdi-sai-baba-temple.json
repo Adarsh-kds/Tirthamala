@@ -1,0 +1,199 @@
+{
+  "id": "shirdi-sai-baba-temple",
+  "slug": "shirdi-sai-baba-temple",
+  "name": "Shirdi Sai Baba Samadhi Mandir",
+  "altNames": [
+    "Shirdi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Sai Baba"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 169458692 'Shirdi Sai Baba Samadhi Mandir' (amenity=place_of_worship): centroid 19.76650, 74.47656 of the mapped building footprint (about 220 by 98 m) - the adopted pin, the shrine itself",
+      "The Wikipedia article's point 19.766182, 74.476998 - about 58 m south-east, WITHIN the same mapped footprint (one lineage with the map data, disclosed)",
+      "Photon geocoder discovery of the same way (OSM-derived, not independent - disclosed as such)"
+    ],
+    "state": "Maharashtra",
+    "city": "Shirdi",
+    "district": "Ahilyanagar (formerly Ahmednagar)",
+    "lat": 19.7665,
+    "lng": 74.47656,
+    "note": "Approximate, honestly, though pinned for the first time onto the shrine itself rather than the town: the centroid of the mapped Samadhi Mandir footprint, with the encyclopaedic point 58 m away inside the same footprint - but that is one witness lineage, and the search for embedded official coordinates was a documented NEGATIVE (the Sansthan's own temple-map and contact pages, both opened, carry no coordinates), so the exact bar's second independent witness is not met. The pin moves about 126 m east-south-east from the seed's town value onto the building. Separations a validation script asserts: about 54 km from shani-shingnapur (19.4, 74.8167 - being re-pinned this same batch; both Ahilyanagar-district sites, never conflated) and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Samadhi Mandir at Shirdi, in Maharashtra's Ahilyanagar district, enshrines the tomb of Sai Baba (died 15 October 1918 - the one certain date of his life), the fakir-saint whose sixty years in the village made it one of India's most-visited pilgrimage centres. The shrine began as the Buti Wada, a mansion begun in 1914 by the Nagpur devotee Gopalrao Buti, and grew under the Saibaba Sansthan Trust (formed under a court scheme of 1922, now governed by an Act of 2004) into a complex that also embraces Dwarkamai, the mosque of his lifetime, the Chavadi, Gurusthan and Lendi Baug - the places of the saint's life, which this atlas's Places of Saints and Gurus grouping carries as an editorial collection.",
+  "legend": [
+    {
+      "text": "Sai Baba's last words - 'Please take me to the wada' - were fulfilled when his body was placed in the Buti Wada on the plinth meant for a statue of Muralidhar: in the trust's own telling, 'Baba Himself became Muralidhar', and the mansion became his tomb-shrine.",
+      "attributedTo": "The Sansthan's official history, citing the Shri Sai Satcharita (chapter 44, verse 36) - the hagiographic biography by Hemadpant that the trust hosts in its e-library"
+    },
+    {
+      "text": "Devotees believe the udi, the sacred ash from the dhuni Sai Baba kindled in Dwarkamai, cures incurable diseases; the fire is tended to this day.",
+      "attributedTo": "The Sansthan's account of devotees' belief; the devotional literature generally"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "c. 1858 (traditional)",
+        "text": "The Sansthan's own history says Sai Baba arrived in Shirdi around 1858 - while recording plainly that his religion, caste, creed, origin and birth name 'are still a mystery' and that the name 'Sai' was given him at Shirdi. No birth year is documented; the '1838' of popular tellings appears in no opened source and is not carried.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1858-1918: the Shirdi decades",
+        "text": "For roughly sixty years he lived at Shirdi - in the mosque now called Dwarkamai, keeping the dhuni, sleeping alternate nights at the Chavadi, praying under the Gurusthan neem and tending the Lendi Baug. He taught shraddha (faith) and saburi (patience), and drew Hindu and Muslim devotees alike.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5,
+          7
+        ]
+      },
+      {
+        "era": "1918",
+        "text": "Sai Baba died at Dwarkamai on Tuesday, 15 October 1918, at noon by the Sansthan's reckoning - Vijayadashami day. His body was interred in the Buti Wada, begun in 1914; worship began at once, funded from 27 October 1918 through the Sai Samarth Sainath Kothi fund.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          7,
+          8
+        ]
+      },
+      {
+        "era": "1922-2004",
+        "text": "On 13 February 1922 the Ahmednagar District Court approved a management scheme; the first committee, chaired by Dasganu Maharaj, first met on 6 April 1922. Administration passed later through court receivership (1962-84) and the state Charity Commissioner (1984-2004); the premises were renovated in 1998-99.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "2004 to the present",
+        "text": "The Shri Sai Baba Sansthan Trust (Shirdi) Act 2004, in force from 23 August 2004, now governs the trust - among India's wealthiest temple trusts. The samadhi's centenary year ran from 1 October 2017 to 18 October 2018, closing with nearly three lakh devotees and Rs 5.97 crore in donations over three days, by the dated press account.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          8
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ram Navami",
+    "Guru Purnima",
+    "Punyatithi - Vijayadashami, the mahasamadhi day, kept as a three-day festival (the 2018 centenary closing drew nearly three lakh devotees)"
+  ],
+  "visiting": {
+    "howToReach": "Sainagar Shirdi has its own railway station, and Kopargaon (about 22 km) and Manmad (about 60 km) are other stations. Buses link Shirdi with Nashik, Mumbai, Pune, Ahilyanagar and other cities, and Shirdi has an airport with domestic flights.",
+    "officialUrl": "https://www.sai.org.in/en"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "About Us / History (Shree Saibaba Sansthan Trust)",
+      "url": "https://sai.org.in/en/node/1",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shri Saibaba Sansthan Trust, Shirdi (the trust's own history, re-opened in full: the c. 1858 arrival with the origins-unknown statement, the Buti Wada of 1914, the death at noon on Tuesday 15 October 1918 with the Satcharita citation, the worship fund from 27 October 1918, the 13 February 1922 court scheme, the Dasganu committee of 6 April 1922, the Act of 2004 in force 23 August 2004)"
+    },
+    {
+      "title": "Daily Programme (Sansthan)",
+      "url": "https://sai.org.in/en/daily-programme",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shri Saibaba Sansthan Trust, Shirdi (the full aarti schedule and the dhuni pooja - the ritual layer from the administering institution itself)"
+    },
+    {
+      "title": "The Temple (Sansthan)",
+      "url": "https://sai.org.in/en/temple-complex",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shri Saibaba Sansthan Trust, Shirdi (the complex components, the 25,000 daily footfall figure, the 1998-99 renovation)"
+    },
+    {
+      "title": "Temple Map (Sansthan)",
+      "url": "https://sai.org.in/en/shirdi-map",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shri Saibaba Sansthan Trust, Shirdi (opened and checked for coordinates: an image only, none embedded - the recorded negative behind the coordinate class)"
+    },
+    {
+      "title": "Contact Us (Sansthan)",
+      "url": "https://sai.org.in/en/contact-us",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shri Saibaba Sansthan Trust, Shirdi (the address; no embedded coordinates - the second negative)"
+    },
+    {
+      "title": "Shri Sai Baba Temple, Shirdi",
+      "url": "https://en.wikipedia.org/wiki/Shri_Sai_Baba_Temple,_Shirdi",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the complex components, the four aarti names, the temple point within the mapped footprint; its further-reading pointers to Rigopoulos's 1993 study and Narasimhaswami's 1955 biography are scholarly leads NOT opened here - disclosed)"
+    },
+    {
+      "title": "Movement spanning continents",
+      "url": "https://www.thehindu.com/features/friday-review/history-and-culture/Movement-spanning-continents/article16206256.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu, 22 July 2010 (the independent layer for the three festivals and the movement's spread across India and abroad)"
+    },
+    {
+      "title": "Shirdi (temple page)",
+      "url": "https://maharashtratourism.gov.in/temple/shirdi/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Maharashtra (opened live: the 15 October 1918 date, the dhuni and Chavadi, the Thursday palkhi; its Kakad timing of 4.30 am differs from the trust's own 5.15 - the trust's schedule is carried)"
+    },
+    {
+      "title": "Saibaba temple gets Rs 5.9 crore donation on samadhi centenary festival",
+      "url": "https://www.republicworld.com/india/saibaba-temple-gets-rs-5-dot-9-crore-donation-on-samadhi-centenary-festival",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "PTI via Republic World, 21 October 2018 (the dated centenary figures: Rs 5.97 crore over three days, nearly three lakh devotees)"
+    },
+    {
+      "title": "OpenStreetMap way 169458692: Shirdi Sai Baba Samadhi Mandir",
+      "url": "https://www.openstreetmap.org/api/0.6/way/169458692",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped shrine footprint - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Shirdi Saibaba Samadhi Mandir",
+      "url": "https://photon.komoot.io/api/?q=Shirdi%20Saibaba%20Samadhi%20Mandir&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (discovering the same mapped way - OSM-derived, disclosed as not independent)"
+    },
+    {
+      "title": "How to reach Shirdi (Sansthan)",
+      "url": "https://www.sai.org.in/en/how-to-reach-shirdi",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Saibaba Sansthan Trust, Shirdi (retained from the seed, not re-opened this pass - disclosed; the access basis)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's stated needs all close: the Sansthan's own site opened in depth (five pages - the history chronology with every date the record carries, the aarti schedule, the complex, and two deliberate negatives for coordinates), plus the state tourism page live and two dated press pieces (The Hindu 2010, PTI 2018) as the independent layer. The hagiography stays attributed to the Satcharita via the trust's own citation; the documented spine (1914, 1918, 1922, 2004, 2017-18) is carried certain from the administering institutions. Coordinates: the pin moves from the town centre onto the mapped Samadhi Mandir footprint for the first time - approximate honestly (one witness lineage; the embedded-official-coordinate search a recorded negative), disclosed with the upgrade condition. The shani-shingnapur separation asserted at ~54 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "The mandir keeps the courtyard plan of a wada - a residential mansion - its samadhi set in the plinth where the Muralidhar statue was to stand. Around it lie the other stations of the saint's life: Dwarkamai, the mosque with its perpetually tended dhuni; the Chavadi of the alternate-night sleep; Gurusthan, the neem-shaded seat where devotees hold he was first seen seated when he arrived; and the Lendi Baug garden he watered. The Sansthan reckons about 25,000 devotees daily.",
+  "significance": "The centre of a worldwide movement - Shirdi Sai temples stand across India and abroad - and of Sai Baba's saying 'Sabka Malik Ek' (one master of all), by which the Sansthan frames its inter-faith mission. A standard member of this atlas's Places of Saints and Gurus grouping - an editorial collection of places associated with revered saints, a convenience of this atlas, not a traditional list.",
+  "ritualsNote": "Four daily aartis - Kakad at 5.15 am, Madhyan at noon, Dhoop at sunset, Shej at 10 pm - with Mangal Snaan at 5.50 am, dhuni pooja with rice and ghee at Dwarkamai at 11.30 am, and a palkhi procession every Thursday to Dwarkamai and the Chavadi. Darshan passes are booked through the Sansthan's online portal.",
+  "variants": "THE DOCUMENTED/HAGIOGRAPHIC SEPARATION IS STRICT, the Puttaparthi discipline for a modern movement: the only certain date of the life is the death - 15 October 1918 - carried certain from the trust and the state page; the c. 1858 arrival is the trust's own 'around' statement (traditional); the birth year is UNDOCUMENTED, with the trust itself stating his 'religion, caste, creed, origin, name are still a mystery' - the popular 1838 appears in no opened source and is not carried. The last-words fulfilment and the udi cures are attributed to the Sansthan's account citing the Satcharita. The white-marble statue's 1954 consecration was NOT sourced this pass and is omitted. The aarti timings differ slightly between the state page and the trust's own schedule - the trust's carried. Only the dated 2018 centenary donation figure is asserted; the annual-crore figures circulating in unopened aggregators are not. The district name: PTI 2018 says Ahmednagar, the state now uses Ahilyanagar - both noted, the record keeps the renamed form with the former in parentheses. The traditions enum stays 'other' (the earlier owner-noted change from the seed's 'dattatreya'; Wikipedia's Dattatreya framing is devotional and not carried as taxonomy). Spellings: Buti/Butti wada, Dwarkamai. Britannica's biography 403'd (the recorded failed fetch). Superseded seed sources (Mapcarta and Wikivoyage town points, the Wikipedia town article) are not carried forward - the mapped shrine supersedes the town values they provided."
+}

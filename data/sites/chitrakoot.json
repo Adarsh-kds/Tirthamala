@@ -1,0 +1,108 @@
+{
+  "id": "chitrakoot",
+  "slug": "chitrakoot",
+  "name": "Chitrakoot",
+  "altNames": [
+    "Chitrakut",
+    "Chitrakoot Dham"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Rama",
+    "Sita",
+    "Lakshmana"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Ramghat locality, OpenStreetMap node 5342394920 via Mapcarta, 25.17764,80.87041: https://mapcarta.com/N5342394920 . A locality reference for the pilgrim area, not a particular ghat step, temple entrance or surveyed centre of the full sacred landscape."
+    ],
+    "state": "Uttar Pradesh and Madhya Pradesh",
+    "city": "Chitrakoot",
+    "district": "Chitrakoot (UP) and Satna (MP)",
+    "lat": 25.17764,
+    "lng": 80.87041,
+    "note": "Area reference in the Ramghat locality, replacing the old Karwi town point about 6.2km northeast. The pilgrimage landscape extends across both states and well beyond this marker. Karwi, with Chitrakoot Dham railway station, is a separate gateway. One mapped locality source is used; this point is not final directions to every shrine."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Chitrakoot is a pilgrimage town and sacred landscape spanning Uttar Pradesh's Chitrakoot district and Madhya Pradesh's Satna district. Hills, temples and the Mandakini river connect its living devotional practices with the Ramayana tradition of Rama, Sita and Lakshmana's forest exile.",
+  "legend": [
+    {
+      "text": "The Valmiki Ramayana describes Rama showing Sita the mountain of Chitrakuta and Bharata finding Rama, Sita and Lakshmana near the Mandakini. Local pilgrimage traditions associate the modern landscape with these episodes, including Bharat Milap and Kamadgiri. The textual narrative does not independently fix each modern shrine's precise location or construction date.",
+      "attributedTo": "Valmiki Ramayana, Ayodhya Kanda 94 and 99; local associations documented by the district tourism authorities"
+    }
+  ],
+  "history": {
+    "periods": []
+  },
+  "festivals": [
+    "Rama Navami",
+    "Deepavali and Deep Daan",
+    "Amavasya gatherings, particularly Somvati Amavasya"
+  ],
+  "visiting": {
+    "bestSeason": "October to March; major festivals and new-moon gatherings bring crowds.",
+    "howToReach": "Chitrakoot Dham railway station is at Karwi, with an onward road journey to the main pilgrim area. Chitrakoot district now lists the airport at Dewangna as operational; verify current flight services separately. Plan travel to each shrine rather than using a single town pin for the whole region.",
+    "officialUrl": "https://chitrakoot.nic.in/chitrakoot_tourism-2/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chitrakoot Darshan: cross-border landscape, parikrama, festivals and access",
+      "url": "https://chitrakoot.nic.in/chitrakoot_tourism-2/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Chitrakoot District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Tourism: Chitrakoot's shrines and Mandakini lamp offerings",
+      "url": "https://satna.nic.in/en/tourism/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Satna District, Government of Madhya Pradesh"
+    },
+    {
+      "title": "Valmiki Ramayana, Ayodhya Kanda 94, K. M. K. Murthy translation",
+      "url": "https://www.sanskritdocuments.org/sites/valmikiramayan/ayodhya/sarga94/ayodhya_94_prose.htm",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Sanskrit Documents, translation dated July 2004"
+    },
+    {
+      "title": "Valmiki Ramayana, Ayodhya Kanda 99, K. M. K. Murthy translation",
+      "url": "https://www.sanskritdocuments.org/sites/valmikiramayan/ayodhya/sarga99/ayodhya_99_prose.htm",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Sanskrit Documents, translation dated December 2004"
+    },
+    {
+      "title": "Chitrakoot: Ram Ghat, Kamadgiri and living pilgrimage",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/chitrakoot",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Ramghat locality, OpenStreetMap node 5342394920",
+      "url": "https://mapcarta.com/N5342394920",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap locality layer"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Independent district administrations and directly read Valmiki Ramayana chapters 94 and 99 support qualified landscape identity and narrative association; not proof of modern individual shrine positions or epic chronology. UP district explicitly names both districts/states and cross-border 5km parikrama. Old Satna tourism page also lists Maihar, now separate: do not infer current district boundaries from that old list; current UP landscape account retains Satna for Chitrakoot. Karwi coordinate replaced with named Ramghat locality about 6.2km southwest, area accuracy under D15, one acquired locality source disclosed. No exact monument pin claimed. Correct outdated nearest-airport framing: current district page lists Dewangna airport operational, no airline route/schedule promise. Avoid 11/11.5/14 years as established duration and do not conflate Bastar's Chitrakote waterfall. Stable slug, kind, tier, images and circuits preserved. Evidence: research/five-sites-khajuraho-yogini-to-chitrakoot-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The pilgrimage encompasses river ghats, hill shrines, temples and caves. The approximately five-kilometre Kamadgiri circumambulation crosses parts of both states. Ram Ghat is a focus of river worship; the wider region also includes Janki Kund and Gupt Godavari.",
+  "significance": "Chitrakoot sustains a living Rama pilgrimage across an administrative boundary. The district authorities describe monthly new-moon gatherings and lamp offerings along the Mandakini. These devotional associations are distinct from archaeological proof of the epic events.",
+  "ritualsNote": "Pilgrims perform the Kamadgiri parikrama and attend evening aarti at Ram Ghat. Individual temples and ceremonies have their own arrangements.",
+  "variants": "Chitrakoot names both modern settlements and a wider sacred landscape across the state border. This record covers the pilgrimage landscape; the map uses Ramghat locality as an area reference. Traditional estimates of the duration of Rama's stay differ and are not asserted as historical measurements. The Chitrakote waterfall in Bastar is a different destination."
+}

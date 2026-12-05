@@ -1,0 +1,168 @@
+{
+  "id": "thirumanimadakoil-narayana",
+  "slug": "thirumanimadakoil-narayana",
+  "name": "Narayana Perumal Temple, Thirumanimadakoil",
+  "altNames": [
+    "Thirumanimadam",
+    "Manimada Koil",
+    "Thirumanimada Koil",
+    "Thiru Manimada Kovil",
+    "Badrinarayana Perumal Temple",
+    "Nandavilakku Narayana"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Narayana Perumal (Sashvatha Deepa Narayana, Badrinarayana, Vishnu)",
+    "Pundarikavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Google Maps temple POI 'Divya Desam 32 Thiru Narayana Perumal Manimadakkovil ThiruNangur' as carried by the opened field-visit account: 11.1739606, 79.7768716 (the adopted pin)",
+      "TN Temples Project pin 11.173901, 79.777265 - about 44 m east, the record's previous value",
+      "OpenStreetMap 'Temple Pond' way 379059543 beside the untagged temple building cluster in the map extract - the tank faces the gopuram about 120 m east"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thirumanimadakoil)",
+    "district": "Mayiladuthurai",
+    "note": "The pin is the temple POI with the TNTP field-visit pin 44 m away and the temple tank beside it (exact; the pond-and-cluster geometry confirms the complex). The old pin moves 44 m within the same complex. Wikipedia's coordinate is discarded as village-level and shared with the sibling Thiruvanpurushothamam record 530 m away; Thirumanikkoodam lies 1.4 km off - all eleven Thirunangur siblings exist in this atlas and none is merged. District: Mayiladuthurai (Sirkazhi taluk) - the temple is about 10 km from Sirkazhi, not near Kumbakonam as one context lead had it.",
+    "lat": 11.17396,
+    "lng": 79.77687
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Narayana Perumal Temple (Thiru Manimada Kovil) at Thirunangur, near Sirkazhi in Mayiladuthurai district, Tamil Nadu, is one of the 108 Divya Desams and the ritual hub of the eleven Thirunangur shrines. Vishnu is worshipped seated, facing east, as Narayana Perumal - hailed by Thirumangai Alvar in the opened e-text as 'Nandavilakku', the eternal lamp beyond measure, and as Nara-Narayana, the Badrinath form - with Pundarikavalli Thayar. The temple gives the Thirunangur Garuda Sevai its climactic assembly: the eleven festival images gather here and the eleven decads are recited.",
+  "legend": [
+    {
+      "text": "After Daksha's sacrifice, Shiva danced in fury; each time his hair touched the ground a Rudra arose, eleven in all. At the gods' plea Vishnu - this form said to have come from Badrinath - appeared at Nangur, and on Shiva's request manifested in eleven forms, giving rise to the eleven Thirunangur temples; Manimada Koil is held to be the first, where Rudra received darshan - hence the Rudra Pushkarani.",
+      "attributedTo": "Sthala purana, as retold by the TN Temples Project and the lead article"
+    },
+    {
+      "text": "The deity who taught the Tirumanthiram at Badrikasramam is believed to be the same Narayana worshipped here, so the shrine is considered equivalent to Badrinath.",
+      "attributedTo": "Local tradition (the opened field-visit account)"
+    },
+    {
+      "text": "The sun's rays fall on the moolavar through openings in the gopuram: Surya is said to worship the deity daily.",
+      "attributedTo": "Local tradition (the field-visit account and the lead article)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "6th-9th century (the Alvar decad)",
+        "text": "Thirumangai Alvar's Periya Thirumozhi 3.8 - ten verses (running nos. 1218-1227), each closing with the Nangur Manimada Kovil refrain - hails the deity as the eternal lamp beyond measure and as Nara-Narayana. The lamp epithet appears only here in the opened corpus, and the Wikipedia credit to Periyalvar and Thirumalisai is unverified boilerplate, declined.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Chola-Nayak period",
+        "text": "Inscriptions of the tenth-century Chola and Nayak periods are reported in the temple; tradition attributes the raised 'mada' temple to Kochengat Chola, though the TN Temples Project disputes that this temple is one of his - the founder attribution stays traditional.",
+        "confidence": "probable",
+        "sources": [
+          3,
+          4,
+          6
+        ]
+      },
+      {
+        "era": "2004",
+        "text": "A Maha Samprokshanam was held after the renovation of the five-tier rajagopuram and vimanams by the Theerthakarars of the Thirukoshtiyur Nambi lineage, the priestly families who serve the shrine.",
+        "confidence": "certain",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Thirumangai Alvar Mangalasasana Utsavam - Garuda Sevai - in Tai (January-February), the day after Amavasya: the eleven Thirunangur utsavas on Garuda vahanas, with Thirumangai Alvar and Kumudavalli Nachiyar on the Hamsa vahana, assemble at this temple and the eleven decads are recited"
+  ],
+  "visiting": {
+    "howToReach": "Thirunangur lies about 10 km from Sirkazhi (the nearest railhead), about 26 km from Mayiladuthurai, and roughly 3 km off the Chennai-Nagapattinam highway; buses are infrequent, so an auto from Sirkazhi is the practical choice.",
+    "bestSeason": "Tai (January-February) for the Garuda Sevai; October to March generally."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; decad 3.8 read in the Tamil - the Nandavilakku and Nara-Narayana openings of verse 1218 and the ten-verse Nangur Manimada Kovil refrain)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 6.6 checked: it praises the DIFFERENT 'Tirunaraiyur Manimadam' of the Nachiyar Koil area - the basis for keeping this record's namesake distinct)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (Tirukkuruntandakam and others)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (cross-searched: no other Thirunangur lamp verse - the Nandavilakku epithet is unique to decad 3.8 in the opened corpus)"
+    },
+    {
+      "title": "Badrinarayana Perumal, Tirunangur",
+      "url": "https://tntemplesproject.in/2019/12/19/badrinarayana-perumal-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (a substantive field-visit account: the Badrinath coming, the Garuda Sevai assembly here, the timings, the disputes-Kochchenga note, the district/taluk)"
+    },
+    {
+      "title": "Sri Narayana / Badrinarayana Perumal, Thiru Manimada Kovil",
+      "url": "https://veludharan.blogspot.com/2023/07/sri-narayana-perumal-temple-sri.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Veludharan (a field-visit account quoting Periya Thirumozhi 3-8-8, giving the Badri-equivalence tradition, the sun-worship lore, the 2004 Samprokshanam and the temple POI coordinate)"
+    },
+    {
+      "title": "Sri Badrinarayanar temple (Dinamalar page 252)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=252",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the temple's entry in the database)"
+    },
+    {
+      "title": "Thirumanimadam",
+      "url": "https://en.wikipedia.org/wiki/Thirumanimadam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the architecture and festival calendar; its Periyalvar/Thirumalisai credit is unverified boilerplate and is declined; its 'standing posture' conflicts with the e-text's seated address and the field accounts)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Thirunangur temple cluster",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.7680,11.1680,79.7860,11.1830",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the 'Temple Pond' way with the untagged temple building cluster, and the sibling Thiru Nandipura Vinnnagaram way)"
+    },
+    {
+      "title": "OpenStreetMap node 2269472507: Nangur (village)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/2269472507",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The all-lead stub is grounded in three opened Project Madurai e-texts: the decad itself (PT 3.8, ten verses with the Nangur refrain, the Nandavilakku and Nara-Narayana openings read in the Tamil), the namesake-decad check (PT 6.6 belongs to Tirunaraiyur), and the corpus cross-search (the lamp epithet unique to 3.8) - settling at once the Alvar attribution (Thirumangai alone; the boilerplate credit declined), the eternal-lamp question (an epithet, glossed), and the Badri question (the Nara-Narayana address plus the coming-from-Badri sthala purana). The secondary layer is two field-visit accounts (TNTP and Veludharan, the latter supplying the temple POI coordinate) and Dinamalar; the officials were unreachable (HR&CE portal transport-error - recorded; the temple run by the Theerthakarars). Coordinates: exact - the POI pin with the TNTP pin 44 m away and the temple tank beside the building cluster; the Wikipedia village-level value discarded; all eleven Thirunangur siblings confirmed present and distinct. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "A Divya Desam and the focal venue of the Thirunangur Garuda Sevai; the Nandavilakku verse is read locally as the Tamil equivalent of 'Satyam Gnanam Anantam Brahma'.",
+  "architecture": "An east-facing temple with a five-tier rajagopuram; the sanctum sits raised on a mada platform - hence 'Manimada' Koil - under an eka-tala vesara (Pranava) vimanam. Garuda stands not before but at Perumal's feet, the tradition being that Vishnu arrived by chariot rather than on Garuda; a Thirukoshtiyur Nambi shrine, the Thayar shrine of the second precinct, and the Indra and Rudra Pushkarani tanks complete the complex, with the hall that houses the eleven utsava images during the Garuda Sevai.",
+  "ritualsNote": "Pancharatra worship; darshan hours about 08:00-10:00 and 17:00-19:00 per the field-visit accounts.",
+  "variants": "The seed's standing puzzles are resolved from the opened e-text: 'Sashvatha Deepa Narayana' is the Sanskrit gloss of Thirumangai's Tamil epithet Nandavilakku ('O eternal lamp, immeasurable', the opening of PT 3.8.1) - an epithet, not a claim of a physically burning perpetual lamp - and is kept as an altName gloss with the Tamil in the lead; the utsavar is 'Alatharkariyan', the immeasurable one. The Badri association is likewise textual (the same verse's Nara-Narayana address) plus the sthala purana of Vishnu coming from Badrinath to quell the Rudras, with the Badri-equivalence a local tradition, not doctrine. The Alvar evidence is Thirumangai alone - ten verses, PT 3.8, running nos. 1218-1227, each with the Nangur refrain - and the lead article's Periyalvar/Thirumalisai credit is rejected as boilerplate; decad 6.6's 'Tirunaraiyur Manimadam' is a different temple and is not conflated. Posture conflicts: seated per the e-text's address, the TNTP and the field account against the lead's 'standing' (seated followed). The Kochengat Chola founder attribution is tradition, disputed by the TNTP. A '12 pasurams' figure in an unopened snippet is rejected for the verified ten. District: Mayiladuthurai, Sirkazhi taluk (pre-2020 Nagapattinam); the temple is about 10 km from Sirkazhi, nowhere near Kumbakonam. The HR&CE temple portal transport-errored and the temple appears to be served by the Theerthakarars rather than an online HR&CE listing. The Nangur-name etymologies (Nagapuri, the snake-king lore) are legend. Failed fetches: the HR&CE portal form and three photon query forms (empty)."
+}

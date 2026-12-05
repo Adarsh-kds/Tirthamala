@@ -1,0 +1,147 @@
+{
+  "id": "thiruvallur-veeraraghava",
+  "slug": "thiruvallur-veeraraghava",
+  "name": "Veeraraghava Perumal Temple, Thiruvallur",
+  "altNames": [
+    "Thiru Evvul",
+    "Thiruevvul",
+    "Tiruevvuloor",
+    "Thiru-Evvullur",
+    "Veeksharanyam",
+    "Punyavrata Kshetram",
+    "Veeraraghava Swamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vaidya Veeraraghava Perumal (Vishnu, reclining on Adisesha, right hand raised in blessing over the sage Salihotra)",
+    "Kanakavalli (Vasumathi) Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 910297560 (Veeraraghava Swamy temple, Tamil name tag)",
+      "Tiruvallur district administration Direction link for the temple (13.1431078, 79.9064472; about 30 m)",
+      "Wikipedia infobox (13.143278, 79.906722; lead-family corroboration)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvallur",
+    "district": "Tiruvallur",
+    "lat": 13.14328,
+    "lng": 79.90672,
+    "note": "The temple lies at the centre of Thiruvallur town beside its large tank. The mapped OSM building and the official district administration's own direction link agree within about 30 m, so the pin is exact."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Veeraraghava Perumal temple at Thiruvallur, the Divya Desam called Thiru Evvul, enshrines Vishnu reclining on Adisesha as Vaidya Veeraraghava, the physician deity whose right hand stretches in blessing over the sage Salihotra, and is a centre of the Panchamukha Hanuman and Sri Vaishnava healing traditions of the Chennai hinterland.",
+  "legend": [
+    {
+      "text": "The sthala purana tells of the sage Salihotra, who fed a stranger at Thiru Evvul and asked him 'Evvul?' - where shall I lie? The stranger, Vishnu in disguise, showed the sage the spot where he himself lay in reclining form. In the same tradition Vishnu appeared as a prince to marry Vasumathi, daughter of the king of Dharmasenapura, and the couple merged into the deity; Shiva's Brahmahatti dosha is said to have been expiated in the temple tank, where the Theertheswarar shrine stands on the north bank.",
+      "attributedTo": "Sthala purana tradition linked to the Markandeya Purana, as retold by The Hindu and devotional accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th to 17th centuries",
+        "text": "Inscriptions reported by The Hindu from an inscription-based study include a 9th-century Pallava record of a lamp endowment on a tank step, a Rajendra Chola I epigraph on the mahamandapa's west wall, a Chola gift to 'Pallirundarulina Emberuman of Thiruvevuli', fragmentary Chola records including a Vaikasi festival gift, and a 1630 Vijayanagara-era gold gift by Vira Raghava Satakopa Jeeyar, the thirteenth pontiff of the Ahobila Math (1630-75); the Vijayanagara boar-sword-sun-moon emblem survives on a wall. The inscriptions themselves were not read.",
+        "confidence": "probable",
+        "sources": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ten-day Brahmotsavams in Thai (January to February) and Chittirai (April to May), the latter with the Tirthavari on the Chitra star",
+    "Theppotsavam float festivals in Ani and Masi, the seven-day Pavitra Utsavam and Vaikunta Ekadasi",
+    "Tirunakshatras of Sribhashyakarar (Vedanta Desika)"
+  ],
+  "visiting": {
+    "howToReach": "In Thiruvallur town on NH16/48/716, with a rail and EMU station; Chennai airport is about 42 to 47 km away.",
+    "bestSeason": "October to February.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1548"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Veeraraghava Perumal Temple, Thiruvallur (HR&CE, tid 1548)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1548",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Tiruvallur district: Lord Veeraraghava Perumal Temple",
+      "url": "https://tiruvallur.nic.in/tourist-place/lord-veeraraghava-perumal-temple-tiruvallur",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tiruvallur District Administration"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt II (Periya Thirumozhi 2.2)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham (Naanmugan Thiruvandhadhi)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Irandamayiram index (Periya Thirumozhi decads)",
+      "url": "http://acharya.org/dp/svDp.php?dp=2",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "Steeped in history and legend (C. Madhavan)",
+      "url": "https://www.thehindu.com/features/friday-review/history-and-culture/steeped-in-history-and-legend/article7282103.ece",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "The Hindu (2015)"
+    },
+    {
+      "title": "Veeraraghava Perumal temple (Dinamalar temple database)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=127",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "OpenStreetMap way 910297560 (Veeraraghava Swamy temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/910297560",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Tamil Nadu Tourism: Thiruvallur district",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/thiruvallur-district",
+      "type": "official",
+      "accessed": "2026-11-22",
+      "publisher": "Tamil Nadu Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (tid 1548 index opened; the history subpage returns 'No data found' - recorded), the Tiruvallur district administration page (official; its own Direction link yields a coordinate witness within ~30 m of the mapped OSM way, so the pin is exact), The Hindu's inscription-based feature (2015), Dinamalar's temple database and the Project Madurai e-texts with the acharya.org index. CORPUS RESOLVED at verse level: PT 2.2 gives exactly TEN verses (devotional lists say eleven); Thirumalisai Alvar's verse is Naanmugan Thiruvandhadhi 36, confirmed in the PM e-text with ramanuja.org as second witness; the Thiruchanda Viruttam negative check found no evvul mention. The svdtiruvallur.org temple site failed twice (dead) and is not cited; Incredible India has no Thiruputkuzhi-style page here. Gopuram-tier and tank-side conflicts disclosed, not resolved. Distinctness guards: Ikkadu and Nemam Veeraraghava temples are separate HR&CE entities.",
+    "lastChecked": "2026-11-22"
+  },
+  "nameNative": "திருவெவ்வுளூர்",
+  "significance": "One of the 108 Divya Desams of Tondaimandalam, whose very name Thiru Evvul ('where shall I lie') is carried in the hymns' refrain. Corpus verified at verse level: Thirumangai Alvar's Periya Thirumozhi 2.2 (decad 'kAsaiyADai', ten verses) and Thirumalisai Alvar's Naanmugan Thiruvandhadhi verse 36, which lists Thiruevvul with Kudandhai, Vegha and Arangam among the serpent-couch kshetras; a search of the Thiruchanda Viruttam found no mention (negative check). The town's name derives from the temple, and the deity is honoured as a physician-god, the Vaishnava counterpart of Vaitheeswaran Kovil.",
+  "architecture": "The reclining image, about fifteen feet long, lies on a five-foot pedestal under the Vijayakoti vimana, the left hand raised toward Brahma from the navel and the right stretched in blessing over the kneeling sage. An old mandapam of monolithic granite pillars carries images of Krishna and Hanuman; shrines stand for Yoga Narasimha, Sudarshana (Chakkarathazhwar), Andal, Rama, Venugopala, Vishvaksena and the Alvars, with the Anjaneya shrine on a perpendicular street. Accounts disagree on the gateway tower (five tiers per The Hindu's on-site report, seven per encyclopedic accounts) and on whether the roughly seven-acre tank lies south or west of the temple; both conflicts are left open. The sacred tree is the padhiri.",
+  "rebuilding": "A renovation and Maha Samprokshanam were completed on 7 June 2015 under the Ahobila Math, which holds hereditary trusteeship; five pontiffs' brindavans stand by the tank. An earlier consecration is recorded in January 1999 by the district administration.",
+  "ritualsNote": "Only oil is used for the ablutions. Devotees seeking health offer embossed metal discs of body organs, salt and pepper at the mandapam, milk and jaggery in the tank, and the Papli Tupatti cloth; a monthly new-moon bath in the tank is part of the living healing tradition. Worship follows the Pancharatra agama; timings change and are given on the HR&CE page.",
+  "variants": "Corpus correction: Thirumangai Alvar's credit is ten verses (Periya Thirumozhi 2.2), not the eleven of devotional lists, and Thirumalisai Alvar's single verse is Naanmugan Thiruvandhadhi 36. The gateway tower is five tiers (The Hindu, on site) against seven (encyclopedic), and the tank is placed south (The Hindu) against west (encyclopedic); neither conflict is resolved. The tank's name appears as Hrittapanasini or Hrutatapanasini, with an infobox form that looks garbled. Veeraraghava temples at Ikkadu (HR&CE TM002549) and Nemam (TM003417) share the epithet and are distinct."
+}

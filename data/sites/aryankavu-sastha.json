@@ -1,0 +1,125 @@
+{
+  "id": "aryankavu-sastha",
+  "slug": "aryankavu-sastha",
+  "name": "Aryankavu Sastha Temple",
+  "altNames": [
+    "Aryankavu Sree Dharmasastha Temple",
+    "Aryankavu Ayyappa Swamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ayyappa"
+  ],
+  "deities": [
+    "Sastha (Ayyappa), worshipped in a youthful form",
+    "Pushkala, in the local wedding tradition"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap temple-building way 252717538, published at https://mapcarta.com/W252717538 : 8.97668,77.15151. Nearby OSM node 7016742692 is the same source family, not independent corroboration."
+    ],
+    "state": "Kerala",
+    "city": "Aryankavu",
+    "district": "Kollam",
+    "lat": 8.97668,
+    "lng": 77.15151,
+    "note": "Approximate temple-complex reference from an identified mapped building. An independent second shrine coordinate or surveyed entrance has not been established."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Aryankavu is a Sastha shrine in Kollam district near Kerala's border with Tamil Nadu. Ayyappa is worshipped here in a youthful form, and the temple is known for Tamil-influenced worship and the Thiru Kalyanam festival associated with Pushkala.",
+  "legend": [
+    {
+      "text": "The wedding tradition links Sastha with Pushkala and the Saurashtra community of Madurai. A reported festival account tells of Pushkala's devotion and a divine marriage. A different account, quoted from the Devaswom Board president in 2016, describes a proposed marriage that was postponed. These are distinct religious retellings, not independently dated events in the temple's construction history.",
+      "attributedTo": "Local Aryankavu tradition as reported by OneIndia Tamil in December 2017, with a variant quoted by The New Indian Express in January 2016"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "2016 documentation of ritual revival",
+        "text": "A January 2016 report quoted the Travancore Devaswom Board president on the recent revival of the wedding observance at Aryankavu. The report also documented a proposed pilgrimage programme linking several Ayyappa shrines. It establishes a modern record of the ritual and its promotion, without supplying a foundation date for this temple.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ],
+    "notes": "No securely established founder, dated inscription or original construction year has been identified in the evidence used here."
+  },
+  "festivals": [
+    "Thiru Kalyanam, usually in December according to Kerala Tourism",
+    "Pandiyan Mudippu, the engagement observance reported with the wedding festival",
+    "Mandala Puja, highlighted by Kollam district"
+  ],
+  "visiting": {
+    "bestSeason": "The December festival period is a documented pilgrimage occasion; confirm the current year's programme before planning around it.",
+    "howToReach": "Aryankavu is approached along the Kollam–Sengottai road, with the temple's official festival listing giving an NH744 address. Rail stations serve the Aryankavu area, but check current train stops and local transport rather than relying on older general descriptions.",
+    "officialUrl": "https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=213"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Temples associated with Sabarimala: Aryankavu",
+      "url": "https://www.keralatourism.org/sabarimala/temple-associated-with-sabarimala",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Kerala",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Places of Interest: Aryankavu",
+      "url": "https://kollam.nic.in/en/places-of-interest/",
+      "type": "official",
+      "publisher": "Kollam District Administration, Government of Kerala",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Devaswom contact directory: Punaloor group and Aryankavu",
+      "url": "https://travancoredevaswomboard.org/contact-us/",
+      "type": "official",
+      "publisher": "Travancore Devaswom Board",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "5 Temples Part of Sabarimala Pilgrimage Circuit, 18 January 2016",
+      "url": "https://www.newindianexpress.com/states/kerala/2016/Jan/18/5-temples-part-of-sabarimala-pilgrimage-circuit-870242.html",
+      "type": "secondary",
+      "publisher": "The New Indian Express",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Aryankavu Sastha–Pushkala wedding festival report, 27 December 2017",
+      "url": "https://tamil.oneindia.com/astrology/news/divine-wedding-aryankavu-ayyappa-with-pushkala-devi-306518.html",
+      "type": "secondary",
+      "publisher": "OneIndia Tamil, Mayura Akilan",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Thiru Kalyanam Festival: Aryankavu Sree Dharma Sastha Temple",
+      "url": "https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=213",
+      "type": "official",
+      "publisher": "Kerala Tourism Festival Information System",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Aryankavu temple-building map reference: OSM way 252717538",
+      "url": "https://mapcarta.com/W252717538",
+      "type": "lead",
+      "publisher": "Mapcarta / OpenStreetMap contributors",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Reviewed Kerala Tourism, Kollam district and TDB institutional records with independent 2016/2017 reporting. Youthful Sastha identity, Tamil ritual links and December wedding observance supported. Preserved differing wedding narratives; no precise foundation, 18-step/35-foot measurement, elephant posture, stone-to-metal image replacement or annual kumbhabhishekam asserted without sufficient evidence. Map uses identified OSM building way 252717538; nearby node 7016742692 is not an independent source. Approximate under D15, no surveyed entrance/sanctum or second independent point claimed. Kerala Tourism festival PDF timed out; its HTML record opened and is cited instead. No circuit edits. Evidence: research/five-sites-aryankavu-to-uraiyur-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "architecture": "Kollam district's official description highlights sculptures and mural paintings. Kerala Tourism describes the sanctuary in its wooded border-region setting. Those features support an account of the temple's artistic interest, but do not establish a construction dynasty or the age of every surviving part.",
+  "rebuilding": "The Travancore Devaswom Board's directory includes Aryankavu Devaswom in its Punaloor group. The documented revival of a ceremony should be distinguished from physical rebuilding; a detailed conservation or reconstruction chronology has not been established.",
+  "significance": "Kerala Tourism identifies Aryankavu with Ayyappa's adolescence and records the Tamil character of its worship. Its importance to pilgrims also reflects the long-used route across the Western Ghats, described by Kollam district. Published pilgrimage lists group the Sastha shrines in different ways.",
+  "variants": "Accounts describe both a divine wedding and a marriage that was postponed. Kerala Tourism's festival listing confirms the Thiru Kalyanam observance without deciding between all narrative variants. The reviewed official sources support the shrine's youthful Sastha identity; no exclusive Pancha Sastha membership list is asserted here.",
+  "ritualsNote": "Reporting of the festival describes participation by the Saurashtra community and temple administration. Confirm current festival dates, visiting arrangements and worship rules directly; historical reports are evidence of past observances rather than a current timetable."
+}

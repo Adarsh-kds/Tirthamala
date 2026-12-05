@@ -1,0 +1,176 @@
+{
+  "id": "saptashrungi-vani",
+  "slug": "saptashrungi-vani",
+  "name": "Saptashrungi Temple, Vani",
+  "altNames": [
+    "Saptashrungi Devi",
+    "Saptashringi",
+    "Saptashrungi Gad",
+    "Sapta Shrungi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Saptashrungi Devi",
+    "Bhramari (goddess of the Janasthana peetha, in the text)",
+    "Vikritaksha (Bhairava, Janasthana)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 9196783417 'Saptashurngi' (amenity=place_of_worship, hindu) - the one mapped feature of the hilltop complex: 20.3915913, 73.9069383 - the adopted pin",
+      "The Wikipedia infobox value 20.39028, 73.90861 - about 225 m east-north-east, the independent witness (the official page carries no coordinates)"
+    ],
+    "state": "Maharashtra",
+    "city": "Vani",
+    "district": "Nashik",
+    "note": "Approximate, honestly: the mapped hilltop node with one independent witness 225 m away - short of the exact bar's two close witnesses, the basis disclosed (a second temple-level witness, or embedded official coordinates, would upgrade the class). The pin moves about 225 m north-west from the seed's infobox value onto the mapped node. The node was found via the OSM map extract of the hill (the direct name search returns only same-named city temples - the negative disclosed). Separations a validation script asserts: about 424 km from ekaveera-mahur (19.83288, 77.92327) and 412 km from mahalakshmi-kolhapur (16.6941, 74.2231) - the three-and-a-half peers, never conflated - and >100 m from every other record; the nearest atlas record of any kind (bhadrakali-nashik, the city shrine) is about 50 km away.",
+    "lat": 20.39159,
+    "lng": 73.90694
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Saptashrungi Devi temple stands on a cliff of the seven-peaked Saptashrungi hill in the Sahyadri, by Nanduri and Vani in Nashik district, Maharashtra, about 60 km from Nashik. The goddess Saptashrungi Nivasini, 'she who dwells among seven peaks', is an eighteen-handed Mahishasuramardini image roughly eight feet tall, coated in vermilion, with white porcelain eyes, set against the rock face. The state's tourism department counts the shrine as one of Maharashtra's 'three-and-a-half Shakti Peethas' - the half of the reckoning - and popular tradition adds it to the fifty-one peethas, Sati's right arm falling here. The peetha literature itself, in Sircar's critical edition, places the Janasthana pitha only 'on the Godavari in the Nasik region', naming the goddess Bhramari and the Bhairava Vikritaksha but no shrine - the corpus-to-hill equation is the devotional layer's, carried here as exactly that.",
+  "legend": [
+    {
+      "text": "Sati's right arm fell on the hill when Vishnu dismembered her body on the grieving Shiva's shoulder, sanctifying the place.",
+      "attributedTo": "Maharashtra Tourism and the popular stotra tradition"
+    },
+    {
+      "text": "The goddess manifested here with eighteen arms, each bearing a celestial weapon, and slew the buffalo-demon Mahishasura on this spot; a stone buffalo head marks the foot of the steps.",
+      "attributedTo": "Maharashtra Tourism; the local tradition as reported"
+    },
+    {
+      "text": "The bee-goddess resonance: the peetha corpus's goddess of Janasthana is Bhramari, 'of the bees' - a name Sircar ties to the bee-infested Vindhyan forests of the Markandeya Purana (91.49) and the Devi-Bhagavata. A local telling has the Devi appear to stop a man destroying a beehive.",
+      "attributedTo": "Sircar's corpus note; the local telling via the lead account"
+    },
+    {
+      "text": "The sage Markandeya is said to have meditated on the opposite hill and recited the Puranas to the Devi.",
+      "attributedTo": "Maharashtra Tourism; local tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Epic tradition",
+        "text": "The hill is placed in the Dandakaranya of the Ramayana's telling; Rama, Sita and Lakshmana are said to have prayed here, and Hanuman to have sought healing herbs on the hill.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "18th century (traditional)",
+        "text": "The stone steps are credited to Umabai Dabhade, 1710; a portico is attributed to the Satava commander-in-chief, with later additions by the chief of Vinchur. A single-source lead layer; no inscription was opened.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The temple trust (the Shree Saptashrung Niwasini Devi Trust) formed in 1975; a funicular trolley (from 2018) and facilities were added, and the idol's vermilion was conserved in 2022 with the prana-pratishtha on 8 September.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chaitra Navratri, the Chaitrotsav - from Rama Navami to the Chaitra full moon, with about 250,000 pilgrims on the final day by the state's figure",
+    "Sharadiya Navratri and Dussehra"
+  ],
+  "visiting": {
+    "howToReach": "Nashik airport about 80 km and Nashik Road railway station about 70 km, with taxis and buses; state buses run from Nashik and Mumbai.",
+    "bestSeason": "October to March; the Chaitra festival is the peak.",
+    "officialUrl": "https://maharashtratourism.gov.in/temple/vani/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Sakta Pithas (D. C. Sircar), full text",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Motilal Banarsidass reprint of the JRASB edition, via the Internet Archive (the critical edition opened in full: the Janasthana index row - a Mahapitha and Pitha with the chin (civuka), Bhramari and Vikrita/Vikritaksha, 'on the Godavari in the Nasik region', the Jalasthala variant - and the NEGATIVE: Saptashrungi and Vani appear nowhere in the corpus survey; plus the Bhramari bee note citing Markandeya Purana 91.49)"
+    },
+    {
+      "title": "Vani (temple page)",
+      "url": "https://maharashtratourism.gov.in/temple/vani/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Maharashtra (opened live: the 'three-and-a-half Shakti Peethas in Maharashtra' phrasing in the state's own words, the right-arm telling, the eighteen-armed eight-foot vermilion idol, the 500+ steps, the funicular, the Chaitra festival, the access)"
+    },
+    {
+      "title": "Saptashrungi",
+      "url": "https://en.wikipedia.org/wiki/Saptashrungi",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the 510 steps, the three-and-a-half roster, the 1710 Dabhade steps, the 1975 trust, the infobox coordinate witness)"
+    },
+    {
+      "title": "OpenStreetMap node 9196783417: Saptashurngi",
+      "url": "https://www.openstreetmap.org/api/0.6/node/9196783417",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped hilltop shrine - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Saptashrungi temple Vani (three queries)",
+      "url": "https://photon.komoot.io/api/?q=Saptashrungi%20temple%20Vani&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the negative: the name searches return only same-named city temples, not the hill shrine - why the map extract was needed, disclosed)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Saptashrungi hill",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=73.90,20.383,73.925,20.396",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the bbox extract that discovered the shrine node - the standard small-feature fallback)"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra: Janasthana Shakti Peetha (Green Message edition)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/janasthana_shakti_peetha.php",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message (retained from the seed - the site is robot-blocked and cannot be re-opened, disclosed; the row as the seed's edition read it, with its Janasthana=Saptashrungi equation, now superseded by the opened Sircar edition, which carries the row but NOT the shrine equation)"
+    },
+    {
+      "title": "Three and a half Shakta pithas",
+      "url": "https://en.wikipedia.org/wiki/Three_and_a_half_Shakta_pithas",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikipedia (retained from the seed, not re-opened - disclosed; the roster framing)"
+    },
+    {
+      "title": "GeoNames record: Vani (Nashik)",
+      "url": "https://www.geonames.org/search.html?q=vani&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the village point about 7 km south, not the shrine)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's gaps close on the ekaveera pattern: the corpus row verified in the opened Sircar edition (the seed's deity fields stand, now on the scholarly text), the equation with the hill carried as the devotional layer's against the survey's silence, and the official layer opened live - the state's own Vani page with the three-and-a-half phrasing this record's continuity with ekaveera and kolhapur required. Coordinates: the mapped hilltop node (found via the map extract after the name-search negative) with one independent witness 225 m away - approximate honestly, the upgrade condition stated. The claimant framing alongside bhadrakali-nashik is preserved untouched, as the related link is; the two peer separations asserted at 424 and 412 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "related": [
+    {
+      "siteSlug": "bhadrakali-nashik",
+      "relation": "claimant",
+      "note": "Both are put forward as the Janasthana peetha."
+    }
+  ],
+  "variants": "THE JANASTHANA QUESTION RESOLVES AS 'REGION YES, SHRINE NO': Sircar's edition confirms the corpus row exactly as the seed's deities carry it (the chin, Bhramari, Vikritaksha, on the Godavari in the Nasik region, with the Jalasthala variant) - but names Saptashrungi or Vani NOWHERE in the whole survey; the equation of Janasthana with this hill is the devotional edition's and the popular layer's, and the record now says exactly that. The body-part tellings differ (the corpus chin against the state-and-popular right arm) - both attributed, neither endorsed, exactly the ekaveera discipline. The three-and-a-half framing is the state's own on its Vani page, but no opened official page names the full roster (Kolhapur/Tuljapur/Mahur/Vani comes from the lead only). The step count varies ('over 500' official against 510 lead); the 'rope-way' of older tellings is a FUNICULAR in both opened sources. The elevation figures sit oddly (the official 4,659 ft against the lead's own 4,600-ft Dhodap as the district's highest) - carried with the tension noted. The Devi-Bhagavata's Saptashrunga pitha mention is lead-only; the opened scholarly anchor for the textual layer is Sircar's Bhramari note. The temple trust's own site has LAPSED (a domain parking page) - its 'complete pitha' claim survives only as lead-reported; the Sai-Baba-era devotee narratives of the lead are omitted as unverified colour. Failed fetches (honest list): an archive.org hOCR endpoint (empty), two Overpass mirrors (406/timeout); nashik.gov.in not attempted per the documented transport-error caution.",
+  "architecture": "A two-storeyed hill shrine whose sanctum is carved into a sheer scarp: the swayambhu Devi faces outward from the rock, vermilion-covered, with eighteen weapon-bearing hands and porcelain eyes. Over five hundred rock-cut steps (510 by one count) rise from the road head, built in 1710 by tradition; a funicular trolley and an elevator now serve pilgrims, with a prayer hall, queue gallery, market and prasada hall on site.",
+  "significance": "The half-pitha of Maharashtra's three-and-a-half - the three being Kolhapur, Tuljapur and Mahur, all now in this atlas - and a claimant member of the 51-peetha circuit for the Janasthana pitha, alongside Bhadrakali of Nashik (the circuit's own claimant wording; Sircar's regional gloss - 'on the Godavari in the Nasik region' - fits both claimants and endorses neither). The corpus names no shrine; the equation with this hill is the devotional edition's.",
+  "ritualsNote": "The dawn Mangala Aarti, abhisheka, alankara and repeated aartis; the Chaitra festival's panchamruta bathing, flag worship and hilltop hoisting; coconuts, saris and silver eyes offered; Gondhal performances; and the vows of childless women."
+}

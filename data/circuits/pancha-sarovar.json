@@ -1,0 +1,88 @@
+{
+  "id": "pancha-sarovar",
+  "slug": "pancha-sarovar",
+  "name": "Pancha Sarovar",
+  "altNames": [
+    "Panch Sarovar",
+    "Five Sacred Lakes"
+  ],
+  "traditions": [
+    "other"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "The five sacred lakes (sarovaras) grouped in Hindu pilgrimage tradition: Manasarovar in Tibet, Bindu Sarovar at Sidhpur and Narayan Sarovar in Kutch (Gujarat), Pampa Sarovar near Hampi (Karnataka), and Pushkar Sarovar in Rajasthan.",
+  "members": [
+    {
+      "siteSlug": "kailash-mansarovar",
+      "role": "standard",
+      "note": "Lake Manasarovar beside Mount Kailash in Tibet Autonomous Region."
+    },
+    {
+      "siteSlug": "bindu-sarovar-sidhpur",
+      "role": "standard",
+      "note": "Bindu Sarovar at Sidhpur, Patan district, Gujarat (Matrugaya shraddha tirtha)."
+    },
+    {
+      "siteSlug": "narayan-sarovar",
+      "role": "standard",
+      "note": "Narayan Sarovar in Lakhpat taluka, Kachchh district, Gujarat."
+    },
+    {
+      "siteSlug": "pampa-sarovar",
+      "role": "standard",
+      "note": "Pampa Sarovar near Anegundi in Gangavathi taluka, Koppal district, Karnataka."
+    },
+    {
+      "siteSlug": "pushkar",
+      "role": "standard",
+      "note": "Pushkar Sarovar in Ajmer district, Rajasthan."
+    }
+  ],
+  "countInTradition": 5,
+  "variantsNote": "Official Kachchh and Patan district accounts explicitly enumerate the five Panch-Sarovar lakes as Manasarovar, Bindu Sarovar, Narayan Sarovar, Pampa Sarovar and Pushkar Sarovar. While individual lakes appear across the Ramayana and Bhagavata Purana, no single early Puranic verse enumerates all five together, and occasional secondary discussions distinguish Sidhpur's Bindu Sarovar from the similarly named Bindu Sagar tank beside Lingaraj in Bhubaneswar.",
+  "sources": [
+    {
+      "title": "Narayan Sarovar (naming the five Panch-Sarovar lakes)",
+      "url": "https://kachchh.nic.in/?p=27362",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kachchh District, Government of Gujarat"
+    },
+    {
+      "title": "Bindu Sarovar, Matru Tarpan Place, Sidhpur",
+      "url": "https://patan.nic.in/tourist-place/bindu-sarovar-matru-tarpan-place-sidhpur/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Patan District, Government of Gujarat"
+    },
+    {
+      "title": "Srimad-Bhagavatam 3.21.38–39 (Bindu-sarovara)",
+      "url": "https://vedabase.io/en/library/sb/3/21/38-39/",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Bhaktivedanta Vedabase"
+    },
+    {
+      "title": "Ramayana of Valmiki, Aranya Kanda Chapter 75: Rama reaches Lake Pampa (H. P. Shastri translation)",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424172.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Wisdom Library"
+    },
+    {
+      "title": "Pushkar Tourism",
+      "url": "https://tourism.rajasthan.gov.in/pushkar.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Rajasthan"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against Kachchh District's official Narayan Sarovar page (verbatim: 'five sacred lakes; collectively called Panch-Sarovar; Mansarovar, Bindu Sarovar, Narayan Sarovar, Pampa Sarovar and Pushkar Sarovar'), Patan District's Bindu Sarovar page, Rajasthan Tourism's Pushkar page, and opened primary textual passages from Bhagavata Purana 3.21.38-39 and Valmiki Ramayana Aranya Kanda 75, alongside all five verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Each of the five lakes possesses its own ancient literary pedigree across epic and Puranic Sanskrit texts: Lake Manasarovar at the foot of Mount Kailash in Himalayan cosmology; Pushkar at the edge of the Thar Desert as Brahma's yajna tirtha; Pampa Sarovar in Koppal district north of the Tungabhadra in Valmiki's Ramayana (where Shabari awaited Rama at Matanga's hermitage); Bindu Sarovar at Sidhpur in Patan district in the Bhagavata Purana's account of Kapila instructing his mother Devahuti; and Narayan Sarovar near Kori Creek in western Kutch, fortified with eighteenth-century Vaishnava stone temples under Rao Deshalji I's queen Vagheli Mahakunvar and linked in regional tradition to an ancient mouth of the Saraswati. Modern pilgrimage syntheses and official Gujarat district accounts bring these five together explicitly under the name Panch-Sarovar.",
+  "significance": "All five waters are centres of ritual bathing, Kartika and Chaitra fairs or ancestral rites — notably Matrugaya shraddha for departed mothers at Sidhpur's Bindu Sarovar and Pitru-tarpana at Narayan Sarovar and Pushkar — spanning high plateau, coastal creek, desert basin and Deccan boulder country."
+}

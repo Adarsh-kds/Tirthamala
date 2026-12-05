@@ -1,0 +1,129 @@
+{
+  "id": "nellaiappar-tirunelveli",
+  "slug": "nellaiappar-tirunelveli",
+  "name": "Nellaiappar Temple, Tirunelveli",
+  "altNames": [
+    "Venuvananathar Temple",
+    "Nellaiyappar Temple",
+    "Nellaiyappar Arultharum Kanthimathiamman Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Nellaiappar, Venuvananathar)",
+    "Parvati (Kanthimathi Amman)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox",
+      "TN Temples Project"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tirunelveli",
+    "district": "Tirunelveli",
+    "lat": 8.7284,
+    "lng": 77.68865
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The principal Shiva temple of Tirunelveli in Tamil Nadu, a Tevaram shrine with a large Pandya-to-Nayak era complex, famed for its musical pillars and counted as the Copper Hall (Tamra Sabhai) of the Pancha Sabhai.",
+  "legend": [
+    {
+      "text": "The place was once a bamboo grove, Venuvanam. A brahmin named Vedasharma is said to have spread paddy to dry when rain threatened, and Shiva fenced the grain from the downpour; the name Tirunelveli is popularly explained as nel (paddy) and veli (fence).",
+      "attributedTo": "Local sthala purana, as recorded by the Tirunelveli district administration and the TN Temples Project"
+    },
+    {
+      "text": "Vishnu, worshipped here as Nellai Govindar, is said to have given Parvati in marriage to Shiva, which is why a reclining Vishnu shrine stands within the complex.",
+      "attributedTo": "Temple tradition recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th century onward (Tevaram era)",
+        "text": "The shrine is praised in the Tevaram hymns of the Nayanmars, which places it among the Paadal Petra Sthalams, the temples celebrated in that Shaiva canon. The TN Temples Project names Sambandar, while other listings also name Appar and Sundarar.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "10th to 14th century",
+        "text": "Inscriptions recorded by the district administration mention gifts by a Pandya ruler called Veera Pandian in the mid-10th century, by Rajendra Chola I and Kulottunga Chola I in the 11th and early 12th centuries, and by several later Pandya kings up to the 14th century.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "16th to 17th century",
+        "text": "The temple car is reported to have been first run in 1505, and later mandapas were added under the Nayaks of Madurai.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Aani Brahmotsavam and car festival (June-July)",
+    "Aippasi Tirukalyanam, the wedding festival (October-November)",
+    "Navaratri",
+    "Thiruvathirai (Arudra) in Margazhi (December-January)",
+    "Maha Shivaratri in Masi (February-March)",
+    "Panguni Uttiram (March-April)"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the most comfortable period; the June-July Aani car festival is the most crowded.",
+    "closedSeason": "Open throughout the year.",
+    "howToReach": "The temple is in the old town of Tirunelveli, a few kilometres from the railway station, on the main rail and road routes of the far south; Thoothukudi (Tuticorin) and Madurai have the nearest airports."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Nellaiyappar Arultharum Gandhimathi Amman Temple, Tirunelveli Town",
+      "url": "https://tirunelveli.nic.in/arulmigu-nellaiyappar-arultharum-gandhimathi-amman-temple-tirunelveli-town/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Tirunelveli District, Government of Tamil Nadu"
+    },
+    {
+      "title": "Nellaiappar, Tirunelveli, Tirunelveli",
+      "url": "https://tntemplesproject.in/2013/12/25/nellaiappar-tirunelveli-tirunelveli/",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Nellaiappar Temple",
+      "url": "https://en.wikipedia.org/wiki/Nellaiappar_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sri Kanthimathi Nellaiappar Temple, Tirunelveli",
+      "url": "https://www.trawell.in/tamilnadu/tirunelveli/sri-kanthimathi-nellaiappar-temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Trawell"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District administration page (official) and TN Temples Project agree on deities, sanctums, legends, Pancha Sabhai status and festivals. Coordinates: Wikipedia 8.72844, 77.68872 vs TN Temples Project 8.72836, 77.68858 (about 20 m). The district page prints BC for 10th-12th century rulers; read as CE because Veera Pandian (946-966), Rajendra I (1012-1044) and Kulottunga I (1070-1120) are CE rulers. Wikipedia's specific 7th-century and 1647/1654 dates were not repeated as they rest on the lead source alone. Seed fields were correct. Audit 2026-09-30: re-opened district page, TN Temples Project, Wikipedia, Trawell. Removed the Ramakone milkman legend and the Potramarai pond (in none of the opened sources), 'Agamic' and 'Purattasi' wording. Festival months checked against Wikipedia; 1505 car, 850 x 756 ft, five gopurams, pillared halls, third-largest car, Brahma vs Muni Tandava, airports checked. Could not re-check the TN Temples Project coordinates. | Exact-data pass 2026-10-04: altName 'Tamra Sabhai' removed (name of the hall). HR&CE title: 'Arulmigu Nellaiyappar Arultharum Kanthimathiamman Temple, Tirunelveli 627006' (matches the district page already cited). Other HR&CE Nellaiappar temples (Madhavakurichi, Pathmaneri) are different places. Wikipedia's Pancha Sabhai page notes a list that names a separate Chepparai temple in Tirunelveli for the Tamra Sabha; this atlas follows the table that gives Nellaiappar. Coordinates: Wikipedia 8.728444, 77.688722 and TN Temples Project agree. No change to verified status.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameNative": "நெல்லையப்பர் கோயில்",
+  "architecture": "The complex is among the largest in southern Tamil Nadu, about 850 feet long and 756 feet wide by the district's figures, with concentric walls and five gopurams. It has two main sanctums side by side, one for Nellaiappar (Venuvananathar) and one for Gandhimathi Amman, linked by a long pillared bridge hall. The Mani Mandapam holds clusters of slender pillars that ring with musical notes when struck, and other halls include a 1,000-pillar mandapam and halls of 96, 78 and 100 pillars. The Thamirasabai, a hall traditionally associated with Shiva's dance, is described as the Copper Hall. The bamboo is the sacred tree, and the complex keeps several holy tanks.",
+  "rebuilding": "The present form is the work of many centuries of Pandya, Chola, Vijayanagara and Nayak patronage rather than a single build. The temple car, reckoned the third largest in Tamil Nadu, is still used in the annual car festival.",
+  "significance": "Nellaiappar is the Tamra Sabhai in the Pancha Sabhai, the five halls in which Shiva is believed to have danced. The accounts differ on the dance: the district administration calls it the Brahma Tandava, whereas the TN Temples Project calls it the Muni Tandava. The temple is also treasured by musicians for its resonant pillars and as a subject of a Dikshitar kriti to the goddess.",
+  "ritualsNote": "Worship is offered through the day at both sanctums, and the temple runs a daily meal scheme for visitors.",
+  "variants": "Sources differ on which Nayanmars sang here (Sambandar alone, or Sambandar, Appar and Sundarar) and on the name of the dance in the Copper Hall (Brahma Tandava versus Muni Tandava). The district page labels the 10th-12th century rulers with BC dates, which is taken here as an error for CE."
+}

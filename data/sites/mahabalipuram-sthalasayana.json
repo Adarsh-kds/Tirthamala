@@ -1,0 +1,216 @@
+{
+  "id": "mahabalipuram-sthalasayana",
+  "slug": "mahabalipuram-sthalasayana",
+  "name": "Sthalasayana Perumal Temple, Mahabalipuram",
+  "altNames": [
+    "Thirukkadalmallai",
+    "Thirukadalmallai",
+    "Kadal Mallai",
+    "Sthala Sayana Perumal",
+    "Mamallapuram",
+    "Ulaguyya Nindra Piran (processional deity)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sthalasayana Perumal",
+    "Nilamangai Thayar",
+    "Ulaguyya Nindra Perumal (processional image)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap relation 8171518 'Sthalasayana Perumal Temple' (12.6174388, 80.1930738)",
+      "TN Temples Project (12.61749, 80.193271), about 22 m away"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Mahabalipuram",
+    "district": "Chengalpattu",
+    "lat": 12.61744,
+    "lng": 80.19307,
+    "note": "The earlier 0.5 km disagreement between sources is resolved: the Wikipedia infobox point (12.61667, 80.19861) lies about 0.56 km east of the mapped temple feature and is treated as an outlier; the mapped relation and the TN Temples Project agree within about 25 m."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Sthalasayana Perumal Temple at Mahabalipuram (Thirukkadalmallai) is a Divya Desam where Vishnu reclines on the bare ground without the serpent Adisesha — the posture that gives the temple its name, 'he who reclines upon the ground'. It stands in the heart of the old Pallava port town beside the UNESCO World Heritage Group of Monuments at Mahabalipuram, and is revered as the avatara sthalam (birthplace-temple) of the Alvar Bhoothathalvar.",
+  "legend": [
+    {
+      "text": "The sage Pundarika, gathering 1,008 lotuses to offer to Vishnu reclining on the milk ocean, tried to empty the blocking sea basket by basket (or handful by handful). Vishnu appeared as a hungry old Brahmin and asked him for food; when the sage returned, he found the Lord lying on the ground wearing his flowers, and Pundarika is shown thereafter at His feet offering lotuses. Because Vishnu lay upon the ground (sthalam) itself, He is called Sthalasayana Perumal.",
+      "attributedTo": "Temple sthala purana, as retold by TN Temples Project (with the linked sthala-puranam text), The Hindu and the Dinamalar temple guide"
+    },
+    {
+      "text": "A second tradition tells of King Harikesavariman, who daily walked from Mamallapuram to worship at Tiruvidanthai until Vishnu appeared here for his sake; research properly attaches this puranam to the Lakshmi Varaha Perumal temple at Tiruvalavendhai.",
+      "attributedTo": "Temple tradition; reassignment to Tiruvalavendhai per TN Temples Project"
+    },
+    {
+      "text": "Sage Agastya is believed to have worshipped here and to have remained in penance at the Astavasramam north of the Pundarika tank.",
+      "attributedTo": "Temple tradition as recorded in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava period (traditionally 8th to 9th century CE)",
+        "text": "The original temple is attributed to the Pallavas, specifically Rajasimha: of seven shore-side shrines ('Seven Temple City') swallowed by the sea he is said to have built three, of which this is the lone survivor. Press accounts date the build variously to the eighth and ninth century; no opened source confirms a Pallava date epigraphically — the earliest inscription reported in the temple is Chola. Bhoothathalvar's association is placed in the 7th century by tradition.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          9,
+          10
+        ]
+      },
+      {
+        "era": "Chola period (10th to 13th century CE)",
+        "text": "Inscriptions reported from the temple record a grant of 1,000 kulis under a Ko-Parakesarivarman, a renovation or expansion by Vikrama Chola around 1120 CE when the sea air had corroded the fabric, an endowment by Kulothunga Chola II for the recitation of Thiruppalliyezhuchi, and gifts by Rajanarayana Sambuvaraya, the Telugu Cholas (1252, perpetual lamps) and the Pandyas (1288, a feeding house).",
+        "confidence": "probable",
+        "sources": [
+          1,
+          9
+        ]
+      },
+      {
+        "era": "Vijayanagara period (14th century)",
+        "text": "The Vijayanagara ruler Parankusa (Parangusa) is credited with shifting the temple inland from the shore, fearing destruction by the waves, and rebuilding it in traditional form with four mada streets; the present structure is largely of this era and style.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          8,
+          10
+        ]
+      },
+      {
+        "era": "15th to 16th century and later",
+        "text": "A seven-tiered rajagopuram is dated to the 15th-16th centuries, and a northern-wall inscription records a land grant at Kunnatur by Dalavay Thirumalanayaka.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Modern administration",
+        "text": "Maintained and administered by the Tamil Nadu Hindu Religious and Charitable Endowments Department since independence. The Archaeological Survey of India proposed declaring the temple a monument of national importance (public notice under section 4 of the AMASR Act, 20 May 2012) but dropped the plan in September 2013 after local opposition; ASI maintains 32 other monuments at Mahabalipuram, not this temple.",
+        "confidence": "certain",
+        "sources": [
+          9
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhoothathalvar avatara utsavam in Aippasi (October-November), with processions of the Alvar and the deities, Kaithala seva, a midday visit to the Aadhi Varaha Perumal cave shrine and an evening joint procession around the four mada streets",
+    "Margazhi Vaikuntha Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "On West Raja Street in central Mahabalipuram, close to Arjuna's Penance, on the East Coast Road about 60-64 km south of Chennai; Kanchipuram is roughly 73 km away. There is no railway at Mahabalipuram — the nearest station is Chengalpattu — and the nearest airport is Chennai.",
+    "bestSeason": "November to February; Aippasi for the Alvar festival."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thirukadalmallai",
+      "url": "https://en.wikipedia.org/wiki/Thirukadalmallai",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Sthala Sayana Perumal, Mamallapuram, Chengalpattu",
+      "url": "https://tntemplesproject.in/2019/09/15/sthala-sayana-perumal-mamallapuram-chengalpattu/",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Divya Desam (list of the 108 temples)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Sthalasayana Perumal Temple, Mahabalipuram",
+      "url": "https://en.wikipedia.org/wiki/Sthalasayana_Perumal_Temple,_Mahabalipuram",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Thirukadalmallai Divya Desam",
+      "url": "https://greenmesg.org/bharatavarsha/pilgrimages/tamil_nadu/thirukadalmallai.php",
+      "type": "lead",
+      "publisher": "Green Message",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (verses 2032-2790): Bhudattalvar's Second Tiruvantati (e-text)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Periya Tirumoli part 1 (e-text): decad 2.5 on Kadal-mallai Talasayanam",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Periya Tirumoli part 2 (e-text): 7.1.4 mention of Kadal-mallai",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Group of Monuments at Mahabalipuram (UNESCO World Heritage List no. 249)",
+      "url": "https://whc.unesco.org/en/list/249/",
+      "type": "official",
+      "publisher": "UNESCO World Heritage Centre",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Plan to take over Pallava era temple dropped following opposition",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/plan-to-take-over-pallava-era-temple-dropped-following-opposition/article5094153.ece",
+      "type": "secondary",
+      "publisher": "The Hindu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Reverberations on sea shore (Friday Review)",
+      "url": "https://www.thehindu.com/todays-paper/tp-features/tp-fridayreview/reverberations-on-sea-shore/article5426795.ece",
+      "type": "secondary",
+      "publisher": "The Hindu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Sthalasayana Perumal temple (id 649)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=649",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap relation 8171518 (Sthalasayana Perumal Temple)",
+      "url": "https://api.openstreetmap.org/api/0.6/relation/8171518",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). Corpus method at verse level: Bhoothathalvar's Irantam Tiruvantati = 100 verses (PM 2182-2281) with the taniyan 'kadal-mallai-p Boothaththar' and v.70 'maamallai'; Thirumangai PT 2.5 (ten verses plus closing) with the 'kadal-mallai-th thalasayanam' refrain, plus 3.5.8 and 7.1.4. CORRECTIONS: the '27 pasurams' figure (Green Message — robot-blocked, never opened, entry retained from the seed as never re-openable) is contradicted by the e-text count of 100; 'one hymn each' glosses are coarse (one prabandham of 100 verses plus a decad). Negative checks: Periyalvar TM 5.6 and PT 2.10.7 'mallai' = wrestlers, not the town — discriminated. ADMINISTRATION RESOLVED: HR&CE since independence, per a dated The Hindu report quoting an ASI official on the record (2012 AMASR notice dropped 2013); TN Temples Project's contrary ASI claim is overruled and disclosed. UNESCO context opened officially (1984 inscription) and kept name-checked only. Masi Makam EXCLUDED — the Masi full-moon Garuda seashore procession belongs to the adjacent Aadhi Varaha Perumal cave shrine's utsavar, not this temple. Harikesavariman legend retained but flagged as reassigned to Tiruvalavendhai. Pallava dating stays traditional (8th vs 9th century disagreement within the same paper's reporting). Coordinates resolved to the mapped OSM feature with the Wikipedia outlier disclosed. Distinctness held: no conflation with the Sthalasayana Perumal Temple at Tirusirupuliyur (a separate Divya Desam); all corpus references are to the Coromandal Kadalmallai.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Dravidian temple largely of Vijayanagara-era fabric: a seven-tiered rajagopuram (15th-16th century) rises over an entrance whose granite base is studded with sculpture, and the vimana above the sanctum is called Gaganakriti in some accounts and Kanakakruthi in others. Two precincts lie within the walls; the east-facing sanctum is reached past dvajasthambam, bali-peetam, deepa-stambam and a Garuda mandapam. The Moolavar, Sthalasayana Perumal, lies in bhujanga-sayana facing east — upon the bare ground, without Adisesha — his hand described as a beckoning ahvahana-hasta in some accounts and an upadesa-mudra at the chest in others; Pundarika stands at His feet. The processional deity Ulaguyya Ninraan holds a lotus bud as if still offering it. Nilamangai Thayar's shrine shows her standing directly on the ground, whence her name ('she of the ground'). Shrines of Andal, Lakshmi Narasimha, Bhoothathalvar, Rama (with Hanuman opposite) and the Alvars occupy the first precinct; the Pundarika Pushkarini tank with a small central pillared mandapa lies outside, and the temple's tree is the punnai.",
+  "significance": "One of the 108 Divya Desams with a two-Alvar mangalasasanam verified at verse level: Bhoothathalvar's entire Irantam (Second) Tiruvantati of 100 verses (Project Madurai e-text nos. 2182-2281, opening 'anbe thaliya, aarvame neyyaaga' — love as the lamp, desire as the ghee) is traditionally associated with this shrine, its prefatory verse saluting 'Bhudattar of Kadalmallai' and verse 70 naming Mamallai among Vishnu's abodes; and Thirumangai Alvar devoted Periya Thirumozhi decad 2.5 to 'Talasayana of Kadalmallai' with the refrain 'I have seen the Lord at Talasayana of Kadalmallai ringed by cool groves', with further mentions at 3.5.8 and 7.1.4. The reclining image, recumbent on the bare ground, is described by sources as unique among Vishnu temples. The town's UNESCO-inscribed Pallava monuments (inscribed 1984) are the temple's celebrated neighbours, name-checked here but a separate protection.",
+  "variants": "Bhoothath Alvar's pasuram count: one hymn (Wikipedia) versus 27 pasurams (Green Message). Administration: ASI versus state endowments (see earlier note).",
+  "nameNative": "திருக்கடல்மல்லை",
+  "rebuilding": "Rebuilt or renovated at least twice in its history: a Vikrama Chola renovation (c. 1120 CE) repairing salt-breeze damage, and the wholesale 14th-century relocation inland under Parankusa, after which the temple took its present traditional layout with four mada streets.",
+  "ritualsNote": "Devotees regard worship here as equivalent to worshipping Vishnu in Vaikuntha itself, and many come praying for removal of obstacles in marriage; thanksgiving takes the form of special abhishekam and vastra offerings. The Kulothunga Chola II endowment for reciting Thiruppalliyezhuchi evidences a liturgical tradition going back to the Chola grants."
+}

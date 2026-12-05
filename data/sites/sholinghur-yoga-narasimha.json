@@ -1,0 +1,154 @@
+{
+  "id": "sholinghur-yoga-narasimha",
+  "slug": "sholinghur-yoga-narasimha",
+  "name": "Yoga Narasimha Temple, Sholinghur",
+  "altNames": [
+    "Thirukkadigai",
+    "Thirukadigai",
+    "Tirukkadigai",
+    "Sholingur",
+    "Sholinghar",
+    "Kadigachalam",
+    "Ghatikachalam",
+    "Ghatikachala",
+    "Cholasimhapuram",
+    "Sholingapuram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Yoga Narasimha (Lakshmi Narasimha, hill shrine moolavar)",
+    "Bhaktavatsala Perumal (utsavar, enshrined at the foot-hill town temple)",
+    "Amrithavalli Thayar",
+    "Yoga Anjaneya (four-armed, on the small hill)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 263743426 (Yoga Narasimha Swamy hill temple)",
+      "Wikipedia infobox (within about 50 m)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Sholinghur",
+    "district": "Ranipet",
+    "lat": 13.0888,
+    "lng": 79.4182,
+    "note": "One Divya Desam administered as one HR&CE temple (TM001502) across three shrines: the Yoga Narasimha hill temple on Periya malai (pinned here, the sung shrine), the Bhaktavatsala town temple at the hill's foot about 2.9 km north, and Yoga Anjaneya on the small hill. A published list value (13.0937, 79.4247) matches no mapped shrine and is rejected."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thirukkadigai at Sholinghur in Ranipet district is the Divya Desam of Yoga Narasimha on his great hill, where tradition says a single kadigai - one measured instant - of the god's grace grants release, and where the hill temple, the foot-hill Bhaktavatsala shrine and the Yoga Anjaneya hill form one temple.",
+  "legend": [
+    {
+      "text": "The name Kadigachalam joins kadigai, a measured instant of time, to achalam, the unmoving hill: Narasimha is said to have granted the Sapta rishis, and in some tellings Prahlada, darshan and release within one kadigai, and even to sleep for one kadigai here is held to grant mukti. Further traditions tell of Indradyumna aided by Anjaneya against a demon, of the growing hill restrained by Balarama, and of the Acharya Doddacharya whose Devaraja Panchakam drew Varadaraja's Garuda-seva vision at Thakkan Kulam, commemorated as Doddachar Seva at Kanchipuram.",
+      "attributedTo": "Kaumara-Vaishnava sthala tradition as recorded by the HR&CE pages and devotional sources"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola to Vijayanagara (reported)",
+        "text": "Inscriptions of Kulothunga Chola III, Mayuravarman and Seeyagangan are reported, with a fourteenth-century date given for the big hill shrine and a seventeenth for the small hill, and a renovation of 1588; the epigraphic reports were not opened. Vijayanagara-era patronage under Achyuta Deva Raya's period, benefiting the Doddacharya lineage, is likewise reported.",
+        "confidence": "traditional",
+        "sources": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "era": "2010 (kumbhabhishekam)",
+        "text": "A kumbhabhishekam of September 2010 renewed the hill temple, and a rope-car foundation was laid.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chittirai Brahmotsavam",
+    "Vaikasi Narasimha Jayanti",
+    "Karthikai festival",
+    "Masi Doddacharya Utsavam",
+    "Panguni Uttiram, the Hanuman Jayanthi of the small hill"
+  ],
+  "visiting": {
+    "howToReach": "About 27 km from Arakkonam junction and some 110 km from Chennai; buses and trains serve Sholinghur on the Chennai-Tirupati corridor.",
+    "bestSeason": "The festival months and the cooler season; the 1,305-step climb is best begun early."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "HR&CE temple page (TM001502)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1502",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Sholinghur Narasimhar temple (HR&CE temple e-site)",
+      "url": "https://sholinghurnarasimmar.hrce.tn.gov.in/",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Nalayira Divya Prabandham (Periya Thirumozhi 8.9; Moonram Thiruvandhadhi 61; Siriya Thirumadal)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Moonram Thiruvandhadhi; Thirumadal)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Sholingur - Sri Yoga Narasimha Swamy Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/sholingur-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Divyadesam.com"
+    },
+    {
+      "title": "Sri Narasimha Kutumbam (Kadigachalam pages)",
+      "url": "https://srinarasimhakutumbam.org/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Sri Narasimha Kutumbam"
+    },
+    {
+      "title": "OpenStreetMap way 263743426 (Yoga Narasimha Swamy temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/263743426",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Thirukkadigai",
+      "url": "https://en.wikipedia.org/wiki/Thirukkadigai",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM001502 index page and the temple's own HR&CE e-site; the history/specialty subpages render empty - recorded), the Divya Prabandham e-texts, and the devotional secondary pages. STRUCTURE RESOLVED: one administered temple, three shrines - the hill Yoga Narasimha (pinned, the sung shrine, with the utsavar Bhaktavatsala at the foot temple and Yoga Anjaneya on the small hill), matching the corpus verse PT 8.9.3 ('upon the hill-fold of Kadigai'). CORPUS CONFIRMED at verse level: Thirumangai 3 (PT 8.9.3, 8.9.8, Siriya Thirumadal 72) and Peyalvar 1 (MTA 61), exactly the devotional count; Poigai and Bhoothathalvar negatives checked. COORDINATES: the mapped OSM hill-temple way with Wikipedia's infobox ~50 m away is the only pair - approximate per convention, disclosed; the third published value matches no shrine. The Adisesha and cat legends are unattested and omitted; the 1305 steps are HR&CE-attested. Distinct from Thiruvelukkai's and Thiruvali's Yoga/Azhagiya Singar shrines - no conflation.",
+    "lastChecked": "2026-11-18"
+  },
+  "nameNative": "திருக்கடிகை",
+  "significance": "One of the 108 Divya Desams (Thirukkadigai), sung by Thirumangai Alvar in three verses - Periya Thirumozhi 8.9.3 and 8.9.8 within the Kannapuram decad naming Kadigai, and a Siriya Thirumadal place-list verse - and by Peyalvar in one verse of the Moonram Thiruvandhadhi (verse 61, 'the good Kadigai'). Traditions count it among the seats of Vishishtadvaita and a remedy shrine for afflictions of the mind.",
+  "architecture": "The hill temple is reached by 1,305 steps up Periya malai, some 750 feet high, and spreads about 200 by 150 feet with a five-tiered rajagopuram of seven kalasam and the Hemakoti vimana; Amrithavalli Thayar has her east-facing shrine, and four theerthams - Amirtha (Thakkan Kulam), Narasimha, Hanumantha and Brahma - encircle the hill. On the small hill the four-handed Yoga Anjaneya faces west, and a window in the Narasimha sanctum is placed so the two gods face each other.",
+  "rebuilding": "The 1588 renovation and the September 2010 kumbhabhishekam are the recorded renewals; the temple is administered by the HR&CE Department, whose register names it the only Divya Desam of Ranipet district.",
+  "ritualsNote": "HR&CE's own schedule: Thirumanjanam on Periya malai Fridays at 7 am and on Siriya malai Sundays at 9 am.",
+  "variants": "The small hill's height is given as 350 feet in one account and 200 in another. Encyclopedic thayar names (Thirumamagal, Sudavalli) conflict with the official Amrithavalli, which is kept. Stories of a seven-hooded Adisesha and of a cat turned to stone for eating the offering, sometimes told of this temple, were found in no opened source and are not asserted."
+}

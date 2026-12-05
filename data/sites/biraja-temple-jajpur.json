@@ -1,0 +1,140 @@
+{
+  "id": "biraja-temple-jajpur",
+  "slug": "biraja-temple-jajpur",
+  "name": "Biraja Temple, Jajpur",
+  "altNames": [
+    "Maa Biraja Temple",
+    "Viraja Temple",
+    "Biraja Mandira",
+    "Biraja Peetha",
+    "Girija Peetha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Biraja (Durga as Mahishasuramardini)",
+    "Shiva"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "IGNCA archaeological inventory of Isanesvara Siva Temple within the Viraja complex, page 1: 20?50?01? N, 86?20?17? E (20.83361,86.33806), https://ignca.gov.in/asi_reports/Orjajpur022.pdf, checked 2026-10-31; complex reference, not the Biraja sanctum.",
+      "OpenStreetMap Biraja Temple footprint, way 672943946, via Mapcarta: 20.83374,86.33817, https://mapcarta.com/W672943946, checked 2026-10-31."
+    ],
+    "state": "Odisha",
+    "city": "Jajpur",
+    "district": "Jajpur",
+    "lat": 20.83374,
+    "lng": 86.33817,
+    "note": "Confirmed temple-site pin from the OSM Biraja Temple footprint. An independent IGNCA field inventory places the Isanesvara shrine inside the same Viraja complex approximately 18 metres away. Exact identifies the temple site; it does not represent a surveyed sanctum position or an entrance."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Biraja Temple at Jajpur, Odisha, is a living Shakta shrine dedicated to Durga as the two-armed Mahishasuramardini. Odisha Tourism recognises it among the eighteen Maha Shakti Peethas and records the tradition that Sati's navel fell here; the town is also a centre for ancestral rites.",
+  "legend": [
+    {
+      "text": "The Shakti Peetha tradition presented by Odisha Tourism identifies Jajpur as the place where the navel of Sati fell. Biraja is worshipped here as a manifestation of Durga. This association belongs to the sacred geography of the goddess and explains the shrine's place in pilgrimage; it is presented as religious tradition rather than a physical or archaeological event. [1]",
+      "attributedTo": "Shakti Peetha tradition recorded by the Department of Tourism, Government of Odisha (source 1)"
+    },
+    {
+      "text": "A narrative discussed by historian Akshay Chavan describes Brahma worshipping the goddess, who emerges from a sacrificial fire and receives the name Biraja. A separate Nabhigaya tradition connects Jajpur with the navel of Gayasura. These are distinct sacred narratives: the Sati association concerns the goddess, while the Gayasura association helps explain ancestral offerings at the pilgrimage place. [5]",
+      "attributedTo": "Birajakshetra Mahatmya and Nabhigaya traditions, as discussed in Live History India (source 5)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early image and pilgrimage traditions",
+        "text": "The archaeological inventory hosted by IGNCA assigns the presiding two-armed Mahishasuramardini image to the fifth century, on stylistic grounds. The age of an image should be distinguished from the age of the building that now houses it. A historical synthesis drawing on K. C. Panigrahi likewise discusses the development of the Baitarani pilgrimage in the fourth and fifth centuries, but no precise foundation year is established for the present shrine.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          4
+        ]
+      },
+      {
+        "era": "Medieval development and later rebuilding",
+        "text": "Jajpur district describes the temple as thirteenth-century, while the IGNCA inventory records nineteenth-century rebuilding by Choudhury Sudarsana Mohapatra. The sources therefore describe different periods within a long building history. The present article treats the site as an older shrine with later reconstruction, rather than assigning every surviving part to one medieval date. Its devotional continuity and the construction history of its masonry are separate questions.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sharadiya Durga Puja and the associated Biraja Ratha Jatra during the autumn festival season. [1]",
+    "Dola Purnima and Triveni Amavasya, recorded in the archaeological inventory. [3]"
+  ],
+  "visiting": {
+    "bestSeason": "Odisha Tourism recommends October to March. Festival days bring a different level of activity from ordinary visits. [1]",
+    "howToReach": "Jajpur town is reached by road from Bhubaneswar and Cuttack. The district identifies Jajpur-Keonjhar Road railway station, approximately 30 kilometres away, as the rail approach. Bhubaneswar supplies the principal airport connection. Check current onward transport before travelling. [2]",
+    "officialUrl": "https://odishatourism.gov.in/en/places/biraja-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Biraja Temple: deity, Shakti tradition, festivals and visiting information",
+      "url": "https://odishatourism.gov.in/en/places/biraja-temple",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Odisha",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Biraja Khetra: iconography, location and medieval attribution",
+      "url": "https://jajpur.odisha.gov.in/en/tourism/tourist-places/biraja-khetra",
+      "type": "official",
+      "publisher": "Jajpur District Administration, Government of Odisha",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Viraja Temple, Devidwar: archaeological inventory",
+      "url": "https://ignca.gov.in/asi_reports/Orjajpur059.pdf",
+      "type": "primary",
+      "publisher": "Indira Gandhi National Centre for the Arts; indexed inventory text consulted",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Isanesvara Siva Temple, Viraja complex: archaeological inventory OR/JPR-16",
+      "url": "https://ignca.gov.in/asi_reports/Orjajpur022.pdf",
+      "type": "primary",
+      "publisher": "Indira Gandhi National Centre for the Arts; D. B. Garnayak, reviewed by S. Pradhan",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Odisha's Biraja Temple & the Cosmic Vortex",
+      "url": "https://www.livehistoryindia.com/story/places/biraja-temple-in-the-heart-of-the-biraja-kshetra",
+      "type": "secondary",
+      "publisher": "Akshay Chavan, Live History India / Peepul Tree",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Biraja Temple map: OSM way 672943946",
+      "url": "https://mapcarta.com/W672943946",
+      "type": "lead",
+      "publisher": "Mapcarta; OpenStreetMap-derived temple footprint",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified temple identity, deity, iconography, Shakti Peetha association, festivals and visitor approach against Odisha Tourism and Jajpur district, with IGNCA archaeological inventories and a separate historical synthesis. This article adopts Jajpur's recognised Biraja identification under the owner's editorial policy; list variations are contextual. Coordinates from the mapped Biraja temple footprint are corroborated by an independent IGNCA field inventory for Isanesvara in the same complex, approximately 18 m away. Exact is temple-site accuracy. The main Viraja inventory's readable search-indexed text supports the fifth-century image attribution and nineteenth-century reconstruction, but the full PDF timed out; no unobserved plan or measurements from it are claimed. The Isanesvara PDF was read in full; its architecture/date belong to that subsidiary shrine, not Biraja. The district's thirteenth-century attribution and the later rebuilding are qualified rather than conflated. Removed unchecked 1568 destruction narrative, uncertain Kalaspur doorway claim, unsupported height, outdated festival list and categorical no-seasonal-closure claim. Endowments full page returned 502; no new claims rely solely on it. No circuit changes.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The main image is distinguished by its two arms. The district's description shows Biraja piercing the buffalo demon with a spear in one hand and holding its tail with the other; the demon appears as a buffalo. It also describes the crown with Ganesha, a crescent moon and a Shiva linga. These attributes make the image recognisable within the wider Mahishasuramardini tradition. [2]\n\nThe temple occupies a compound containing other deities and numerous Shiva lingas. IGNCA separately documents Isanesvara within this complex, describing a shrine with a stepped pyramidal superstructure and a pillared mandapa. That description concerns the subsidiary Shiva shrine, not the architecture or date of Biraja's main sanctuary. [4]",
+  "significance": "The names Biraja Kshetra and Viraja Kshetra refer to the goddess-centred sacred area associated with Jajpur, rather than simply an alternative name for every individual temple within it. The district records the place's association with purification in the Skanda Purana tradition. [2]\n\nOdisha Tourism identifies the complex as important for pind daan, offerings made in remembrance of ancestors. Biraja consequently brings goddess worship and ancestral observance together in one pilgrimage setting. The autumn chariot festival is another expression of the living tradition: the goddess is taken out on the Singhadhwaja chariot during the Dussehra period. [1]",
+  "ritualsNote": "Worship centres on the presiding goddess, while Shiva worship continues in subsidiary shrines. The archaeological inventory records a living religious complex rather than an abandoned monument. Pilgrims undertaking ancestral rites should confirm the required arrangements locally. [1, 3, 4]",
+  "variants": "The article follows the Biraja-at-Jajpur identification and Sati-navel tradition used by Odisha Tourism. Different Shakti Peetha lists use different regional and deity names; the Vimala shrine at Puri is a separate temple and should not be treated as the same physical site. The building chronology is likewise qualified: medieval attributions and nineteenth-century rebuilding describe different phases. [1, 2, 3]",
+  "related": [
+    {
+      "siteSlug": "jagannath-temple-puri",
+      "relation": "claimant",
+      "note": "The Peetha Nirnaya list gives Viraja Kshetra as Puri (Vimala, navel); the Biraja temple at Jajpur is the more commonly cited Odisha identification of the stotra's Odhyana."
+    }
+  ]
+}

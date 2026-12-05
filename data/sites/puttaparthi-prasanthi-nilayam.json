@@ -1,0 +1,147 @@
+{
+  "id": "puttaparthi-prasanthi-nilayam",
+  "slug": "puttaparthi-prasanthi-nilayam",
+  "name": "Prasanthi Nilayam, Puttaparthi",
+  "altNames": [],
+  "kind": "site",
+  "traditions": [
+    "dattatreya"
+  ],
+  "deities": [],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikidata Q3269284's coordinate for Prasanthi Nilayam 14.16517, 77.81167 - the adopted point, marking the mandir/ashram core on the complex's eastern side near the main gate",
+      "OpenStreetMap way 329839532, the mapped ashram-complex polygon (centroid 14.16587, 77.80776) - the adopted point falls inside the polygon, corroborating rather than competing",
+      "Photon geocoder confirming the complex extent and its neighbours (the Old Mandir; the railway station 5.6 km west)"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Puttaparthi",
+    "district": "Sri Sathya Sai",
+    "lat": 14.16517,
+    "lng": 77.81167,
+    "altitudeM": 475,
+    "note": "Approximate, honestly: no separately mapped mandir feature exists in the map data (photon indexes only the whole complex), and no embedded official coordinate was opened - so the pin rests on the Wikidata point confirmed to fall inside the mapped complex polygon, and the complex's scale is disclosed: roughly 780 m east-west by 550 m north-south. The pin moves about 115 m south-east from the seed's town-infobox value, which also fell inside the complex. The Old Mandir stands about 450 m north; the Sri Sathya Sai Prashanthi Nilayam railway station about 5.6 km west. No sibling records exist in this atlas's area."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Prasanthi Nilayam - 'the abode of peace' - at Puttaparthi in Andhra Pradesh's Sri Sathya Sai district is the principal ashram of Sathya Sai Baba (1926-2011) and the centre of the movement he founded, in the village of his birth. A walled township that grew around the mandir built for him in 1948-50, it draws devotees worldwide to the Sai Kulwant Hall, where his samadhi shrine stands.",
+  "legend": [
+    {
+      "text": "The movement teaches that on 20 October 1940 the boy Sathyanarayana Raju, aged thirteen, declared himself an avatara - divinity incarnate - and the reincarnation of the Sai Baba of Shirdi, thereafter leaving home to begin his mission.",
+      "attributedTo": "The Sri Sathya Sai organization's institutional biography; the press summary of the movement's account (The Hindu's obituary, which frames the journey as beginning when he was 'barely 14' - the small tension between the framings is recorded)"
+    },
+    {
+      "text": "The 1968 World Conference discourse presents the Sai form as embodying all divine names and forms - Rama, Krishna, Ishwara, Sai - rather than founding a new sect.",
+      "attributedTo": "Sathya Sai Baba, discourse of 17 May 1968 (a movement text, published by the organization)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1926-1950",
+        "text": "Sathyanarayana Raju was born at Puttaparthi on 23 November 1926. Devotees built him a temple near the village - now called the old mandir - and as his following grew, Prasanthi Nilayam itself was built during 1948-50.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1950-2011",
+        "text": "The ashram grew into a township administered by the Sri Sathya Sai Central Trust (set up 1972), with a free university, the SSSIHMS super-speciality hospital at Prashantigram and a 50,000-capacity stadium. Sathya Sai Baba died on 24 April 2011 and was interred in the Sai Kulwant Hall on 27 April.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "2011-present",
+        "text": "The Central Trust continues to administer the ashram and its institutions; in 2022 the surrounding district was carved out of Anantapur and named Sri Sathya Sai district, with its headquarters at Puttaparthi.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The birthday of Sathya Sai Baba (23 November)"
+  ],
+  "visiting": {
+    "howToReach": "Puttaparthi has a railway station (Sri Sathya Sai Prashanthi Nilayam, about 5.6 km west of the ashram) and road links; the ashram core is entered from Gopuram Street.",
+    "officialUrl": "https://sathyasai.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "His Life and Legacy (institutional biography)",
+      "url": "https://sathyasai.org/sathya-sai/life-and-legacy",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Sri Sathya Sai International Organization (the movement's own account: the 23 November 1926 birth, the 20 October 1940 declaration of Avatarhood)"
+    },
+    {
+      "title": "A chequered spiritual-philanthropic journey (obituary)",
+      "url": "https://thehindu.com/news/national/A-chequered-spiritual-philanthropic-journey/article13663653.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the 2011 obituary: the birth dates and parentage, the Shirdi-reincarnation proclamation, the mandir built 1948-50, the old mandir, the 1972 Central Trust, the university and the SSSIHMS hospital)"
+    },
+    {
+      "title": "Sathya Sai Baba passes away",
+      "url": "https://thehindu.com/news/national/Sathya-Sai-Baba-passes-away/article13663703.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the death on 24 April 2011 at 7:40 a.m., the interment in Sai Kulwant Hall on 27 April, the hall's congregational use and birthday celebrations, the stadium, the trustees)"
+    },
+    {
+      "title": "The Revelation (discourse of 17 May 1968)",
+      "url": "https://sathyasai.org/discourse/the-revelation",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Sri Sathya Sai International Organization (the movement text itself: the avatara and universalist self-framing - 'this Sai form is the form of all the various names')"
+    },
+    {
+      "title": "First signboard of 'Sri Sathya Sai District'",
+      "url": "https://thehindu.com/news/national/andhra-pradesh/first-signboard-of-sri-sathya-sai-district-appears-at-bukkapatnam/article65228369.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the 2022 carving of the district out of Anantapur, named Sri Sathya Sai district)"
+    },
+    {
+      "title": "Sri Sathya Sai International Organization (home)",
+      "url": "https://sathyasai.org/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Sri Sathya Sai International Organization (the organization's official domain - the basis for the officialUrl)"
+    },
+    {
+      "title": "Wikidata Q3269284: Prasanthi Nilayam",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q3269284.json",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (the coordinate point, confirmed to fall inside the mapped complex)"
+    },
+    {
+      "title": "OpenStreetMap way 329839532: Prasanthi Nilayam complex",
+      "url": "https://www.openstreetmap.org/api/0.6/way/329839532.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped ashram-complex polygon whose extent the note discloses)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt on the modern-record pattern: the organization's own institutional pages (the biography and the 1968 discourse text) supply the movement's account with their claims kept attributed, while The Hindu's obituary, death report and district coverage supply the independent documented spine (the dates, the 1948-50 mandir, the 1972 Trust, the Kulwant Hall interment, the 2022 district). The beliefs/history separation is strict, the tone neutral in both directions. The seed's tradition-field doubt is disclosed without changing the field. Coordinates: approximate honestly - the Wikidata point confirmed inside the mapped OSM complex polygon, with no separately mapped mandir feature and the complex's 780x550 m scale disclosed; the seed's town-infobox pin moves 115 m. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "The principal pilgrimage centre of a movement with centres in over a hundred countries, and a model of its service ethic - free education and tertiary healthcare.",
+  "architecture": "The core is the Prasanthi Mandir complex with the vast Sai Kulwant Hall - the congregational space and the site of the samadhi shrine - fronted by the main gate off Gopuram Street. The older mandir stands north of the complex, and the wider township holds the educational and medical institutions and the stadium.",
+  "ritualsNote": "The Sai Kulwant Hall is used for daily congregations and bhajans, with darshan of the samadhi; Sathya Sai Baba's elaborate birthday celebrations were regularly held there.",
+  "variants": "The living-tradition discipline is held throughout: every dated statement (1926 birth, 1940 declaration, 1948-50 mandir, 1972 Trust, 2011 death and interment, 2022 district) rests on the organization's institutional pages or The Hindu's reporting; the avatara and universalist framings are carried as the movement's own teaching, never as history. The samadhi's location is corrected from the lead's 'mandir hall' to the Sai Kulwant Hall (The Hindu's interment report). The age framing at the 1940 declaration varies slightly (thirteen by the official date reckoning; 'barely 14' in the obituary) - both carried. Guru Purnima is observed by the organization per its homepage, but Dasara at Puttaparthi and a festival calendar were not sourced this pass and are omitted; only the verified birthday is carried. Interior details beyond the Kulwant Hall - the mandir's consecration year, the Chaitanya Jyoti museum, the airport - remained unsourced from opened pages and are flagged rather than asserted; the seed's airport and Bengaluru road notes are not carried this pass. Spellings: Prasanthi/Prashanthi Nilayam; Sai Kulwant/Kulwanth Hall. The seed's 'dattatreya' tradition field is RETAINED unchanged per this atlas's preservation rules, with the disclosure that no opened source this pass connects the site to Dattatreya (the seed's own verification note had flagged it) - a change would need owner approval. Failed fetches: srisathyasai.org (empty response), the Central Trust's domain (transport error), and the trust's Wayback capture (a redirect shell only)."
+}

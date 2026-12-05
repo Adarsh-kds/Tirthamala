@@ -1,0 +1,113 @@
+{
+  "id": "vighnahar-ozar",
+  "slug": "vighnahar-ozar",
+  "name": "Vighnahar Temple, Ozar",
+  "altNames": [
+    "Vighneshwar Ganpati Temple",
+    "Vigneshwara Temple, Ozar",
+    "Vighneshwar Ozar",
+    "Ozar Ganpati"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Vighnahar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 611311294 (विघ्नहर, mapped temple building; centroid)",
+      "Wikipedia infobox (19.1880750, 73.9596389; about 1 m from the polygon)"
+    ],
+    "state": "Maharashtra",
+    "city": "Ozar",
+    "district": "Pune",
+    "lat": 19.18808,
+    "lng": 73.95964,
+    "note": "The mapped temple polygon and the Wikipedia figure agree to about a metre, but no non-lead numeric witness was opened, so the accuracy stays approximate, disclosed. The village node (Ozhar) is about 150 m east. The GeoNames 'Ozar' entries in Nashik district (Niphad, Dindori) are a different place; the temple is in Junnar taluka, Pune district, on the Kukadi."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Vighnahar (Vighneshwar) at Ozar on the Kukadi river in Junnar taluka of Pune district is the seventh of the eight Ashtavinayaka Ganesha temples of Maharashtra, where Ganesha is worshipped as the subduer of the demon Vighnasura. Chimaji Appa gilded the temple's spire after the capture of Vasai, and its walled compound, twin deepmalas and riverside setting below the Lenyadri hills make it one of the circuit's most picturesquely sited shrines.",
+  "legend": [
+    {
+      "text": "Maharashtra Tourism tells the short version: the demon Vighnasura disrupted the rituals of the sages, the gods sought Ganesha's aid, and Ganesha defeated him; the repentant demon's last wish was that his name remain forever joined to Ganesha's, hence Vighneshwar, lord of obstacles removed. A fuller telling in a travel account citing the Tamil Vinayaka Purana has King Abhinandana's sacrifice make no offering to Indra, whose anger sent Kala to become Vighnasura and destroy it, until the sages, guided by Brahma, worshipped Ganesha, who overcame the demon and ordained that obstacles would remain only where Ganesha is not venerated.",
+      "attributedTo": "Ashtavinayaka tradition; the fuller telling is attributed to the Mudgala, Skanda and Tamil Vinayaka Puranas as retold in the opened accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1739 era",
+        "text": "Chimaji Appa, the younger brother and commander of Peshwa Baji Rao I, renovated the temple and gilded its spire after the Maratha victory over the Portuguese at Vasai (the campaign that ended in 1739), giving the shrine its golden pinnacle; the Maharashtra Tourism pages record the renovation and gilding, and a travel account dates the Vasai context.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1967",
+        "text": "A renovation in 1967 is credited to the devotee Appa Shastri Joshi by the travel account that is its single opened witness.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ganesh Chaturthi in Bhadrapada, with processions and a maha-arti",
+    "Ganesh Jayanti in Magha, with abhishek and mahaprasad",
+    "Kartik Poornima festival, about five days, with the deepmalas lit and dips in the Kukadi"
+  ],
+  "visiting": {
+    "howToReach": "About 9 km north of Narayangaon off the Pune-Nashik highway, roughly 85 km from Pune (the nearest airport and railhead; Mumbai is about 182 km), with buses via Junnar 8-11 km away. A travel directory lists darshan 5:00 to 22:30 daily.",
+    "bestSeason": "October to February.",
+    "officialUrl": "https://maharashtratourism.gov.in/ashtavinayak/ozar/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ozar (Ashtavinayak), Maharashtra Tourism",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/ozar/",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Maharashtra Tourism (Department of Tourism)"
+    },
+    {
+      "title": "Vighnahar Ganapati Mandir, Ozar",
+      "url": "https://www.trawell.in/maharashtra/pune/vighnahar-ganapati-mandir-ozar",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Trawell"
+    },
+    {
+      "title": "OpenStreetMap way 611311294 (Vighnahar temple building) and node 342117216 (Ozhar village)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/611311294",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vigneshwara Temple, Ozar",
+      "url": "https://en.wikipedia.org/wiki/Vigneshwara_Temple,_Ozar",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Full build from 93 words: legend (official short + Purana-framed fuller telling), two history periods, architecture from the official page and a travel account, festivals and visiting all new. COORDINATES: the mapped temple building (OSM way 611311294, opened, named विघ्नहर, building=yes, place_of_worship) agrees with the Wikipedia infobox to about a metre; with no non-lead witness opened (the travel page carries no numbers, the trust site unreachable) accuracy stays approximate per the OSM+Wikipedia rule, disclosed. District settled as Pune (Junnar taluka) from the official pages; the Nashik GeoNames trap and Wikipedia confusion recorded in the note. Chimaji Appa's gilding is official; the 1967 renovation and the deity's gem details are single-sourced and marked so; the demon-burial claim dropped (no opened source); the 1785/1833 render dates rejected in variants. Failures: shrivighnaharganapatiozar.org transport errors x2; photon name-search misses (the way was found via a map call).",
+    "lastChecked": "2026-11-23"
+  },
+  "rebuilding": "The documented work is Chimaji Appa's post-Vasai renovation and gilding, with the 1967 renovation single-sourced; a temple trust site exists but was unreachable (two transport errors, recorded).",
+  "architecture": "An east-facing temple in a spacious walled courtyard on the Kukadi bank near the Yedgaon dam: the gateway is flanked by two stone dvarapalas with four musicians in bas-relief on the lintel, two large stone deepmalas stand near it, and meditation rooms flank the entrance on either side. Three sculpted entrances lead through two halls, one holding an image of Dhundiraj Ganesha and a white-marble mushaka, to the sanctum under the gilded shikhara; Ganesha murals cover walls and ceilings, and Lenyadri and Shivneri are visible from the walkable wall.",
+  "significance": "The seventh of the eight Ashtavinayaka temples in the canonical order (Morgaon, Siddhatek, Pali, Mahad, Theur, Lenyadri, Ozar, Ranjangaon), often visited fifth on the road circuit. The east-facing image is a swayambhu in the circuit's tradition, the trunk turned left, the body smeared with sindoor and flanked by brass images of Siddhi and Riddhi, with emeralds in the eyes and diamonds at the forehead and navel in one account's description.",
+  "variants": "Build dates of 1785 and 1833 appear in unopened web renders and conflict with the 1739-era renovation record; they are not adopted. The gem detail differs between accounts (emeralds here against 'rubies' in a render). Wikipedia's placement of Ozar in Nashik district is an old confusion with the GeoNames Nashik Ozars; the official pages keep it in Pune district, Junnar taluka. The demon's burial under the image appears in no opened source and is omitted."
+}

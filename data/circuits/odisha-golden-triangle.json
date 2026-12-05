@@ -1,0 +1,62 @@
+{
+  "id": "odisha-golden-triangle",
+  "slug": "odisha-golden-triangle",
+  "name": "Odisha Golden Triangle",
+  "altNames": [
+    "Bhubaneswar–Puri–Konark Golden Triangle",
+    "Swarna Tribhuja of Odisha"
+  ],
+  "traditions": [
+    "vaishnava",
+    "shaiva",
+    "saura"
+  ],
+  "kind": "regional",
+  "ordered": false,
+  "description": "The coastal Odisha heritage and pilgrimage triangle linking Bhubaneswar, Puri and Konark, represented here by their three flagship Kalinga-style sanctuaries: Lingaraj, Jagannath and the Konark Sun Temple.",
+  "members": [
+    {
+      "siteSlug": "jagannath-temple-puri",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "konark-sun-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "lingaraj-temple",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shree Jagannath Temple, Puri",
+      "url": "https://puri.odisha.gov.in/en/tourism/tourist-places/shree-jagannath-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Puri District, Government of Odisha"
+    },
+    {
+      "title": "Sun Temple, Konark (World Heritage)",
+      "url": "https://asi.nic.in/pages/WorldHeritageSunTempleKonark",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Archaeological Survey of India"
+    },
+    {
+      "title": "Visit the Lingaraj Temple in Bhubaneswar",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/lingaraj-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened official and primary pages from Puri District (Shree Jagannath Temple), the Archaeological Survey of India (World Heritage Sun Temple, Konark), and Incredible India (Lingaraj Temple, Bhubaneswar), together with all three verified member records. Distinguished the modern three-city Golden Triangle travel loop from the classical four-kshetra Utkala scheme (which adds Jajpur's Viraja Kshetra).",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "In classical Odia Puranic geography (such as the Kapila Samhita and Ekamra Purana), coastal Utkala's sacred landscape was organized into specialized kshetras: Ekamra Kshetra (Bhubaneswar) sacred to Shiva, Purushottama or Shankha Kshetra (Puri) sacred to Vishnu-Jagannath, and Arka or Padma Kshetra (Konark) sacred to Surya. Across the eleventh to thirteenth centuries under the Somavamsi and Eastern Ganga monarchs — culminating in Lingaraj at Bhubaneswar, Anantavarman Chodaganga's twelfth-century rebuilding of Jagannath at Puri, and Narasimhadeva I's thirteenth-century stone chariot at Konark — Kalinga temple architecture reached its monumental zenith. In modern Indian tourism and pilgrimage travel, the road loop connecting the three coastal cities became known as Odisha's Golden Triangle.",
+  "significance": "Uniting living Shaiva and Vaishnava temple worship at Lingaraj and Jagannath Puri with the UNESCO World Heritage Saura monument at Konark within roughly sixty-five kilometres of coastline and delta plain, the triangle serves both traditional pilgrims and architectural visitors.",
+  "variantsNote": "While modern travel itineraries call this three-city loop the Odisha Golden Triangle, traditional Utkala kshetra schemes enumerate four coastal dhams/kshetras by adding Viraja Kshetra at Jajpur (Shakta, sacred to Goddess Biraja), which is maintained as its own verified record in this atlas."
+}

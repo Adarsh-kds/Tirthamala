@@ -1,0 +1,83 @@
+{
+  "id": "kumbh-mela-cities",
+  "slug": "kumbh-mela-cities",
+  "name": "Kumbh Mela Cities",
+  "altNames": [
+    "Four Kumbh Tirthas",
+    "Kumbh Nagari"
+  ],
+  "traditions": [
+    "other"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "The four sacred river cities — Prayagraj, Haridwar, Ujjain and Nashik — where the Kumbh Mela is celebrated on cyclical astrological alignments.",
+  "members": [
+    {
+      "siteSlug": "prayagraj",
+      "role": "standard",
+      "note": "Triveni Sangam (Ganga, Yamuna and mythical Saraswati); hosts Purna/Maha Kumbh and six-year Ardh Kumbh."
+    },
+    {
+      "siteSlug": "haridwar",
+      "role": "standard",
+      "note": "Ganga (Har Ki Pauri / Brahmakund); hosts Purna Kumbh and six-year Ardh Kumbh."
+    },
+    {
+      "siteSlug": "ujjain",
+      "role": "standard",
+      "note": "Shipra river; hosts the Ujjain Simhastha Kumbh."
+    },
+    {
+      "siteSlug": "nashik",
+      "role": "standard",
+      "note": "Godavari river (Ramkund at Panchavati), shared with nearby Trimbakeshwar in the Nashik-Trimbakeshwar Simhastha."
+    }
+  ],
+  "countInTradition": 4,
+  "sources": [
+    {
+      "title": "Maha Kumbh Mela Official Portal",
+      "url": "https://kumbh.gov.in/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Government of Uttar Pradesh"
+    },
+    {
+      "title": "Places of Interest: Sangam and Kumbh Mela",
+      "url": "https://prayagraj.nic.in/top-attractions/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Prayagraj District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Har Ki Pauri",
+      "url": "https://haridwar.nic.in/tourist-place/har-ki-pauri/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Haridwar District, Government of Uttarakhand"
+    },
+    {
+      "title": "Ujjain",
+      "url": "https://www.incredibleindia.gov.in/en/madhya-pradesh/ujjain",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Nashik",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/nashik",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the official Maha Kumbh portal (kumbh.gov.in), Prayagraj District's official Sangam/Kumbh account (naming the four Tirthas of Prayag, Haridwar, Nasik and Ujjain), Haridwar District's Har Ki Pauri page, and Incredible India's Ujjain and Nashik pages. Kept the Samudra Manthana amrit narrative attributed to Puranic tradition, explained the astrological vs flat three-year interval nuance and the shared Nashik-Trimbakeshwar Simhastha in variantsNote, and confirmed all four member city records are verified.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "River-bathing festivals at northern and central Indian tirthas have deep historical roots: Chinese pilgrim Xuanzang recorded King Harshavardhana's great seventh-century quinquennial assembly at the Prayaga confluence, while medieval Puranic mahatmyas, monastic akhara processions and colonial gazetteers document great periodic bathing fairs at Hardwar (Haridwar), Allahabad (Prayagraj), Ujjain and Nasik (Nashik). Puranic tradition links the four-city cycle to the churning of the cosmic ocean (Samudra Manthana), relating that drops from the pitcher (kumbha) of immortality fell at Prayag, Haridwar, Ujjain and Nashik. In 2017 UNESCO inscribed Kumbh Mela on its Representative List of the Intangible Cultural Heritage of Humanity.",
+  "significance": "Each Kumbh site anchors ritual bathing on a distinct sacred river and planetary alignment involving Jupiter (Brihaspati), the Sun and the Moon: the Triveni Sangam of Ganga, Yamuna and unseen Saraswati at Prayagraj; the Ganga at Har Ki Pauri in Haridwar; the Shipra at Ujjain (Simhastha); and the upper Godavari at Nashik and nearby Trimbakeshwar (Simhastha). Millions of householders, kalpavasis and ascetic akharas converge for auspicious royal baths (Shahi or Amrit Snan).",
+  "variantsNote": "Popular summaries often describe Kumbh Mela as rotating every three years across the four cities on a twelve-year cycle, but actual dates depend on Jupiter's zodiacal transit (~11.86 years) combined with solar-lunar months, so intervals between two cities vary and occasionally fall eleven rather than twelve years apart. At the Godavari venue, bathing and akhara processions are split between Nashik (Ramkund in Panchavati) and Trimbakeshwar (~28 km upstream), while Prayagraj and Haridwar additionally observe six-year Ardh Kumbh (officially styled Kumbh in recent Uttar Pradesh usage) and Prayagraj holds an annual Magh Mela."
+}

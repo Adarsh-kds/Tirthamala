@@ -1,0 +1,132 @@
+{
+  "id": "lingaraj-temple",
+  "slug": "lingaraj-temple",
+  "name": "Lingaraj Temple, Bhubaneswar",
+  "altNames": [
+    "Lingaraja",
+    "Lingaraja Temple",
+    "Lingaraj Mandir",
+    "Ekamra Kshetra temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Lingaraja, also called Harihara)",
+    "Parvati (Annapurna or Girija)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox for Lingaraja Temple (20.23833, 85.83361)",
+      "Mapcarta, OpenStreetMap-based entry for Lingaraja Temple (20.23837, 85.83369)"
+    ],
+    "state": "Odisha",
+    "city": "Bhubaneswar",
+    "district": "Khordha",
+    "lat": 20.2384,
+    "lng": 85.8336
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Lingaraj Temple is the largest and most active temple of the old town of Bhubaneswar, Odisha, and a leading example of Kalinga architecture. Built in the eleventh century under the Somavamsi kings and extended by the Gangas, it is dedicated to Shiva as Lingaraja, with Vishnu also honoured within the precinct.",
+  "legend": [
+    {
+      "text": "The Ekamra Purana, a Sanskrit text of about the thirteenth century that praises the sacred field of Ekamra Kshetra, describes Shiva as present here under a mango tree, ekamra. It says the deity was not seen in the form of a lingam in the first two ages of the world, and took that form in a later age. The lingam is a natural, unshaped stone, regarded as self-manifested.",
+      "attributedTo": "Ekamra Purana, as summarised in published accounts of the temple"
+    },
+    {
+      "text": "Devotees hold that an underground stream from the Lingaraja sanctum feeds the great tank called Bindusagar beside the temple, and that its water can heal bodily and spiritual illness.",
+      "attributedTo": "Local tradition of Bhubaneswar"
+    },
+    {
+      "text": "The deity is worshipped as Harihara, a joint form of Shiva and Vishnu. Some accounts link this to the growing influence of the Jagannath cult in Odisha.",
+      "attributedTo": "Odia Shaiva and Vaishnava tradition; interpretation given in scholarly and tourism summaries"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early worship (possibly 7th century)",
+        "text": "The tourism authority notes that worship of the lingam at this site may go back to the seventh century. This is a cautious statement and is not tied to a surviving building.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "11th century (Somavamsi period)",
+        "text": "The present temple is generally assigned to the eleventh century and to the Somavamsi kings of Odisha. The tourism authority names Jajati Keshari as its patron, and another account says Yayati I, who reigned around 1025 to 1040, may have begun the work. Britannica dates the temple to about the year 1000. Jajati Keshari is also said to have shifted his capital from Jajpur to Bhubaneswar, which was then known as Ekamra Kshetra.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "12th century (Ganga period)",
+        "text": "The Eastern Ganga rulers remodelled the temple and added some Vaishnava features, among them images of Vaishnava door guardians, in the years around the early twelfth century.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, the principal festival, drawing very large crowds",
+    "Ashokashtami, when the deity is ceremonially carried to the Rameswar temple",
+    "Chandan Yatra, a sandalwood festival lasting about three weeks (sources give 21 or 22 days)"
+  ],
+  "visiting": {
+    "bestSeason": "October to March, when the weather in Bhubaneswar is cooler.",
+    "closedSeason": "The temple is open through the year. Non-Hindus are not admitted to the inner temple.",
+    "howToReach": "The temple lies in the old town of Bhubaneswar, which has an airport, a main railway station and road connections to Puri and Cuttack. Many other early temples of the city lie nearby."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Lingaraj Temple, Bhubaneswar",
+      "url": "https://www.incredibleindia.gov.in/en/odisha/bhubaneswar/lingaraj-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)"
+    },
+    {
+      "title": "Lingaraja",
+      "url": "https://www.britannica.com/place/Lingaraja",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Lingaraja Temple",
+      "url": "https://en.wikipedia.org/wiki/Lingaraja_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Lingaraja Temple map entry",
+      "url": "https://mapcarta.com/W225868292",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: Incredible India re-read (11th century, Jajati Keshari, 7th-century legend, 180 ft, 40 acres, about 150 shrines, sandstone and laterite, four sections, 8 ft lingam, festivals, non-Hindu viewing platform); Britannica re-read (about 1000 CE, over 125 ft, dedicated to Shiva) - it does not mention the non-Hindu restriction, halls, materials or Harihara, contrary to the earlier note; Wikipedia re-read (Yayati I 1025-1040, Ganga additions, Ekamra Purana, 160 x 142 m wall, 108 shrines, 36 nijogas, trust board and ASI). Corrected the shrine count in variants and replaced 'chariot festival (Ratha Yatra)' for Ashokashtami, since Incredible India says only that the deity is carried to Rameswar. Could not re-check: Bindusagar underground-stream belief, Harihara/Jagannath link, Jajati Keshari capital shift, Wikipedia-based coordinates (20.23833 N 85.83361 E re-read; Mapcarta not re-opened). Only one official source (Incredible India) plus Britannica and a lead support the page; status left verified. | Owner-feedback exact-data pass 2026-10-04: Identity pass: unchanged; name, Bhubaneswar, Khordha, coordinates (two sources) consistent.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "लिंगराज मंदिर",
+  "architecture": "The temple is built of sandstone and laterite in the Kalinga style. A tall spire crowns the sanctum, and the tourism authority gives its height as 180 feet, while Britannica gives it as over 125 feet, so published figures differ. In front of the sanctum stand three further halls along one axis, in descending order of height: the assembly hall or jagamohana, the festival hall or natamandira, and the hall of offerings or bhogamandapa. A laterite wall about 160 by 142 metres encloses the complex, which the tourism authority says covers more than forty acres and holds about 150 smaller shrines, though other summaries give lower counts. The walls of the sanctum tower are divided into registers of sculpture. The main image is an unshaped lingam, and Parvati is honoured as the presiding goddess of the temple in published accounts.",
+  "rebuilding": "The temple is looked after by a temple trust board and, for its structure, by the Archaeological Survey of India. The Ganga-period alterations of the twelfth century are the earliest recorded change to the original plan. Access to the sanctum is restricted to Hindus, and visitors of other faiths may look at the temple from a viewing platform outside.",
+  "significance": "Lingaraj is the chief Shaiva shrine of Bhubaneswar, a city known for a large number of early temples, and it is central to the pilgrimage of Ekamra Kshetra. The worship of the deity as Harihara reflects the meeting of Shaiva and Vaishnava devotion in Odisha. It stands beside the Bindusagar tank, which pilgrims regard as sacred.",
+  "ritualsNote": "Worship is carried out by hereditary service groups. A published account records 36 different services, called nijogas, in 2012, and describes the servants known as badus as non-Brahmin service groups with fixed duties. Visitors should follow the instructions of the temple administration.",
+  "variants": "Accounts give the height of the main tower as 180 feet (Incredible India and a Wikipedia summary) or over 125 feet (Britannica), the number of shrines in the precinct as about 150 (Incredible India) or 108 (Wikipedia, which notes other counts up to 150), the length of the Chandan Yatra as 21 or 22 days, and the patron as Jajati Keshari or Yayati I of the Somavamsi line. The lingam's size is given as 8 feet in diameter and 8 inches in height by the tourism authority only."
+}

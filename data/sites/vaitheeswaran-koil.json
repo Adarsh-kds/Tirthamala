@@ -1,0 +1,102 @@
+{
+  "id": "vaitheeswaran-koil",
+  "slug": "vaitheeswaran-koil",
+  "name": "Vaitheeswaran Koil",
+  "altNames": [
+    "Vaitheeswarankoil",
+    "Vaideeswaran Koil",
+    "Pullirukkuvelur",
+    "Vaidyanathar Temple, Vaitheeswaran Koil"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha",
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Vaidyanathar / Vaitheeswaran)",
+    "Thaiyalnayaki (Parvati)",
+    "Angaraka (Mangala, Mars)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project listing (11.197134, 79.711841)",
+      "Wikipedia infobox (11.195, 79.71417)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Vaitheeswaran Koil",
+    "district": "Mayiladuthurai",
+    "lat": 11.19713,
+    "lng": 79.71184
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "draft",
+  "summary": "Vaitheeswaran Koil is a Shiva temple of Vaidyanatha, the divine healer, and the Navagraha shrine of Angaraka (Mars), also a Tevaram Paadal Petra Sthalam.",
+  "legend": [
+    {
+      "text": "Shiva appeared as a healer to cure Angaraka of leprosy, and is also said to have healed the wounded warriors of Murugan.",
+      "attributedTo": "Local Shaiva tradition as summarised in published accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1070-1120 and later",
+        "text": "Published accounts cite five inscriptions, mostly of Kulottunga Chola I, with later Nayak and Maratha contributions; not checked against the inscriptions.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Brahmotsavam in Panguni/Thai",
+    "Karthigai",
+    "Kantha Sashti"
+  ],
+  "visiting": {
+    "howToReach": "About 13 km from Mayiladuthurai on the Thanjavur-Chidambaram road."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vaitheeswaran Koil",
+      "url": "https://en.wikipedia.org/wiki/Vaitheeswaran_Koil",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Place of interest (Vaitheeswarankoil, Keelaperumpallam, Thiruvengadu)",
+      "url": "https://mayiladuthurai.nic.in/place-of-interest/",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Mayiladuthurai District Administration"
+    },
+    {
+      "title": "Vaidyanathar, Vaitheeswaran Koil, Nagapattinam",
+      "url": "https://tntemplesproject.in/2013/12/22/vaidyanathar-vaitheeswaran-koil-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "GeoNames: Vaitheeswarankoil (populated place)",
+      "url": "https://www.geonames.org/search.html?q=Vaitheeswarankoil&country=IN",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Only Wikipedia (a lead) could be fetched; the web search budget was exhausted and official or primary pages were blocked (robots) or unreachable, so no primary/official source and no independent second source exist for this record. Coordinates converted from Wikipedia DMS (approximate). | Exact-data pass 2026-10-04: Membership confirmed (Angaraka/Mars): Wikipedia list, TN Temples Project group table and Mayiladuthurai district government page (official: Vaithiyanathan, Devi Thaiyalnayagi, Navagraha Mars; 12 km from Mayiladuthurai). District: Mayiladuthurai (older sources, incl. TN Temples Project, say Nagapattinam; the Incredible India page says Thanjavur, which is wrong or outdated and is not used). Added the consort Thaiyalnayaki and Tevaram alternate name Pullirukkuvelur (Wikipedia). Coordinates confirmed by two independent temple-level sources about 0.35 km apart: Wikipedia 11.195, 79.71417 and TN Temples Project 11.197134, 79.711841; GeoNames village 11.19583, 79.70736 also close. Upgraded to verified (approximate accuracy); contentState stays draft.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "Dravidian temple with a five-tiered gopuram, two inner gopurams and several precincts.",
+  "ritualsNote": "Devotees bathe in the Siddha Amritam tank; tonsure and offerings of silver body-part images are reported."
+}

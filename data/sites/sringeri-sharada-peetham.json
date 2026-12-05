@@ -1,0 +1,173 @@
+{
+  "id": "sringeri-sharada-peetham",
+  "slug": "sringeri-sharada-peetham",
+  "name": "Sringeri Sharada Peetham",
+  "altNames": [
+    "Sringeri Math",
+    "Sringeri Matha",
+    "Shringeri",
+    "Sringeri Mutt",
+    "Sringeri Sharada Temple",
+    "Dakshinamnaya Sri Sharada Peetham",
+    "Sringeri Sharadamba Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Sharada",
+    "Sharadamba"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Mapcarta, Sri Sharadamba Temple (OpenStreetMap-based, 13.41612 N 75.25137 E)",
+      "Wikipedia infobox for the Peetham (13°24'59\"N 75°15'07\"E, about 100 m away)"
+    ],
+    "state": "Karnataka",
+    "city": "Sringeri",
+    "district": "Chikkamagaluru",
+    "lat": 13.41612,
+    "lng": 75.25137
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Sringeri Sharada Peetham, on the Tunga river in Chikkamagaluru district, Karnataka, is the southern monastic seat of the Advaita tradition attributed to Adi Shankara. Its main shrine is that of Goddess Sharada, and it keeps a continuous line of Jagadgurus.",
+  "legend": [
+    {
+      "text": "Tradition holds that Adi Shankara founded the Dakshinamnaya Peetham here, the southern seat among four monasteries he established, and installed a sandalwood image of Sharada above a Sri Chakra he carved in stone.",
+      "attributedTo": "Sringeri Sharada Peetham's own tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditionally the 8th century",
+        "text": "The math traces its founding to Adi Shankara and its line of teachers to his disciple Sureshwaracharya, the first Acharya. The Peetham's history page also says the place was named after the sage Rishyashringa, who is said to have performed the sacrifice for King Dasharatha, and that Shankara chose the spot after seeing a cobra shelter a frog. Historians note that firm documentary records for the early centuries are lacking and that clearer evidence begins in the 14th century.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "era": "14th century",
+        "text": "The Vidyashankara Temple, a notable shrine of the complex, is dated by the Peetham to 1338, and published accounts agree on the 14th century. The Peetham says the twelfth Acharya, Vidyaranya, guided the founding of the Vijayanagara empire, and the math received patronage from its rulers; one lead source names Vidyaranya as the temple's builder, which sits uneasily with the stated year, so the builder is left open.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          6,
+          5,
+          7
+        ]
+      },
+      {
+        "era": "Later patronage",
+        "text": "The Peetham says that in later centuries rulers of Mysore including Hyder Ali and Tipu Sultan, the Nizam of Hyderabad, the Peshwas and the rulers of Travancore treated the Acharya as a spiritual guide. This is the Peetham's own account and was not checked against the letters or records themselves.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "1916",
+        "text": "The present granite Sharada temple was raised under Sacchidananda Shivabhinava Nrisimha Bharati and consecrated in May 1916 by Chandrasekhara Bharati, according to the Peetham's own account of the temple.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sharannavaratri, the main annual festival honouring Sharada",
+    "Annual Sanskrit scholarly assembly (vakyartha vidvat sabha)"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is described by Karnataka Tourism as the best period.",
+    "howToReach": "Sringeri is reached by road from Mangaluru (about 110 km), Shivamogga and Bengaluru (about 315 km). Shivamogga and Udupi are the nearest railway stations named by Karnataka Tourism. The Peetham's home page places the town on the Tungabhadra, while Karnataka Tourism names the Tunga river, so the river is not stated in the access note.",
+    "officialUrl": "https://www.sringeri.net/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sri Sringeri Sharada Peetham",
+      "url": "https://www.sringeri.net/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Sringeri Sharada Peetham"
+    },
+    {
+      "title": "Sri Sharadamba temple",
+      "url": "https://www.sringeri.net/temples/sri-sharadamba",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Sringeri Sharada Peetham"
+    },
+    {
+      "title": "Sringeri",
+      "url": "https://karnatakatourism.org/en/destinations/sringeri/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Karnataka Tourism"
+    },
+    {
+      "title": "Sringeri Sharada Peetham",
+      "url": "https://en.wikipedia.org/wiki/Sringeri_Sharada_Peetham",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sri Sharadamba Temple map",
+      "url": "https://mapcarta.com/W148050009",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "History of Sringeri Sharada Peetham",
+      "url": "https://www.sringeri.net/history",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Sringeri Sharada Peetham"
+    },
+    {
+      "title": "Sri Vidyashankara temple",
+      "url": "https://www.sringeri.net/temples/sri-vidyashankara",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Sringeri Sharada Peetham"
+    },
+    {
+      "title": "Shringeri (Sanskrit place database)",
+      "url": "https://shastriyakannada.org/database/english/places/SHRINGERI.htm",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "shastriyakannada.org"
+    },
+    {
+      "title": "GeoNames: Sringeri",
+      "url": "https://www.geonames.org/search.html?q=Sringeri&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked 2026-10-04 (extends earlier pass). Location, deity and Advaita affiliation confirmed by the Peetham's home, history, Sharadamba and Vidyashankara pages (official, but institutional) and independently by Karnataka Tourism (state government). Coordinates: Mapcarta temple point and Wikipedia agree within about 100 m; GeoNames gives a town point about 1 km away, consistent. Sources are institutional or tourism pages, not scholarly, so the early history is marked traditional and later patronage is the Peetham's own account. Variants: river (Tunga vs Tungabhadra), Vidyashankara temple builder (Vidyaranya in a lead source) vs 1338 date. Seed traditions [other, shaiva] look wrong for a smarta/Advaita monastery; recommend editors review the tradition slugs (not changed here). Identity: distinct from sharada-peeth-neelum (Kashmir) and dwarka-sharada-peetham. | Exact-data pass 2026-10-04: official site confirms Sringeri, Chikkamagaluru district, Karnataka, presiding deity Sharadamba, and describes it as one of four Amnaya Peethams of Adi Shankara. Membership of the four-peetha list confirmed (Wikipedia: south/Yajur Veda/Aham Brahmasmi). Official site names Sureshwaracharya as first head; the hindu-blog table seen lists a different deity and is not used. GeoNames Sringeri town (13°25′01″N 75°15′09″E) agrees with the existing exact coordinate to within about 0.4 km.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The Sharada temple is a granite structure with a large pillared hall (mahamandapam) carved with figures of deities, and a golden chariot was dedicated in 1999. The Vidyashankara Temple, a short walk away, is built entirely of stone and combines Hoysala and Dravidian elements on a high plinth, with a tall vimana. In its eastern hall stand twelve monolithic pillars marked with the signs of the zodiac, and a lead source adds that they are arranged so that the sun's rays fall on each in its season; this was not confirmed. The sanctum holds the Vidya Shankara linga, with shrines of Brahma, Vishnu and Maheshwara and their consorts, of Vidya Ganapati and of Durga around it. Stone ring-chains of the Vijayanagara period hang from the corners of the hall, and the base is carved with mythological scenes. The Peetham says the temple is now under the Archaeological Survey of India.",
+  "rebuilding": "Earlier versions of the Sharada shrine are described by the Peetham as built in the Kerala style, and a lead source says that a wooden shrine was raised in Vidyaranya's time. The present building dates from the early 20th century, and the Peetham says the sandalwood image has since been replaced by a golden one.",
+  "significance": "Sringeri is one of the four cardinal monasteries attributed to Adi Shankara and a leading centre of Advaita Vedanta learning. The line of Jagadgurus is described by the Peetham as unbroken from Sureshwaracharya, and the present head, the 36th Jagadguru, is named on its website. The town is distinct from the Sharada Peeth of Kashmir and the Dwarka Sharada Peetham, each of which is its own place and institution.",
+  "ritualsNote": "Worship of Sharada is at the centre of the temple's daily life and of the Navaratri festival. This page does not list timings.",
+  "variants": "The Peetham's home page places Sringeri on the Tungabhadra, while Karnataka Tourism names the Tunga river. The Vidyashankara Temple is dated to 1338 on the Peetham's page, while one lead source credits Vidyaranya as its builder; the early history of the math is given by tradition and has little documentation before the 14th century.",
+  "nameDevanagari": "शृंगेरी शारदा पीठम्"
+}

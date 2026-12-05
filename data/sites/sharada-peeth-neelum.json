@@ -1,0 +1,130 @@
+{
+  "id": "sharada-peeth-neelum",
+  "slug": "sharada-peeth-neelum",
+  "name": "Sharada Peeth (Neelum Valley)",
+  "altNames": [
+    "Sharda Peeth",
+    "Sharda Temple",
+    "Sharada Temple",
+    "Sharada Shakti Peeth"
+  ],
+  "kind": "site",
+  "traditions": [
+    "shakta",
+    "other"
+  ],
+  "deities": [
+    "Sharada (Saraswati)"
+  ],
+  "location": {
+    "country": "Pakistan",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Department of Archaeology and Museums, Sharda Temple inventory: 34.792222333,74.190225972, https://doam.gov.pk/public/sites/6633, checked 2026-10-31.",
+      "OpenStreetMap archaeological site, way 459389602, via Mapcarta: 34.79217,74.19003, https://mapcarta.com/W459389602, checked 2026-10-31."
+    ],
+    "state": "Azad Jammu and Kashmir",
+    "city": "Sharda, Neelum Valley",
+    "lat": 34.79222,
+    "lng": 74.19023,
+    "note": "Confirmed ruined-temple site. The government archaeological inventory point and the OSM archaeological-site feature agree within approximately 19 metres. The inventory point is used; exact means temple-site identification, not a surveyed sanctum position or guaranteed entrance.",
+    "district": "Neelum"
+  },
+  "outsideIndia": true,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Sharada Peeth is a ruined stone temple dedicated to Sharada, a form of Saraswati, at Sharda in the Neelum Valley. It is an important place in the religious and cultural memory of Kashmir, with medieval textual references and distinctive Kashmiri temple architecture.",
+  "legend": [
+    {
+      "text": "A local sacred narrative associates the goddess Sharada with the sage Shandilya and a spring. A stone slab on the sanctuary floor is traditionally understood as covering the spring-cavity where the goddess appeared. The art-historical account records this belief as part of the interior's religious meaning, not as an archaeological explanation of how the building was constructed. [2]",
+      "attributedTo": "Shandilya and sacred-spring tradition, discussed by Impart Encyclopedia of Art (source 2)"
+    },
+    {
+      "text": "The Ashtadasha Shakti Peetha hymn names Saraswati in Kashmir. The wording identifies a goddess and a region; it does not itself give a village name, a modern coordinate or a body part. Sharada Peeth is associated with this Saraswati tradition through the identification of Sharada as the goddess of learning. The hymn is traditionally attributed to Shankara, rather than presented here as an independently authenticated work by him. [2, 4]",
+      "attributedTo": "Ashtadasha Shakti Peetha Stotram, Sanskrit Documents web transcription; Sharada-Saraswati identification in Impart (sources 2 and 4)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval temple: exact date unknown",
+        "text": "The government archaeological inventory tentatively places the temple in the seventh to eighth centuries. Impart gives a broader possible range of the eighth to eleventh centuries and stresses the lack of a surviving foundation inscription. Architectural comparisons support an early medieval setting, but neither an exact year nor a named royal founder is securely established. Lalitaditya is therefore not presented as a proven builder.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Eleventh and twelfth centuries: textual references",
+        "text": "Impart identifies a reference to the temple in Al-Biruni's eleventh-century account and a later mention in Kalhana's twelfth-century Rajatarangini. These references attest to the shrine's religious reputation in medieval Kashmir. They are cited through modern scholarship here; the original manuscripts and passages were not independently collated for this article.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Nineteenth-century descriptions",
+        "text": "The government inventory records that the original roof was already missing when Charles Bates visited in 1870, with temporary material subsequently used as a covering. The ruined appearance should therefore not be explained solely by a recent event. The surviving walls and later temporary coverings represent different stages of the building's recorded condition.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "The monument is at Sharda in the Neelum Valley. Consult current official access guidance, permission requirements and road conditions before making plans. The map pin identifies the archaeological site and does not imply that an international or cross-border pilgrimage route is available.",
+    "officialUrl": "https://doam.gov.pk/public/sites/6633"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sharda Temple: archaeological inventory, relative chronology and coordinates",
+      "url": "https://doam.gov.pk/public/sites/6633",
+      "type": "official",
+      "publisher": "Department of Archaeology and Museums; inventory citing Taxila Institute of Asian Civilizations survey publication, 2020",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Sharada Peeth: history, religious tradition and architecture",
+      "url": "https://imp-art.org/articles/sharada-peeth/",
+      "type": "secondary",
+      "publisher": "Impart Encyclopedia of Art, published 8 June 2026",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "History, Architecture and Tourism Prospects of the Sharda Temple in Neelum Valley, Pakistan: An Appraisal",
+      "url": "https://grrjournal.com/article/history-architecture-and-tourism-prospects-of-the-sharda-temple-in-neelum-valley-pakistan-an-appraisal",
+      "type": "primary",
+      "publisher": "Junaid Ahmad, Anas Mahmud Arif and Adnan Anwar, Global Regional Review VII(II), 2022, pp. 177-189; field survey and comparative architectural study",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram: Sanskrit transcription",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "publisher": "Sanskrit Documents; traditional hymn, volunteer web transcription",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Sharada Peeth archaeological-site map: OSM way 459389602",
+      "url": "https://mapcarta.com/W459389602",
+      "type": "lead",
+      "publisher": "Mapcarta; OpenStreetMap-derived archaeological-site feature",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified the identity and location of the ruined Sharada temple against the government Department of Archaeology and Museums inventory, an independent art-history encyclopedia and a field-based architectural study. Under the owner's editorial policy, the Saraswati/Sharada identification is adopted; uncertainty about date or interpretations is stated within the article rather than using a disputed badge. Exact site coordinates from the archaeological inventory agree within approximately 19 m with the OSM archaeological-site feature. This replaces village/valley-level coordinate references. Country and regional labels are retained; no border commentary is added. The foundation date and royal patron remain unproven. Medieval textual references are attributed through scholarship, not claimed as direct readings of Kalhana or Al-Biruni. Removed unverified excavation-find claims, specific 2005 earthquake causation, asserted monastic university/library, Ramanuja visit and exclusive body-part identification. The hymn names Saraswati in Kashmir but no modern village or body part. The unavailable Taxila Institute paper and repository PDF returned 403 and are not treated as fully read; the accessible GRR study is the field-based research used here. The old AJK archaeology page was inaccessible. The temple remains a ruin; no regular opening schedule, unrestricted access or confirmed pilgrimage corridor is asserted. No circuit changes.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The temple occupies a raised site above the river landscape. Its principal sanctuary is set within a stone-walled enclosure, approached by stairs and a gateway. The government inventory records trefoil details, recessed niches, substantial stone blocks and a largely plain interior. These features belong to a distinctive regional stone-building tradition. [1]\n\nThe 2022 architectural study compares the central sanctuary within a quadrangle, trefoil niches, pediments and pillar forms with other Kashmiri temples. It also distinguishes the surviving structure from popular interpretations of the remains as a fort or a Buddhist university. Architectural resemblance provides evidence for classification and relative dating, rather than a precise consecration year. [3]",
+  "rebuilding": "The surviving fabric shows alteration and repair, and the architectural study discusses later interventions to the gateway and masonry. An intact original roof should not be imagined from the current remains. No completed modern restoration programme or specific cause of every damaged section is asserted here. [3]",
+  "significance": "Sharada is associated with learning and wisdom, and the shrine retains particular importance for Kashmiri Pandit cultural and religious identity. That association is well established in modern art-historical discussion. [2]\n\nThe site is often described as a centre of learning, but a large institutional university with a library and residential complex has not been established from the surviving remains. The field-based architectural study expressly distinguishes the temple from that stronger popular claim and notes the lack of a documented Buddhist monastic complex. The article therefore identifies a temple with a scholarly and devotional reputation. [3]",
+  "variants": "The shrine is identified here as Sharada's temple at Sharda in the Neelum Valley. The Saraswati-in-Kashmir phrase in the eighteen-peetha hymn supports the regional devotional association but does not identify a modern location or body part on its own. Date ranges in the archaeological inventory and art-history literature remain provisional; neither establishes a precise foundation year. The temple's association with learning should be distinguished from an archaeologically demonstrated institutional university. [1, 2, 3, 4]",
+  "related": [],
+  "ritualsNote": "The surviving monument is a ruined sanctuary. Present-day worship arrangements and access should be confirmed locally; historical religious importance is not evidence of an uninterrupted modern daily temple schedule."
+}

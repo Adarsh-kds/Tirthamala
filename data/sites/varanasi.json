@@ -1,0 +1,152 @@
+{
+  "id": "varanasi",
+  "slug": "varanasi",
+  "name": "Varanasi",
+  "altNames": [
+    "Kashi",
+    "Banaras",
+    "Benares",
+    "Benaras",
+    "Avimukta",
+    "Anandavana",
+    "Mahashmashana"
+  ],
+  "kind": "town",
+  "traditions": [
+    "shaiva",
+    "other"
+  ],
+  "deities": [
+    "Shiva (Vishwanath, Vishweshwara)",
+    "Annapurna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (25°19′08″N 83°00′46″E)",
+      "GeoNames populated place Varanasi (25°19′00″N 83°00′37″E)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "district": "Varanasi",
+    "lat": 25.3189,
+    "lng": 83.0128,
+    "altitudeM": 77,
+    "note": "City-centre coordinate from Wikipedia and GeoNames, which agree within about 0.3 km; the OpenStreetMap city node (287687798, place=city) sits about 2 km north on the cantonment side and was not used. The town pin stays about 0.9 km north-east of the Kashi Vishwanath temple (25.310853, 83.010678 per the district site's own map embed), which has its own record. Wikivoyage's header coordinate (25.28, 82.95) is about 7 km off and was not used."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Varanasi (Kashi, Banaras) on the left bank of the Ganga in eastern Uttar Pradesh is one of Hinduism's seven sacred cities and its foremost Shaiva tirtha, centred on the Vishwanath Jyotirlinga but revered also in Buddhist and Jain tradition. The Buddha first taught at nearby Sarnath, and the city's silk weaving, Sanskrit learning and riverside ghats have drawn pilgrims, scholars and traders for well over two thousand years.",
+  "legend": [
+    {
+      "text": "In the Jyotirlinga tradition Shiva appeared at Kashi as an endless pillar of light that Brahma and Vishnu tried to measure; Brahma falsely claimed to have found its end and Vishnu honestly admitted failure. Pilgrim texts add that a single darshan of the Vishwanath lingam yields the merit of all twelve Jyotirlingas, and that dying in Kashi brings liberation, the city being sacred to Shiva as Avimukta, 'never abandoned'.",
+      "attributedTo": "Shaiva Puranic and temple tradition, as stated on the official Kashi portal and the district administration's history page"
+    },
+    {
+      "text": "The Ganga is said to have been released to earth through Shiva's matted tresses, and the city between the Varana and the Assi streams takes its name from them.",
+      "attributedTo": "Local tradition as recorded on the district administration's history page"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "First millennium BCE",
+        "text": "Kashi appears as a kingdom and one of the great janapadas of the first millennium BCE; the Shatapatha Brahmana knows the city, and carbon-dated settlement at the Rajghat plateau is placed by heritage scholarship between 800 and 500 BCE. The Buddha taught his first sermon at Sarnath about 10 km north-east, and Xuanzang, visiting around 635 CE, described a dense and prosperous city.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          4
+        ]
+      },
+      {
+        "era": "12th to 18th centuries",
+        "text": "The city prospered under the Gahadavalas, reaching its medieval zenith under Govindachandra (1114-1154), and its temples were repeatedly destroyed and rebuilt between the 13th and 17th centuries, events that published accounts describe without this record adjudicating them. A Kashi Raj was established in the 18th century (Mansaram from about 1730, then Balwant Singh, who built the Ramnagar fort from 1763), and the Marathas rebuilt many ghats and temples between 1734 and 1785; Ahilyabai Holkar rebuilt the Vishwanath temple in 1780 by the temple's own dating (1777-79 in heritage scholarship, see variants).",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "1780 and after",
+        "text": "The present Vishwanath temple of Ahilyabai Holkar received gold-plated domes in 1839 through Maharaja Ranjit Singh's donation and has been administered by the Shri Kashi Vishwanath Temple Trust since 1983. Prinsep's census of 1828-29 counted about 181,000 residents, and the city's weavers dominated the sari and carpet trades of the 19th century.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri with the Shiv Barat procession",
+    "Rangbhari Ekadashi",
+    "Annakoot and the Annapurna festival after Diwali",
+    "Dev Deepawali on Kartik Poornima",
+    "Ganga Mahotsav"
+  ],
+  "visiting": {
+    "bestSeason": "November to early March; heritage scholarship recommends winter, noting December-January fog.",
+    "howToReach": "Lal Bahadur Shastri airport at Babatpur, about 22 km out, takes domestic and international flights; Varanasi Cantonment station and Pt. Deen Dayal Upadhyaya Junction (about 16 km) link the city by rail, and national highways run across the Gangetic plain.",
+    "officialUrl": "https://kashi.gov.in"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Kashi Vishwanath (Kashi official web portal)",
+      "url": "https://kashi.gov.in/listing-details/shri-kashi-vishwanath",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Government of Uttar Pradesh (Kashi portal)"
+    },
+    {
+      "title": "History — Varanasi district",
+      "url": "https://varanasi.nic.in/history/",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Varanasi District Administration"
+    },
+    {
+      "title": "Varanasi",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Shri Kashi Vishwanath Temple official portal",
+      "url": "https://www.shrikashivishwanath.org",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Shri Kashi Vishwanath Temple Trust"
+    },
+    {
+      "title": "Introduction: Kashi, a Holy-Heritage City (the personality and image)",
+      "url": "https://culturalheritageofvaranasi.com/about_varanasi/introduction-kashi-a-holy-heritage-city-the-personality-and-image/",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Cultural Heritage of Varanasi (Rana P. B. Singh and Pravin S. Rana, Indian Institute of Heritage)"
+    },
+    {
+      "title": "Varanasi",
+      "url": "https://en.wikipedia.org/wiki/Varanasi",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from four official hosts opened today (Kashi portal listing, varanasi.nic.in history, Incredible India Varanasi, the temple trust portal) plus the IIH-based heritage essay opened at its correct URL (the research agent's guessed essay path 404'd and was chased down from the site's own navigation). The record was trimmed from temple-centric to city-level history: Vishwanath temple detail now lives in its own verified record; the Gyanvapi matter stays one neutral line. CORRECTIONS: altitude 81 -> 77 m (heritage essay); officialUrl moved from the temple trust to the town-level kashi.gov.in; Britannica dropped (403); the Twain quotation not used; temple-history periods rewritten as city history (Rajghat C14 800-500 BCE, Shatapatha Brahmana, Xuanzang, Gahadavalas, Kashi Raj, Maratha rebuilding, Prinsep's 1828-29 census). SAPTA PURI: 'one of Hinduism's seven sacred cities' is now officially witnessed (Incredible India); the seven-name list itself remains traditional (Garuda Purana verse as carried in pilgrim literature), so it is hedged. COORDINATES: unchanged city-centre point (Wikipedia + GeoNames, about 0.3 km apart); the OSM city node 287687798 (place=city) was opened and diverges about 2 km north, disclosed in the note rather than adopted; the district site's map embed independently confirms the Vishwanath temple at 25.310853/83.010678. altNames: added Anandavana and Mahashmashana (heritage essay's Puranic names); the seed's other names kept. Failures recorded honestly: Incredible India deep-link 404s earlier in the session, upprtourism transport errors, kashi.gov.in how-to-reach renders empty.",
+    "lastChecked": "2026-11-23"
+  },
+  "architecture": "The city's face is its chain of ghats along the Ganga, counted at 88 by the district page and 80-plus named ghats on the Kashi portal, from Dashashwamedh and Manikarnika to Assi and Panchganga. The city proper sits on a kankar ridge above flood level along about 5 km of the left bank, at an average height of about 77 m.",
+  "rebuilding": "A large corridor project opened in 2021 links the Vishwanath complex to the river, documented on the official portals; the temple detail belongs to the temple's own record. The city's temples and ghats otherwise carry the layered rebuilding of the Maratha and Holkar eras described above.",
+  "significance": "Kashi is one of Hinduism's seven sacred cities (Sapta Puri) per the Ministry of Tourism's Incredible India page, the traditional seven-name list being the Garuda Purana verse current in pilgrim literature. It is the seat of the Vishwanath Jyotirlinga and the archetype of an all-India holy place in heritage scholarship, a major Jain centre with the Parsvanath birthplace belief, and the base of the Panchakroshi yatra around its sacred circuit.",
+  "variants": "The Vishwanath rebuilding is dated 1780 on the official pages and 1777-79 (consecration 1777) in heritage scholarship; earlier demolitions are dated differently by source (a Lodi-era demolition 1490 or 1494). Ghat counts vary from 84 to 88 by list. The Gyanvapi site beside the present temple is contested in law and public debate; this record does not adjudicate it. Mark Twain's 'older than history' line is printed on the district page but the archaeological record is stated above instead.",
+  "nameDevanagari": "वाराणसी",
+  "related": []
+}

@@ -1,0 +1,99 @@
+{
+  "id": "notable-devi-temples",
+  "slug": "notable-devi-temples",
+  "name": "Notable Devi Temples",
+  "altNames": [],
+  "traditions": [
+    "shakta"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of prominent Devi (goddess) sanctuaries across India outside the classical Pithanirnaya Shakti Peetha canon, gathered as a convenience of this atlas.",
+  "members": [
+    {
+      "siteSlug": "vaishno-devi",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "naina-devi-bilaspur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "karni-mata-deshnok",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "ambaji-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "pavagadh-mahakali",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kanaka-durga-vijayawada",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "meenakshi-sundareswarar-madurai",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dakshineswar-kali",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "mookambika-kollur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "tripura-sundari-banswara",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shri Mata Vaishno Devi Shrine Board — Official Portal",
+      "url": "https://www.maavaishnodevi.org/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shri Mata Vaishno Devi Shrine Board"
+    },
+    {
+      "title": "Ambaji Temple",
+      "url": "https://banaskantha.nic.in/tourist-place/ambaji-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Banaskantha District, Government of Gujarat"
+    },
+    {
+      "title": "Meenakshi Amman Temple, Madurai",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/meenakshi-amman-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Dakshineswar Kali Temple — Official Website",
+      "url": "https://www.dakshineswarkalitemple.org/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Dakshineswar Kali Temple and Debottar Estate"
+    },
+    {
+      "title": "Sri Mookambika Devi Temple",
+      "url": "https://udupi.nic.in/en/tourist-place/sri-mookambika-devi-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Udupi District, Government of Karnataka"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official portals of the Shri Mata Vaishno Devi Shrine Board, Banaskantha District (Ambaji), Incredible India (Madurai Meenakshi), Dakshineswar Kali Temple Trust, and Udupi District (Kollur Mookambika), alongside all ten verified member records. Carefully distinguished modern/regional Shakti Peetha claims (Ambaji, Pavagadh, Naina Devi) from the classical Pithanirnaya canon and non-peetha Devi temples.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Goddess worship in India encompasses mountain cave sanctuaries, royal tutelary temples, Sri Vidya and Tantric centres, and nineteenth-century reformist-era foundations alongside the Sanskrit Shakti Peetha lists. In the northern hills and western plains stand the cave shrine of Mata Vaishno Devi on Trikuta hill in Jammu and Kashmir, hilltop Sri Naina Devi in Himachal Pradesh, Karni Mata at Deshnok and Tripura Sundari near Banswara in Rajasthan, and Gujarat's yantra-centred Arasuri Ambaji and summit Kalika Mata sanctuary at Champaner-Pavagadh.\n\nAcross peninsular and eastern India, the selection includes Meenakshi Amman at the heart of Madurai's Nayak-expanded temple city, Kanaka Durga atop Indrakeeladri hill at Vijayawada on the Krishna river, Sri Mookambika at Kollur in Karnataka's Western Ghats foothills, and Rani Rashmoni's 1855 nine-spired Dakshineswar Kali temple on the Hooghly north of Kolkata, associated with Ramakrishna Paramahamsa.",
+  "significance": "Drawing millions of pilgrims especially during Chaitra and Sharadiya Navaratri, Ashadha Gupt Navaratri, Bhadarvi Poonam at Ambaji and Kali Puja at Dakshineswar, these ten sanctuaries represent major living Shakta traditions that operate independently of a single all-India circuit.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not a traditional list. Following the atlas's source discipline, no temple here is called a Shakti Peetha unless cited official or devotional sources do so: Ambaji, Pavagadh and Naina Devi are widely revered as Shakti Peethas in regional tradition and state tourism accounts (though absent from D. C. Sircar's critical edition of the classical 51-pitha Pithanirnaya), and Vijayawada's Kanaka Durga and Kollur's Mookambika appear in regional Ashtadasha/peetha traditions, whereas Vaishno Devi, Karni Mata, Madurai Meenakshi, Dakshineswar and Banswara's Tripura Sundari stand outside the classical Sati-limb canon."
+}

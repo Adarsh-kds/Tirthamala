@@ -1,0 +1,159 @@
+{
+  "id": "thiruppiruthi-paramapurusha",
+  "slug": "thiruppiruthi-paramapurusha",
+  "name": "Paramapurusha Perumal Temple, Thiruppiruthi",
+  "altNames": [
+    "Thirupruthi",
+    "Thiruppirudhi",
+    "Thirupiruthi",
+    "Thiruppirudi",
+    "Pirithi (the hymn form)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Paramapurusha Perumal",
+    "Parimalavalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "unverified",
+    "coordinateSources": [],
+    "state": "Uttarakhand",
+    "city": "Joshimath or Nandaprayag (identification disputed), Chamoli",
+    "district": "Chamoli",
+    "note": "No pin, deliberately: the identification is not grounded to this atlas's pin bar. The e-text decad (PT 1.2) names only the Himalaya, no town; the majority devotional reading is Joshimath (Jyotirmath) in Chamoli district - but its own carrier source states 'there is no firm agreement' among Joshimath, Nandaprayag and 'the interior of the Himalaya'; the sources disagree even on which Joshimath temple (the math's Narasimha shrine against the Vasudeva temple); the sung shrine is reported lost; and the only lead giving coordinates gives ones about 70 km from Joshimath. Candidate town points for future use: Joshimath about 30.555 N, 79.564 E and Nandaprayag about 30.331 N, 79.321 E (GeoNames, town-level only - never the pin). Upgrade condition: a scholarly or official source (ASI, the math, the Badri-Kedarnath committee) grounding ONE temple, plus a mapped OSM feature for it, accuracy approximate, with the dispute fully disclosed."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "draft",
+  "summary": "Thiruppiruthi (the e-text form Pirithi) is the Himalayan Divya Desam with which Thirumangai Alvar opens the temple-songs of his Periya Thirumozhi: ten verses (1.2.1-10) urging his heart to 'go and reach Pirithi', where the Lord who felled Kabandha sits amid the Himalaya's cloud-wrapped peaks and springs. The hymn names no town, and the sthala's modern identity is genuinely contested: the majority devotional reading places it at Joshimath (Jyotirmath) in Chamoli district, Uttarakhand, whose worship today centres on the Narasimha and standing-Vasudeva shrines linked to Adi Shankara's math; a second school holds it to be Nandaprayag, and a third that it lies lost in the inner Himalaya - devotional tradition itself reporting that the shrine the Alvar sang no longer survives. This atlas keeps the record unpinned and needs-review until the identification is grounded.",
+  "legend": [
+    {
+      "text": "The name is read as the mutual pirithi - the affection - of the Lord and his devotees.",
+      "attributedTo": "The sthala purana as given by the devotional listing (divyadesam.com)"
+    },
+    {
+      "text": "King Nanda performed his yajnas here for the welfare of humanity - whence the name Nandaprayag attaches to the sthala in one reading - and the sage Kanva is said to have dwelt here; another telling grants the Lord's darshan to Parvati herself.",
+      "attributedTo": "The sthala purana as given by the devotional listing (divyadesam.com); the Parvati darshan per the devotional listings"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar hymn (Thirumangai Alvar; traditionally about the 7th-9th century)",
+        "text": "Periya Thirumozhi 1.2.1-10 (running nos. 958-967), every verse with the refrain 'go, my heart, and reach Pirithi' - the Lord seated 'in the good Himalaya' amid clouds, peaks and mountain springs, the verses invoking Rama (the slayer of Kabandha), Krishna and the serpent-reclining Paraman. The name occurs nowhere else in the opened corpus: not in Periya Thirumozhi part 2, not in the Iyarpa, not anywhere in the Tiruvaymoli - and the decad sometimes cited at PT 5.3 is actually Thiruvellarai's.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          7
+        ]
+      },
+      {
+        "era": "8th century (traditional)",
+        "text": "Adi Shankara, in the tradition, came from Kerala to this Himalayan seat, performed tapas, established the Jyotirpeetha (Jyotirmath, later Joshimath), composed the Sankara Bhashyam, and installed the Narasimha and Vasudeva images worshipped there still.",
+        "confidence": "traditional",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      {
+        "era": "Present state",
+        "text": "The sannidhi of the ancient Perumal sung by Thirumangai is reported no longer available; worship is carried on at the Jyotirmath shrines, and the Badrinath utsava murti winters here - giving darshan as Badri Narayana through roughly the six months the higher shrine is snow-bound.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {},
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; the decad 1.2 read in the Tamil - the Pirithi refrain in all ten verses, the Himalayan seatings, the Rama-Krishna-Paraman invocations - the decisive Alvar evidence)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no Pirithi-family occurrence through verse 2031)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (the Iyarpa)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence)"
+    },
+    {
+      "title": "Tiruvaymoli part 1 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence in songs 2791-3342)"
+    },
+    {
+      "title": "Tiruvaymoli part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence through the whole work)"
+    },
+    {
+      "title": "Divya Desam (the list of 108)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (entry 98 placing the sthala at Jyotirmath/Narsimha Mandir - while printing coordinates about 70 km from Joshimath, geographically impossible and not used; retained from the seed and re-opened)"
+    },
+    {
+      "title": "Joshimutt - Paramapurusha Perumal (Thiruppirudhi)",
+      "url": "https://www.divyadesam.com/hindu/temples/joshimutt-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divyadesam.com (the majority reading's own carrier - and itself the source of the honesty this record rests on: 'There is no firm agreement'; the Joshimath/Nandaprayag/interior-Himalaya readings; the Shankara shrines; the Nanda-yajna legend)"
+    },
+    {
+      "title": "108 Tirupathi Anthathi, verse 103 (Pillai Perumal Iyengar)",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876114.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdomlib (Sadagopan's translation with Sampath Kumaran's guide: 'Nanda Prayag (or, Thiruppirudhi)' - and the report that 'the sannidhi of the ancient PerumAL sung by Tirumangai is no more available')"
+    },
+    {
+      "title": "GeoNames search: Joshimath",
+      "url": "https://www.geonames.org/search.html?q=Joshimath&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "GeoNames (retained from the seed for the location note's candidate town points; not re-opened this pass - disclosed)"
+    },
+    {
+      "title": "GeoNames search: Nandaprayag",
+      "url": "https://www.geonames.org/search.html?q=Nandaprayag&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "GeoNames (retained from the seed for the location note's candidate town points; not re-opened this pass - disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "needs-review",
+    "notes": "The honest exception of this batch, held to deliberately: the Alvar evidence is now certain (the PT 1.2 decad read in the opened Tamil, with four corpus files as negative checks - closing the seed's attribution question), but the identification is NOT grounded to the pin bar - the carrier of the majority reading itself disclaims firm agreement, the sources split on which Joshimath temple, the sung shrine is reported lost, and the only lead coordinate is impossible - so no coordinate is forced and the status stays needs-review with contentState draft, per the atlas rule that verified records carry coordinates and published content carries verified status. The record improves from a two-lead stub to a fully sourced account of the hymn and the dispute (five corpus primaries, the devotional-layer secondary, the wisdomlib anthathi verse). Upgrade condition stated in the location note. The seed-era blockers ('needs an ASI/BKTC or scholarly source on the identification, plus coordinates') remain exactly right and remain open.",
+    "lastChecked": "2026-11-14"
+  },
+  "nameNative": "திருப்பிருதி",
+  "significance": "One of the 108 Divya Desams, counted in the Vada Nadu (northern) group; the sole mangalasasanam is Thirumangai Alvar's ten verses of Periya Thirumozhi 1.2 - verified in the opened corpus. The devotional tradition adds that of the 108, only here can devotees gain, in the body itself, the vision of Thiruparkadal.",
+  "variants": "The identification dispute is presented, never resolved: (a) Joshimath/Jyotirmath - the majority devotional reading, with the temple given as the Narasimha Mandir in one lead and as the math's Narasimha-plus-standing-Vasudeva shrines in the substantive account; (b) Nandaprayag, with the Nanda-yajna legend folded in by the listing itself ('this sthalam is also called as Nandaprayag'); (c) a lost site in the interior Himalaya; and (d) a Tamil-Wikipedia Manasarovar-adjacent reading seen only in search results and not counted. The e-text spelling is Pirithi (single retroflex d) in the opened Periya Thirumozhi - the earlier double-retroflex spellings occur nowhere in the corpus, and the final corpus result is: present in PT 1.2 only, absent from PT part 2, the Iyarpa and the whole Tiruvaymoli. The lead list's printed coordinates (about 29.93 N, 79.42 E) are geographically impossible for Joshimath and are not used. The seed-era greenmesg and trsiyengar strands are dropped: greenmesg is robot-blocked at this atlas and trsiyengar was not re-opened. The Alvars' dating is traditional. Failed fetches: two 404s while resolving the e-text path (the real path is /pm_etexts/utf8/).",
+  "architecture": "Honestly unknown for the shrine the Alvar sang: the devotional listings describe a reclining east-facing Paramapurushan under the Govardhana vimanam with the Manasa-saras and the Govardhana and Indra theerthams - but one of the opened sources itself reports that sannidhi lost. What stands at Joshimath today, under the majority identification, is the Narasimha temple of the math (its Salagrama image), the standing Vasudeva temple reached by steps below it, and the math's own precinct.",
+  "ritualsNote": "The winter residence of the Badrinath utsava murti is the living observance carried by the tradition (attributed)."
+}

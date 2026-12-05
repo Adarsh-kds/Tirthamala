@@ -1,0 +1,148 @@
+{
+  "id": "thenthiruperai-makaranedunkuzhaikathar",
+  "slug": "thenthiruperai-makaranedunkuzhaikathar",
+  "name": "Makaranedunkuzhaikathar Temple, Thenthiruperai",
+  "altNames": [
+    "Thirupperai",
+    "Thiruperai",
+    "Then Thiruperai",
+    "Thentirupperai",
+    "Makara Nedunkuzhai Kaathar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Makaranedunkuzhaikathar Perumal (moolavar, seated)",
+    "Nigaril Mugilvannan (utsavar)",
+    "Kuzhaikkadhuvalli Nachiyar",
+    "Thirupperai Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 755084155 ('Sri Makara Nedungkuzhai Kaathar Perumal Temple', amenity=place_of_worship, hindu): centroid 8.603209, 77.985992 (photon concurs at 8.6032137, 77.9859902)",
+      "TN Temples Project pin 8.603296, 77.986338 - about 39 m north-east, within the mapped extent",
+      "Google place pin 8.603582, 77.986692 (plus code JX3P+CMP) - about 88 m north-east, at the mapped extent's edge"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thenthiruperai",
+    "district": "Thoothukudi",
+    "lat": 8.60321,
+    "lng": 77.98599,
+    "note": "The pin is the centroid of the mapped temple building, with two further witnesses inside or at the edge of the footprint (exact); the village node lies 139 m east and is not the temple. The previous single-source pin was already within the building and moves 35 m to the centroid - a snap-to-footprint refinement, not a correction of error."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Makaranedunkuzhaikathar Temple at Thenthiruperai, on the Tamiraparani river in Thoothukudi district, Tamil Nadu, is a Vaishnava Divya Desam - the 88th in Dinamalar's ordering - and the Sukra (Venus) shrine of the Nava Tirupati, the nine Vishnu temples of the Tirunelveli-Thoothukudi stretch each linked to a planetary body, in which it is usually counted sixth. The presiding deity bears one of the strangest names in the Divya Desam corpus - the Lord whose long makara, fish-shaped, earrings hang - and Nammalvar sang the shrine in the eleven verses of Tiruvaymoli 7.3, every one returning to the refrain of the Lord seated at Thenthiruperai. The festival deity is Nigaril Mugilvannan, and the two consorts, Kuzhaikkadhuvalli Nachiyar and Thirupperai Nachiyar, have shrines of their own.",
+  "legend": [
+    {
+      "text": "Bhudevi, taught the Ashtakshara mantra by sage Durvasa, bathed in the Tamiraparani and received two fish-shaped makara kundalams; called Sri Perai, she offered the earrings to Vishnu, who took the name Makaranedunkuzhaikathar - and the village became Thirupperai, the place of the perai, the earrings.",
+      "attributedTo": "Sthala purana, as retold by Dinamalar, the TN Temples Project and divyadesam.com"
+    },
+    {
+      "text": "Varuna, stained by the sin of insulting his guru, was cleansed by worshipping the Lord here and performing his tirumanjanam - and rain returned to his domain.",
+      "attributedTo": "Sthala purana, as retold by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally 6th-9th century)",
+        "text": "Nammalvar sang the shrine in Tiruvaymoli 7.3, eleven pasurams (Nalayiram verses 3475-3485), read in the opened e-text: the refrain addresses the Lord seated at Thenthiruperai, verse 7.3.10 names both the makara-earring Lord and Nigaril Mugilvannan, and the phala-shruti bears the Kurugur Satakopan signature - Nammalvar's authorship is text-fixed, with no other Alvar attested.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Present fabric (undated)",
+        "text": "The standing temple's age is undated in the opened sources - the TN Temples Project offers only a broad 1000-2000-year estimate and no epigraphy was opened. The shrine is administered under HR&CE, whose Nava Tirupati pages were unreachable this pass.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Panguni Brahmotsavam, about ten days of vahana processions with the ninth-day chariot and theerthavari in the Tamiraparani",
+    "Vaikasi Garuda Sevai, when the Nava Tirupati utsavars assemble with Nammalvar on the annam vahanam",
+    "Vaikunta Ekadasi (Margazhi)"
+  ],
+  "visiting": {
+    "howToReach": "Buses run from Tirunelveli and Tiruchendur, and a cab is easier: about 4 km from Alwarthirunagari, 11 km from Srivaikundam and 31-39 km from Tirunelveli (sources differ). Tirunelveli or Tiruchendur are the railheads, Thiruvananthapuram and Madurai the airports, and Tirunelveli the place to stay."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham part V: Tiruvaymoli (Tamil e-text)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 7.3, verses 3475-3485, read in the original: the seated refrain, the deity names in 7.3.10, the Kurugur Satakopan phala-shruti)"
+    },
+    {
+      "title": "Makara Netunkuzhai Kaadar, Thenthiruperai",
+      "url": "https://tntemplesproject.in/2016/12/23/makara-netunkuzhai-kaadar-thentiruperai-tirunelveli/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Nava Tirupati (group page)",
+      "url": "https://tntemplesproject.in/2016/12/23/nava-tirupati/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (the nine-member list and the Sukra mapping)"
+    },
+    {
+      "title": "Sri Makaranetunkuzhaikkaadar Temple (Dinamalar page 574, English)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=574",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Arulmigu Makaranedunkuzhaikathar Temple (Dinamalar page 574, Tamil)",
+      "url": "https://temple.dinamalar.com/new.php?id=574",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (Tamil page: the 88th Divya Desam, verse 7.3.10 quoted, the Bhadra vimana, phone and address)"
+    },
+    {
+      "title": "Panguni therottam news report",
+      "url": "https://temple.dinamalar.com/news_detail.php?id=142472",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (ninth-day chariot festival detail)"
+    },
+    {
+      "title": "Thirupperai temple page",
+      "url": "https://www.divyadesam.com/hindu/temples/navatirupathi/tiruperai-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divyadesam.com (posture and orientation, the eleven pasurams, the two Thayar sannadhis, the Patthira vimana variant)"
+    },
+    {
+      "title": "OpenStreetMap way 755084155: Sri Makara Nedungkuzhai Kaathar Perumal Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/755084155/full",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Project Madurai e-text of Tiruvaymoli decad 7.3 in the original (primary: all eleven verses with the seated refrain, the twin deity names in 7.3.10 and the Nammalvar phala-shruti - fixing the singer question textually), the TN Temples Project temple and group pages, Dinamalar's English and Tamil pages plus a festival news report, and divyadesam.com. The seed's 'eighth of the Nava Tirupati' is corrected to the sourced 'usually counted sixth' with the Sukra association as the stable fact; the district conflict (Tirunelveli vs Thoothukudi) resolves to Thoothukudi, already in the record, with the older attribution explained. Coordinates: the mapped OSM temple building with two further witnesses inside the footprint (exact); the old single-source pin moves 35 m to the centroid. No HR&CE page could be opened (the portal renders as a JS shell and the Nava Tirupati HR&CE page transport-errored on both http and https), recorded honestly; the shrine's HR&CE administration is therefore not asserted beyond the temple-database accounts.",
+    "lastChecked": "2026-11-14"
+  },
+  "nameNative": "திருப்பேரை",
+  "significance": "The Sukra sthalam of the Nava Tirupati, where devotees seek relief from Sukra dosha; Nammalvar's verse 7.3.10 names the utsava deity Nigaril Mugilvannan within the hymn itself, a rarity tying the festival icon directly to the Alvar text.",
+  "architecture": "A substantial temple with the moolavar seated facing east beneath the Bhadra vimana (divyadesam.com reads 'Patthira Vimanam'), served by the Sukra Pushkarini and the Sangu Theertham, with separate sannadhis for the two Nachiyars. Like all Nava Tirupati shrines it has no separate Navagraha platform - Perumal himself stands for the planets.",
+  "ritualsNote": "The temple is open 07:30-12:00 and 17:00-19:30; thanksgiving offerings of tirumanjanam with vastram are the customary worship.",
+  "variants": "The Nava Tirupati ordinal varies by convention: sixth in the TN Temples Project and Dinamalar's temple pages and map label, seventh in other Dinamalar features - the record follows 'usually counted sixth' and drops the seed's unsupported 'eighth'. The consistent fact is the Sukra (Venus) association. The vimana is Bhadra per Dinamalar and Patthira per divyadesam.com; the second Thayar is Thirupperai Nachiyar or, in the TN Temples Project's variant, Kundalakarnadevi. Tirunelveli's distance is 31 km in one account and 39 in another. The 88th Divya Desam ordinal is Dinamalar's convention only. The lead article's Nava Tirupati geography ('Thiruppullani to Thenthiruperai stretch') is corrected: the group is the Tirunelveli-Thoothukudi Tamiraparani cluster. District confirmed Thoothukudi (older pages carry the pre-2019 Tirunelveli grouping)."
+}

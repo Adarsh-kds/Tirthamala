@@ -1,0 +1,156 @@
+{
+  "id": "thingalur-kailasanathar",
+  "slug": "thingalur-kailasanathar",
+  "name": "Kailasanathar Temple, Thingalur",
+  "altNames": [
+    "Thingalur Temple",
+    "Tingalur Kailasanathar Temple",
+    "Chandiranaar Temple",
+    "Kailasanathaswamy Temple, Thingalur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha"
+  ],
+  "deities": [
+    "Shiva (Kailasanathar)",
+    "Periya Nayaki (Parvati)",
+    "Chandra (Moon)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 360453735 (Thingalur Chandran Koil temple building), centroid 10.89766, 79.13056",
+      "TN Temples Project visit point 10.897572, 79.130433, about 17 m away"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thingalur",
+    "district": "Thanjavur",
+    "lat": 10.89766,
+    "lng": 79.13056,
+    "note": "The pin is the mapped temple building, not the village centroid; Wikipedia's point for the temple lies about 1.3 km away and appears to mark the village, so it was rejected. A different Tingalur village in Erode district is not this place."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "A Shiva temple at Thingalur near Thiruvaiyaru in Thanjavur district, whose presiding lingam Kailasanathar is worshipped with Periya Nayaki; it is celebrated as the Chandran (Moon) shrine of the Cauvery-delta Navagraha circuit and as the home village of the Nayanar Appudhi Adigal.",
+  "legend": [
+    {
+      "text": "Local tradition tells that Chandra, the moon, cursed by Daksha for favouring Rohini among his brides, took refuge with Shiva at Thingalur; blessed to wax again after every waning, he rests as the crescent on Shiva's crown, and the village takes its name from the Tamil word for moon.",
+      "attributedTo": "Local sthala puranam, as retold in published accounts"
+    },
+    {
+      "text": "The Periya Puranam tells that Appudhi Adigal, who named his sons and his charities after Appar, hosted the saint unrecognised; when Adigal's son died of a snakebite, Appar sang the Ondru Kolam pathikam before the gopuram and the boy woke.",
+      "attributedTo": "Periya Puranam (Tirunavukkarar Puranam), 12th-century hagiography"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "7th-9th century",
+        "text": "Thingalur is a Vaippu Sthalam of the Tevaram: Appar names it in a verse of the sixth Thirumurai (6.25.3) and Sundarar in the seventh (7.31.6), though neither hymn addresses this temple's deity, so it is not counted a Paadal Petra Sthalam. Sekkizhar retells Appudhi Adigal's story in forty-six verses and places the singing of the Ondru Kolam hymn here.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          4,
+          5,
+          3
+        ]
+      },
+      {
+        "era": "10th-12th century",
+        "text": "An independent temple survey dates the original shrine to the early medieval Cholas, from the time of Parantaka II to Rajaraja I, with additions ascribed to Kulothunga Chola II in the twelfth century.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Nayak period (16th century)",
+        "text": "The present masonry structure is ascribed to the Nayak period only in lead-class accounts and is not corroborated by an opened source.",
+        "confidence": "traditional",
+        "sources": [
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri (Masi)",
+    "Margazhi Tiruvadhirai",
+    "Panguni Uthiram",
+    "Tirukarthikai"
+  ],
+  "visiting": {
+    "howToReach": "On the Thiruvaiyaru-Kumbakonam road about 4 km from Thiruvaiyaru, roughly 16-18 km from Thanjavur and 33 km from Kumbakonam; reached by road from Thiruvaiyaru or Kumbakonam.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=14150"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Kailasanathaswamy Temple, Thingalur, Thiruvaiyaru [TM014150]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=pooja_info&tid=14150",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Hindu Religious and Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Thingalur Kailasanathar Temple (sthala page with Tevaram references)",
+      "url": "https://shaivam.org/hindu-hub/temples/place/thingalur-kailasanathar-temple",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shaivam.org (Tamil temple and Tevaram index)"
+    },
+    {
+      "title": "Kailasanathar, Thingalur, Thanjavur",
+      "url": "https://tntemplesproject.in/2021/12/23/kailasanathar-thingalur-thanjavur/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Kailasalanathar Temple, Thingalur (temple page 897)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=897",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Sixth Thirumurai index, hymn 6.025 (Appar Thiruthandakam)",
+      "url": "https://shaivam.org/thirumurai/sixth-thirumurai/707/thirunavukkarasar-thevaram-thiruvarur-tiruthandagam-uyira-vanamirunth",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shaivam.org"
+    },
+    {
+      "title": "Seventh Thirumurai index, hymn 7.031 (Sundarar)",
+      "url": "https://shaivam.org/thirumurai/seventh-thirumurai/32/sundarar-thevaram-thiruidaiyatruthokai-munthaiyur-mudhukundram",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Shaivam.org"
+    },
+    {
+      "title": "OpenStreetMap way 360453735: Thingalur Chandran Koil",
+      "url": "https://www.openstreetmap.org/api/0.6/way/360453735",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Kailasanathar Temple, Thingalur",
+      "url": "https://en.wikipedia.org/wiki/Kailasanathar_Temple,_Thingalur",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the HR&CE temple page (official, TM014150, confirming identity, Thanjavur district and the Chandra services), Shaivam's Thingalur sthala page with the Tevaram references, the Shaivam sixth- and seventh-Thirumurai indexes confirming the hymn numbers, TN Temples Project and Dinamalar. Key correction: Thingalur is a Vaippu Sthalam (Appar 6.25.3, Sundarar 7.31.6), not a Paadal Petra Sthalam as previously left open; the Ondru Kolam link is Periya Puranam hagiography, not a temple hymn. The old Wikipedia-derived point 1.3 km away is rejected as a village centroid; the mapped OSM temple building and the TN Temples Project point agree within 17 m, supporting an exact identified-temple reference. The Nayak-period masonry claim remains lead-class/traditional; the district Navagraha page could not be opened (archived captures unusable) and no official non-Hindu entry rule was found, so none is stated.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple with a three-tiered east gopuram opening on to the fields, so that devotees enter from the south; a single prakaram encloses the east-facing Kailasanathar and the south-facing Periya Nayaki within one ardha mandapam, beneath a square vimana. Shrines of Appar and of Appudhi Adigal's family, a separate Chandra shrine facing the lingam, a rare joint shrine of Chandikeswara and Chandikeswari, the Chandrapushkarani tank and vilva and plantain trees complete the complex.",
+  "significance": "Thingalur is the Chandra parihara sthalam of the Navagraha circuit, where bathing in the Chandra tirtham and worship are the prescribed remedy for Chandra dosham, and it is a favoured Tamil venue for annaprasanam, the first rice-feeding of an infant, performed on selected star-days during the Chandra hora after the child is shown the moon and a cow.",
+  "ritualsNote": "Mondays and full-moon days draw worship of Chandra with white cloth and white flowers; the temple is administered by the HR&CE Department with daily worship in two sessions."
+}

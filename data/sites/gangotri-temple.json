@@ -1,0 +1,169 @@
+{
+  "id": "gangotri-temple",
+  "slug": "gangotri-temple",
+  "name": "Gangotri Temple",
+  "altNames": [
+    "Gangotri Dham",
+    "Gangotri Mandir",
+    "Ganga Mandir, Gangotri",
+    "Gangotri Ganga Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Ganga (Bhagirathi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Mapcarta, Gangotri town (30.9944 N 78.9399 E)",
+      "Wikipedia, Gangotri town (30°59'38\"N 78°56'28\"E)",
+      "GeoNames, Gangotri populated place (about 30.9958 N 78.9431 E)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Gangotri",
+    "district": "Uttarkashi",
+    "lat": 30.9944,
+    "lng": 78.9399,
+    "note": "Town-centre coordinates; no temple-specific coordinate was found. The three listings agree within about 0.5 km."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Gangotri Temple stands on the bank of the Bhagirathi river in Uttarkashi district, Uttarakhand, and is dedicated to the goddess Ganga. It is one of the four Chota Char Dham shrines of Uttarakhand and is closed for the winter each year.",
+  "legend": [
+    {
+      "text": "According to Hindu tradition, as told in the Ramayana and Puranas, King Bhagiratha did penance so that Ganga would descend from heaven to free his ancestors. Shiva caught her in his hair to soften the fall, and the stream that emerged is the Bhagirathi. Government tourism pages tell the same story and say the river reaches the plains as the Ganga after meeting the Alaknanda at Devaprayag.",
+      "attributedTo": "Ramayana and Puranic tradition, as summarised by the Government of India tourism page and the temple committee"
+    },
+    {
+      "text": "A stone slab near the river, the Bhagirath Shila, is pointed out as the place where Bhagiratha meditated. A natural rock in the river bed, shaped like a linga, is said to mark the place where Shiva received the descending Ganga.",
+      "attributedTo": "Local tradition, as recorded by the Uttarkashi district administration, the temple committee and Britannica"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early 19th century (attributed)",
+        "text": "Several official pages credit the Gorkha general Amar Singh Thapa with building the present temple. The temple committee dates this to the 18th century, while the Gorkha rule over Garhwal is usually placed in the early 19th century; the sources opened do not give a firm year, so the construction is described only as Gorkha-period.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          6,
+          7
+        ]
+      },
+      {
+        "era": "Later renovation",
+        "text": "The Uttarakhand government portal says the temple was renovated by the Maharaja of Jaipur. No date is given in the official page, and the dates found in popular accounts could not be confirmed, so none is stated.",
+        "confidence": "probable",
+        "sources": [
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Reopening of the temple on Akshaya Tritiya",
+    "Closing of the temple on the day of Diwali"
+  ],
+  "visiting": {
+    "bestSeason": "The temple is open in the warmer months, from Akshaya Tritiya (about April or May) to Diwali, and the committee lists the open months as April to November.",
+    "closedSeason": "The temple is closed from Diwali until Akshaya Tritiya, when snow covers the area.",
+    "howToReach": "The temple is about 99 km from Uttarkashi and about 248 km from Rishikesh by road, which is motorable to the village. Jolly Grant airport near Dehradun and Rishikesh station are the nearest air and rail points named by the tourism page."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Gangotri Temple",
+      "url": "https://uttarkashi.nic.in/gangotri-temple/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Uttarkashi District Administration"
+    },
+    {
+      "title": "Gangotri, India",
+      "url": "https://www.britannica.com/place/Gangotri-India",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Bhagirathi River",
+      "url": "https://www.britannica.com/place/Bhagirathi-River",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Gangotri Temple",
+      "url": "https://en.wikipedia.org/wiki/Gangotri_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Gangotri",
+      "url": "https://en.wikipedia.org/wiki/Gangotri",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Gangotri map",
+      "url": "https://mapcarta.com/Gangotri",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Gangotri Temple",
+      "url": "https://badrinath-kedarnath.gov.in/AboutUs/gangotri.aspx",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Shri Badarinath-Kedarnath Temple Committee"
+    },
+    {
+      "title": "Gangotri Dham",
+      "url": "https://registrationandtouristcare.uk.gov.in/dham_detail.php?dham=Mg==",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Uttarakhand Government, Registration and Tourist Care"
+    },
+    {
+      "title": "Gangotri Temple",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/gangotri/gangotri-temple",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Gangotri temple",
+      "url": "https://www.britannica.com/topic/Gangotri-temple",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "GeoNames: Gangotri",
+      "url": "https://www.geonames.org/search.html?q=Gangotri&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked 2026-10-04. Sources: Uttarkashi district administration, Badrinath-Kedarnath Temple Committee, Uttarakhand Government tourist-care portal and Incredible India (all official) plus two Britannica pages (secondary) agree on deity, location, legend, the Gorkha-general construction, Mukhba priests and the open season. Coordinates are town-level and agree between Mapcarta, Wikipedia and GeoNames within about 0.5 km, so accuracy is approximate. Variants: construction dated 18th century by the temple committee, early 19th century in other accounts; elevation 3,000 m (Britannica), 3,100 m (state portal), 3,145 m (Britannica place page), 3,200 m (district), 3,415 m (Wikipedia, town); bank side given as left by the temple committee, so the summary avoids it. Not confirmed: the Jaipur renovation date and any 1803/1935 dates in popular pages (not used). EXACT-DATA PASS 2026-10-04 (agent 4A-2): Recheck: Uttarkashi district confirmed (Wikipedia, Mapcarta); official state portal calls it \"Gangotri Dham\", goddess Ganga, 3,100 m, Char Dham member. Winter seat Mukhba (near Harsil) is from Wikipedia only; not on the official portal. No change to facts.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is a modest white stone shrine on the river bank, close to the water. Britannica describes a wooded setting of cedar and pine at nearly 3,000 m and a natural rock linga lying under the river, and notes that the temple contains representations of Ganga, Bhagirathi and mythological figures. The river bed holds three bathing basins associated with Brahma, Vishnu and Shiva. The shrine is small and simple compared with the great temples of the plains, because the site is remote, snowbound for half the year and has always depended on materials carried up the valley.",
+  "rebuilding": "After the Gorkha-period construction the temple was renovated, with the Jaipur royal house credited on the state portal. Later work is mentioned in some popular accounts but was not confirmed by an official or scholarly page, so no dates are listed. The approach is now a motorable road that reaches the village.",
+  "significance": "Gangotri is held to be the place where Ganga first touches the earth as the Bhagirathi, and pilgrims carry its water across India to pour over Shiva shrines such as Rameswaram. It is one of the four Chota Char Dham sites of Uttarakhand and is described by the Government of India tourism page as the highest temple of the goddess Ganga. The actual source of the river is at Gaumukh, at the foot of the Gangotri glacier, about 19 km above the temple by a foot trail through Gangotri National Park, where Himalayan blue sheep and snow leopards live. The elevation of the temple is given variously, around 3,000 to 3,200 m, so no single figure is claimed.",
+  "ritualsNote": "The temple committee says the pujaris of the temple come from Mukhba (Mukhwa) village. When the temple closes for winter, the goddess's image is taken to Mukhba near Harsil and worshipped there until spring. Pilgrims bathe in the river and take its water home.",
+  "variants": "The temple committee dates the Gorkha-general construction to the 18th century, while other accounts place Gorkha rule in Garhwal in the early 19th century; no source opened gives the year. Elevation is given as about 3,000 m (Britannica), 3,100 m (state portal), 3,145 m (Britannica place page), 3,200 m (district administration) and 3,415 m (Wikipedia, for the town), so no figure is given here.",
+  "nameDevanagari": "गंगोत्री मंदिर"
+}

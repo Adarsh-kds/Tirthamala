@@ -1,0 +1,135 @@
+{
+  "id": "thiruthani-murugan",
+  "slug": "thiruthani-murugan",
+  "name": "Thiruthani Murugan Temple",
+  "altNames": [
+    "Tiruttani",
+    "Tiruttani Murugan Temple",
+    "Thiruthani Murugan Temple",
+    "Thanigai Malai",
+    "Thanigachalam (Thanika Achalam)",
+    "Shantipuri",
+    "Kunrutoradal"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "kaumara"
+  ],
+  "deities": [
+    "Murugan (Subramaniya Swamy, Tanikesan)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 830928034 (hill temple building)",
+      "Google Maps place card (~15 m)",
+      "Wikipedia infobox"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruthani",
+    "district": "Tiruvallur",
+    "lat": 13.17189,
+    "lng": 79.60379,
+    "note": "Hilltop temple about 213 m above sea level, reached by 365 steps or a ghat road; the earlier single-witness pin described the same summit.",
+    "altitudeM": 213
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Thiruthani is the hill temple of Murugan in Tiruvallur district, counted the fifth of the six Arupadai Veedu, where tradition says the god calmed his anger after defeating Surapadman and married Valli; a stairway of 365 steps climbs to the shrine.",
+  "legend": [
+    {
+      "text": "After destroying Surapadman, Murugan is said to have come to this hill to cool his righteous anger, hence Thanigai, the abode of peace (Shantipuri), and to have married the hunter maiden Valli here. The district tradition adds puranic visits by Rama, Arjuna and the sages, and the granting of the divine spear.",
+      "attributedTo": "Kaumara tradition as recorded by the HR&CE pages and the Tiruvallur district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "10th century (inscription register)",
+        "text": "The HR&CE inscription register records an inscription of the period of the Chola king Parantaka I at this temple.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Chola and Vijayanagara periods",
+        "text": "The HR&CE account dates the temple to the Chola and Vijayanagara periods, with the stone fabric and gopuram growing across those reigns.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Literary tradition",
+        "text": "Arunagirinathar's Tiruppugazh names Tiruttani, and Kachiappar's Kanda Puranam praises Thanikanai; the hill is also associated with Ramalinga Swamigal and with Muthuswami Dikshitar's first composition, inspired here by tradition.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Aadi Krittikai (July-August), a three-day festival with a float festival and over a lakh flower kavadis",
+    "The December 31 New Year Step Festival, when bhajana parties climb singing Tiruppugazh and camphor is lit on each of the 365 steps",
+    "Poosam and Panguni Uthiram observances"
+  ],
+  "visiting": {
+    "bestSeason": "Festival days, above all Aadi Krittikai and the New Year step-climb, are the most dramatic times to visit.",
+    "howToReach": "Thiruttani is 84 km west of Chennai on the Chennai-Arakkonam railway line (13 km from Arakkonam), with frequent buses and trains from Chennai, Tirupati and the surrounding towns.",
+    "officialUrl": "https://tiruttanimurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1506"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Subramanyaswamy Temple, Malaikoil, Tiruttani (HR&CE portal, about/history/inscription/towers/consecrated/speciality, TM001506)",
+      "url": "https://tiruttanimurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1506",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Arulmigu Subramaniya Swami Temple, Tiruttani",
+      "url": "https://tiruvallur.nic.in/tourist-place/lord-arulmigu-subramaniya-swami-temple-tiruttani",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tiruvallur District Administration"
+    },
+    {
+      "title": "Tiruttani Trails: A Pilgrimage to Remember",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/tiruttani",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "OpenStreetMap way 830928034 (Arulmigu Thiruthani Murugan Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/830928034",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Thiruthani Murugan Temple",
+      "url": "https://en.wikipedia.org/wiki/Thiruthani_Murugan_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the official HR&CE portal for TM001506 (about, history, inscription, towers, consecrated and speciality pages), the Tiruvallur district temple page and the Incredible India Tiruttani page; the two .gov.in pages were retrieved through the search integration's page render (disclosed), Incredible India opened directly. Coordinates: OSM way 830928034, Wikipedia's infobox and a Google Maps place card agree within about 15 m, supporting an exact pin at the hill temple. Corrections: the seed deity 'Thanigaivelan' is unverified (HR&CE and the district page use Subramaniya Swamy or Tanikesan); the seed's Masi Brahmotsavam and Chithirai wedding festivals are dropped (no opened source) and Aadi Krittikai, the December 31 step festival, Poosam and Panguni Uthiram added from opened officials; the Kunruthoradal identification stays explicitly labelled later tradition. This completes the six Arupadai Veedu in the dataset alongside verified Palani, Swamimalai, Thiruchendur, Pazhamudircholai and Thiruparankundram.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "The temple crowns a single rock about 700 feet above sea level. A nine-tier east rajagopuram rises over four enclosures; the 365-step stairway, one step for each day of the year, and a ghat road lead up, and the first enclosure holds the Aapat Sahaaya Vinayakar shrine. The sacred Saravana Poigai tank lies at the hill's foot and the Sapta Rishi Teertham on its south side.",
+  "variants": "The Tirumurukarrupadai's closing 'Kunruthoradal' ('on every hill') is identified with Tiruttani by later tradition, not by the Sangam text itself; the HR&CE and district pages accept the fifth-abode identification on that traditional basis.",
+  "rebuilding": "Kumbhabhishekams are recorded by HR&CE in 1986, 2003 and 2011. The devasthanam runs an anna dhanam kitchen, an orphanage and a college, and maintains the library at President S. Radhakrishnan's birthplace in the town.",
+  "significance": "The HR&CE pages name Thiruthani the fifth of the six abodes of Murugan, the hill shrine identified in later tradition with the 'Kunruthoradal' ('on every hill') closing of the Tirumurukarrupadai. Its December 31 step festival, begun in the British era at the call of Vallimalai Swamigal, is among the most distinctive Murugan observances.",
+  "ritualsNote": "Monthly Krittikai days draw large congregations; devotees fulfil vows with flower kavadis at Aadi Krittikai and with vel kavadi on New Year's eve."
+}

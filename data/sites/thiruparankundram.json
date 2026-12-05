@@ -1,0 +1,148 @@
+{
+  "id": "thiruparankundram",
+  "slug": "thiruparankundram",
+  "name": "Thiruparankundram Subramaniya Swamy Temple",
+  "altNames": [
+    "Thirupparankundram",
+    "Tirupparamkunram Murugan Temple",
+    "Subramaniya Swamy Temple, Thiruparankundram",
+    "Tenparankunram",
+    "Thiruparangiri",
+    "Sathyagiri",
+    "Kanthamalai",
+    "Thenparangundram",
+    "Swaminathapuram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "kaumara"
+  ],
+  "deities": [
+    "Murugan (Subramaniya Swamy)",
+    "Deivanai (Devasena)",
+    "Shiva, Vishnu, Vinayaka and Durga shrines cut in the same rock"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 502944817 (temple complex centroid)",
+      "Wikipedia infobox (temple article, ~20 m agreement)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruparankundram",
+    "district": "Madurai",
+    "lat": 9.8795,
+    "lng": 78.07099,
+    "note": "Temple complex at the foot of the hill, about 8 km south-west of Madurai; the seed's GeoNames town-centre pin lay about 330 m north-east and has been replaced by the mapped complex."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "A rock-cut hill temple of Murugan at Thiruparankundram near Madurai, held to be the first of the six Arupadai Veedu abodes and the site of Murugan's marriage to Deivanai; its cave walls also enshrine Shiva, Vishnu, Vinayaka and Durga.",
+  "legend": [
+    {
+      "text": "Murugan married Deivanai (Devasena), daughter of Indra, at this hill after his victory over Surapadman, a battle the same tradition places at Thiruchendur. The temple is honoured as a Thirumana Sthalam, a wedding shrine, and couples seek its blessings for marriage.",
+      "attributedTo": "Kaumara tradition as recorded by the HR&CE temple pages and Tamil Nadu Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sangam and post-Sangam literature",
+        "text": "The hill god is praised in early Tamil literature, including the Paripadal and Nakkirar's Tirumurukarrupadai, and the temple counts among the 275 Thevara sthalams hymned by the Nayanmars.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Early Pandya (rock-cut shrine)",
+        "text": "The cave sanctum is cut into the hill in the early Pandya manner. Tamil Nadu Tourism and the Madurai district administration date the cave shrines to the 8th century while popular accounts prefer the 6th; no opened epigraphic date settles the century.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Pandya to Nayak",
+        "text": "The HR&CE inscription register records Pandya and Vijayanagara-Nayak period inscriptions on site, and the seven-tier rajagopuram and mandapams are credited to the Nayaks.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Skanda Sashti in Aippasi, ending with the Soorasamharam enactment and the Thirukalyanam wedding on the seventh day",
+    "Vaikasi Visakam, when devotees carry milk pots (paal kudam) in great numbers"
+  ],
+  "visiting": {
+    "bestSeason": "December to February is the most comfortable season.",
+    "howToReach": "About 8 km south-west of Madurai city; Madurai Junction railway station is 8 km away and Madurai airport about 10 km, with city buses plying regularly.",
+    "officialUrl": "https://thiruparankundrammurugan.hrce.tn.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Subramaniyaswamy Temple, Thirupparankundram (HR&CE portal, history/inscriptions/towers/speciality pages, TM031985)",
+      "url": "https://thiruparankundrammurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=31985",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Thirupparankundram (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/tirupparankundram",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Thirupparankundram Temple",
+      "url": "https://madurai.nic.in/tourist-place/thirupparankundram-temple",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Madurai District Administration"
+    },
+    {
+      "title": "Devotees throng Thirupparankundram to witness 'Soorasamharam'",
+      "url": "https://www.thehindu.com/news/cities/Madurai/devotees-throng-thirupparankundram-to-witness-soorasamharam/article71704815.ece",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "The Hindu (15 November 2026)"
+    },
+    {
+      "title": "Vaikasi Visakam draws large crowd at Thirupparankundram",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/three-women-devotees-four-children-faint-in-thirupparankundram-temple-queue-as-vaikasi-visakam-draws-large-crowd/article71040475.ece",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "The Hindu (30 May 2026)"
+    },
+    {
+      "title": "OpenStreetMap way 502944817 (Arulmigu Subramaniya Swamy Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/502944817",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Thiruparankundram Murugan temple",
+      "url": "https://en.wikipedia.org/wiki/Thiruparankundram_Murugan_temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the official HR&CE temple portal (TM031985, with history, inscriptions, towers and speciality pages), Tamil Nadu Tourism's destination page and the Madurai district page, with The Hindu (15 November 2026 and 30 May 2026) for the two attested festivals; the madurai.nic.in page was retrieved through the search integration's page render (disclosed). Coordinates: OSM way 502944817 (temple complex) agrees with Wikipedia's temple point to about 20 m; with only one independent temple-level witness the pin stays approximate (the GeoNames town-centre pin is replaced). Corrections: the seed's Panguni Brahmotsavam and Karthigai Deepam are dropped (unattested in opened sources); 'Parangirinathar' for the hill's Shiva is lead-only and dropped; the 6th-century dating is carried as a variant against the official 8th-century attribution; the Soorasamharam enactment is attested here by dated reporting (Thiruchendur remains the battle-site of the tradition). The tourism note on the hill's Muslim shrine is recorded neutrally; no dispute details are asserted.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "The main sanctum is carved from the living rock of a hill about 1,050 feet above sea level, with coeval cells for Shiva, Vishnu, Vinayaka and Durga cut in the same face, Shiva and Vishnu facing each other, a feature Tamil Nadu Tourism calls unique. Sculptures of Mahishasura Mardini, Karpaga Vinayagar, Andarabaranar and Uggirar, stone images of Nandi, the peacock and the mouse, and Nayak-period mandapams at rising levels complete the complex; Jain stone beds survive near the southern cave.",
+  "rebuilding": "The rock-cut core is early Pandya; later Pandyas embellished the shrine and the Nayaks added the great tower and halls. The temple is administered by the Hindu Religious and Charitable Endowments Department of Tamil Nadu.",
+  "significance": "Thiruparankundram is honoured as the first of the six Arupadai Veedu, the abodes named in the Tirumurukarrupadai tradition, and its hill shrine draws some of the largest Murugan festivals of the Madurai region. Tamil Nadu Tourism also notes a Muslim shrine (Sekunder) on the same hill and presents the site as a symbol of religious harmony.",
+  "ritualsNote": "Eight daily worships are performed; abhishekam is offered to the golden vel, the deity's spear."
+}

@@ -1,0 +1,141 @@
+{
+  "id": "kanchipuram",
+  "slug": "kanchipuram",
+  "name": "Kanchipuram",
+  "altNames": [
+    "Kanchi",
+    "Kancheepuram",
+    "Conjeevaram",
+    "Kanchipura",
+    "Kachipedu"
+  ],
+  "kind": "town",
+  "traditions": [
+    "shaiva",
+    "vaishnava",
+    "shakta"
+  ],
+  "deities": [
+    "Shiva",
+    "Vishnu",
+    "Kamakshi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 256777854 (place=city, population 164,400, tagged to Wikidata Q212332): 12.8363930, 79.7053304",
+      "Tamil Nadu Tourism destination map point 12.848413, 79.705140, about 1.34 km north on the bus-stand side",
+      "Imperial Gazetteer 1908 coordinates 12 deg 50 min N, 79 deg 42 min E (12.8333, 79.7000), about 0.6 km west"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.83639,
+    "lng": 79.70533,
+    "note": "Town-level pin, as fits a town record: the OSM city node is the most defensible neutral centre point, and the spread of official and gazetteer points around it (0.6-1.3 km) reflects that this record marks a whole temple city, not one shrine. No single-temple pin is forced."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Kanchipuram (Kanchi) in northern Tamil Nadu is one of India's great temple towns, counted in Hindu tradition among the seven sacred cities - the Sapta Puri or Moksha-puris - and the only one in the South. A Pallava capital in the early centuries CE, it remains a living pilgrimage hub where Shaiva, Vaishnava and Shakta currents meet around Ekambareswarar, Kamakshi Amman, Varadaraja Perumal, Kailasanathar, Vaikunta Perumal and Kumarakottam, the seat of the Kanchi Kamakoti Peetham. Silk weaving is its celebrated second life.",
+  "legend": [
+    {
+      "text": "The Kamakshi Vilasam section of the Markandeya Purana calls Kanchi the navel of the universe.",
+      "attributedTo": "Kamakshi Vilasam (Markandeya Purana), as cited by the Kanchi Kamakoti Peetham"
+    },
+    {
+      "text": "Adi Shankara settled at Kanchi, consecrated the Sri Chakra before Kamakshi, ascended the Sarvajna Peetha there and founded the matha; the Peetham's own chronology places this in 482 BCE, a traditional date not shared by all scholars.",
+      "attributedTo": "Kanchi Kamakoti Peetham tradition (the matha's own history page)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava capital (c. 6th-9th century)",
+        "text": "Kanchi served as the capital of the Pallavas, who fortified it; the Chinese pilgrim Xuanzang found a city six miles in circumference famed for learning and piety. Inscriptions attribute the Vaikuntha Perumal and Kailasanathar temples to Pallava kings, and point to a ghatika, a centre of learning, in the town.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Chola to Vijayanagara (10th-16th century)",
+        "text": "The town passed to the Cholas, saw Muslim incursions from 1310, and was absorbed by Vijayanagara; Krishnadeva Raya built two temples around 1502 and endowed its shrines.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "The matha at Kanchi",
+        "text": "The Kanchi Kamakoti Peetham holds that Adi Shankara established the matha here and that its line of acharyas has continued unbroken; the 482 BCE founding date is the Peetham's own chronology, not a settled scholarly one.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Colonial period",
+        "text": "Clive took the town in 1752 and the French fired it in 1757; under the British, as Conjeeveram, it became a municipality in 1866, and its silk and cotton saris were already famed.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "About 62-75 km from Chennai by road, with regular buses from Chennai, Madurai and Coimbatore; rail via Kanchipuram station between Chengalpattu and Arakkonam; the nearest airport is Chennai International, about 62 km away.",
+    "officialUrl": "https://www.tamilnadutourism.tn.gov.in/destinations/kancheepuram"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Kancheepuram (destination page)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/kancheepuram",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Tamil Nadu Tourism Department"
+    },
+    {
+      "title": "Imperial Gazetteer of India, Vol. X: Conjeeveram Town (1908), pages 378-379",
+      "url": "https://archive.org/download/imperialgazettee10greauoft/imperialgazettee10greauoft_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Clarendon Press, Oxford (via Internet Archive; the volume's OCR text)"
+    },
+    {
+      "title": "Shri Kanchi Kamakoti Peetham: History and Origin",
+      "url": "https://www.kamakoti.org/peeth/origin.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Kanchi Kamakoti Peetham (institutional; its chronology is the matha's own tradition)"
+    },
+    {
+      "title": "OpenStreetMap node 256777854: Kanchipuram (city)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/256777854",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Kanchipuram",
+      "url": "https://en.wikipedia.org/wiki/Kanchipuram",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Town-hub scope preserved: this record describes the pilgrimage city, with its anchor temples name-checked but their detail left to their own records. Opened the Tamil Nadu Tourism destination page (official: epithet, dynastic outline, temple anchor list, access), the 1908 Imperial Gazetteer entry in OCR full text via Internet Archive (primary: Pallava capital, Xuanzang's visit, the seven sacred cities, Pallava-built temples, the 1752/1757 events, the 1866 municipality, the silk industry), and the Kanchi Kamakoti Peetham's own history page (institutional official: the Mokshapuri and Prithvi-kshetra claims, the ghatika references, the matha tradition - kept attributed with the contested chronology flagged). The matha's claims are traditional self-narration and are labelled as such. Coordinates: town-level pin moved about 520 m to the OSM city node, with the tourism map point 1.34 km north and the gazetteer point 0.6 km west disclosed as the natural spread of a town record; accuracy stays approximate by design. Failed fetches recorded: britannica.com (403, dropped from the source list), kanchipuram.nic.in (transport error on all attempts), an oversized ASI page (unusable).",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "Counted among the seven Moksha-puris in tradition, and the Prithvi (earth) kshetra of the Pancha Bhuta Sthalams by the matha's reckoning; a Shakta anchor at Kamakshi, a Vaishnava pole at Varadaraja and a Shankara-parampara matha make it a rare single town holding all three currents.",
+  "architecture": "A town-scale ensemble of Dravidian temple architecture: the early Pallava structural temples of Kailasanathar and Vaikuntha Perumal stand beside the later expanded complexes with their tall gopuras, thousand-column halls and stone-stepped tanks; an old Jain temple survives at Tirupparuttikunram, and a famed weavers' quarter runs alongside the sacred geography.",
+  "ritualsNote": "Pilgrims traditionally combine darshan at the three principal shrines - Kamakshi, Ekambaranatha and Varadaraja - and the matha maintains its daily Chandramoulisvara puja.",
+  "variants": "Name forms: Kanchipuram (common English and the Tamil Nadu Tourism form), Kancheepuram (municipal and district spelling), Conjeevaram (colonial - 'merely a corruption' of Kanchipuram per the 1908 gazetteer), Kanchi (short form). Kanchipura and Kachipedu remain unconfirmed lead-only variants. The Sapta Puri membership is confirmed as attributed tradition (gazetteer and matha) rather than from an opened Purana list; the matha's 482 BCE founding date is contested tradition and never presented as history. A '15 Divya Desams' count and the Shiva Kanchi/Vishnu Kanchi town division are lead-only and are not asserted. Temple-level festivals belong to the individual temple records in the atlas, not this town record."
+}

@@ -1,0 +1,133 @@
+{
+  "id": "thiruppuliyur-mayapiran",
+  "slug": "thiruppuliyur-mayapiran",
+  "name": "Thiruppuliyur Mayapiran Temple",
+  "altNames": [
+    "Thirupuliyoor",
+    "Thripuliyoor Mahavishnu Temple",
+    "Puliyur Mahavishnu Temple",
+    "Mayapiran Temple",
+    "Thiruppuliyur (Kuttanad)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Mayapiran Perumal",
+    "Porkodi Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 4829735643 (Thripuliyoor Mahavishnu Temple)",
+      "Wikipedia infobox (about 10 m)"
+    ],
+    "state": "Kerala",
+    "city": "Thiruppuliyur (Puliyur), Chengannur taluk",
+    "district": "Alappuzha",
+    "lat": 9.30196,
+    "lng": 76.58575,
+    "note": "Puliyoor village on the Puliyoor-Mavelikara road, 4 km from Chengannur (Kerala Tourism)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Mayapiran temple at Puliyoor in Kerala's Alappuzha district is the Divya Desam of Thiruppuliyur, where Nammalvar sang a full decad over 'Thiruppuliyur of the water-rich Kuttanad' and Vishnu stands as Mayapiran.",
+  "legend": [
+    {
+      "text": "After crowning Parikshit, the five Pandava brothers each raised a Vishnu shrine on the Pamba, and this one is ascribed to Bhima, whose mace is displayed in the temple; a local purana adds darshan and release for the Saptarishis through Indra.",
+      "attributedTo": "Mahabharata-linked local tradition of the Chengannur belt, as recorded in devotional directories"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval",
+        "text": "The temple enters record through Nammalvar's decad in the Tiruvaymozhi (8.9, verses 3651-3660). Second-Chera stone inscriptions (c. 800-1102) are claimed in an encyclopedia account citing a census-era work not opened here, and remain reported.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Makaram festival (January-February), listed in Kerala Tourism's festival directory"
+  ],
+  "visiting": {
+    "howToReach": "Puliyoor lies 4 km from Chengannur on the Mavelikara road in Alappuzha district; Chengannur is the railhead."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham pt V (Tiruvaymozhi 8.9)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "TVM 8.9.1 (Thirup Puliyur decad)",
+      "url": "https://www.uveda.org/divya-prabandam/TVM/8/9/1/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Uveda.org"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Siriya Tirumadal)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Festival Directory (Makaram Festival, Thirupuliyoor Mahavishnu Temple)",
+      "url": "https://www.keralatourism.org/1000festivals/index.php/Festival_directory",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "Puliyoor (route/location)",
+      "url": "https://www.keralatourism.org/routes-locations/puliyoor--ii-/id/14527",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "Thirupuliyoor - Sri Mayapiran Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/kerala/tirupuliyoor-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Divyadesam.com"
+    },
+    {
+      "title": "Puliyur Mahavishnu Temple",
+      "url": "https://en.wikipedia.org/wiki/Puliyur_Mahavishnu_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "OpenStreetMap node 4829735643 (Thripuliyoor Mahavishnu Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/4829735643",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Tiruvaymozhi e-text (decad 8.9, with uveda.org's chapter, itself titled 'Thirup Puliyur', as independent witness opened directly) and Kerala Tourism's official festival and location pages. SEED CORRECTIONS: the seed's 'Vishnu reclining as Mayapiran' is wrong — the deity STANDS (the hymn's 'நின்ற மாயப்பிரான்' and the directories concur); the alvar dispute resolves to Nammalvar's decad plus Thirumangai's single madal line; other seeded festival claims (Vishu and the rest) remain unattested and are dropped. Coordinates: OSM node 4829735643 and Wikipedia agree within about 10 m, but the second witness is Wikipedia-family, so approximate, disclosed. Distinctness confirmed against Thirusirupuliyur (Sirkazhi belt) and other Puliyur-named places.",
+    "lastChecked": "2026-11-17"
+  },
+  "nameNative": "திருப்புலியூர்",
+  "significance": "One of the 108 Divya Desams: Nammalvar's Tiruvaymozhi 8.9 is the temple's decad, its tenth verse praising 'the standing Mayapiran' at Thiruppuliyur of the flourishing Kuttanad, with one passing mention of the place in Thirumangai Alvar's Siriya Tirumadal; the earlier 'Nammalvar and Thirumangai' listing resolves to this. The hymn itself names Kuttanad, tying the temple to that rice country, and the temple is one of the five Pandava-linked shrines of the Chengannur belt.",
+  "variants": "The sreekovil's shape (square against circular) and its roof (tile against copper) differ between accounts; the encyclopedia architecture passage shows text copied from another temple and was not used.",
+  "architecture": "A Kerala-style temple with a Purushothama vimana, an eastern flagstaff and shrines for Bhuvaneshwari, Ganapathy, Dakshinamurthy, Krishna, Bhagavati and Ayyappa around the sanctum, where the moolavar Mayapiran stands about four feet tall facing east. Sources disagree on whether the sreekovil is square or circular and on its roofing.",
+  "rebuilding": "No rebuilding records were opened; Travancore Devaswom Board administration is reported in encyclopedia accounts, not verified against a Board page.",
+  "ritualsNote": "Worship follows the Kerala temple system; the theerthams are Poonsunai and Pragnya Saras."
+}

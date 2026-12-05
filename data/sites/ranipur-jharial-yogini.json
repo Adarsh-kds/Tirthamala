@@ -1,0 +1,131 @@
+{
+  "id": "ranipur-jharial-yogini",
+  "slug": "ranipur-jharial-yogini",
+  "name": "Chausath Yogini Temple, Ranipur-Jharial",
+  "altNames": [
+    "Somatirtha",
+    "Soma Tirtha",
+    "Chausathi Yogini Temple, Ranipur Jharial"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Chausath Yoginis",
+    "Shiva (as dancing Nataraja)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named protected Yogini monument, Wikidata Q97147385 as displayed on the Wikimedia Commons category: 20d16m58.44sN,82d57m41.32sE = 20.2829,82.96147778. Approximate monument-group reference, acquisition undocumented: https://commons.wikimedia.org/wiki/Category:Chausathi_Yogini_Temple_Ranipur_Jharial .",
+      "IGNCA field inventory OR/BLG-07, page 1, gives 20d16m51sN,82d57m55sE = 20.28083333,82.96527778, about 458m southeast. Nearby shrine reports reuse this point, so it corroborates the wider complex rather than surveying the Yogini circle: https://ignca.gov.in/asi_reports/orbolangir001.pdf ."
+    ],
+    "state": "Odisha",
+    "city": "Ranipur-Jharial",
+    "district": "Balangir",
+    "lat": 20.2829,
+    "lng": 82.96148,
+    "note": "Approximate reference for the named Yogini monument group. The archaeological inventory uses a shared complex coordinate several hundred metres away; independent precise positioning of the circle or entrance is not established. The UNESCO tentative-list point near Hirapur, about 304km east, is unsuitable for Ranipur-Jharial. Confirm the final approach to the circular shrine locally."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Chausath Yogini Temple at Ranipur-Jharial is a circular stone sanctuary on a rocky outcrop in Odisha's Balangir district. Niches for goddess images line its open courtyard, while a small central pavilion shelters dancing Shiva. It forms part of a wider archaeological landscape containing several distinct temple groups.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Ninth to early tenth century, attributed",
+        "text": "Menka Rai assigns the temple to the ninth century under the early Somavamshis. IGNCA's archaeological inventory favours the early tenth century, while Dehejia tentatively proposes shortly after 900 CE. These archaeological estimates support a broad early medieval date without proving a precise year or named royal founder.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Protected archaeological monument",
+        "text": "ASI lists the Chausatti Jogini temple, three minor shrines and adjacent land separately from the broader Ranipur-Jharial group of temples. IGNCA records conservation by ASI. This distinction matters when identifying the circular sanctuary among the many remains on the outcrop.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navratri visits reported in India's 2025 UNESCO tentative submission"
+  ],
+  "visiting": {
+    "howToReach": "Approach Ranipur-Jharial by road in the Kantabanji-Titlagarh region of Balangir district. The archaeological inventory describes an approach from the Kantabanji-Titlagarh road through Mudapadar. Continue to the circular Yogini sanctuary within the rocky temple landscape, rather than stopping at Indralath or a generic village marker. Check local access information before travel.",
+    "bestSeason": "Odisha Tourism recommends October to March.",
+    "officialUrl": "https://odishatourism.gov.in/en/places/chausathi-yogini-ranipur-jharial"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chausathi Yogini Temple: archaeological inventory OR/BLG-07",
+      "url": "https://ignca.gov.in/asi_reports/orbolangir001.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "IGNCA; recorded by Ashis Ranjan Sahoo, reviewed by S. Pradhan"
+    },
+    {
+      "title": "Temples of Chausatha Yogini in Odisha: An Iconographical Study, Menka Rai, 2020, pages 997-1000",
+      "url": "https://www.heritageuniversityofkerala.com/JournalPDF/Volume8.2/61.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Heritage: Journal of Multidisciplinary Studies in Archaeology 8.2, pages 985-1001"
+    },
+    {
+      "title": "Yogini: Cult and Temples, Vidya Dehejia, 1986, pages 103-111",
+      "url": "https://www.scribd.com/document/768474598/1Vidya-Dehejia-Yogini-Cult-and-Temples-a-Tantric-Tradition-National-Museum-Publications-Division-1986",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "National Museum; readable book transcription"
+    },
+    {
+      "title": "List of Centrally Protected Monuments, Odisha entries 1-2",
+      "url": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Archaeological Survey of India, PDF page 79"
+    },
+    {
+      "title": "Chausathi Yogini, Ranipur Jharial",
+      "url": "https://odishatourism.gov.in/en/places/chausathi-yogini-ranipur-jharial",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Department of Tourism, Government of Odisha"
+    },
+    {
+      "title": "Serial nomination of Chausath Yogini Temples, Tentative List 6804",
+      "url": "https://whc.unesco.org/en/tentativelists/6804/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "UNESCO World Heritage Centre, India submission"
+    },
+    {
+      "title": "Named Yogini monument category and object coordinate, Q97147385",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chausathi_Yogini_Temple_Ranipur_Jharial",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wikimedia Commons, Wikidata-derived monument position"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Directly opened IGNCA actual Yogini inventory via corrected broken index link, Rai's paper, Dehejia and ASI inventory establish the monument; variants qualify patron, date, niche/survivor counts and stone material. Do not conflate the wider Somatirtha landscape, Indralath, nearby lesser shrines or Hirapur rituals with this sanctuary. Approximate D15 monument-group point from Commons Q97147385; IGNCA shared complex coordinate about 458m away, not independent exact shrine evidence. UNESCO coordinate near Hirapur rejected; Odisha Tourism embed's displayed viewport longitude 82.9460856554199 is a map-camera centre, not an adopted named-feature coordinate. Original 2018 Commons photos lack GPS; 2022 nearby-shrine photo has distant inconsistent camera GPS, not adopted. NMA public download read as 500th RGP meeting minutes of 18 November 2025, cases 50-51, not a measured map/byelaw; no completion claim from permissions. ASI identity and approximate map support verification without exact-pin promotion. Stable slug, aliases, tier, images and circuits preserved. Evidence: research/five-sites-khajuraho-yogini-to-chitrakoot-2026-11-07.md. Current UNESCO Ranipur section does not substantiate the seed's late-12th-century attribution; do not retain it as an equally evidenced variant. Its general Navratri-visits statement is attributed and distinguished from daily worship.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The enclosure is open to the sky, but the central pillared pavilion has a roof. The goddess sculptures include animal-headed figures and dancing poses, with many images damaged or incomplete. The central Shiva has three faces and eight arms, with Ganesha and Nandi represented below. The arrangement should not be confused with Hirapur's smaller sanctuary or with the separate Indralath brick temple nearby.",
+  "significance": "The sanctuary is evidence of the yogini tradition within a landscape of goddess and Shiva worship. Somatirtha refers to the wider sacred setting associated with the tank and nearby shrines, rather than being an exclusive name for this circular temple. Ranipur-Jharial is included in India's 2025 serial Yogini submission on UNESCO's Tentative List, which is a proposal rather than World Heritage inscription.",
+  "variants": "Published surveys usually describe 64 niches; the IGNCA sheet says 65 but its occupied/broken/missing subtotals do not reconcile. Rai records 48 surviving images in 2020, many damaged, so the earlier 62/64 survivor claim is not retained as current fact. Dehejia describes coarse sandstone, while IGNCA labels the building material granite; this discrepancy remains unresolved. The earlier seed's late-twelfth-century alternative was not substantiated in the directly checked Ranipur section of the current UNESCO dossier. Somatirtha is a wider sacred-place association.",
+  "rebuilding": "Conservation is documented, but the sources examined do not provide a complete dated repair sequence. Weathered figures and empty or damaged niches mean that an intact original sculptural programme cannot be reconstructed simply from the conventional name Chausath.",
+  "ritualsNote": "IGNCA describes a conserved, non-living monument at the time of its survey. India's 2025 UNESCO submission reports local Navratri visits at Ranipur among other Yogini sites. Occasional devotional visits do not establish a daily worship timetable, and Hirapur's documented rituals should not be transferred here."
+}

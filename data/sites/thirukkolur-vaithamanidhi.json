@@ -1,0 +1,143 @@
+{
+  "id": "thirukkolur-vaithamanidhi",
+  "slug": "thirukkolur-vaithamanidhi",
+  "name": "Vaithamanidhi Perumal Temple, Thirukkolur",
+  "altNames": [
+    "Thirukolur",
+    "Tirukolur",
+    "Nikshepavithan Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vaithamanidhi Perumal (Vishnu reclining on Adisesha; HR&CE epithet Nichayapithan, utsavar Nikshepavithan)",
+    "Kolurvalli Nachiyar",
+    "Kumudavalli Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 755084153 (Sri Vaithamanidhi Perumal Temple)",
+      "TN Temples Project (about 15 m)",
+      "Wikipedia infobox"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirukkolur",
+    "district": "Thoothukudi",
+    "lat": 8.59674,
+    "lng": 77.95772,
+    "note": "Thirukkolur on the Tiruchendur-Tirunelveli road, about 4 km from Alwarthirunagari and some 30 km from Tirunelveli."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vaithamanidhi Perumal temple at Thirukkolur is the Nava Tirupati shrine of Mars where Nammalvar sang a full decad on 'the great treasure deposited', where tradition says Kubera regained his wealth, and the birthplace of the Alvar Madhurakavi.",
+  "legend": [
+    {
+      "text": "Kubera, cursed - by Shiva in the temple's own telling, by Parvati in another - lost one eye and his riches, and won them back by penance here, the Lord keeping the treasures safe; a further telling has the nine nidhis bathe in the Tamiraparani and take refuge under Vishnu, who reclines upon them, the village named from the town in which Kubera regained his wealth. The story of a curd-selling woman of Thirukkolur, questioned by Ramanuja as she left the town and answering him with eighty-one self-effacing comparisons, survives in the devotional 'Pen Pillai Rahasyam' tradition.",
+      "attributedTo": "HR&CE temple history, the TN Temples Project and devotional tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age",
+        "text": "The shrine enters record through Nammalvar's decad, Tiruvaymozhi 6.7 ('the food, the water, the betel leaf - all is Krishna'), whose verses 3410-3420 each end at Thirukkolur.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "era": "1689-1704 (Rani Mangammal)",
+        "text": "A refurbishment under Rani Mangammal is reported in encyclopedic accounts citing an older history of the temple; the epigraphic basis was not opened.",
+        "confidence": "traditional",
+        "sources": [
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Avani ten-day Brahmotsavam (Madhurakavi on the anna vahanam on day five, Nammalvar on day nine, the chariot on day ten)",
+    "Margazhi Pagal and Raa Pathu with Vaikuntha Ekadasi",
+    "Purattasi Saturdays with Garuda Sevai",
+    "Vaikasi Nava Tirupati Garuda Sevai at Alwarthirunagari, all nine utsavas with Nammalvar"
+  ],
+  "visiting": {
+    "howToReach": "On the Tiruchendur-Tirunelveli road, about 4 km from Alwarthirunagari and 2 km off the highway; Tirunelveli, about 30 km, is the base."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Vaithamanithi Perumal Temple, Thirukkolur (HR&CE, TM038200)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=38200",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Vaithamanidhi Perumal, Tirukolur, Thoothukudi",
+      "url": "https://tntemplesproject.in/2016/12/23/vaithamanidhi-perumal-tirukolur-thoothukudi/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Nava Tirupati (group page)",
+      "url": "https://tntemplesproject.in/2016/12/23/nava-tirupati/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt V (Tiruvaymozhi 6.7)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Tiruvaymozhi 6.7.1 ( decad opening)",
+      "url": "https://www.uveda.org/divya-prabandam/TVM/6/7/1/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Uveda.org"
+    },
+    {
+      "title": "Vaithamanidhi Perumal Temple, Thirukolur",
+      "url": "https://www.devalayam.org/temple/vaithamanidhi-thirukolur/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Devalayam.org"
+    },
+    {
+      "title": "OpenStreetMap way 755084153 (Sri Vaithamanidhi Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/755084153",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vaithamanidhi Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Vaithamanidhi_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM038200; the history/inscription subpages render empty - recorded), the TN Temples Project pages, Devalayam, and the Tiruvaymozhi e-text with uveda's 6.7.1 as independent witness (an off-by-one verse numbering between the editions is recorded). CORPUS RESOLVED: Tiruvaymozhi 6.7, eleven verses (PM 3410-3420), each ending at Thirukkolur, with 6.7.10 the deity-name verse; the seed's unconfirmed Nammalvar credit is now verse-level confirmed. NEW FINDING: Madhurakavi Alvar's birthplace per the HR&CE page. The Mars station is constant across sources while the position among the nine varies (HR&CE itself says eighth) - both facts stated. Thayar pair corrected to Kolurvalli and Kumudavalli (Amudhavalli refuted). Coordinates: OSM way 755084153 with TNTP ~15 m and Wikipedia corroborating - exact. No Vanamamalai/Nanguneri conflation: all evidence strictly Thirukkolur.",
+    "lastChecked": "2026-11-18"
+  },
+  "nameNative": "திருக்கோளூர்",
+  "significance": "One of the 108 Divya Desams, the Nava Tirupati's station of Mars (Sevvai) and a parihara shrine for it; the lists disagree on its position among the nine (eighth by the HR&CE count, third or seventh elsewhere, and the TN Temples Project holds there is no prescribed order), so the planet association is stated and the position is not. It is the birthplace of Madhurakavi Alvar, Nammalvar's disciple, per the HR&CE page, and Nammalvar's Tiruvaymozhi 6.7 is its decad - verse 6.7.10, 'the great treasure deposited, Madhusudana', the very source of the deity's name.",
+  "architecture": "A reclining, east-facing moolavar on Adisesha with a marakka, a grain-measure, for his pillow - a detail the sources share only with Adanur among Divya Desams - the anjanam in hand, the treasures held under the right shoulder. Two prakarams within a granite enclosure, a three-tiered rajagopuram, the Srikara vimana, Kubera theertham and the tamarind sthala vriksham complete the shrine, with Kolurvalli's shrine south, Yoga Narasimha's west, Kumudavalli's north and Madhurakavi's south-facing sannidhi beside.",
+  "rebuilding": "The Rani Mangammal refurbishment is the reported renewal; the temple is administered by the HR&CE Department (TM038200).",
+  "ritualsNote": "Six daily rituals are observed; the HR&CE page gives the Vaikhanasa agama against the Pancharatra in encyclopedic accounts, a disagreement recorded rather than resolved. Pradosham worship at the Yoga Narasimha shrine is noted.",
+  "variants": "The Nava Tirupati position varies by list (3rd, 7th, 8th) while the Mars station is constant. The consort pair is Kolurvalli and Kumudavalli (the Amudhavalli of one list is unsupported). The utsavar is Nikshepavithan and the moolavar's own epithet Nichayapithan (HR&CE spelling) against the common 'Nikshepavithan' for both."
+}

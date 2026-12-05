@@ -1,0 +1,131 @@
+{
+  "id": "nalanda-mahavihara",
+  "slug": "nalanda-mahavihara",
+  "name": "Nalanda Mahavihara",
+  "altNames": [
+    "Nalanda",
+    "Nalanda Mahavihara (Great Monastery of Nalanda)"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre listing (N25 08 12 E85 26 38)",
+      "Consistency check against descriptions in Wikipedia and Britannica (about 16 km north of Rajgir, about 90 km south-east of Patna, south-west of Bihar Sharif)"
+    ],
+    "state": "Bihar",
+    "city": "Nalanda (near Bargaon village)",
+    "district": "Nalanda",
+    "lat": 25.1367,
+    "lng": 85.4439,
+    "note": "The point marks the excavated site; no second published point coordinate was opened, so the position is treated as approximate."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The excavated brick remains of Nalanda Mahavihara in Bihar mark one of the great monastic and scholarly centres of the Buddhist world, active from about the fifth century CE until the decline of Buddhism in the Ganges plain around 1200.",
+  "legend": [
+    {
+      "text": "Britannica notes that the traditional history of Nalanda is carried back to the lifetimes of the Buddha and of Mahavira, the Jain teacher. This is the tradition of the place, and the documented history begins later, in the Gupta period.",
+      "attributedTo": "Traditional history as noted by Britannica"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "5th century CE: foundation under the Guptas",
+        "text": "Britannica states that the foundation of the monasteries belongs to the Gupta period of the fifth century CE and gives an active period of about 401 to 1200 CE. A lead source names Kumaragupta I (r. 415 to 455 CE) as the founder around 427 CE. UNESCO, taking a longer view of the archaeological remains, describes the property as dating from the third century BCE to the thirteenth century CE.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "7th century CE: the Chinese pilgrims",
+        "text": "The Chinese pilgrim Xuanzang stayed at Nalanda in the seventh century, in the time of King Harshavardhana, and wrote about the subjects taught and the life of the community; a lead source gives his stay as 637 to 642 CE under the teacher Shilabhadra. Yijing visited a generation later and gave detailed accounts of monastic life, and a lead source dates the start of his ten-year stay to 673 CE.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "8th to 12th century CE: Pala patronage",
+        "text": "According to Britannica, Nalanda flourished under the Pala dynasty in the eighth to twelfth centuries. UNESCO describes it as the most ancient university of the Indian subcontinent, operating without interruption for about eight hundred years as a monastic and educational institution.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "c. 1200 CE: decline",
+        "text": "Britannica says Nalanda was probably sacked during raids in Bihar around 1200 and never recovered. A lead source adds that the Tibetan monk Dharmasvamin found the place largely damaged and deserted around 1235.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "19th and 20th centuries: rediscovery and excavation",
+        "text": "A lead source records surveys of the ruins by Francis Buchanan-Hamilton in 1811 to 1812 and systematic excavations by the Archaeological Survey of India in 1915 to 1937 and again in 1974 to 1982. Britannica says the excavations exposed monasteries, stupas and many artefacts, and that a museum holds finds from the dig.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "notes": "Absolute dates for the foundation and the end of Nalanda differ between sources; see variants."
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "The cooler months from about October to March are generally the most comfortable in Bihar.",
+    "closedSeason": "Not seasonally closed.",
+    "howToReach": "The site lies in Nalanda district about 16 km north of Rajgir and about 90 km south-east of Patna, and roughly 80 km north-east of Bodh Gaya, connected by national highways; a site museum holds finds from the excavations."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1502",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Nalanda",
+      "url": "https://www.britannica.com/place/Nalanda",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Nalanda",
+      "url": "https://en.wikipedia.org/wiki/Nalanda",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "UNESCO (official, including coordinates and ASI protection), Britannica (secondary), Wikipedia as lead for named rulers, pilgrim dates and excavation years. No second published point coordinate could be opened for Nalanda; the UNESCO point was checked for consistency with the distances given by Wikipedia and Britannica, so accuracy is approximate. ASI's own Nalanda page was not opened. Xuanzang and Yijing dates and Buchanan-Hamilton survey come from a lead only. AUDIT 2026-09-30: Re-checked UNESCO, Britannica and Wikipedia: dates, area figures, criteria, 2016, ten monasteries (Britannica), eleven monasteries/six temples, Temple 3 seven phases, excavation years, Kumaragupta I, Dharmasvamin, Nalanda University 2014 supported. Not re-checked: Yijing 673, Buchanan-Hamilton. Coordinates rest on one source (UNESCO), so status verified is on the edge; left as documented.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "UNESCO describes the property as comprising stupas, shrines, viharas (residential and educational buildings) and works of art in stucco, stone and metal, occupying about 23 hectares with a buffer zone of 57.88 hectares, and notes that the layout developed from groups of stupas to a formal north-south axial plan. Britannica describes the mahavihara as brick structures with courtyards and shrines, enclosed by protective walls. A lead source counts eleven monasteries and six temples on about 12 hectares, with the large Temple 3, the Sariputta Stupa, showing seven successive phases of construction and Gupta-period sculptural panels; Britannica counts ten monasteries.",
+  "rebuilding": "After the abandonment, the site lay as mounds of brick until surveyed and excavated in the modern period. The Archaeological Survey of India protects and manages the site under the Ancient Monuments and Archaeological Sites and Remains Act of 1958, and UNESCO inscribed it in 2016. A lead source records that a new Nalanda University was established near the site in 2014 as an international research institution.",
+  "significance": "UNESCO holds that the monastic organisation and teaching methods developed at Nalanda influenced monastic institutions across South and South-East Asia, and that the site shows the growth of Buddhism into an organised religion with monastic and educational traditions. It is inscribed under criteria (iv) and (vi). For Buddhists it is a place associated with the study and teaching of the Dharma, remembered through the accounts of the pilgrims Xuanzang and Yijing.",
+  "ritualsNote": "Nalanda is an archaeological site, not a functioning monastery, and no regular ritual calendar is described in the sources consulted.",
+  "variants": "Foundation dates differ: Britannica gives the fifth century CE and an active period from about 401 CE; a lead source gives about 427 CE under Kumaragupta I; UNESCO dates the archaeological remains from the third century BCE. Britannica counts ten excavated monasteries, a lead source eleven monasteries and six temples. The date of the destruction is given as about 1200 (Britannica, with 'probably') and c. 1200 in a lead source, and the identity of the raiders is not treated here."
+}

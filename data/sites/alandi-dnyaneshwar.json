@@ -1,0 +1,98 @@
+{
+  "id": "alandi-dnyaneshwar",
+  "slug": "alandi-dnyaneshwar",
+  "name": "Alandi (Sant Dnyaneshwar Samadhi)",
+  "altNames": [
+    "Alandi Devachi",
+    "Alandi"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Heritage Temples temple documentation:18 degrees40minutes37.10seconds N,73 degrees53minutes48.32seconds E =18.676972,73.896756; https://heritagetemples.org/pune-project/saint-jnaneshvar-temple, checked2026-10-31.",
+      "Mushafiri temple-specific map marker18.676871,73.8966648, approximately15m away; https://mushafiri.aseemit.in/destinations/sant-dnyaneshwar-maharaj-samadhi-temple-alandi/, checked2026-10-31."
+    ],
+    "state": "Maharashtra",
+    "city": "Alandi",
+    "district": "Pune",
+    "lat": 18.67697,
+    "lng": 73.89676,
+    "note": "Samadhi-temple site reference within the larger pilgrimage town. Two separately published temple-specific points agree within15m. Exact identifies the complex, not a surveyed chamber or entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Alandi, on the Indrayani River near Pune, is a Varkari pilgrimage town centred on the samadhi of Sant Dnyaneshwar. The Marathi poet-saint is honoured here as Mauli, and his padukas are carried towards Pandharpur in the annual Wari. [1, 2]",
+  "legend": [
+    {
+      "text": "Varkari tradition holds that Dnyaneshwar entered sanjeevan samadhi at Alandi in 1296 and remains spiritually present to devotees. This understanding of living samadhi is a devotional belief; the date should not be confused with the construction date of every building in the present complex. [1, 3]",
+      "attributedTo": "Varkari samadhi tradition recorded in temple documentation and official tourism accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Thirteenth-century saint and later shrine",
+        "text": "Official national tourism records1296 as the year of Dnyaneshwar's passing. Temple documentation places the shrine within a complex that developed through later building phases, with Siddheshwar, halls and subsidiary sanctuaries beside the samadhi. No single construction year is assigned to the whole ensemble. [1, 3]",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ashadhi Wari: procession carrying the saint's padukas towards Pandharpur. [1, 2]",
+    "Kartik pilgrimage gatherings commemorating the saint and his samadhi; confirm the current programme locally. [2, 3]"
+  ],
+  "visiting": {
+    "howToReach": "Reach Alandi by road from Pune. The samadhi complex stands by the Indrayani within the town; the map pin marks that pilgrimage focus. [1, 3]",
+    "officialUrl": "https://maharashtratourism.gov.in/temple/dehu-alandi/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Saint Jnaneshvar Temple, Alandi: documented complex and coordinate",
+      "url": "https://heritagetemples.org/pune-project/saint-jnaneshvar-temple",
+      "type": "secondary",
+      "publisher": "Heritage Temples",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Dehu Alandi: Varkari pilgrimage and festivals",
+      "url": "https://maharashtratourism.gov.in/temple/dehu-alandi/",
+      "type": "official",
+      "publisher": "Department of Tourism, Government of Maharashtra",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Alandi: Dnyaneshwar samadhi and pilgrimage town",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/pune/alandi",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Sant Dnyaneshwar Samadhi Temple: temple-specific coordinate",
+      "url": "https://mushafiri.aseemit.in/destinations/sant-dnyaneshwar-maharaj-samadhi-temple-alandi/",
+      "type": "lead",
+      "publisher": "Mushafiri",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, Pune jurisdiction, samadhi association,1296traditional date and Varkari role cross-checked with Maharashtra/national tourism and Heritage Temples documentation. Corrected unsupported Dattatreya tradition tag to Vaishnava; Nath association explained in prose because no dedicated dataset tag exists. Replaced town-centre description with temple-specific point corroborated within15m by separately published Mushafiri marker; underlying survey provenance is not fully documented, so no chamber/entrance precision claimed. Removed1580-1600building claim and1778grant; sources differ on construction phases, and a single date is not established. No claim that Dnyaneshwar was born at Alandi. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "significance": "Alandi is a major centre of the Varkari tradition. Temple documentation also identifies connections with the Nath lineage through Dnyaneshwar and his elder brother Nivrittinath. [1]",
+  "architecture": "The complex includes the Siddheshwar Shiva temple, the saint's samadhi, Vitthal-Rukmini Mandap, Nagpurkar Mandap and the Ajan tree. Its setting beside the Indrayani connects the built shrine with the town's riverfront pilgrimage landscape. [1]",
+  "ritualsNote": "Devotion includes remembrance of the saint, communal singing and the palanquin tradition. Dnyaneshwar is a revered saint; he is not listed here as a separate deity. [1, 2]"
+}

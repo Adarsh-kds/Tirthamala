@@ -1,0 +1,119 @@
+{
+  "id": "shringverpur",
+  "slug": "shringverpur",
+  "name": "Shringverpur",
+  "altNames": [
+    "Sringaverapura"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Rama"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 13617759086 'Shri Ram Ghat Shringverpur': 25.58951, 81.63939 - the adopted pin, the mapped ghat feature",
+      "Photon geocoder (both query forms resolving the Shringverpur features) - OSM-derived, disclosed"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Shringverpur",
+    "district": "Prayagraj",
+    "lat": 25.58951,
+    "lng": 81.63939,
+    "note": "Approximate: the pin marks SHRI RAM GHAT - the ritual core and the traditional crossing point, the one mapped feature - rather than the village centre or the excavated mound (the mound is unlocated in the opened sources, disclosed). The encyclopaedic infobox lineage sits about 350 m away and is a lead, so the two-substantive-witness bar for exact is not met; the basis disclosed. The pin moves about 350 m north-west from the seed's village value onto the ghat. Separations a validation script asserts: about 30.4 km from prayagraj (25.42922, 81.88502), 26.5 km from lalita-devi-prayagraj and 28.3 km from madhaveshwari-alopi-prayagraj - distinct sites of the Prayag region, the sibling owning the Sangam narrative and this record the crossing - and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Ganga-bank village in Prayagraj district, the Shringaverapura of the Ramayana - capital of Guha, the Nishada ruler 'dear to Rama as his own life'. Here the exiles halted their first night on exile's road, and from here they crossed the river by boat, the episode that gives the site its living ghat: the halt, the night on the ground and the crossing are verified in the opened Valmiki e-text (Ayodhya Kanda, sargas 50 and 52). Excavation has unearthed a Shringi Rishi temple, from whom the town is believed to take its name. The Sangam and Prayag narrative belongs to this atlas's Prayagraj record ~30 km south-east; this record owns the crossing.",
+  "legend": [
+    {
+      "text": "Rama, Sita and Lakshmana, unable to cross the flooded Ganga on exile's first road, spent the night at Guha's city; Nishadraj won Rama's favour by washing his feet with Ganga water, and a platform at the ghat now marks the spot. The foot-washing devotion is the Ramcharitmanas layer's retelling; in Valmiki's own text it is Lakshmana who washes the feet and Guha who keeps the armed vigil over the sleeping Rama.",
+      "attributedTo": "Ramayana tradition, as told by UP Tourism (the Manas layer) and the opened Valmiki e-text (sarga 50 - the vigil attributed exactly)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Ramayana layer",
+        "text": "Ayodhya Kanda 50-52, verified in the opened critical-translation e-text: Rama reaches the Ganga 'in the vicinity of Sringaverapura' and meets Guha, 'Nishada by birth... ruler of Nishadas'; the halt - 'we shall halt here itself today' - the night on the ground with only water, the vigil; then the boat of sarga 52, the matted hair donned, Sita's mid-river prayer to Ganga, and the crossing. The epic layer is certain as text; its geography is the tradition's.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "The archaeology (modern excavation)",
+        "text": "Excavations have unearthed a Shringi Rishi temple - the state tourism page's own account, from whom the town is believed to take its name. The ASI report itself was not opened; the layer is held at probable.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "On the Lucknow Road from Prayagraj - the state page gives both 40 km (its heading) and about 45 km (its text), the divergence carried; the straight-line distance from the Sangam is about 30 km. By road from Prayagraj city.",
+    "officialUrl": "https://uptourism.gov.in/en/post/shringverpur"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shringverpur (UP Tourism)",
+      "url": "https://uptourism.gov.in/en/post/shringverpur",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Uttar Pradesh (opened live: the Nishadraj-capital framing, the foot-washing telling with the platform at the ghat, the Shringi Rishi temple excavation, the name etymology as belief, the distances)"
+    },
+    {
+      "title": "Valmiki Ramayana, Ayodhya Kanda, Sarga 50 (critical-translation e-text)",
+      "url": "https://valmikiramayan.net/utf8/ayodhya/sarga50/ayodhyaitrans50.htm",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "valmikiramayana.net (the Murthy/Hanumanta Rao translation - the primary literary layer opened: 'in the vicinity of Sringaverapura (the modern Singraur)', Guha the Nishada ruler, the halt, the night, Guha's armed vigil)"
+    },
+    {
+      "title": "Valmiki Ramayana, Ayodhya Kanda, Sarga 52 (critical-translation e-text)",
+      "url": "https://valmikiramayan.net/utf8/ayodhya/sarga52/ayodhyaitrans52.htm",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "valmikiramayana.net (the same translation's sarga 52: the boat brought, the kinsfolk commanded to row, Sita's mid-river prayer to Bhagirathi, the crossing)"
+    },
+    {
+      "title": "OpenStreetMap node 13617759086: Shri Ram Ghat Shringverpur",
+      "url": "https://www.openstreetmap.org/api/0.6/node/13617759086",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped ghat - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Shringverpur",
+      "url": "https://photon.komoot.io/api/?q=Shringverpur&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the feature discovery across both query forms - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Shringverpur",
+      "url": "https://en.wikipedia.org/wiki/Shringverpur",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened this pass - disclosed; the seed's sole source, superseded by the epic primary and the official page)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt on the primary literary layer it always needed - the Valmiki e-text opened at sarga level with the site named and the episodes verbatim - plus the state tourism page live as the official layer (the excavation and the platform, with the ASI report's non-opening disclosed). Coordinates: the mapped Shri Ram Ghat, the ritual core, with the pin basis disclosed (the mound unlocated); the three Prayag-region separations asserted at 26.5-30.4 km. The epic layer certain as text; its geography the tradition's.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "The excavated Shringi Rishi temple complex on the mound, and the Ganga ghats - Shri Ram Ghat with the platform marking the foot-washing of the telling. A Rama-Janaki shrine layer is reported by the tourism literature; temple detail beyond the Shringi Rishi temple is unverified and not elaborated.",
+  "significance": "The first riverside station of the exile after Ayodhya, and the Nishada kingdom's capital in the epic. A standard member of this atlas's Ramayana Circuit - an editorial selection of places associated with the story of Rama, with no single canonical route claimed.",
+  "ritualsNote": "Bathing at the ghat where Rama crossed; offerings to Ganga recalling Sita's mid-river prayer of sarga 52.",
+  "variants": "THE EPIC LAYER IS VERIFIED VERBATIM IN THE OPENED CRITICAL-TRANSLATION E-TEXT - the halt, Guha, the vigil, the boat and Sita's prayer, with the site gloss 'the modern Singraur' the translation's own. THE GUARD-DUTY VARIANTS ARE ATTRIBUTED SEPARATELY: in Valmiki it is Guha who keeps the armed vigil and Lakshmana who washes the feet; the Nishadraj foot-washing devotion and the Kevata boatman telling are the Ramcharitmanas layer (not opened - carried as the tourism tradition they are). The Shringi Rishi excavation rests on the state tourism page alone - no ASI report was opened (the seed's own open item, now disclosed as such rather than silently kept). The distance conflict is internal to the official page itself (40 km in the heading, about 45 km in the text) - carried, with the ~30 km straight-line noted. The etymology is stated as belief by the source, not as document. NOT VERIFIED from opened sources and not carried: Ram Navami and Magh Mela observances (the empty festivals list is the honest form). Failed fetches (honest list): one wrong-sarga URL form on the epic site (no output - the correct sarga URLs used) - sarga 45 was opened in error and identified as the Tamasa episode, a different stopping-place, and is not cited."
+}

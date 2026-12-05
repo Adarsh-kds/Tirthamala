@@ -1,0 +1,157 @@
+{
+  "id": "thirukkudanthai-sarangapani",
+  "slug": "thirukkudanthai-sarangapani",
+  "name": "Sarangapani Temple, Kumbakonam",
+  "altNames": [
+    "Thirukkudanthai",
+    "Kudanthai",
+    "Aravamudhan",
+    "Aravamudhan Temple",
+    "Sarngapani Temple",
+    "Kalyanapuram",
+    "Sarngapattinam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Aravamudha Perumal (Sarangapani, Vishnu)",
+    "Komalavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 11476810475 'Sarangapani Temple' (amenity=place_of_worship): 10.95926, 79.37480 - the adopted pin, the mapped named temple",
+      "The Wikipedia article's infobox value 10.95944, 79.37472 - about 22 m north-east, agreeing closely (a lineage overlap with the mapped data is possible; the field witness below is the independence)",
+      "The TN Temples Project field point 10.959588, 79.376242 - about 160 m east, at the eastern gopuram/ther station: an independent field account's complex-scale agreement"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kumbakonam",
+    "district": "Thanjavur",
+    "note": "Exact: the pin is the mapped named temple node, with the infobox value 22 m away and an independent field account 160 m to the east gopuram - agreement at complex scale for a temple whose rajagopuram-to-sanctum extent runs hundreds of metres. The seed's previous 'exact' rested on two non-map lists 167 m apart; this pass grounds it on a mapped feature. The pin moves about 79 m west-south-west onto the mapped node. Separations a validation script asserts: about 6.2 km from thiruvinnagar-oppiliappan (10.96134, 79.43161), 7.0 km from thiruaadhanur-andalukkum-aiyyan (10.97649, 79.31345) and 19.1 km from thirukoodalur-jagathratchagan (10.92515, 79.20353) - distinct Divya Desams of one dense delta - and >100 m from every other record; this is the only Kumbakonam site in the atlas.",
+    "lat": 10.95926,
+    "lng": 79.3748
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Sarangapani Temple at Kumbakonam, the historic Thirukkudanthai, is the largest Vishnu temple of the town and one of the most celebrated Divya Desams of the Kaveri delta - counted third after Srirangam and Tirupati in devotional esteem. Vishnu is worshipped as Aravamudha Perumal, 'the nectar that never satiates', reclining in a half-risen posture with the sharnga bow at his head, with Komalavalli Thayar - tradition's local-born Lakshmi - as consort. Nammalvar devoted an entire decad of the Tiruvaymozhi to this Lord ('ara amudhe', 5.8, eleven verses on the reclining one), and six other Alvars praised the place.",
+  "legend": [
+    {
+      "text": "After Bhrigu's kick at Vaikuntha, Lakshmi left Vishnu's chest; reborn as Bhrigu's daughter Komalavalli from a lotus on the temple tank, she was wed by Vishnu, who descended in a chariot bearing the sharnga bow - hence the chariot-shaped shrine and the Lord's name. Tirumalisai Alvar bade the reclining Lord rise; he stopped half-way, giving the Uthana Sayi image the sanctum still holds. Tradition adds that here Nathamuni recovered the Divya Prabandham through ten verses sung on Aravamudhan.",
+      "attributedTo": "Temple tradition, as recorded by the TN Temples Project field account, the Dinamalar temple page and the temple's own site"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar tradition (7th-9th centuries)",
+        "text": "Seven Alvars sang Thirukkudanthai into the Divya Prabandham canon - Nammalvar most fully, in the decad 'ara amudhe' of the Tiruvaymozhi (5.8.1-11), each verse on the Lord kidantha, reclining, at Thirukkudanthai - literary devotion, not a construction date.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "Chola to Nayaka (10th-17th centuries)",
+        "text": "Published accounts place the earliest epigraphical evidence in the late Chola period and the major expansion under Vijayanagara and Nayaka rulers of the 15th-17th centuries; the original Chola shrine is no longer extant. No regnal datings were verifiable in the sources opened - the layer is carried as published accounts, not inscriptions read.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          1
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "A kumbhabhishekam was held on 13 July 2015; the temple is administered by the Hindu Religious and Charitable Endowments department of Tamil Nadu.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Chithirai (April-May) Brahmotsavam with the great twin car (ther) festival - cars of some 300 tonnes each, pulled by hundreds of devotees",
+    "The Ratha Saptami car festival (January-February)",
+    "Vaikuntha Ekadasi of Margazhi, the Masi float festival and the Vaikasi Vasantha utsavam",
+    "The Deepavali midday puja commemorating the Lord performing a devotee's last rites"
+  ],
+  "visiting": {
+    "howToReach": "In central Kumbakonam near the Adi Kumbeswarar temple; Kumbakonam railway station is about 2 km away, with road links across the delta and the nearest airports at Tiruchirappalli and Thanjavur.",
+    "bestSeason": "The cooler months; the Chithirai car festival (April-May) is the spectacle.",
+    "officialUrl": "https://sarangapanitemple.org/Temple%20History.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sarngapani, Kumbakonam, Thanjavur",
+      "url": "https://tntemplesproject.in/2019/12/23/sarngapani-kumbakonam-thanjavur/",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "TN Temples Project (the substantive field account, opened and upgraded from the seed's lead tier: the legends, the Pancharanga variant list, the field coordinate, the Deepavali puja)"
+    },
+    {
+      "title": "Sarangapani Temple",
+      "url": "https://en.wikipedia.org/wiki/Sarangapani_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the Alvar verse counts, the late-Chola epigraphy and Nayaka expansion as 'published accounts', the eleven tiers/173 feet, the kumbhabhishekam date, the Ubaya Pradhana framing)"
+    },
+    {
+      "title": "Temple History (the temple's own site)",
+      "url": "https://sarangapanitemple.org/Temple%20History.html",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Arulmigu Sarangapani Temple, Kumbakonam (the temple's own page - vendor-maintained, and its text mirrors the Wikipedia article in places, so it is NOT counted as independent for the shared numbers; carried as the official voice for the tradition and rituals)"
+    },
+    {
+      "title": "Tiruvaymozhi 5-8 (Nammalvar, the 'ara amudhe' decad)",
+      "url": "https://ibiblio.org/sripedia/ebooks/tvm/tvm5-8.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "SriPedia corpus text with translation (the primary literary layer opened in full: eleven verses, each on the Lord kidantha - reclining - at Thirukkudanthai)"
+    },
+    {
+      "title": "The 500-tonne Sarangapani temple car",
+      "url": "https://www.thehindu.com/society/history-and-culture/article66830279.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu (opened partially - the lead paragraphs before the paywall - for the Chithirai car pull; disclosed as such)"
+    },
+    {
+      "title": "Sri Sarangapani temple (Dinamalar)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=644",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Dinamalar temple pages (the festivals calendar, the legend retellings, the 150-foot gopuram variant; its 'eleven Alvars' index line contradicts its own page and is disregarded)"
+    },
+    {
+      "title": "OpenStreetMap node 11476810475: Sarangapani Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/11476810475",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped named temple - the pin basis)"
+    },
+    {
+      "title": "Divya Desams (devotional list with Alvar attributions)",
+      "url": "https://www.prapatti.com/slokas/english/DivyaDeshams.pdf",
+      "type": "lead",
+      "accessed": "2026-10-05",
+      "publisher": "Prapatti.com (retained from the seed, not re-opened this pass - disclosed; the seven-Alvar agreement)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's own stated gap - only lead-type sources - closes on three layers: the Nammalvar decad opened in the corpus text (the primary literary layer this record always needed), the TN Temples Project field account upgraded to a substantive secondary with its field coordinate, and the temple's own site as the official voice (with its vendor-mirroring disclosed so it is never counted as independent corroboration). The Pancharanga variant is worded as a variant, protecting the verified koviladi and thiruindalur records' core membership. Coordinates: the class is grounded on a mapped feature for the first time (node + infobox 22 m + the independent field account at complex scale), moving the pin 79 m; all three delta separations asserted and held.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "The eleven-tier rajagopuram (173 feet, about 53 m - the town's tallest, with five lesser gopurams in the circuit) rises over a granite-walled complex. The chariot-form sanctum (the karakkoil) is drawn by horses and elephants with giant wheels, reached through a hundred-pillared hall, with Uttarayana and Dakshinayana doorways used in alternating six-months; Bharatanatyam karanas ring the walls. The Potramarai (Hema Pushkarini) tank lies outside the western gate with the Hemarishi Mantapam at its centre. The Mahamaham tank of Kumbakonam's twelve-yearly festival is a separate town tank; this temple is one of the five Vishnu shrines linked to that festival - a name-check, for this atlas holds no separate Mahamaham record.",
+  "significance": "A Divya Desam of the atlas circuit at order 12 (Chola Nadu) and an Ubaya Pradhana Kshetram, where the moolavar and the utsavar share honour. The Pancharanga Kshetram membership is carried as the VARIANT it is: the opened field account lists the five as Srirangapatna, Srirangam, Koviladi, Thiruindalur and Vatarangam (Sirkazhi), with Sarangapani mentioned in place of Sirkazhi 'in some places' - this atlas's verified koviladi and thiruindalur records carry the core membership.",
+  "ritualsNote": "Pancharatra worship in the Vadakalai tradition, with six daily rituals; Komalavalli Thayar receives the first worship.",
+  "variants": "THE NAMMALVAR DECAD IS VERIFIED IN THE OPENED CORPUS: Tiruvaymozhi 5.8 'ara amudhe', eleven verses, each on the reclining Lord at Thirukkudanthai - the seed's bare 'seven Alvars' now has its spine. THE PANCHARANGA MEMBERSHIP IS A VARIANT, not a core five: the opened field account names Srirangapatna, Srirangam, Koviladi, Thiruindalur and Vatarangam, with Kumbakonam substituting for Sirkazhi 'in some places' - worded exactly so, consistent with this atlas's verified koviladi and thiruindalur records. The rajagopuram is ELEVEN tiers (unanimous in the opened sources; the 'twelve' of the brief was an outlier - rejected): 173 feet per the encyclopaedic account against 150 per Dinamalar. The navagraha association conflicts across the opened pages (Suryan against Kethu) and is left unresolved. The Lakshmi Narayanaswami builder figure is Dinamalar's legend, kept apart from the Nayaka patronage. Orthography: Thirukkudanthai/Tirukudantai/Kudanthai; Sarangapani/Sarngapani; Aravamudha/Aravamudhan; Hema/Heme Pushkarini. Failed fetch: a UCL Press urban-history article (bot challenge) - the Wikipedia lead's urban-history claims rest unopened and are worded as 'published accounts'; no HR&CE portal was opened (the main site renders empty, per the standing caution)."
+}

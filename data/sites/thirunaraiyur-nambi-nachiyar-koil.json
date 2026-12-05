@@ -1,0 +1,176 @@
+{
+  "id": "thirunaraiyur-nambi-nachiyar-koil",
+  "slug": "thirunaraiyur-nambi-nachiyar-koil",
+  "name": "Thirunaraiyur Nambi Temple, Nachiyar Koil",
+  "altNames": [
+    "Thirunaraiyur",
+    "Tirunaraiyur",
+    "Thirunarayur Nambi Temple",
+    "Nachiyar Koil",
+    "Natchiarkoil",
+    "Srinivasa Perumal Temple, Nachiyar Koil",
+    "Sugandhagiri"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Thirunaraiyur Nambi (Srinivasa Perumal, Vishnu)",
+    "Vanjulavalli Nachiyar (Nambikkai Nachiyar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 175569621 'Thirunarayur Nambi Temple (Nachiar Koil)' (centroid 10.9155565, 79.4452666; a ~170 x 130 m footprint digitized in OSM — a genuinely independent geometric witness, though the way carries a wikidata subject tag, disclosed)",
+      "Wikipedia infobox (10.9157, 79.4456) and TN Temples Project (10.915961, 79.445746), all within about 40 m of one another and inside the footprint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Nachiyar Koil",
+    "district": "Thanjavur",
+    "lat": 10.91583,
+    "lng": 79.44567,
+    "note": "The existing 'exact' pin is retained (it sits inside the OSM envelope, within ~40 m of every witness); the OSM footprint is added as the independent second witness the record previously lacked."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thirunaraiyur Nambi Temple — popularly Nachiyar Koil — is a Sri Vaishnava Divya Desam at Thirunaraiyur village near Kumbakonam, Thanjavur district, where Vishnu is worshipped as Thirunaraiyur Nambi (Srinivasa Perumal) with Vanjulavalli (Nambikkai) Nachiyar. It is the great Divya Desam of goddess-primacy: the first worship, food offerings and place in procession are hers before the god's, a condition her father the sage Medhavi set at her wedding. Thirumangai Alvar sang a hundred verses here — ten consecutive decades of the Periya Thirumozhi (6.4-7.3), each closed with his Kaliyan signature — and tradition holds he received the Pancha-samskara initiation from Nambi himself at this shrine. The temple is famed for the Kal Garuda, the monolithic festival Garuda whose weight, devotees say, multiplies as it is carried.",
+  "legend": [
+    {
+      "text": "Sage Medhavi, worshipping under a vanjula tree, was granted Lakshmi as his daughter — a child found under the tree and named Vanjulavalli. Vishnu came seeking her in his five forms with Garuda as scout, and asked for her hand; the sage consented on one condition: that his daughter always have first place. Hence at Nachiyar Koil the Nachiyar receives the first honours and food, stands central in the sanctum, and leads every procession — while Garuda, it is said, grows heavy so the lord mounted on him can never overtake her.",
+      "attributedTo": "Temple sthala puranam as retold by TN Temples Project, Dinamalar and The Hindu"
+    },
+    {
+      "text": "A sculptor carving Garuda found the finished image flying away; the stone he flung struck its nose, and the wounded bird settled in the shrine for good — becoming the temple's boon-giving Kal Garudan.",
+      "attributedTo": "Temple legend, The Hindu and TN Temples Project"
+    },
+    {
+      "text": "Thirumangai, then the chieftain Neelan, was refused recognition as a Vaishnava; Nambi appeared as an acharya and stamped the conch and discus on his hands — the only Divya Desam, tradition says, where Perumal himself acted as guru.",
+      "attributedTo": "Sri Vaishnava temple tradition (Dinamalar, TN Temples Project, The Hindu)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional founding (Kochchenga Chola)",
+        "text": "Temple tradition credits this as the only Vishnu shrine among the madakoil-style temples of the Nayanmar king Kochchenga Chola; attempted datings disagree wildly (3rd century by one estimate, 5th by a newspaper feature, 7th by a devotional one) and no epigraphic confirmation exists in opened sources — all carried as traditional.",
+        "confidence": "traditional",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Alvar epoch",
+        "text": "Periya Thirumozhi 6.4-7.3 — one hundred verses in ten consecutive decads (PM 1478-1577), every decad closed with the Kaliyan signature — praise 'Naraiyur Nambi of the jewel-mansion, of the Manimutha waters'; the refrain of 6.4 bids the heart 'come, let us worship Naraiyur'. Thirumangai's own dates are traditional.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Later Chola period (indirect)",
+        "text": "Epigraphy of the Kumbakonam belt records a 'Tirunaraiyur-nadu' named from the town, and the town's Shiva temple carries a Vikrama Chola record (Balasubrahmanyam's Later Chola Temples) — but the Vishnu temple's own Chola-period records were NOT verified; Balasubrahmanyam's monograph, searched in full, has no entry for it (an honest negative).",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "Present",
+        "text": "Administered by the Tamil Nadu HR&CE as Arulmigu Srinivasa Perumal Temple, Nachiyar Koil (TM018014); samprokshanams and festival records per the department's pages.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Margazhi (December-January) Brahmotsavam, whose fourth night is the Kal Garuda Sevai — the stone Garuda borne out by four, then eight, sixteen, thirty-two, sixty-four and a hundred-and-twenty-eight men as he 'grows', and back to four by morning, with Thayar leading on the hamsa vahanam through a six-hour circuit",
+    "A second Kal Garuda Sevai later in the year (sources disagree: Masi per one feature, Panguni per Dinamalar — variance carried)",
+    "Panguni Brahmotsavam with car festival; Margazhi float festival on the Mani-mukthi tank; Vaikasi Vasanthotsavam; Avani Tirukalyanam"
+  ],
+  "visiting": {
+    "howToReach": "Nachiyar Koil lies about 10 km south-east of Kumbakonam on the road towards Tiruvarur (Tirucherai/Kudavasal route), 31 km from Tiruvarur; town buses run about every half hour from Kumbakonam, and autos from Kumbakonam railway station — the nearest railhead (no halt serves Nachiyar Koil itself; nearest airport Tiruchirappalli). Open about 7:30-12:30 and 16:30-21:00 (timings change on festival days); the Siddha Natheswarar Shiva temple (a Paadal Petra Sthalam) stands close by.",
+    "bestSeason": "Year-round; Margazhi for the Kal Garuda Sevai."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, part II-2 (Periya Thirumozhi 1448-2031, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part II-1 (Periya Thirumozhi 948-1447, Tamil; negative checks)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 2 English (Periya Thirumozhi 948-2081)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Arulmigu Srinivasa Perumal Temple [TM018014] — About / History / Speciality / Towers / Festivals",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=18014",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Srinivasa Perumal, Nachiyar Koil, Thanjavur",
+      "url": "https://tntemplesproject.in/Srinivasa-Perumal-Nachiyar-Koil-Thanjavur",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Unique drama unfolds during procession (27 December 2012)",
+      "url": "https://thehindu.com/features/friday-review/history-and-culture/unique-drama-unfolds-during-procession/article4244915.ece",
+      "type": "secondary",
+      "publisher": "The Hindu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Later Chola Temples (S. R. Balasubrahmanyam, full text)",
+      "url": "https://archive.org/stream/LaterCholaTemples/Later-Chola-Temples_djvu.txt",
+      "type": "primary",
+      "publisher": "Mudgala Trust / archive.org scan",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Srinivasa Perumal temple, Nachiyar Koil (id 375)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=375",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 175569621 (Thirunarayur Nambi Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/175569621",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). CORPUS: the seed's open question settled at verse level — Thirumangai Alvar, TEN consecutive decads PT 6.4-7.3 (PM 1478-1577, exactly 100 verses), every decad closed with the Kaliyan signature, refrain and epithets ('maNimADam', 'maNimuthARRu') rooting the temple's own names in the hymns; Nammalvar NEGATIVE (zero Naraiyur hits across the whole Thiruvaimozhi); Green Message's seed-era '10 pasurams' undercounted tenfold (it is the per-decad figure) — HR&CE's 'more than 100' is a rounding of the same 100. NEAR-NAME negatives: Thirukurayur (the Alvar's birthplace) zero hits in PT — no conflation; the decad before the run (6.3) is Thiruvinnagar of the Nangur series. EXCLUSIONS RECORDED against reintroduction: 'Vanamamalai' as a name of THIS temple appears in no authoritative opened source (it belongs to Nanguneri and its matham — cross-contamination from one aggregator's preview, not adopted); 'Kalabham' festival attested nowhere (probable Kal-Garuda conflation); the attested kshetra names are Sugandhagiri/Sugandha-vanam and Manimadakkovil. HONEST NEGATIVE: Balasubrahmanyam's Later Chola Temples has NO entry for this Vishnu temple (only the town's Shiva temple and 'Tirunaraiyur nadu') — Kochchenga founding stays traditional with its 3rd/5th/7th-century dating scatter. Variances carried: vimana Hema vs Srinivasa; rajagopuram tier count; the second Kal Garuda Sevai's month (Masi vs Panguni); Kal Garuda bearer-count variants (the Hindu's 4-to-128 eyewitness account is the fullest). Coordinates: exact stands — the OSM building footprint is the independent geometric witness the record lacked (wikidata subject-tag disclosed); the pin sits within ~40 m of all witnesses.",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "One of the 108 Divya Desams (HR&CE numbers it the 20th, the 14th of the Chola-nadu shrines, and the 11th of twelve mukti-sthalas), and by tradition the only Divya Desam where Vishnu appears as guru performing mudradanam (Pancha-samskara) for Thirumangai Alvar. The kshetra's own names — Sunganthagiri, Sugandha-vanam ('fragrant grove', from narai, sweet smell), Pancha-vyuha-thalam, Manimadakkovil (from the PT 6.6 refrain 'the jewel-mansion of Naraiyur') — are rooted in the hymns themselves. The Kal Garuda Sevai, held twice a year, is the signature festival; the village is also known for its brass 'Nachiyarkoil lamps'.",
+  "architecture": "An east-facing madakoil-style complex of five prakarams: a 16-pillared Neenila Mutram at the entrance with dwajasthambam and Garuda niche, Vahana and Vasantha mandapams, a hundred-pillared mandapam for the wedding festival, and a 75-ft rajagopuram (tier count disputed even within one report — five vs seven). The moolavar stands in kalyana-kolam with conch and discus held before his face, flanked by the Pancha-vyuha forms — Vasudeva central but set slightly aside so Thayar holds the centre, Sankarshana, Pradyumna, Aniruddha, Purushottama — and a standing Brahma. The vimana's name is reported variously as Hema Vimana (Dinamalar) and Srinivasa Vimanam (a devotional feature) — carried. Shrines of Chakrathazhwar with Yoga Narasimha, Rama-Sita-Lakshmana, Anjaneya and Thirumangai Alvar; a glass display of utsava idols of all 108 Divya Desams near the Kal Garuda shrine (south-facing, below the sanctum). Teerthams led by the Mani-mukthi tank; sthala vriksham magizham (one source says vilva); Vaikhanasa agama.",
+  "rebuilding": "No opened scholarly source documents construction phases for this temple — an honest gap: the Kochchenga founding, a Chola-era stone phase and any later renewals all remain unverified. The HR&CE consecration and festival records document the modern ritual cycle.",
+  "ritualsNote": "Everything begins with the Nachiyar: the first worship, the first naivedyam and the first abhishekam go to Vanjulavalli (Nambikkai) Nachiyar; her processional image, carrying a parrot and a key-bunch (the keys of the household of the world), walks ahead of the god on her hamsa vahanam. Kal Garudan receives a six-time modhaka offering (Amudha Kalasam) and Thursday worship for naga-dosha; after each Garuda Sevai the lord himself presents his parivattam, dhoti and garland to his mount, and Srirangam traditionally sends ornaments. Monthly tirumanjanam on Shravana-star days."
+}

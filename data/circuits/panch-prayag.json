@@ -1,0 +1,87 @@
+{
+  "id": "panch-prayag",
+  "slug": "panch-prayag",
+  "name": "Panch Prayag",
+  "altNames": [
+    "Five Confluences of the Alaknanda"
+  ],
+  "traditions": [
+    "vaishnava",
+    "other"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "The five sacred river confluences along the Alaknanda in Garhwal, Uttarakhand — ordered downstream from Vishnuprayag through Nandaprayag, Karnaprayag and Rudraprayag to Devprayag, where the Alaknanda and Bhagirathi unite as the Ganga.",
+  "members": [
+    {
+      "siteSlug": "vishnuprayag",
+      "order": 1,
+      "role": "standard",
+      "note": "Confluence of the Alaknanda (Vishnu Ganga above this point) and Dhauliganga — Chamoli district (~1,372 m)."
+    },
+    {
+      "siteSlug": "nandaprayag",
+      "order": 2,
+      "role": "standard",
+      "note": "Confluence of the Alaknanda and Nandakini — Chamoli district."
+    },
+    {
+      "siteSlug": "karnaprayag",
+      "order": 3,
+      "role": "standard",
+      "note": "Confluence of the Alaknanda and Pindar (Karna Ganga) — Chamoli district."
+    },
+    {
+      "siteSlug": "rudraprayag",
+      "order": 4,
+      "role": "standard",
+      "note": "Confluence of the Alaknanda and Mandakini — Rudraprayag district."
+    },
+    {
+      "siteSlug": "devprayag",
+      "order": 5,
+      "role": "standard",
+      "note": "Confluence of the Alaknanda and Bhagirathi, forming the Ganga proper — Tehri Garhwal district."
+    }
+  ],
+  "countInTradition": 5,
+  "sources": [
+    {
+      "title": "Explore Panch Prayag (archived official destination page)",
+      "url": "https://web.archive.org/web/20241212230710/https://uttarakhandtourism.gov.in/destination/panch-prayag",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Uttarakhand Tourism Development Board (via Internet Archive)"
+    },
+    {
+      "title": "Vishnuprayag",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/chamoli/vishnuprayag",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Devprayag",
+      "url": "https://tehri.nic.in/tourist-place/devprayag/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tehri Garhwal District, Government of Uttarakhand"
+    },
+    {
+      "title": "Devprayag: The Sacred Confluence Where the Ganga is Born",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/new-tehri/devprayag",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against the archived Uttarakhand Tourism Development Board Panch Prayag page (explicitly naming the five in descending river-convergence order: Vishnuprayag, Nandaprayag, Karnaprayag, Rudraprayag and Devprayag), Incredible India's Vishnuprayag and Devprayag pages, and Tehri Garhwal District's Devprayag page, alongside all five verified member records. Noted both downstream hydrological order and uphill pilgrimage order in variantsNote.",
+    "lastChecked": "2026-12-05"
+  },
+  "route": true,
+  "history": "For centuries prior to modern mountain highways, pilgrims ascending from Rishikesh and Haridwar toward Badrinath and Kedarnath walked the Alaknanda gorge, halting for ritual ablutions, ancestral tarpana and temple worship at each tributary junction. Documented in nineteenth-century British Garhwal surveys such as E. T. Atkinson's Himalayan Gazetteer (1886) as well as Puranic Kedar-khanda mahatmyas, the five prayag towns grew around confluence ghats and stone shrines — such as Raghunathji at Devprayag (damaged in the 1803 Garhwal earthquake and restored under Daulat Rao Scindia's patronage), Rudranath and Chamunda at Rudraprayag, Uma Devi at Karnaprayag, Gopalji at Nandaprayag, and the octagonal Vishnu shrine above Vishnuprayag.",
+  "significance": "In Hindu sacred hydrography, each confluence marks a progressive gathering of Himalayan waters into the Ganga: Dhauliganga at Vishnuprayag, Nandakini at Nandaprayag, Pindar (Karna Ganga) at Karnaprayag, Mandakini (flowing from Kedarnath) at Rudraprayag, and Bhagirathi (flowing from Gangotri/Gaumukh) at Devprayag, below which the combined river bears the name Ganga.",
+  "variantsNote": "The five confluences are ordered here hydrologically from highest upstream (Vishnuprayag) to lowest downstream (Devprayag), matching official Uttarakhand Tourism accounts; pilgrims travelling uphill from Rishikesh toward Badrinath encounter the same five in reverse order (Devprayag first, Vishnuprayag last). Upstream of Badrinath at Mana, the Saraswati–Alaknanda junction at Keshavprayag is revered locally as an additional confluence outside the canonical five."
+}

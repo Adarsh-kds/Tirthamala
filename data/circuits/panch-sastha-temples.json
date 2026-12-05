@@ -1,0 +1,80 @@
+{
+  "id": "panch-sastha-temples",
+  "slug": "panch-sastha-temples",
+  "name": "Panch Sastha Temples",
+  "altNames": [
+    "Pancha Sastha Kshetras"
+  ],
+  "traditions": [
+    "ayyappa"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Five Dharma Sastha (Ayyappa) sanctuaries in the Western Ghats foothills and hills of southern Kerala, represented here by Kulathupuzha, Aryankavu, Achankovil, Sabarimala and Erumely.",
+  "members": [
+    {
+      "siteSlug": "kulathupuzha-sastha",
+      "role": "standard",
+      "note": "Enshrines Sastha as the divine child (Balasastha) in Kollam district."
+    },
+    {
+      "siteSlug": "aryankavu-sastha",
+      "role": "standard",
+      "note": "Enshrines Sastha as a youth (Brahmachari / Kalyana Sastha) in Kollam district."
+    },
+    {
+      "siteSlug": "achankovil-sastha",
+      "role": "standard",
+      "note": "Enshrines Sastha as a householder (Grihastha) with consorts Purna and Pushkala in Kollam district."
+    },
+    {
+      "siteSlug": "sabarimala",
+      "role": "standard",
+      "note": "Enshrines Ayyappa / Dharma Sastha as a celibate forest ascetic in Pathanamthitta district."
+    },
+    {
+      "siteSlug": "erumely-dharma-sastha",
+      "role": "standard",
+      "note": "Major Sabarimala-route Sastha sanctuary (Valiyambalam) in Kottayam district; included in route-oriented five-temple lists, while life-stage lists name Kanthamala or Pandalam."
+    }
+  ],
+  "countInTradition": 5,
+  "variantsNote": "Published enumerations of the 'Pancha Sastha' temples genuinely differ on the fourth and fifth slots. While Kulathupuzha, Aryankavu and Achankovil appear across virtually all lists, strict five-ashrama theological schemes pair Sabarimala with the unbuilt celestial/forest peak of Kanthamala (Ponnambalamedu, representing supreme liberation), whereas pilgrimage-route accounts variously group Kulathupuzha, Aryankavu and Achankovil with Sabarimala and Erumely or with Pandalam's Valiya Koyikkal Sastha temple (and some Kollam-corridor lists substitute Padmanabhapuram/Kottarakkara-region shrines). Because no single five-shrine roster is universal across official and devotional sources, this circuit is marked `disputed`.",
+  "sources": [
+    {
+      "title": "Temples Associated with Sabarimala (Pandalam, Kulathupuzha, Aryankavu, Achankovil, Erumely)",
+      "url": "https://www.keralatourism.org/sabarimala/temple-associated-with-sabarimala",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Kerala"
+    },
+    {
+      "title": "Kulathupuzha — Sastha Temple in Kollam",
+      "url": "https://www.keralatourism.org/destination/kulathupuzha-kollam/307",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Kerala"
+    },
+    {
+      "title": "Sabarimala Sree Dharma Sastha Temple Official Portal",
+      "url": "https://sabarimala.kerala.gov.in/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Travancore Devaswom Board / Government of Kerala"
+    },
+    {
+      "title": "Places of Interest (Aryankavu, Kulathupuzha, Achankovil)",
+      "url": "https://kollam.nic.in/en/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kollam District, Government of Kerala"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "All five linked Kerala Sastha temples are individually verified against official Kerala Tourism, Travancore Devaswom Board and Kollam District pages. Circuit status is set to `disputed` rather than `verified` because official and devotional accounts do not agree on a single universal five-temple roster: Kulathupuzha, Aryankavu and Achankovil are constant, while the remaining slots vary across published traditions between Sabarimala, Erumely, Pandalam (Valiya Koyikkal) and Kanthamala (Ponnambalamedu).",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Worship of Dharma Sastha — the forest-guardian deity identified in Kerala tradition with Hariharaputra and Lord Ayyappa — stretches along an ancient chain of riverine and mountain sanctuaries administered today under the Travancore Devaswom Board across Kollam, Pathanamthitta and Kottayam districts. Kerala temple lore credits Parashurama with consecrating early Sastha shrines along the Western Ghats, while royal patronage from the houses of Pandalam and Kottarakkara shaped ritual processions such as the Thiruvabharanam sacred-jewellery march from Pandalam and the Petta Thullal at Erumely leading into the Mandala-Makaravilakku season at Sabarimala.",
+  "significance": "In devotional iconography, Kerala's Sastha shrines portray progressive aspects of the deity's life (ashrama stages): the divine child (Balasastha) beside the sacred fish pool at Kulathupuzha, the adolescent youth and bridegroom at Aryankavu, the householder flanked by consorts Purna and Pushkala at Achankovil, and the celibate forest ascetic (Tapasvi/Yogapatta) at Sabarimala, complemented on the traditional pilgrimage approach by Erumely's Dharma Sastha temple."
+}

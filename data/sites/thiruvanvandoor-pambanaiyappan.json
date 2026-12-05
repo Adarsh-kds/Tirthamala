@@ -1,0 +1,118 @@
+{
+  "id": "thiruvanvandoor-pambanaiyappan",
+  "slug": "thiruvanvandoor-pambanaiyappan",
+  "name": "Thiruvanvandoor Pambanaiyappan Temple",
+  "altNames": [
+    "Thiruvanvandoor Mahavishnu Temple",
+    "Thiruvanvandur",
+    "Paambanaiyappan Temple",
+    "Tiruvanvandoor"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Pambanaiyappan (Kamalanathan)",
+    "Kamalavalli Nachiyar",
+    "Gosala Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 684832340 (temple building)",
+      "Wikipedia infobox (about 60 m)"
+    ],
+    "state": "Kerala",
+    "city": "Thiruvanvandoor",
+    "district": "Alappuzha",
+    "lat": 9.34315,
+    "lng": 76.58035,
+    "note": "Thiruvanvandoor village near Chengannur on the Pamba flats, Alappuzha district."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiruvanvandoor in Kerala is the Divya Desam of Pambanaiyappan, 'the lord on the Pamba bank', where Nammalvar sang the opening decad of the Tiruvaymozhi's sixth centum and tradition ascribes the shrine to the Pandava Nakula.",
+  "legend": [
+    {
+      "text": "After Parikshit's coronation the five Pandavas each installed an image of Krishna on the Pamba, and this shrine is ascribed to Nakula; a variant credits the sage Bhrigu with its consecration, while another tradition speaks of worship by Narada and darshan for Markandeya.",
+      "attributedTo": "Mahabharata-linked local tradition, with the variants as recorded in devotional directories"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early medieval",
+        "text": "Nammalvar's decad (Tiruvaymozhi 6.1) places the shrine in the Alvar age. Second-Chera stone inscriptions (c. 800-1102) are claimed in an encyclopedia account citing a census-era work not opened here, and remain reported.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Thiruvanvandoor Gajamela, the elephant-procession close of the long annual festival, usually held in May (Kerala Tourism's festival directory)"
+  ],
+  "visiting": {
+    "howToReach": "Thiruvanvandoor lies 4-6 km from Chengannur in Alappuzha district; Chengannur is the railhead, and the Pamba-belt shrines are visited as a circuit."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham pt V (Tiruvaymozhi 6.1)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Thiruvaimozhi 6.1.3 (with classical vyakhyana)",
+      "url": "https://divyaprabandham.koyil.org/index.php/2017/10/thiruvaimozhi-6-1-3-thirangalagi/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "koyil.org"
+    },
+    {
+      "title": "Thiruvanvandoor Gajamela, Mahavishnu Temple, Thiruvanvandoor (festival entry)",
+      "url": "https://www.keralatourism.org/1000festivals/index.php/preview/festival_info?fest_id=415",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Kerala Tourism"
+    },
+    {
+      "title": "Sri Paambanaiyappa Perumal Temple, Thiruvanvandoor",
+      "url": "https://www.divyadesam.com/hindu/temples/kerala/tiruvanvandoor-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Divyadesam.com"
+    },
+    {
+      "title": "Thiruvanvandoor Mahavishnu Temple",
+      "url": "https://en.wikipedia.org/wiki/Thiruvanvandoor_Mahavishnu_Temple",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "OpenStreetMap way 684832340 (Thiruvanvandoor Mahavishnu Temple building)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/684832340",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Tiruvaymozhi e-text (decad 6.1 with its phala-sruti naming the village; koyil.org's verse commentary as independent witness) and Kerala Tourism's official festival entry for the Gajamela, opened directly; the separately reported Nammalvar Tiruvaymozhi festival remains unconfirmed from opened sources and is not asserted. Coordinates: the OSM temple building (way 684832340, within the mapped temple precinct way 535217853) and Wikipedia agree within about 60 m; the second witness is Wikipedia-family, so approximate, disclosed. The Nakula ascription is confirmed against Arjuna, who belongs to Aranmula in the same five-temple set; the thayar name Kamalavalli is shared with Thiruvanparisaram by coincidence and no conflation was found. The seed's 'ten pasurams' is refined to the decad's ten verses plus phala-sruti.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Kerala-style temple on an eastern axis: a two-storey gopuram with kottupura, the kshetra-madilluka enclosure wall, a metal flagstaff, namaskara mandapa and nalambalam around a circular sreekovil on a granite base with a tiled conical roof and copper kalasam. Wood and stucco carvings of the Ramayana and Mahabharata are reported, with murals dated to the early 18th century in accounts not opened here.",
+  "significance": "One of the 108 Divya Desams and one of the five Pandava-linked shrines of the Chengannur-Pamba belt. Nammalvar's Tiruvaymozhi 6.1 ('vaigal punga zhivay') is the temple's decad, ten verses whose phala-sruti names Thiruvanvandoor itself, with koyil.org's classical commentary as witness. The subsidiary Gosala Krishna shrine gives the temple its local double name.",
+  "nameNative": "திருவண்வண்டூர்",
+  "rebuilding": "No rebuilding records were opened; Travancore Devaswom Board administration is reported in encyclopedia accounts.",
+  "ritualsNote": "Worship follows the Kerala temple system; the theerthams are Pamba and Pabhanasa."
+}

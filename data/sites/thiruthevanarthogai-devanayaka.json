@@ -1,0 +1,118 @@
+{
+  "id": "thiruthevanarthogai-devanayaka",
+  "slug": "thiruthevanarthogai-devanayaka",
+  "name": "Devanayaka Perumal Temple, Thiruthevanarthogai",
+  "altNames": [
+    "Devanar Thogai",
+    "Thiruthevanartthogai",
+    "Tiru Devanar Thogai",
+    "Madhava Perumal Temple, Thirunangur",
+    "Deivanayaka Perumal Temple",
+    "Keezhchalai Madhava Perumal Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Devanayaka Perumal (Deivanayagan, Vishnu)",
+    "Kadal Magal Nachiyar (Devanayagi, Samudratanaya, Lakshmi)",
+    "Madhava Perumal and Madhava Nayaki (processional forms)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "National Sanskrit University, M31 108 Divya Desam teaching inventory, PDF page 64 (zero-based 63): Thiruthevanarthogai Temple, 11.1968420N,79.7755040E; https://nsktu.ac.in/wp-content/uploads/2022/01/M31-108-Divya-Desam-Prof-Korada-subrahmanyam.pdf",
+      "TN Temples Project named temple destination https://www.google.com/maps?daddr=11.196868%2C79.775275&saddr=My+Location is approximately 25m west; independent survey provenance unestablished"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Keezhchalai, near Thirunangur",
+    "district": "Mayiladuthurai",
+    "note": "Approximate temple reference at Keezhchalai near Thirunangur and Sirkazhi, in present-day Mayiladuthurai district. Older inventories say Nagapattinam. The university inventory and named temple map point agree locally, but their underlying coordinate independence is unestablished; no entrance or sanctum survey is claimed.",
+    "lat": 11.19684,
+    "lng": 79.7755
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Devanayaka Perumal Temple, also called Madhava Perumal Temple, is the Thiruthevanarthogai Divya Desam at Keezhchalai near Thirunangur. Vishnu and Kadal Magal Nachiyar are worshipped here within the eleven-shrine Thirunangur pilgrimage group.",
+  "legend": [
+    {
+      "text": "Local tradition explains the name Devanar Thogai as a gathering of celestial beings to witness the marriage of Vishnu and Lakshmi after she emerged from the milk ocean. The goddess's name Kadal Magal recalls that ocean-born identity.",
+      "attributedTo": "Thiruthevanarthogai sthala tradition, retold in Samayam Tamil and TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar hymn tradition",
+        "text": "Thirumangai Alvar's Periya Thirumozhi 4.1, beginning with pasuram 1248, names Madhavan's abode at Thiruthevanarthogai in Nangai on the Manni river's southern bank. This is a literary witness to the sacred place; it does not establish the builder or date of the present structure.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikuntha Ekadashi",
+    "Thai-month Thirumangai Alvar observances and the Thirunangur Garuda Sevai gathering"
+  ],
+  "visiting": {
+    "howToReach": "Reach Keezhchalai in the Thirunangur area by local road from Sirkazhi. Sirkazhi is a useful rail and transport base. Give the names Thiruthevanarthogai and Madhava Perumal when arranging the final journey among the neighbouring temples."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "M31: 108 Divya Desam, Thiruthevanarthogai entry, PDF page 64",
+      "url": "https://nsktu.ac.in/wp-content/uploads/2022/01/M31-108-Divya-Desam-Prof-Korada-subrahmanyam.pdf",
+      "type": "official",
+      "publisher": "National Sanskrit University, Tirupati, Temple Culture and Temple Administration programme",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Thirumangai Alvar, Periya Thirumozhi 4.1: pasurams 1248-1257, PDF pages 88-90",
+      "url": "https://projectmadurai.org/pm_etexts/pdf/pm0622_eng.pdf",
+      "type": "primary",
+      "publisher": "Project Madurai; English translation by Kausalya Hart",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Sri Deivanayagar temple, Thiruthevanartthogai, Mayiladuthurai, 23 December 2022",
+      "url": "https://tamil.samayam.com/religion/temples/sri-deivanayagar-temple-thiruthevanartthogai-mayiladuthurai-108-divya-desam-35-th-temple/articleshow/95825764.cms",
+      "type": "secondary",
+      "publisher": "Mohana Priya, Samayam Tamil",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Sri Deivanayagar temple: named deity photographs",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=248",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devanayaka Perumal, Tirunangur: names, tradition and map destination",
+      "url": "https://tntemplesproject.in/2018/12/27/devanayaka-perumal-tirunangur-nagapattinam/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Thiruthevanartthogai: coordinate and orientation comparison",
+      "url": "https://en.wikipedia.org/wiki/Thiruthevanartthogai",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked National Sanskrit University inventory, primary Periya Thirumozhi 4.1 in Kausalya Hart's Project Madurai translation, Samayam Tamil's named account and Dinamalar's deity captions. Principal Devanayaka and processional Madhava names distinguished; locality clarified to Keezhchalai near Thirunangur, current Mayiladuthurai district. Sources disagree about facing direction, so it is omitted; unsupported builder/date, additional Alvar attributions, miraculous shadow and exact festival-date claims excluded. University temple-specific coordinate adopted; nearby TN Temples Project point corroborates locality but independent provenance is unknown. D15 approximate retained. KOYIL 4.1 pages and Acharya text link failed and are not counted as read. Stable slug, tier, images and circuit memberships preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The temple has a gateway tower, an enclosed precinct and a tank in front. Vishnu is represented standing. The goddess is known as Kadal Magal Nachiyar, while the processional forms are called Madhava Perumal and Madhava Nayaki.",
+  "significance": "The university's Divya Desam inventory identifies this shrine as Devanayaka Perumal's abode. Its Alvar hymns connect devotion to Madhavan with the river, fields and flowering groves of the Nangai landscape.",
+  "ritualsNote": "Festival images connect the shrine with the other Thirunangur temples. Confirm the current local procession programme and visiting arrangements before travelling."
+}

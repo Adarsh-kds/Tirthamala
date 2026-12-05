@@ -1,0 +1,103 @@
+{
+  "id": "hampi-kishkindha",
+  "slug": "hampi-kishkindha",
+  "name": "Hampi (Kishkindha)",
+  "altNames": [
+    "Kishkindha",
+    "Pampa-kshetra",
+    "Pampa Kshetra"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava",
+    "shaiva"
+  ],
+  "deities": [
+    "Rama",
+    "Hanuman",
+    "Virupaksha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "UNESCO World Heritage listing for the Group of Monuments at Hampi (15.3144 N 76.4717 E)",
+      "Wikipedia infobox (15.3344 N 76.4622 E)"
+    ],
+    "state": "Karnataka",
+    "city": "Hampi",
+    "district": "Vijayanagara",
+    "lat": 15.325,
+    "lng": 76.467,
+    "note": "The site spans about 40 sq km; the two sources differ by roughly 2.4 km and the point here is a rounded centre of the area."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Hampi, in the Tungabhadra basin of Karnataka, is the ruined Vijayanagara capital and a UNESCO World Heritage Site; Hindu tradition also identifies its hills with Kishkindha, the monkey kingdom of the Ramayana.",
+  "legend": [
+    {
+      "text": "Hindu tradition identifies the Hampi landscape as Kishkindha, also called Pampa-kshetra, where Rama and Lakshmana, searching for the abducted Sita, met Hanuman, Sugriva and the vanara host. A hill at Hampi known as Anjanadri is associated with Hanuman.",
+      "attributedTo": "The Ramayana tradition as applied locally to the Tungabhadra hills"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "14th to 16th century",
+        "text": "UNESCO describes Hampi as the last capital of the Vijayanagara kingdom, whose monuments date to the 14th to 16th centuries, with the city at its height under Krishnadevaraya (1509-1530). Other accounts place the capital's period at about 1336 to 1565.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1565",
+        "text": "After the defeat of Vijayanagara by the Deccan sultanates in 1565 the city was plundered over some months and abandoned.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "October to February, before the heat of summer.",
+    "howToReach": "The town of Hosapete (Hospet) lies about 13 km away, and Hampi is reached by road from there."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Group of Monuments at Hampi",
+      "url": "https://whc.unesco.org/en/list/241",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Hampi, Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/place/Hampi",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Hampi",
+      "url": "https://en.wikipedia.org/wiki/Hampi",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Vijayanagara dates and site scope checked against UNESCO (official) and Britannica; Kishkindha/Pampa-kshetra identification confirmed by Britannica, with Anjanadri and the Hanuman hill link from Wikipedia only. UNESCO's own text does not mention the Ramayana tradition. Coordinates of the two sources differ by about 2.4 km over a 40 sq km site, so set to area. Seed district 'Vijayanagara' is right under current boundaries (UNESCO still says Bellary). Audit 2026-09-30: UNESCO (Krishna Deva Raya 1509-1530, six-month ransacking after 1565, 1,600+ structures, Bellary district), Britannica (1336-1565, Kishkindha and Pampakshetra names, Anjanadri, Hemakuta and Matanga hills) and Wikipedia (coordinates, Hosapete 13 km, Vijayanagara district) re-checked and agree. Could not re-check the UNESCO coordinates quoted, the Virupaksha living-worship statement or the Anjanadri-Hanuman link in the sources opened. | Owner-feedback exact-data pass 2026-10-04: Identity pass: removed altName 'Anjanadri' (a separate hill near Anegundi on the north bank, one of the sites within the Kishkindha tradition, not a name for Hampi). Kishkindha is a traditional identification of the Hampi-Anegundi region; Pampa-kshetra is Hampi's traditional name.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "More than 1,600 surviving remains are recorded, including temples, palaces, forts and fortification walls, among them the Virupaksha, Vitthala and Krishna temple complexes and the Lotus Mahal. The landscape is organised into a sacred zone, a royal centre and outlying settlements, set among granite hills such as Hemakuta and Matanga.",
+  "significance": "The Virupaksha temple has remained a living place of worship through the centuries, and the surrounding hills keep the Ramayana associations alive for pilgrims. The site is inscribed by UNESCO for the quality of its Vijayanagara architecture and urban planning.",
+  "ritualsNote": "Worship continues at the Virupaksha temple, which UNESCO notes as a place of ongoing ritual."
+}

@@ -1,0 +1,134 @@
+{
+  "id": "dagdusheth-ganpati-pune",
+  "slug": "dagdusheth-ganpati-pune",
+  "name": "Dagdusheth Halwai Ganpati Temple",
+  "altNames": [
+    "Dagadusheth Halwai Ganapati Temple",
+    "Shreemant Dagdusheth Halwai Ganpati",
+    "Dagdusheth Ganpati"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named permanent temple, Wikimedia Commons category using Wikidata Q5208445: 18d30m59sN,73d51m21sE = 18.51638889,73.85583333, rounded to five decimals. Acquisition independence is undocumented: https://commons.wikimedia.org/wiki/Category:Dagadusheth_Halwai_Ganapati_Temple .",
+      "The trust's contact map names Google feature 0x3bc2c06fa5b442ff:0x9df365f5b648bce1, but its 18.516434769300147,73.85355797542631 parameters are a viewport centre west of the temple and are not adopted as a shrine survey: https://www.dagdushethganpati.com/contact ."
+    ],
+    "state": "Maharashtra",
+    "city": "Pune (Budhwar Peth)",
+    "district": "Pune",
+    "lat": 18.51639,
+    "lng": 73.85583,
+    "note": "Approximate reference for the permanent Budhwar Peth temple, not the seasonal festival pandal or the separate Datta temple. One acquired monument coordinate is used; a second independent precise position was not established. The trust's map identifies the named shrine but its map-camera centre is not the shrine point."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Dagdusheth Halwai Ganpati is a public Ganesha shrine in Pune's Budhwar Peth. Its Ganeshotsav tradition began in the late nineteenth century, while the present idol and permanent temple belong to later phases. The managing trust also undertakes social and cultural work.",
+  "legend": [
+    {
+      "text": "The trust connects the Halwai family's devotion with the loss of their son and the guidance of their spiritual teacher. Its accounts place these events differently within the early chronology, so this devotional narrative does not securely date the first Ganeshotsav.",
+      "attributedTo": "Dagdusheth Ganpati Trust's About and History of Bappa accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1893 festival beginning",
+        "text": "The trust's detailed history and Sakal's retrospective identify 1893 with the beginning of this public Ganesha celebration. This dates the festival tradition rather than the present temple building.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1968 and later temple phases",
+        "text": "The trust dates the present clay idol's consecration to 27 August 1968 and describes a permanent temple in 1984 followed by a larger shrine in 2005. Sakal corroborates the 1968 idol and 1984 installation, but gives 2002 for the enlarged building.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ganeshotsav",
+    "Ganesh Jayanti",
+    "Sankashti Chaturthi",
+    "Dahi Handi"
+  ],
+  "visiting": {
+    "officialUrl": "https://www.dagdushethganpati.com/",
+    "howToReach": "Reach central Pune and continue to the permanent Dagdusheth Ganpati temple in Budhwar Peth. Festival procession arrangements and the location of temporary displays can differ from ordinary temple access; check the trust's current guidance."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History of Bappa: successive idols and temple phases",
+      "url": "https://www.dagdushethganpati.com/history-of-bappa",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Shrimant Dagdusheth Halwai Sarvajanik Ganpati Trust"
+    },
+    {
+      "title": "History of Shrimant Dagdusheth Halwai Ganpati, 12 September 2018, Marathi",
+      "url": "https://www.esakal.com/ganesh-festival/history-dagdusheth-halwai-ganpati-143425",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Sakal"
+    },
+    {
+      "title": "Dagdusheth Halwai Ganpati Trust founder Tatyasaheb passes away, 29 February 2012",
+      "url": "https://indianexpress.com/article/cities/pune/dagdusheth-halwai-ganpati-trust-founder-tatyasaheb-passes-away/",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "The Indian Express"
+    },
+    {
+      "title": "About the trust and its founding tradition",
+      "url": "https://www.dagdushethganpati.com/about",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Dagdusheth Ganpati Trust"
+    },
+    {
+      "title": "Festivals and worship observances",
+      "url": "https://www.dagdushethganpati.com/festivals",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Dagdusheth Ganpati Trust"
+    },
+    {
+      "title": "Contact and named temple map",
+      "url": "https://www.dagdushethganpati.com/contact",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Dagdusheth Ganpati Trust"
+    },
+    {
+      "title": "Permanent temple category and coordinate, Q5208445",
+      "url": "https://commons.wikimedia.org/wiki/Category:Dagadusheth_Halwai_Ganapati_Temple",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Wikimedia Commons, Wikidata-derived object position"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Direct trust history, Sakal retrospective and Indian Express reporting establish identity and qualified chronology. Correct the implication that the present building or idol dates to 1893. Trust's bereavement chronology and 2002/2005 enlargement conflict retained. Remove uncorroborated tourism grade claim rather than equate it with historical verification. Permanent temple coordinate from Commons Q5208445 replaces old point about 30m east; one-source approximate under D15. Trust's Google embed identifies temple but viewport is roughly 240m west of adopted reference, not a second acquired shrine point. Four examined original Commons photos lacked GPS; no independent photographic coordinate adopted. Seasonal pandal and separate Datta shrine distinguished. National tourism guessed current URL inaccessible and legacy page timed out, not counted as read. Stable slug, tier, images and circuits preserved. Evidence: research/five-sites-dagdusheth-to-dehu-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "significance": "The temple combines Ganesha worship with Pune's public Ganeshotsav culture. Independent reporting also documents the trust's educational, medical and welfare activities; these belong to its institutional history rather than evidence for miraculous claims.",
+  "architecture": "The image worshipped today is a later clay Ganesha, distinct from the earlier festival images described by the trust. The permanent shrine and the temporary architectural displays erected for Ganeshotsav should be distinguished when identifying photographs or visiting locations.",
+  "ritualsNote": "The trust publishes worship and festival information, including abhishek and Chaturthi observances. Consult its current notices for arrangements during major celebrations.",
+  "variants": "The trust gives 2005 for the larger temple, while Sakal's 2018 history gives 2002. No contemporary construction record was examined to reconcile them. The trust's overview connects the origin with a plague bereavement, while its detailed history places the first celebration in 1893 and the plague episode in 1896. Do not collapse those into a certain single founding event. The separate Lakshmibai Datta temple is not this Ganpati shrine."
+}

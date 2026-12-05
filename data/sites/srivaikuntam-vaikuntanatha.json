@@ -1,0 +1,137 @@
+{
+  "id": "srivaikuntam-vaikuntanatha",
+  "slug": "srivaikuntam-vaikuntanatha",
+  "name": "Vaikuntanatha Perumal Temple, Srivaikuntam",
+  "altNames": [
+    "Thiruvaikuntam",
+    "Thiruvaikundam",
+    "Srivaikundam",
+    "Kallapiran Temple",
+    "Srivaikuntam Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vaikuntanatha Perumal (Vishnu, standing, Adisesha as parasol, mace in hand)",
+    "Kallapiran (utsavar)",
+    "Vaikuntavalli (Vaikunta Nayaki) Thayar, with Chornatha Nayaki and Bhoo Nayaki shrines"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 93422191 (Sri Vaikundam Perumal Temple)",
+      "TN Temples Project",
+      "Wikipedia temple infobox"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Srivaikuntam",
+    "district": "Thoothukudi",
+    "lat": 8.63108,
+    "lng": 77.90963,
+    "note": "On the Tamiraparani at Srivaikuntam, Thoothukudi district. A GeoNames landmark entry about 3 km east was judged Wikipedia-derived and rejected in an earlier pass."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vaikuntanatha (Kallapiran) Perumal temple at Srivaikuntam on the Tamiraparani is the first of the Nava Tirupati temples and their station of the sun, praised by Nammalvar and by Manavala Mamunigal.",
+  "legend": [
+    {
+      "text": "When the demon Somukan stole the Vedas from Brahma, Vishnu as Matsya retrieved them and chose to stay here as Vaikuntanatha. In the temple's best-loved story a robber-devotee shared his plunder with the god, who appeared before the Pandya king in the thief's own form to save him - the origin of the name Kallapiran, the Lord of the thief. A further telling has the Pandyan king's cow pouring its milk over a buried image of the lord, the 'Pal Pandian'.",
+      "attributedTo": "Temple tradition as recorded by the TN Temples Project and Dinamalar"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "16th-17th century (Nayaka redevelopment)",
+        "text": "An early core of the Chandra-kula, early-Pandya period was redeveloped in the sixteenth and seventeenth centuries by local Nayakas, as an architectural catalogue of the temple's paintings describes; Pandya-period inscriptions (a Konerimaikondan land gift, records of Jatavarman Kulasekaran I, Maravarman Sundara Pandya and Vira Pandya) are reported in encyclopedic accounts not opened here.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          6
+        ]
+      },
+      {
+        "era": "c. 1801 (fort period)",
+        "text": "In the wars with the Poligar forces the British used the temple as a fortress, and battle marks remain on its doors, the opened catalogue records for the close of the eighteenth century.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikuntha Ekadasi in Margazhi",
+    "Vaikasi Garuda Sevai of the Nava Tirupati"
+  ],
+  "visiting": {
+    "howToReach": "Srivaikuntam station on the Tirunelveli-Tiruchendur line lies 2-3 km away; the town is about 22-30 km from Tirunelveli and 40 km from Thoothukudi on the Tiruchendur road."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thoothukudi District - Places of Interest",
+      "url": "https://thoothukudi.nic.in/tourism/places-of-interest",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Thoothukudi District Administration"
+    },
+    {
+      "title": "Vaikunta Natha Perumal, Srivaikundam",
+      "url": "https://tntemplesproject.in/2016/12/23/vaikunta-natha-perumal-srivaikundam-tirunelveli/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Srivaikuntham (Kallapiran Temple) - monument catalogue",
+      "url": "https://southindianpaintings.art/monuments/tamil-nadu-temple/srivaikuntham",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "South Indian Paintings (scholarly catalogue)"
+    },
+    {
+      "title": "Vaikuntanatha Swamy Temple, Srivaikuntam",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=910",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Tiruvaymozhi 9.2 (decad text)",
+      "url": "https://www.uveda.org/divya-prabandam/TVM/9/2/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "Uveda.org"
+    },
+    {
+      "title": "OpenStreetMap way 93422191 (Sri Vaikundam Perumal Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/93422191",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Srivaikuntanathan Perumal temple",
+      "url": "https://en.wikipedia.org/wiki/Srivaikuntanathan_Permual_temple",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the Thoothukudi district page (which settles the first-of-the-Nava-Tirupati position officially), the TN Temples Project page, an opened scholarly monument catalogue (Nayaka redevelopment and the 17th-century Divya Desam paintings; the fort episode at the close of the eighteenth century), Dinamalar and uveda's decad text. CORPUS RESOLVED: TVM 9.2.4 and 9.2.8 name the shrine within Thiruppulinkudi's decad - no dedicated decad exists (honest negative; Project Madurai's TVM files 404ed in this run, uveda served as the text witness); Manavala Mamunigal's mangalasasana is carried from two secondaries. Kallapiran is properly the UTSAVAR, not the moolavar - corrected. Coordinates: OSM way 93422191, TNTP and the temple infobox agree within ~30 m - exact. The Chithirai car festival (encyclopedic report) is dropped; the Pandya inscription list stays reported. No conflation with Thirunangur's Thiruvaikunta Vinnagaram, a different Divya Desam some 500 km north-east.",
+    "lastChecked": "2026-11-18"
+  },
+  "nameNative": "திருவைகுண்டம்",
+  "significance": "The first of the Nava Tirupati - so stated by the Thoothukudi district administration - and the Surya station of the nine, which carry no separate navagraha images. Nammalvar's Tiruvaymozhi 9.2.4 and 9.2.8 are its verses (the first the single verse that names Pulinkudi, Varagunamangai and Vaikuntam together), and Manavala Mamunigal added mangalasasana verses; no dedicated decad exists for the shrine, an honest negative of this verification.",
+  "architecture": "A great east-facing complex of about five acres behind a granite wall: a nine-tier rajagopuram (reported about 110 ft) with five- and three-tiered inner towers, the three-tiered paramapada vasal opening on the holy days, and the Chandra vimana over the sanctum. Early-sixteenth-century Vijayanagara Virabhadra columns stand in the mandapas, and seventeenth-century Nayaka paintings run through the corridors with the 108 Divya Desams captioned in Tamil and Telugu. Twice a year, in April and October, the first sun falls on the deity's feet.",
+  "rebuilding": "Veerappa Nayak's dwajastambham and the Thiruvengadamudayan hall of Vadamalayappa Pillai, a sixteenth-century Madurai Nayak official, are reported; the temple is administered under HR&CE.",
+  "ritualsNote": "On Thai first the deity receives 108 vestments; the Vaikasi Garuda Sevai brings all nine Nava Tirupati utsavas onto Garuda vahanams with Nammalvar on the anna vahanam, reciting pasurams shrine by shrine through the paddy fields.",
+  "variants": "The consort's name appears as Vaikuntavalli, Vaikunta Nayaki and Vaigundavalli across sources, with Chornatha Nayaki (given as Bhudevi by one) and Bhoo Nayaki in the subsidiary shrines. The Chithirai car festival rests on encyclopedic report alone and is not asserted. The Pandya inscription list is reported, not opened."
+}

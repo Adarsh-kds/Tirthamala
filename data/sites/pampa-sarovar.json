@@ -1,0 +1,134 @@
+{
+  "id": "pampa-sarovar",
+  "slug": "pampa-sarovar",
+  "name": "Pampa Sarovar",
+  "altNames": [
+    "Pampasaras",
+    "Pampa Sarovara"
+  ],
+  "kind": "lake",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Pampa"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 209318377 'Pampa Sarovara' (natural=water): the mapped tank, extent 15.35337-15.35402 N, 76.47706-76.47787 E - the adopted pin is its centroid, with the corner node 15.35365, 76.47706 confirming the feature",
+      "Wikipedia infobox 15.3537639, 76.4773750 - within 10 m of the centroid, but the same lineage as the previous pin and GeoNames, so NOT counted as an independent witness (disclosed)",
+      "Photon geocoder confirming the tank extent and its 'Gangavati taluku' tagging"
+    ],
+    "state": "Karnataka",
+    "city": "Anegundi (near Hampi)",
+    "district": "Koppal",
+    "lat": 15.3537,
+    "lng": 76.47746,
+    "note": "Lake-record convention per the narayan-sarovar sibling: the pin marks the tank itself. The class stays honestly approximate: the named mapped water feature fixes the tank, but the only other coordinate lineages (Wikipedia, GeoNames) match it to within metres - one witness lineage, not two independent ones - so the 'exact' bar is not met. The record's previous pin already sat inside the mapped tank; the move to the centroid is cosmetic, about 8 m south-east. The tank is on the NORTH bank: Karnataka Tourism and Wikipedia both say 'south of the Tungabhadra', but each contradicts itself elsewhere (Karnataka Tourism also calls Anegundi 'just across the Tungabhadra' of Gangavathi taluk; Wikipedia's own Koppal district placement is northern), and the OSM taluk tagging supports the north bank - the 'south' clause is judged a propagated error and not followed. The hampi-kishkindha sibling's pin lies about 3.4 km south-south-west across the river."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Pampa Sarovar is a small sacred tank in a granite valley near Anegundi, on the Tungabhadra's north bank opposite Hampi, in Koppal district's Gangavathi taluka, Karnataka. Hindu tradition counts it among the five Pancha-Sarovar lakes - with Manasarovar, Bindu (Siddhpur), Narayan and Pushkar, the same five this atlas's narayan-sarovar record carries - and gives it two great stories: the goddess Pampa's penance for Shiva, and Rama's arrival at the lake Pampa of the Ramayana on his way to the alliance with Sugriva.",
+  "legend": [
+    {
+      "text": "Pampa, regarded as a form of Parvati, performed penance at this lake in devotion to Shiva; her cult explains the Pampapati (Virupaksha) worship across the river and the Pampa-kshetra name traditionally given to Hampi itself.",
+      "attributedTo": "Hindu tradition as stated by Karnataka Tourism (the archived account) and the standard accounts; the Hampi naming is carried in this atlas's verified hampi-kishkindha record"
+    },
+    {
+      "text": "After Shabari's farewell, Rama and Lakshmana walked from Matanga's hermitage to the enchanting Lake Pampa - 'adorned like a bride' - where Rama bathed grieving for Sita; in spring they crossed Pampa and neared Rishyamuka, where Sugriva saw them and trembled - the meeting that produced the alliance and the search for Sita.",
+      "attributedTo": "Valmiki Ramayana, Aranya Kanda chapter 75 and Kishkindha Kanda chapter 1 (Shastri translation, opened), with the local identification of the epic's Pampa at this Anegondi tank per the standard accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Ramayana layer",
+        "text": "The epic's lake Pampa - reached after Shabari directed Rama toward Sugriva's monkey country - is localized at this tank by tradition, within the region identified with Kishkindha.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Pre-Vijayanagara to 14th century",
+        "text": "Anegundi, the fortress town across the river, pre-dates Vijayanagara and is described by Karnataka Tourism as the empire's earliest capital; the tank belongs to this old town's sacred landscape.",
+        "confidence": "probable",
+        "sources": [
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Anegundi is often reached from the Hampi side by coracle across the Tungabhadra, or by road from Hospet (Hosapete) via Anegundi.",
+    "bestSeason": "October to March, per Karnataka Tourism.",
+    "officialUrl": "https://karnatakatourism.org/tour-item/koppal"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Ramayana of Valmiki (Shastri translation), Aranya Kanda chapter 75: Rama reaches the Lake Pampa",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424172.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdom Library / Motilal Banarsidass (the walk from Matanga's hermitage to the lake, the bride-adorned description, Rama grieving in its waters, the turn toward Rishyamuka and Sugriva)"
+    },
+    {
+      "title": "Ramayana of Valmiki (Shastri translation), Kishkindha Kanda chapter 1",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424174.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdom Library / Motilal Banarsidass (spring at Pampa deepening Rama's longing, the crossing toward Rishyamuka, Sugriva sighting the brothers - the passage leading to the Hanuman meeting)"
+    },
+    {
+      "title": "Koppal (Karnataka Tourism, Wayback capture 2025-01-23)",
+      "url": "https://web.archive.org/web/20250123134540/https://karnatakatourism.org/tour-item/koppal/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Karnataka (via Wayback: the full Pampa Sarovar account - the five sacred sarovars, the Pampa penance legend, the Anegundi history as the pre-Vijayanagara fortress town and earliest capital, the coracle access)"
+    },
+    {
+      "title": "Koppal (Karnataka Tourism, live)",
+      "url": "https://karnatakatourism.org/tour-item/koppal",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Karnataka (re-opened live: the page has been rewritten around Nov 2026 and no longer carries the sarovar account, though it confirms Anegundi in Koppal with the Ramayana link and the season - the staleness disclosed, mirroring the narayan-sarovar Gujarat Tourism case)"
+    },
+    {
+      "title": "Pampa Sarovar",
+      "url": "https://en.wikipedia.org/wiki/Pampa_Sarovar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Panch-Sarovar five with the Bhagavata link, the bank temples and Ganesh shrine, the setting; its 'south of the Tungabhadra' clause is internally contradicted by its own district placement and not followed)"
+    },
+    {
+      "title": "OpenStreetMap way 209318377: Pampa Sarovara (tank)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/209318377",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped water feature with its extent and taluk tagging)"
+    },
+    {
+      "title": "OpenStreetMap node 2195425020: tank corner",
+      "url": "https://www.openstreetmap.org/api/0.6/node/2195425020",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's weakness - a lead, a GeoNames point and one official - is rebuilt on two opened Ramayana chapters of the Shastri translation (the Aranya 75 arrival and the Kishkindha 1 crossing, grounding the epic layer with chapter-level precision) plus the Karnataka Tourism account: the archived 2025 capture carrying the full sarovar narrative (five sarovars, the Pampa penance, the Anegundi history) and the live page re-opened with its Nov 2026 rewrite disclosed. The Pancha-Sarovar list is verified identical to narayan-sarovar's. Coordinates: the mapped OSM water feature now anchors the pin (the previous pin already sat inside it; the centroid move is 8 m), with the class honestly approximate because the Wikipedia/GeoNames values are the same lineage as one another rather than an independent second witness - the basis disclosed. The hampi-kishkindha sibling stays distinct at 3.4 km with Anjanadri left in its scope. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "One of the five Pancha-Sarovar lakes of Hindu tradition, named with Manasarovar, Bindu (Siddhpur), Narayan and Pushkar - the identical list this atlas's narayan-sarovar record carries, a membership the accounts link to the Bhagavata Purana - and the north-bank anchor of Hampi's sacred geography.",
+  "architecture": "The tank lies in a valley hidden among the hills on the Hospet-Anegundi road, about a kilometre from the foothills of the Hanuman temple hill (Anjanadri - itself within the hampi-kishkindha sibling's scope, named here only for orientation). A Lakshmi temple and a Shiva temple face the water, and a small Ganesh shrine stands beneath a mango tree at its edge. The mapped feature is compact - roughly ninety by seventy metres - a pilgrimage tank rather than a great lake, and one printed account's 'one kilometre' length finds no support in the mapped feature.",
+  "ritualsNote": "The lake remains a stop on the Anegundi sacred circuit, near the Chintamanti and Ranganatha temples and the Nava Brindavana island of the river.",
+  "variants": "The district question is settled: Koppal, Gangavathi taluka - the north-bank Anegundi side (the 'Vijayanagara district' lead of the brief era was the south-bank Hampi side and is refuted by the live tourism page, Wikipedia and the OSM taluk tagging). The 'south of the Tungabhadra' clause appears in both web sources but each contradicts itself elsewhere; the north-bank placement is judged probable and the clause recorded as a propagated error, not followed. The Pancha-Sarovar framing is held identical to this atlas's narayan-sarovar record (five, with the Bhagavata link). The Ramayana grounding uses chapter numbers as the translation displays them - no verse numbers invented. The Pampa-Pampapati marriage chain and the Hampi etymology were not independently opened this pass and rest on the sibling record's verified framing; Matanga Lake and Matanga Parvat (Hampi-side Ramayana features) are distinct and not added. No restoration or conservation story was found and none is asserted. Name variants: Pampa Sarovara (OSM), Pampasaras, Anegundi/Anegondi. Failed fetches: a dedicated Karnataka Tourism sarovar URL (404), the wisdomlib search endpoint (404), two empty web searches, and Anila Verghese's Hampi volume on archive.org (lending-restricted - metadata only, cited for nothing)."
+}

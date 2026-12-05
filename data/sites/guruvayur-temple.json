@@ -1,0 +1,142 @@
+{
+  "id": "guruvayur-temple",
+  "slug": "guruvayur-temple",
+  "name": "Guruvayur Sri Krishna Temple",
+  "altNames": [
+    "Guruvayurappan Temple",
+    "Guruvayur Sree Krishna Temple",
+    "Bhooloka Vaikuntha",
+    "Dwaraka of the South"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna (Guruvayurappan)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (10°35′40″N 76°02′20″E)",
+      "Mapcarta, OpenStreetMap-derived temple feature (10.59445, 76.03941)"
+    ],
+    "state": "Kerala",
+    "city": "Guruvayur",
+    "district": "Thrissur",
+    "lat": 10.5944,
+    "lng": 76.0394
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Guruvayur Sri Krishna Temple in Thrissur district, Kerala, houses Krishna as Guruvayurappan and is one of the most visited Krishna shrines in the south. It is not one of the 108 Divya Desams; the tradition instead calls it Bhooloka Vaikuntha and the Dwaraka of the South.",
+  "legend": [
+    {
+      "text": "According to the local tradition, the image of Krishna worshipped here was rescued after Dwaraka was overwhelmed by the sea and entrusted to Brihaspati, the preceptor of the gods (Guru), and Vayu, the wind god, who searched for a fitting place and installed it on the site now called Guruvayur. The town's name is explained as the place of Guru and Vayu.",
+      "attributedTo": "Guruvayur local tradition, as told in published accounts of the temple"
+    },
+    {
+      "text": "Some retellings add that the image was originally worshipped by Vishnu in Vaikuntha and reached the earth through Uddhava, Krishna's disciple, before Guru and Vayu received it.",
+      "attributedTo": "Devotional retellings on a private information site (not the temple's official site)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Antiquity of the shrine",
+        "text": "Popular accounts speak of a very ancient temple, and one government tourism page says it is at least 5,000 years old. No inscription or excavation supporting an age of that order was found in the sources consulted, so this is tradition rather than history.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "17th century",
+        "text": "Kerala Tourism states that the central shrine was reconstructed in 1638. The Incredible India portal instead says that the present structure was rebuilt in the 16th century by the Zamorin rulers of Calicut. Published accounts place the temple within the world of the Zamorin and the kings of Cochin, and note that its earliest firm temple records belong to the 17th century.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "18th century",
+        "text": "According to a published account, the temple was damaged in a Dutch raid, then affected by Mysorean invasions in the second half of the century, during which the main image was taken to safety at Ambalappuzha and returned in 1792. These events are given here as reported and were not confirmed by an official page.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "20th century",
+        "text": "A fire in 1970 destroyed parts of the surrounding structures but is reported to have spared the sanctum. Administration is now vested in the Guruvayur Devaswom, a statutory body of the Government of Kerala under the Guruvayur Devaswom Act.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Guruvayur Utsavam, the annual ten-day festival in Kumbham (February to March), which begins with the elephant race called Aanayottam",
+    "Guruvayur Ekadasi, (November to December), with the associated Chembai music festival",
+    "Krishna Janmashtami (Ashtami Rohini)",
+    "Vishu, the Kerala new year in April",
+    "Thulabharam, an offering in which devotees are weighed against foodstuffs"
+  ],
+  "visiting": {
+    "bestSeason": "October to February is the most comfortable period. Ekadasi and Utsavam days are extremely crowded.",
+    "howToReach": "Guruvayur has its own railway station and is well linked by road. The nearest major rail station is Thrissur, about 26 km away, and the nearest airport is Cochin International Airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Guruvayoor Sree Krishna Temple, Thrissur (Kerala Tourism)",
+      "url": "https://www.keralatourism.org/destination/guruvayoor/74/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kerala Tourism, Government of Kerala"
+    },
+    {
+      "title": "Guruvayur Sri Krishna Temple (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/kerala/thrissur/guruvayur-sri-krishna-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Guruvayur Temple",
+      "url": "https://en.wikipedia.org/wiki/Guruvayur_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Guruvayur Temple (guruvayurtemple.org, self-described unofficial site)",
+      "url": "https://guruvayurtemple.org/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "guruvayurtemple.org"
+    },
+    {
+      "title": "Guruvayur Sree Krishna Temple (map feature)",
+      "url": "https://mapcarta.com/W1052248958",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official government tourism pages opened (Kerala Tourism, Incredible India). The Devaswom's own site (guruvayurdevaswom.in) returned 403 and could not be opened, so no officialUrl is given; guruvayurtemple.org states it is not the official site and is treated as a lead. Coordinates: Wikipedia and an OSM-derived Mapcarta feature differ by roughly 60 m. Sources conflict on when the present structure was built (1638 for the central shrine versus a 16th-century rebuild) and on antiquity (5,000 years claimed); these are stated as disagreements. The 18th-century raids, 1970 fire and 1978 Act rest on a lead source only and are marked probable. Not a Divya Desam, as the assignment specifies; Wikipedia agrees. AUDIT 2026-09-30: Checked Kerala Tourism, Incredible India, Wikipedia: 1638 central shrine, 16th-century Zamorin rebuild, 5,000-year claim, gopurams, deepasthambham 24 ft/13 receptacles, flagstaff 70 ft, 17th-c murals, Utsavam/Aanayottam/Ekadasi/Chembai, Dutch raid, Ambalappuzha 1792, 1970 fire sparing sanctum, Punnathur Kotta criticism, 26 km all supported. Removed: the year 1978 for the Devaswom Act and the Poonthanam link, which no opened source supported. Word count after edits still above 600. Could not re-check: Vishu, Thulabharam Kerala Tourism; Divya Desam negative on an official page. | Owner-feedback exact-data pass 2026-10-04: Identity pass: unchanged.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple follows the Kerala style, with sloping roofs sheathed in copper, extensive timber and laterite, and a sanctum enclosed by a square building called the nalambalam. Kerala Tourism lists two gopurams, the eastern Kizhakkenada and the western Padinjarenada, a lamp-column (deepasthambham) about 24 feet high with thirteen circular receptacles, and a gilded flagstaff of about 70 feet. It also notes 17th-century murals on the walls of the sanctum. Published accounts describe the sanctum as a two-storeyed rectangular building with a gold-plated roof, holding the main image and two processional images.",
+  "rebuilding": "Reconstruction of the central shrine is dated to 1638 by Kerala Tourism, and sources differ on the earlier rebuilding; the 1970 fire led to repairs of the surrounding structures. The Devaswom now manages the temple's property and worship.",
+  "significance": "Guruvayur is among the most important Krishna temples in Kerala and a centre of Krishna bhakti. It is not one of the 108 Divya Desams, the shrines praised in the Tamil hymns of the Alvars. The temple is closely tied to Kerala's devotional literature.",
+  "ritualsNote": "The Devaswom keeps a full daily sequence of worship starting before dawn, and rules on dress and entry are set by the Devaswom; visitors should consult its official notices before travelling. The Devaswom also keeps a herd of temple elephants at Punnathur Kotta, a facility that has attracted comment from animal-welfare bodies according to published accounts.",
+  "variants": "Date of construction: Kerala Tourism gives 1638 for reconstruction of the central shrine; Incredible India says the present structure was rebuilt in the 16th century by the Zamorins. Age: one tourism page claims at least 5,000 years, which is tradition."
+}

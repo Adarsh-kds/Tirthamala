@@ -1,0 +1,144 @@
+{
+  "id": "thalachangadu-nanmadiya-perumal",
+  "slug": "thalachangadu-nanmadiya-perumal",
+  "name": "Nanmadiya Perumal Temple, Thalachangadu",
+  "altNames": [
+    "Thalaichanga Nanmadiyam",
+    "Thiruthalaichanga Nanmadiyam",
+    "Thalachanga Nanmadiyam",
+    "Naanmadhiya Perumal Temple",
+    "Thalaichangadu",
+    "Thalaichanga Nanmathiyam",
+    "Aruna Vana Kshetram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Nanmadiya Perumal (Naanmadhiya Perumal, Vishnu; Chandrasapahara - 'he who released Chandra from his curse')",
+    "Thalaichanga Nachiyar (Sengamalavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia's temple-article landmark coordinate, since corrected to the temple itself: 11.12972, 79.78528",
+      "TN Temples Project field-visit pin: 11.129841, 79.78543 - about 21 m away"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thalachangadu",
+    "district": "Mayiladuthurai",
+    "note": "Exact: two independent temple-level witnesses agree within 21 m. The seed-era 1.2 km disagreement is thereby resolved - it was an artifact of the record having adopted the Thalachangadu VILLAGE point (11.12439, 79.79444, matching GeoNames and an unnamed surveyed worship node there) while the TNTP pin was already at the temple; the Wikipedia article's own coordinate has since moved to the temple, and the record's pin now moves 1.16 km north-west onto the shrine. No named OpenStreetMap feature exists for the temple (the map extract shows unnamed worship nodes only), so the two agreeing temple-level witnesses carry the placement. District: Mayiladuthurai - the temple about 15-16 km from both Sirkali and Mayiladuthurai near Akkur (the older Nagapattinam attributions predate the 2020 bifurcation; the seed's Tharangambadi-taluk claim was not confirmed in opened sources).",
+    "lat": 11.12978,
+    "lng": 79.78536
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Nanmadiya Perumal Temple (Thalaichanga Nanmathiyam) at Thalaichangadu village, near Akkur in Mayiladuthurai district, Tamil Nadu, is a Divya Desam where Vishnu stands east-facing as Nanmadiya Perumal - crowned, unusually for Vishnu, with the crescent moon - under the name Chandrasapahara, 'he who released Chandra from his curse'. Thirumangai Alvar names the deity in the Nalayira Divya Prabandham: a geographic mention in Periya Thirumozhi 8.9.9 and the deity-naming verse of Periya Tirumadal 66, though the shrine has no dedicated decad - a precision this record now carries. The consort is Thalaichanga Nachiyar (Sengamalavalli), and the temple serves as a parikara sthalam for Chandra dosha.",
+  "legend": [
+    {
+      "text": "Cursed with disease by his guru Brihaspati and with waning brilliance by Daksha, the moon god Chandra performed a three-stage expiation - bathing at this temple's Chandra Pushkarini and serving at Srirangam, praying at Tiruindalur, then penance here at Thalaichanga. Vishnu appeared in the Chandra Vimana with Sengamalavalli Thayar, freed him fully, and wore him as the crescent ornament on his head - hence the moon on Vishnu's crown here, usually Shiva's ornament.",
+      "attributedTo": "Sthala purana, as told by Dinamalar, the TN Temples Project and the PR Traveller field account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola period, about the 10th-12th century",
+        "text": "The temple enjoyed Chola patronage: wall inscriptions of Para Kesari Varma, Rajaraja I and Rajendra are reported on the prakara, and the village is said to have traded in conches near the Poompuhar port. The inscription readings are reported, not independently opened, so the patronage stays probable.",
+        "confidence": "probable",
+        "sources": [
+          6,
+          5
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The dilapidated temple was renovated in recent times by Sundara Ramanuja, and the Navaratri festival was revived in 2008.",
+        "confidence": "probable",
+        "sources": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikunta Ekadasi - the utsavar's only procession in the village",
+    "Pavitrotsavam, three days in Purattasi",
+    "Navaratri, revived in 2008"
+  ],
+  "visiting": {
+    "howToReach": "About 15 km east of Mayiladuthurai and 15 km from Sirkali on the Karaikal road, 2 km from the Karuvi/Poompuhar arch; hourly buses run from Mayiladuthurai, and Sirkali is the nearest railhead."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "http://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (searched in full: no dedicated Thalaichanga decad - the basis for correcting the record's Alvar framing)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "http://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the geographic mention of Thalaichanga at verse 8.9.9, read in the Tamil)"
+    },
+    {
+      "title": "Siriya Tirumurai incl. Periya Tirumadal",
+      "url": "http://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (Periya Tirumadal verse 66 naming the deity of good-watered Thalaichanga, read in the Tamil)"
+    },
+    {
+      "title": "Naanmadhia Perumal, Thalachangadu",
+      "url": "https://tntemplesproject.in/2018/12/27/naanmadhia-perumal-thalachangadu-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (a field-visit account: the sangu-poo flower-grove etymology, the standing east-facing deity, the field-visit pin)"
+    },
+    {
+      "title": "Sri Naanmadhia Perumal temple (Dinamalar page 269)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=269",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the temple's own database entry: the Chandrasapahara name with its correct meaning, the thayar names, the Chandra Pushkarini and Vimanam, the Divya Desam rank of 25, the timings)"
+    },
+    {
+      "title": "Thalai Sanga Nanmathiyam",
+      "url": "https://en.wikipedia.org/wiki/Thalai_Sanga_Nanmathiyam",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the conch etymology variant, the Chola-inscription reports, the modern renovation and 2008 Navaratri revival, the corrected temple coordinate)"
+    },
+    {
+      "title": "Thalaichanga Naanmathiyam Divya Desam",
+      "url": "https://prtraveller.blogspot.com/2009/01/thalaichanga-naanmathiyam.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "PR Traveller (a field-visit account quoting both Alvar verses, the Chola patronage reports, the festivals, the timings; its transcription of the Madal verse reads 'nal-madiyai' where the e-text reads 'nanmadiyai' - a minor variant reading)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Thalachangadu area",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.7600,11.1000,79.8200,11.1500",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; no named temple feature - only unnamed worship nodes, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The all-lead stub is grounded in three opened Project Madurai e-texts - and the corpus search yields the record's decisive precision: Thalaichanga has no dedicated decad, the name occurring exactly twice in Thirumangai's corpus (PT 8.9.9 geographic, Periya Tirumadal 66 deity-naming), so the seed's assumed decad is corrected to the honest two-verse evidence, corroborated by the field account quoting the same verses. The deity gloss is corrected from 'wearer of the moon' to 'releaser of Chandra from his curse' per Dinamalar's own definition, with the crescent iconography kept as the separate fact it is. The secondary layer is two field-visit accounts plus Dinamalar's entry; the HR&CE portal was unreachable (recorded). Coordinates: the seed-era 1.2 km disagreement is resolved - it was village point versus temple - and the pin moves 1.16 km onto the shrine where two independent temple-level witnesses agree within 21 m (exact; no named OSM feature exists, disclosed). Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple of the Kaveri's southern bank: a single-tier gopuram, one precinct and two shrines, with the Chandra Pushkarini tank in front and the Chandra Vimana over the sanctum. The utsavar is Vensudar Perumal (Yoma Jothi Piraan), and the utsava thayar is Sengamalavalli.",
+  "significance": "A Divya Desam - ranked 25th in Dinamalar's ordering - and a parikara sthalam for Chandra (moon) dosha, where devotees offer tulsi archanas and Tirumanjanam; its crescent-crowned Vishnu is the iconographic signature of the Chandra tradition.",
+  "ritualsNote": "Timings differ between the opened accounts - Dinamalar gives 06:00-11:00 and 17:00-20:00, the field account 10:00-17:30 - so visitors should expect worship centred on the morning and evening hours.",
+  "variants": "The seed's deity gloss is corrected: Chandrasaabahara/Chandra Shaba Harar is Chandra-sapahara, 'he who released Chandra from his curse' (Dinamalar's own gloss), not 'wearer of the moon' - though the iconographic fact stands that Vishnu here wears the crescent, the seat of the name Nanmadiya. The Alvar evidence is precisely stated for the first time: the place-name occurs exactly twice in Thirumangai's opened corpus - the geographic mention of Periya Thirumozhi 8.9.9 and the deity-naming verse of Periya Tirumadal 66 - with NO dedicated decad (the corpus was searched in full; all other 'sanga' hits are the conch), correcting the seed-era assumption of a Periya Thirumozhi decad. The etymology conflicts and both traditions are kept: a grove of conch-shaped sangu poo flowers (Clitoria ternatea, TNTP) against the deity's conch (Wikipedia). Name variants: Thalaichanga Nanmathiyam / Thiruthalaichanga Nanmadiyam / Thalachanga Nanmadiyam / Thalaichankam / the Aruna Vana Kshetram epithet. District: Mayiladuthurai currently (the pre-2020 Nagapattinam of the older accounts); the Tharangambadi-taluk claim unconfirmed. Timings conflict between the accounts. The Chola inscription readings are reported, not independently opened, and stay probable. Wikipedia's HR&CE administration claim could not be checked - the temple's HR&CE portal form transport-errored (recorded) - and photon had no Tamil Nadu entry for the temple. Failed fetches: the HR&CE portal and Overpass (timeout)."
+}

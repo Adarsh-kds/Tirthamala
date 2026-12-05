@@ -1,0 +1,98 @@
+{
+  "id": "sapta-vidanga-sthalams",
+  "slug": "sapta-vidanga-sthalams",
+  "name": "Sapta Vidanga Sthalams",
+  "altNames": [
+    "Seven Vidanga Shrines",
+    "Saptha Vidanga Sthalams"
+  ],
+  "traditions": [
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Seven ancient Paadal Petra Shiva temples across the Kaveri delta in Tiruvarur, Nagapattinam and Karaikal districts enshrining unchiselled ('vidanga') Somaskanda-Thyagaraja forms associated with King Muchukunda.",
+  "members": [
+    {
+      "siteSlug": "tyagaraja-tiruvarur",
+      "role": "standard",
+      "note": "Veedhi Vidangar (Ajapa Natanam) — Tiruvarur district, Tamil Nadu; head shrine of the seven."
+    },
+    {
+      "siteSlug": "darbaranyeswarar-tirunallar",
+      "role": "standard",
+      "note": "Naga Vidangar (Unmatta Natanam) — Karaikal district, Puducherry UT; also the Shani Navagraha shrine."
+    },
+    {
+      "siteSlug": "kayarohanaswamy-nagapattinam",
+      "role": "standard",
+      "note": "Sundara Vidangar (Vilathi / Paravara Taranga Natanam) — Nagapattinam district, Tamil Nadu."
+    },
+    {
+      "siteSlug": "tirukkaravasal-temple",
+      "role": "standard",
+      "note": "Adi Vidangar (Kukkuta Natanam) — Tirukkarayil / Tirukkaravasal, Tiruvarur district, Tamil Nadu."
+    },
+    {
+      "siteSlug": "tirukkolili-temple",
+      "role": "standard",
+      "note": "Avani Vidangar (Bhringa Natanam) — Tirukkuvalai (Tevaram Tirukkolili), Nagapattinam district, Tamil Nadu."
+    },
+    {
+      "siteSlug": "tiruvaimur-temple",
+      "role": "standard",
+      "note": "Neela Vidangar (Kamala Natanam) — Thiruvaimoor, Nagapattinam district, Tamil Nadu."
+    },
+    {
+      "siteSlug": "vedaranyam-temple",
+      "role": "standard",
+      "note": "Bhuvani Vidangar (Hamsapada Natanam) — Tirumaraikkadu / Vedaranyam, Nagapattinam district, Tamil Nadu."
+    }
+  ],
+  "countInTradition": 7,
+  "variantsNote": "The seven-temple membership is settled across Tamil Shaiva and HR&CE records; apparent discrepancies in older summaries stem from pairing Tevaram literary names with modern village names — Tirukkarayil for Tirukkaravasal, Tirukkolili for Tirukkuvalai, and Tirumaraikkadu for Vedaranyam — or from confusing Tiruvalangadu (which belongs to the Pancha Sabhai, not the Sapta Vidanga) with Vedaranyam/Tirukkaravasal. Six stand in Tamil Nadu (Tiruvarur and Nagapattinam districts) and one, Tirunallar, lies in Karaikal (Puducherry UT).",
+  "sources": [
+    {
+      "title": "Tiruvarur District (Thyagarajaswamy Temple and Saptha Vidanga tradition)",
+      "url": "https://www.tamilnadutourism.tn.gov.in/destinations/tiruvarur-district",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tamil Nadu Tourism"
+    },
+    {
+      "title": "Arulmigu Kayarohanaswamy Udanurai Neelayathatchiamman Temple, Nagapattinam [TM014608]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14608",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Hindu Religious & Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Arulmigu Thiyagaraja Swami Temple, Thirukkaravasal [TM014477]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14477",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Hindu Religious & Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Arulmigu Vedaranyeswaraswamy Temple, Vedaranyam [TM014589]",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14589",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Hindu Religious & Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Temple History — Arulmigu Thiyagaraja Swamy Temple, Thiruvaimoor (Sapthavidangar Sthalam) [TM014584]",
+      "url": "https://hrce.tn.gov.in/hrcehome/history.php?tid=14584",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Hindu Religious & Charitable Endowments Department, Government of Tamil Nadu"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened Tamil Nadu Tourism and Tamil Nadu HR&CE temple portals (TM014608 Nagapattinam, TM014477 Thirukkaravasal, TM014589 Vedaranyam, TM014584 Thiruvaimoor), alongside all seven verified member records. Annotated each member with its Vidanga epithet and natanam dance and resolved the Tevaram-to-modern village name pairs in variantsNote.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "All seven sanctuaries are early medieval Shaiva temples celebrated in the seventh-to-eighth-century Tamil Tevaram hymns of Sambandar, Appar and Sundarar and richly endowed with Chola inscriptions across the Tiruvarur–Nagapattinam–Karaikal coast and delta. In the Tiruvarur Puranam and Chola temple tradition, the Chola monarch Muchukunda obtained from Indra seven images of Shiva as Thyagaraja (Somaskanda) venerated by Vishnu — together with Vidanga ('not fashioned by a chisel') emerald/crystal lingams — installing the foremost at Tiruvarur and the remaining six at Tirunallar, Nagapattinam, Tirukkarayil (Tirukkaravasal), Tirukkolili (Tirukkuvalai), Tiruvaimur and Tirumaraikkadu (Vedaranyam).",
+  "significance": "In ritual performance, each of the seven Thyagaraja seats embodies a distinct subtle dance (natanam) — led by Tiruvarur's breath-like Ajapa Natanam and coastal Nagapattinam's wave-like Vilathi/Paravara Taranga Natanam — enacted through specialized palanquin bearer movements during temple festivals."
+}

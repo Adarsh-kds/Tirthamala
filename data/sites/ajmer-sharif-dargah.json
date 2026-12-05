@@ -1,0 +1,161 @@
+{
+  "id": "ajmer-sharif-dargah",
+  "slug": "ajmer-sharif-dargah",
+  "name": "Ajmer Sharif Dargah",
+  "altNames": [
+    "Dargah Khwaja Gharib Nawaz",
+    "Ajmer Sharif",
+    "Durgah Khwaja Saheb"
+  ],
+  "kind": "dargah",
+  "traditions": [
+    "islamic"
+  ],
+  "deities": [
+    "Khwaja Moinuddin Chishti"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia article coordinates for the dargah (26.45694 N, 74.62778 E)",
+      "latlong.net entry for Dargah Bazar, the street leading to the shrine (26.4600 N, 74.6298 E; about 400 m away)"
+    ],
+    "state": "Rajasthan",
+    "city": "Ajmer",
+    "district": "Ajmer",
+    "lat": 26.4569,
+    "lng": 74.6278,
+    "note": "Coordinates are for the shrine complex within the old city; the two sources differ by roughly 400 m."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The dargah of Khwaja Moinuddin Chishti at the foot of Taragarh hill in Ajmer is among the most visited Sufi shrines in South Asia, drawing Muslim and non-Muslim pilgrims to the tomb of the saint who established the Chishti order in Rajasthan.",
+  "legend": [
+    {
+      "text": "According to the account given by the shrine's custodians, Khwaja Moinuddin Chishti lived to the age of 97 and passed away on the sixth of Rajab in the year 633 of the Hijra; the annual Urs, or death-anniversary observance, is held in commemoration of that date and is also counted as his union with God. The Urs also honours his spiritual guide, Khwaja Usman Harooni.",
+      "attributedTo": "Custodians of the dargah (Gaddi-Nashin's Urs page) and the Dargah Committee's account of the Urs"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Late 12th to early 13th century",
+        "text": "The Supreme Court of India, reviewing the shrine's history in 1961, records that Khwaja Moinuddin Chishti came to Ajmer in the late twelfth century and died around 1236. Britannica also gives 1236 for his death. His tomb, the Court notes, was for about three hundred years a modest, temporary-type (kutcha) structure.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "14th to 15th century",
+        "text": "Scholarship on the shrine notes that after the saint's death it became a major site of pilgrimage among Muslims and Hindus alike, and by the fourteenth century it was attracting important sultans and Sufis. The Supreme Court's history records that the Malwa kings later built a permanent (pucca) structure; published accounts also attribute the Buland Darwaza gate to the Sultan of Malwa, Mahmud Khalji.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "16th to 17th century: Mughal patronage",
+        "text": "Akbar first came to Ajmer on 14 January 1562, at first on a hunting expedition, and made seventeen pilgrimages there between 1562 and 1579, according to a study of his journeys published by Pratyay Nath in 2023. Nath dates the red sandstone Akbari Masjid to 1569. The Supreme Court records that Akbar rebuilt and re-endowed the shrine around 1567 to 1575, granting eighteen villages, and that Shah Jahan separated the office of the Sajjadanashin, who performed religious functions, from that of the Mutawalli, who managed the endowment. Jahangir and Shah Jahan are also named as builders in published accounts, including the large cooking cauldrons (degs) and a marble mosque.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "18th to 20th century: administration under changing rulers",
+        "text": "The Court's account traces Ajmer's shifts of rule between Rathor Rajputs, the Scindias and, from 1818, the East India Company, and concludes that the management of the endowment was always in the hands of officers appointed by the State. Statutes followed in 1863 and 1936, and in 1955 the Durgah Khwaja Saheb Act created the present Dargah Committee.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          4
+        ]
+      }
+    ],
+    "notes": "Dates of individual buildings come mainly from secondary accounts; the Supreme Court judgment and Nath's article are the firmest sources used here."
+  },
+  "festivals": [
+    "Urs of Khwaja Moinuddin Chishti, held in the Islamic month of Rajab and culminating around 6 Rajab, with the Chhathi (Chhatti) Sharif observance, the ceremonial opening of the Jannati Darwaza gate, flag hoisting, offerings of chadar and the closing Urs Qul; published accounts speak of a six-day core and the custodians list a longer programme from 1 to 9 Rajab"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from about October to March are generally the most comfortable; the Urs brings very large crowds whose dates move each year with the lunar calendar.",
+    "closedSeason": "Not seasonally closed.",
+    "howToReach": "The shrine lies in the old city of Ajmer, about 2 km from Ajmer Junction railway station; Kishangarh airport is about 25 km away and Jaipur about 135 km."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "The Durgah Committee, Ajmer and another vs Syed Hussain Ali and others (Supreme Court of India, 17 March 1961)",
+      "url": "https://indiankanoon.org/doc/1262157/",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "Supreme Court of India, via Indian Kanoon"
+    },
+    {
+      "title": "Pilgrimage, performance, and peripatetic kingship: Akbar's journeys to Ajmer and the formation of the Mughal Empire (Pratyay Nath, Journal of the Royal Asiatic Society, 2023)",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/737BAAF780618C6D7F2457DA28E7A15C/S1356186322000153a.pdf/pilgrimage-performance-and-peripatetic-kingship-akbars-journeys-to-ajmer-and-the-formation-of-the-mughal-empire.pdf",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "Cambridge University Press"
+    },
+    {
+      "title": "Ajmer",
+      "url": "https://www.britannica.com/place/Ajmer",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Shrine of Mu'in al-Din Chishti",
+      "url": "https://en.wikipedia.org/wiki/Shrine_of_Mu%27in_al-Din_Chishti",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Dargah Committee, Ajmer",
+      "url": "https://en.wikipedia.org/wiki/Dargah_Committee,_Ajmer",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ajmer Dargah bombing (used for coordinates only)",
+      "url": "https://en.wikipedia.org/wiki/Ajmer_Dargah_bombing",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Urs of Khwaja Moinuddin Chishti - Ajmer Dargah",
+      "url": "https://www.ajmer-sharif.com/Urs_Ajmer_Sharif.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Site associated with the Gaddi-Nashin of the dargah"
+    },
+    {
+      "title": "Dargah Bazar, Ajmer coordinates",
+      "url": "https://www.latlong.net/place/dargah-bazar-ajmer-rajasthan-india-16069.html",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "latlong.net"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: re-checked against the Supreme Court judgment (death c. 1236, kutcha tomb for about 300 years, Malwa pucca structure, Akbar rebuilding with eighteen villages, year disputed 1567/1575 in the record, Shah Jahan separation of offices, 1818, 1863/1936/1955 statutes, Hindu darogahs, Act upheld), Nath 2023 (14 Jan 1562, seventeen visits 1562-1579, Akbari Masjid 1569), Britannica (died 1236), the custodians' Urs page (age 97, 6 Rajab 633, 1-9 Rajab) and the Dargah Committee page (dispensaries, schools, free langar twice a day, 1955 Act). Note the judgment gives the saint's age at death as 90, while the custodians say 97; the legend is attributed to the custodians only. Gate count, Buland Darwaza, degs, marble mosque and Nizam gift rest on the Wikipedia lead. Could not re-check: that the 1955 Act requires observance of Muslim law and Chishti tenets, and the saint's arrival date in the judgment. Coordinates approximate (two sources about 400 m apart); latlong.net not re-opened. Seed deity field lists the saint; he is a Sufi saint, not a deity.",
+    "lastChecked": "2026-09-30"
+  },
+  "architecture": "The complex sits at the foot of Taragarh hill and is entered through a sequence of gates, of which published accounts count eight, only some in regular use. It is arranged around courtyards and includes the saint's domed tomb, the Buland Darwaza, the Akbari Masjid of red sandstone, a later marble mosque associated with Shah Jahan, a natural water tank known as the Jhalra, and two very large cauldrons (degs) in which food is cooked for pilgrims, attributed to Akbar and Jahangir. The white marble of the tomb chamber and the successive additions reflect several centuries of royal and princely giving rather than a single design.",
+  "rebuilding": "The tomb chamber developed from a simple early structure into the masonry shrine of the Malwa and Mughal periods, and later rulers, among them the Nizam of Hyderabad, added or restored buildings according to published accounts. Since 1955 the endowment has been administered by the Dargah Committee under the Durgah Khwaja Saheb Act, which the Supreme Court upheld as constitutional in 1961; the Committee also runs charitable services such as dispensaries, schools and free meals.",
+  "significance": "For Chishti Sufis and many other Muslims the dargah is one of the great pilgrimage places of the subcontinent, and Nath's study shows that its reach extended to Hindus in the medieval period. The Supreme Court's history notes that mutawallis appointed by the State were at times Hindu. The shrine is therefore a long-standing meeting place of communities, centred on reverence for a saint remembered for a message of love and service.",
+  "ritualsNote": "Pilgrims present chadars and flowers at the tomb, recite prayers and seek the saint's blessing. The Supreme Court judgment describes the hereditary khadims, said to descend from the saint's disciples, as performing daily rites including opening the gates, arranging flowers, guiding pilgrims and leading prayers. Under the 1955 Act the Committee is required to observe Muslim law and the tenets of the Chishti saints. Free community meals are provided twice a day.",
+  "variants": "Published accounts give the length of the Urs differently: a six-day observance ending on 6 Rajab in one account, the 6th and 7th of Rajab in another, and a programme running from 1 to 9 Rajab on the custodians' page. Birth-year and birthplace of the saint (Sanjar or Sistan, c. 1141 in some accounts) were not verified against a primary source and are left out."
+}

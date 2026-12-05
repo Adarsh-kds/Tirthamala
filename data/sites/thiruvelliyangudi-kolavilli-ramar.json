@@ -1,0 +1,154 @@
+{
+  "id": "thiruvelliyangudi-kolavilli-ramar",
+  "slug": "thiruvelliyangudi-kolavilli-ramar",
+  "name": "Kolavilli Ramar Temple, Thiruvelliyangudi",
+  "altNames": [
+    "Tiruvelliyangudi",
+    "Kola Valvil Ramar Temple",
+    "Kolavalvil Ramar Temple",
+    "Kolavilli Ramar Temple",
+    "Vellian Kudi",
+    "Tiruvelliangudi Ramar Koil"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Kolavilli Ramar (Kola Valvil Ramar, Vishnu as Rama, reclining)",
+    "Maragathavalli Thayar",
+    "Sringara Sundarar (utsavar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikidata Q6426966 / Wikipedia infobox 11.056944, 79.443333",
+      "TN Temples Project 11.05677, 79.443232 - about 22 m from the Wikidata point; the pin sits at their mean"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvelliyangudi",
+    "district": "Thanjavur",
+    "note": "Approximate: the two temple-level database witnesses agree within 22 m, but the only OpenStreetMap feature (a 2013 node named 'Thiruvelliangudi Ramar Koil') lies about 250 m away and does not confirm either point, so no feature-level identification is claimed. The previous 'exact' class is downgraded accordingly; the pin itself is unchanged.",
+    "lat": 11.05686,
+    "lng": 79.44328
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Kolavilli Ramar Temple at Thiruvelliyangudi, about 16-19 km from Kumbakonam in Thanjavur district, Tamil Nadu, is one of the 108 Divya Desams. Vishnu is worshipped in an unusual form: Rama in bhujanga-sayana, reclining and facing east, holding bow and arrows rather than the usual conch and discus, which the iconography shows handed to Garuda - the only Divya Desam where Garuda appears four-handed with conch and discus. The processional deity is Sringara Sundarar, and the consort shrine is Maragathavalli Thayar's. Thirumangai Alvar sang the shrine in Periya Tirumozhi 4.10, a decad whose refrain names Tiruvelliyangudi and one of whose verses addresses the Lord as Kolavil Raman.",
+  "legend": [
+    {
+      "text": "Sukracharya, guru of the asuras, blocked Mahabali's water-pot as a bee during the Vamana gift, and Vishnu's dart blinded that eye; Sukra worshipped here and regained his sight, and is said to worship forever after as an ever-burning lamp, the netra deepam. Velli - Sukra, Venus - gives the village its name.",
+      "attributedTo": "Sthala purana, retold by Dinamalar and the TN Temples Project"
+    },
+    {
+      "text": "The architect Mayan, asked to better Vishvakarma's Vaikuntha, built a shrine here at Brahma's bidding; granted a darshan, he asked instead for the yet-future Rama - so Vishnu handed his conch and discus to Garuda and appeared armed with the bow, the kolavil.",
+      "attributedTo": "Sthala purana, retold by the TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "The place is said to have borne different names in the four yugas - Brahma Putram, Parasaram, Sainthiranagaram and Bhargavapuram - and Brahma, Indra, the sage Parashara and Markandeya are held to have worshipped here.",
+      "attributedTo": "Temple tradition, via the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (traditionally 6th-9th century)",
+        "text": "Thirumangai Alvar's decad on Thiruvelliyangudi, Periya Tirumozhi 4.10 (verses 1338-1347), is the earliest literary witness; verse 4.10.6 itself addresses the Lord as Kolavil Raman.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Medieval Chola to Vijayanagara",
+        "text": "The temple is described as medieval Chola with later Vijayanagara-era additions and renovations; the Kanchi acharya Chandrasekharendra Saraswati is said to have stayed here during 20th-century renovation work.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Sri Rama Navami (Panguni)",
+    "Gokulashtami (Avani)",
+    "Navaratri",
+    "Tirukkartikai",
+    "Vaikunta Ekadasi (Margazhi)"
+  ],
+  "visiting": {
+    "howToReach": "Town bus 2 from Kumbakonam to Velliangudi, or the Kumbakonam-Anaikarai buses to Cholapuram 6 km away; Aduthurai is the railhead and Trichy the airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Tirumozhi, Nalayira Divya Prabandham part II (Tamil e-text)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 4.10 for Thiruvelliyangudi, verses 1338-1347, with 'Kolavil Raman' in 4.10.6)"
+    },
+    {
+      "title": "Sri Kolavilli Ramar Temple (Dinamalar page 374, English)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=374",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Arulmigu Kolavilli Ramar Temple (Dinamalar page 374, Tamil)",
+      "url": "https://temple.dinamalar.com/new.php?id=374",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (Tamil page, with the quoted hymn verse and the Chola-building note)"
+    },
+    {
+      "title": "Kolavilli Ramar, Tiruvelliyangudi, Thanjavur",
+      "url": "https://tntemplesproject.in/2018/12/25/kolavilli-ramar-tiruvelliyangudi-thanjavur/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Kola Valvill Ramar Temple, Tiruvelliyangudi",
+      "url": "https://en.wikipedia.org/wiki/Kola_Valvill_Ramar_Temple,_Tiruvelliyangudi",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Wikidata item Q6426966 (Kola Valvill Ramar Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6426966.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    },
+    {
+      "title": "OpenStreetMap node 2196784311: Thiruvelliangudi Ramar Koil",
+      "url": "https://www.openstreetmap.org/api/0.6/node/2196784311.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; 2013 node about 250 m from the database witnesses, not treated as confirmation)"
+    },
+    {
+      "title": "India Post PIN code 612102 (postal records API)",
+      "url": "https://api.postalpincode.in/pincode/612102",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "India Post (Thanjavur district, Kumbakonam division, Thiruvidaimarudur block)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened the Project Madurai e-text of Periya Tirumozhi decad 4.10 (primary: the Thiruvelliyangudi decad, verses 1338-1347, with the Kolavil Raman verse read in the original - fixing the Alvar attribution and decad number that the seed flagged as pending), Dinamalar's English and Tamil pages, the TN Temples Project, Wikipedia as lead, and the India Post PIN API (official: Thanjavur district, Thiruvidaimarudur block). The context leads of Pancha Krishna membership and the Sampati/Jatayu and Vibhishana legends found no support in opened sources and are rejected; the verified grouping is the Vaishnava Navagraha sthalam of Sukra. Coordinates: the pin is unchanged at the mean of the Wikidata and TN Temples Project points (22 m apart), but the only OpenStreetMap feature lies about 250 m away and confirms neither, so the class is honestly downgraded from exact to approximate. The HR&CE temple list PDF could not be parsed (recorded); no HR&CE page is cited. Failed fetches recorded: the HR&CE PDF and several empty photon queries before a bias query surfaced the OSM node.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple in granite within brick walls, with a three-tiered rajagopuram, the Pushkala Varthaga vimana over the sanctum and a separate Maragathavalli shrine; its celebrated Garuda icon appears four-handed with conch and discus. The sthala vriksham is a red plantain, and the sacred waters include the Sukra, Brahma, Indra and Parasara theerthams.",
+  "significance": "Counted the 22nd Divya Desam in Dinamalar's ordering, and a Vaishnava Navagraha sthalam of Sukra (Venus), where devotees pray for eyesight, marriage and children and for relief from Sukra's adverse effects; worship here is believed to equal worship at all 108 Divya Desams.",
+  "ritualsNote": "Vaikhanasa agama worship is followed; the temple is open 08:00-12:00 and 17:00-19:00, and devotees offer Tirumanjanam with vastras.",
+  "variants": "The deity also appears as Sriapathi Nathan, and the vimana as Pushkala Varthaga or Varthaga; theertham lists differ (Parasara versus Parashurama or Balarama). Distances from Kumbakonam are 16 km in one account and 19 in another. The taluk is probably Thiruvidaimarudur (India Post block field and the OpenStreetMap county tag) though no opened source states 'taluk' verbatim. HR&CE administration is lead-sourced and unconfirmed. Rejected leads, unconfirmed in any opened source: membership of the Pancha Krishna Kshetrams (the opened sources instead group it as a Vaishnava Navagraha sthalam of Sukra), and the Sampati-Jatayu and Vibhishana associations. Distinct from the Valvil Ramar at Thiruppullamboothangudi, a separate record."
+}

@@ -1,0 +1,77 @@
+{
+  "id": "braj-84-kos",
+  "slug": "braj-84-kos",
+  "name": "Braj Bhoomi (84 Kos Parikrama)",
+  "altNames": [
+    "Braj Chaurasi Kos",
+    "Brij Chaurasi Kos Parikrama",
+    "Vraja Mandala Parikrama"
+  ],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "regional",
+  "ordered": false,
+  "description": "The sacred landscape of Braj around Mathura and Vrindavan, revered as the childhood realm of Krishna and Radha and traditionally circumambulated along a circuit reckoned at 84 kos (about 252 kilometres).",
+  "members": [
+    {
+      "siteSlug": "mathura",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "vrindavan",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "govardhan",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "barsana",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nandgaon",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "gokul",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "raval-radha-temple",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brij Parikrama (Brij Chaurasi Kos Parikrama)",
+      "url": "https://mathura.nic.in/brij-parikrama/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Mathura District, Government of Uttar Pradesh"
+    },
+    {
+      "title": "Mathura - Vrindavan",
+      "url": "https://uptourism.gov.in/en/article/mathura-vrindavan",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Uttar Pradesh Tourism"
+    },
+    {
+      "title": "A. W. Entwistle, Braj: Centre of Krishna Pilgrimage (1987)",
+      "url": "https://archive.org/metadata/entwistles-braj-center-of-krsna-pilgramage",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Egbert Forsten / Internet Archive"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against Mathura District's official Brij Parikrama page (confirming the Brij Chaurasi Kos Parikrama, 252 km / 84 kos length, 12 forests, 24 gardens, 20 kunds, and key stops including Mathura, Vrindavan, Govardhan, Barsana and Nandgaon), Uttar Pradesh Tourism's Mathura-Vrindavan overview, and Entwistle's scholarly monograph Braj: Centre of Krishna Pilgrimage (1987). Clarified in variantsNote that the full 84-kos mandala spans many more vanas and border villages than the seven atlas records linked here. All seven member records are verified.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "While Mathura, the Yamuna and Govardhan appear in the Mahabharata, Harivamsa and Bhagavata Purana, the formal mapping of Braj Mandala as an 84-kos sacred circuit took definitive shape in the sixteenth century. Leaders and scholars of the Vallabha (Pushtimarg), Gaudiya (following Chaitanya Mahaprabhu and the Six Goswamis), Nimbarka and Radhavallabha sampradayas identified Purana-named groves, hills and ponds on the ground, composed Braj-bhakti manuals such as Narayana Bhatta's Vrajabhaktivilasa, and institutionalized the annual Ban-Yatra (forest pilgrimage).",
+  "significance": "Official Mathura district accounts describe the Brij Chaurasi Kos Parikrama as an approximately 252-kilometre circuit encompassing twelve principal forests (dvadashavana), twenty-four groves (upavanas), sacred kunds, Govardhan hill, and settlements across the Yamuna basin including Mathura, Vrindavan, Gokul, Govardhan, Barsana, Nandgaon and Raval. Pilgrims perform both the overarching 84-kos yatra — especially in autumn (Bhadrapada–Kartika) or Adhik Masa — and shorter local parikramas of Mathura, Vrindavan and Govardhan.",
+  "variantsNote": "Traditional Braj-yatra itineraries list twelve vanas, twenty-four upavanas and dozens of villages and kunds extending across Mathura district in Uttar Pradesh as well as adjacent parts of Rajasthan (Deeg/Kaman) and Haryana (Hodal). The seven entries linked here represent the principal Braj towns and shrines currently maintained as standalone records in this atlas, not an exhaustive stop-by-stop parikrama roster."
+}

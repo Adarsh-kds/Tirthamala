@@ -1,0 +1,148 @@
+{
+  "id": "pushkar-brahma-temple",
+  "slug": "pushkar-brahma-temple",
+  "name": "Brahma Temple, Pushkar",
+  "altNames": [
+    "Jagatpita Brahma Mandir",
+    "Brahma Mandir, Pushkar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "other"
+  ],
+  "deities": [
+    "Brahma",
+    "Gayatri",
+    "Savitri"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Actual Brahma Temple building, OpenStreetMap way438293492 via https://mapcarta.com/33973906: 26.48734,74.54893, Brahma Temple Road",
+      "Atlas Obscura's named Pushkar Brahma Temple listing, Brahma Temple Road/Ganahera:26.487359,74.54883 (https://www.atlasobscura.com/places/pushkar-brahma-temple), about10m away; no independently documented coordinate acquisition",
+      "Old Wikipedia coordinate26d29m14sN,74d33m15sE =26.4872222,74.5541667 is about 522 m east and rejected (https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar). OSM node7606593485 duplicates the same temple mapping and is not an independent witness."
+    ],
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "district": "Ajmer",
+    "lat": 26.48734,
+    "lng": 74.54893,
+    "note": "Approximate reference for the actual named Brahma temple on Brahma Temple Road, replacing the old point about 522 m farther east. Two mapped references agree closely but their acquisition independence is unproven. This is distinct from the lake, the hilltop Savitri temple and Pushkar's Varaha shrine; no surveyed entrance or sanctum is claimed."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Jagatpita Brahma Mandir at Pushkar in Rajasthan's Ajmer district is a prominent temple dedicated to Brahma, with Gayatri in the sanctum. Its red spire and hamsa bird motif distinguish the shrine near Pushkar Lake. The surviving temple has undergone repairs and rebuilding over several periods.",
+  "legend": [
+    {
+      "text": "The Padma Purana's Srishti Khanda, chapters 16-17, tells of Brahma undertaking a sacrifice at Pushkara, marrying Gayatri when Savitri is delayed, and facing Savitri's anger. In N. A. Deshpande's translation, her curse restricts his worship apart from an annual Kartika observance; Gayatri subsequently gives boons. Popular local retellings connect the story with Pushkar's exceptional importance for Brahma worship.",
+      "attributedTo": "Padma Purana, Srishti Khanda16-17, N. A. Deshpande translation; Rajasthan pilgrimage tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Medieval attribution",
+        "text": "Rajasthan Tourism and Notre Dame's architectural catalogue give a fourteenth-century attribution, while acknowledging later work. The opened evidence does not isolate which surviving building elements belong to that phase. Legendary foundations and Shankara associations do not provide a verified construction year.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Repairs in 1719 and rebuilding in 1809",
+        "text": "Har Bilas Sarda's Ajmer: Historical and Descriptive, printed page 142, reports a Hindi inscription crediting Bai Phundi with repairs in 1719 during Sawai Jai Singh's reign. He separately records rebuilding in 1809 by Gokal Chand Parekh, a Sindhia minister. These are reported historical records, not inscriptions independently examined here.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kartika Purnima, during the wider Pushkar pilgrimage and fair season"
+  ],
+  "visiting": {
+    "bestSeason": "Cooler months are generally more comfortable. Kartika Purnima attracts many pilgrims; confirm the annual programme and transport arrangements before travelling.",
+    "howToReach": "Pushkar is reached by road from Ajmer, with buses and local transport onward to the temple area. Ajmer Junction is the main rail gateway identified by the Ministry of Tourism. Continue to Brahma Temple Road and confirm the pedestrian approach locally. Use current official visitor information for access arrangements and seasonal opening hours.",
+    "officialUrl": "https://www.tourism.rajasthan.gov.in/brahma-temple.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Brahma Mandir, Pushkar",
+      "url": "https://www.tourism.rajasthan.gov.in/brahma-temple.html",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Rajasthan Tourism"
+    },
+    {
+      "title": "Brahma Temple, Ajmer: architecture and visitor information",
+      "url": "https://www.incredibleindia.gov.in/en/rajasthan/ajmer/brahma-temple",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Brahma Temple, Pushkar, India: architectural photograph catalogue, circa1910",
+      "url": "https://marble.nd.edu/item/63aa7c56-973c-44ec-a384-97d49eb86cc1",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Hesburgh Libraries, University of Notre Dame"
+    },
+    {
+      "title": "Ajmer: Historical and Descriptive, Har Bilas Sarda, printed page 142",
+      "url": "https://ignca.gov.in/Asi_data/14910.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Historical account digitised by IGNCA; scanned page read directly"
+    },
+    {
+      "title": "Padma Purana, Srishti Khanda16: The acquisition of Gayatri",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-padma-purana/d/doc364136.html",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Wisdom Library, N. A. Deshpande's published translation"
+    },
+    {
+      "title": "Padma Purana, Srishti Khanda17: Savitri's curses and Gayatri's boons",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-padma-purana/d/doc364137.html",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Wisdom Library, N. A. Deshpande's published translation"
+    },
+    {
+      "title": "Brahma Temple: mapped building",
+      "url": "https://mapcarta.com/33973906",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap way438293492"
+    },
+    {
+      "title": "Pushkar Brahma Temple: named location and architectural description",
+      "url": "https://www.atlasobscura.com/places/pushkar-brahma-temple",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Atlas Obscura"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Opened state/national tourism, Notre Dame catalogue, primary Padma Purana translation and Sarda scan. Web PDF size limit required authorised download of public IGNCA14910.pdf; directly viewed embedded scan at PDF page190, printed142. Sarda distinguishes Varaha's preceding1727 paragraph from Brahma's1719/1809 paragraph. Do not mistake Vikrama1866 for1866CE. Repair inscription is historian-reported, not directly examined; no precise original foundation. National tourism incorrectly puts Adi Shankara in14th century; exclude. ASI88329 and Devasthan masterplan timed out, so indexed claims not treated as read. UC dissertation robot challenge respected. Old temple pin moved~522m west to actual named building; OSM and Atlas Obscura acquisition independence unproven, so approximate under D15. Remove erroneous Vaishnava tag from Brahma record; preserve stable slug and part-of relation. Existing Swayam Vyakta circuit membership remains a flagged later circuit-review issue, not endorsed by this place verification; no circuit edits or new Varaha record. No fixed access rules, prices, superlative tourism ranking or images added. Evidence: research/five-sites-thirunindravur-to-pushkar-brahma-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "Steps rise to a temple built with marble and stone. A pillared hall leads towards the sanctum with the four-headed Brahma image and Gayatri. The red shikhara and hamsa motif are prominent features. Incredible India describes silver coins bearing donors' names set into the marble surfaces; these are offerings accumulated at the shrine rather than evidence for its original construction date.",
+  "ritualsNote": "Rajasthan Tourism describes pilgrims bathing in Pushkar Lake before visiting the Brahma temple. Sacred bathing, temple worship and the livestock or cultural fair are related activities with different locations and arrangements. Confirm current access with temple staff; older claims about sanctum entry are not presented as universal current rules.",
+  "significance": "This is one of India's best-known dedicated Brahma temples. Its special standing is tied to the sacred lake and the Pushkar pilgrimage. It is not the world's only Brahma temple. Pushkar's separate Varaha shrine honours Vishnu and should not be conflated with this Brahma destination.",
+  "related": [
+    {
+      "siteSlug": "pushkar",
+      "relation": "part-of",
+      "note": "Temple on the Pushkar lake and town record."
+    }
+  ],
+  "rebuilding": "Sarda's account makes it inappropriate to describe the entire surviving temple as an unchanged fourteenth-century building. The precise scope of the 1719 repairs and 1809 rebuilding remains unestablished. Modern tourism attributions to a Ratlam ruler or Adi Shankara are not adopted as independently confirmed building phases.",
+  "variants": "The Puranic narrative, later local retellings and present buildings should be distinguished. The original foundation date is unestablished, while the medieval attribution and later repair accounts describe different historical layers. Savitri's nearby hill shrine is a separate destination from Gayatri's association with the Brahma sanctum."
+}

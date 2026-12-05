@@ -1,0 +1,153 @@
+{
+  "id": "martand-sun-temple",
+  "slug": "martand-sun-temple",
+  "name": "Martand Sun Temple",
+  "altNames": [
+    "Martand",
+    "Martanda (Sun Temple)",
+    "Mattan Sun Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "saura"
+  ],
+  "deities": [
+    "Surya (Martanda)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 165500529 (historic=ruins, linked to Wikidata Q6774201): centroid about 33.7456, 75.2203, with way 165500519 ('Surya Temple - Martanda Temple', tourism=attraction, same Wikidata link) beside it",
+      "Wikipedia infobox 33.74556, 75.22028 - about 7 m from the ruins centroid; Wikidata Q6774201's point lies within about 25 m"
+    ],
+    "state": "Jammu and Kashmir",
+    "city": "Mattan",
+    "district": "Anantnag",
+    "lat": 33.74556,
+    "lng": 75.22021,
+    "note": "The pin is the mapped ruins polygon, with the lead coordinate and the Wikidata point within 25 m (exact; the old pin moves 10 m). The living Martand Trith spring shrine in Mattan town - a separate place of worship with its own OSM node - lies about 2 km north-north-west, matching Stein's 1900 note that the sacred springs of the Martanda Tirtha lie 'about one mile to the N.W.'; the two must not be conflated."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Martand Sun Temple is a ruined eighth-century Surya temple on a lofty plateau - a karewa - above Mattan village near Anantnag, in the Kashmir valley of Jammu and Kashmir. Raised by the Karkota king Lalitaditya Muktapida and recorded in Kalhana's Rajatarangini, its colonnaded courtyard and triple-chambered limestone shrine form what modern scholarship counts the most striking surviving monument of ancient Kashmiri temple architecture. It is a protected archaeological site of the Archaeological Survey of India - a ruin visited for its grandeur and memory, not a living shrine: worship moved long ago to the spring tirtha in Mattan below.",
+  "legend": [
+    {
+      "text": "The springs at the foot of the plateau mark the spot where the sun was produced from the lifeless egg - martanda - that Aditi, wife of Kashyapa, bore as her thirteenth child; the village name Mattan itself descends from Martanda.",
+      "attributedTo": "Martandamahatmya, as summarised in M. A. Stein's 1900 translation of the Rajatarangini"
+    },
+    {
+      "text": "The temple is said to have been razed under Sultan Sikandar Shah Miri, 'the Idol-breaker' (1389-1413), on the urging of his minister Suhabhatta and the preacher Mir Muhammad Hamadani - a story modern historians treat cautiously, reading politics as much as zeal in the chronicle sources.",
+      "attributedTo": "Jonaraja's chronicle and later Persian accounts; tradition, with scholarly caution attached"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before the mid-8th century",
+        "text": "An earlier, smaller temple - probably that of Ranaditya - already stood on the site; its base was enveloped by Lalitaditya's larger platform, as excavation showed.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Mid-8th century",
+        "text": "Kalhana's Rajatarangini records that Lalitaditya Muktapida 'built the wonderful shrine of Martanda' with massive stone walls in a lofty enclosure; the architectural evidence and modern scholarship place the work in the middle of the eighth century, though Kak notes an older scholarly debate over the exact ascription.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      {
+        "era": "1389-1413 (attributed)",
+        "text": "Jonaraja lists Martand among the temples destroyed by Sultan Sikandar Shah Miri; historians debate the motive and the extent of the destruction, and later earthquakes added their own damage.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          0
+        ]
+      },
+      {
+        "era": "1848 to present",
+        "text": "The ruin was documented by Cunningham, Cole and later archaeologists, and the courtyard was excavated in the early twentieth century; it stands today as a centrally protected monument under the ASI's Srinagar Circle, open daily as a viewing monument.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          1,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "About 8 km from Anantnag town and roughly 60 km south-east of Srinagar; the plateau sits just south of Mattan village off the Srinagar-Anantnag road, with Srinagar (SXR) the nearest airport and Anantnag the nearest railhead. Open daily 06:00-19:00 as an ASI monument - viewing only; rituals are not held here.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/anantnag/martand-sun-temple"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Martand Sun Temple",
+      "url": "https://en.wikipedia.org/wiki/Martand_Sun_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (including its sourced summary of the scholarly caution about the destruction narrative)"
+    },
+    {
+      "title": "R. C. Kak, Ancient Monuments of Kashmir (1933): the Martand chapter",
+      "url": "https://web.archive.org/web/20140628064225/http://www.koausa.org/Monuments/Chapter5.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Rai Bahadur Daya Ram Sahni & Calcutta: D.B. Tapapee (via koausa.org, archived; the detailed architectural survey)"
+    },
+    {
+      "title": "M. A. Stein, Kalhana's Rajatarangini: A Chronicle of the Kings of Kasmir, Vol. I (1900)",
+      "url": "https://archive.org/download/kalhanas-rajatarangini-vol-1-translated-by-stein-s/Kalhana%27s%20Rajatarangini%20Vol%201%20Translated%20By%20Stein%20S_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Westminster: Archibald Constable (via Internet Archive; verse iv.192 with Stein's notes, the Martandamahatmya legend and the springs' location)"
+    },
+    {
+      "title": "Martand Sun Temple, Anantnag",
+      "url": "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/anantnag/martand-sun-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India: ASI site-of-national-importance status, visiting hours)"
+    },
+    {
+      "title": "ASI alphabetical list of protected monuments, Jammu & Kashmir (Srinagar Circle)",
+      "url": "https://web.archive.org/web/20120507130954/http://asi.nic.in/asi_monu_alphalist_jk.asp",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Archaeological Survey of India (archived list entry 'Martanda (Sun Temple), Ranbirpura'; live search pages exceeded fetch limits, disclosed)"
+    },
+    {
+      "title": "OpenStreetMap: Martand ruins (ways 165500519 and 165500529)",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=75.2100,33.7380,75.2300,33.7550",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    },
+    {
+      "title": "Wikidata item Q6774201 (Martand Sun Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6774201.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's single lead source is replaced by three layers: primary (Stein's 1900 Rajatarangini translation opened in full text - verse iv.192 with the notes carrying the Lalitaditya attribution, the martanda-anda legend, the springs' north-west location and the name's descent to Mattan; Kak's 1933 architectural survey via its archived chapter), official (Incredible India's monument page with ASI status and hours; the ASI's archived J&K protected-monument list naming 'Martanda (Sun Temple), Ranbirpura'), and the lead article for the modern scholarly caution about the iconoclasm narrative. The monument framing is made explicit - no rituals or festivals are asserted for a ruin, and the living spring shrine 2 km away is identified as distinct (its own OSM node verified). The unsupported 'Pandou Laidan' altName is dropped and the rebuilding note on the unverified 2024 conservation is deleted. Coordinates: the mapped ruins polygon with the lead and Wikidata points within 25 m (exact); the old pin moves 10 m. Failed fetches recorded: two asi.nic.in endpoints (payload too large / PDF unsupported) - the archived alphabetic list was used instead; Nominatim/Overpass unreachable as briefed.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Kak's survey describes a rectangular courtyard 220 by 142 feet enclosed by a colonnaded peristyle - the largest in Kashmir - of eighty-four columns (seventy round and fluted, ten square, and four porch pillars), a number sacred to the sun. The western gateway matches the shrine in width; the shrine itself, sixty-three feet long with walls nine feet thick, runs through three chambers - open ardhamandapa, antarala and plain garbhagriha - under a two-tiered pyramidal roof that once rose about seventy-five feet. The reliefs show Ganga and Yamuna, a three-faced Vishnu, and Aruna with Surya's seven horses, in a Kashmiri idiom drawing on Gandharan, Gupta and Syrian-Byzantine forms.",
+  "significance": "The most imposing ruin of Hindu-period Kashmir and the culmination of the valley's temple style; a site of deep memory for Kashmiri Pandits, though worship long ago moved to the spring shrine in Mattan below the plateau.",
+  "variants": "The arcade is eighty-four fluted columns per Kak's architectural survey - not the '84 smaller shrines' of some derivative accounts. The stone is grey limestone per Kak and the architectural literature, against 'black stone' in one official summary. The shrine is a single axial sanctum through three chambers, not 'triple sanctuaries'; two small detached shrines flank the entrance court per Stein. The distance from Anantnag is '5 miles' in Kak's day and about 8 km by modern roads. Stein's own 1900 coordinates err by about 6 km in longitude (period survey error) while his description matches the site exactly. The altName 'Pandou Laidan' from the seed appears in no opened source and is dropped; 'Mattan Sun Temple' is retained with the caution that it must not be confused with the living spring shrine of the Martanda Tirtha in Mattan town 2 km north-west, which is a distinct place of worship. A reported 2024 conservation start rests on an unopened news citation and is not asserted."
+}

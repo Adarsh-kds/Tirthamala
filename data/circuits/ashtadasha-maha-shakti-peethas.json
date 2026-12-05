@@ -1,0 +1,171 @@
+{
+  "id": "ashtadasha-maha-shakti-peethas",
+  "slug": "ashtadasha-maha-shakti-peethas",
+  "name": "The 18 Maha Shakti Peethas",
+  "altNames": [
+    "Ashtadasha Shakti Peetha",
+    "Eighteen Maha Shakti Peethas"
+  ],
+  "traditions": [
+    "shakta"
+  ],
+  "kind": "traditional",
+  "ordered": true,
+  "description": "The eighteen principal sanctuaries of the Goddess enumerated in the Sanskrit Ashtadasha Shakti Peetha Stotram, traditionally ascribed to Adi Shankaracharya, ordered 1 to 18 after the hymn's verses.",
+  "members": [
+    {
+      "siteSlug": "shankari-devi-trincomalee",
+      "order": 1,
+      "role": "standard",
+      "note": "Verse 1: 'Lankayam Shankari Devi' — identified at Trincomalee (Koneswaram precinct), Sri Lanka, whose original shrine was destroyed in the seventeenth century."
+    },
+    {
+      "siteSlug": "kamakshi-kanchipuram",
+      "order": 2,
+      "role": "standard",
+      "note": "Verse 2: 'Kamakshi Kanchikapure' — Kanchipuram, Tamil Nadu."
+    },
+    {
+      "siteSlug": "shrinkhala-devi-pandua",
+      "order": 3,
+      "role": "claimant",
+      "note": "Verse 3: 'Pradyumne Shrinkhala Devi' — contested between historic Pandua in Hooghly (West Bengal), Chotila (Gujarat) and Sringeri claims."
+    },
+    {
+      "siteSlug": "chamundeshwari-mysuru",
+      "order": 4,
+      "role": "standard",
+      "note": "Verse 4: 'Chamundi Kraunchapattane' — Chamundi Hill, Mysuru, Karnataka."
+    },
+    {
+      "siteSlug": "jogulamba-alampur",
+      "order": 5,
+      "role": "standard",
+      "note": "Verse 5: 'Alampure Jogulamba' — Alampur, Jogulamba Gadwal district, Telangana."
+    },
+    {
+      "siteSlug": "bhramaramba-srisailam",
+      "order": 6,
+      "role": "standard",
+      "note": "Verse 6: 'Srishaile Bhramarambika' — Srisailam, Andhra Pradesh."
+    },
+    {
+      "siteSlug": "mahalakshmi-kolhapur",
+      "order": 7,
+      "role": "standard",
+      "note": "Verse 7: 'Kolhapure Mahalakshmi' — Kolhapur, Maharashtra."
+    },
+    {
+      "siteSlug": "ekaveera-mahur",
+      "order": 8,
+      "role": "standard",
+      "note": "Verse 8: 'Mahurye Ekavirika' — Mahur (Renuka/Ekaveera), Nanded district, Maharashtra."
+    },
+    {
+      "siteSlug": "harsiddhi-ujjain",
+      "order": 9,
+      "role": "claimant",
+      "note": "Verse 9: 'Ujjayinyam Mahakali' — contested in Ujjain between Harsiddhi Mata and Gadkalika / Mahakali shrines."
+    },
+    {
+      "siteSlug": "puruhutika-pithapuram",
+      "order": 10,
+      "role": "standard",
+      "note": "Verse 10: 'Pithikyam Puruhutika' — Pithapuram, Kakinada district, Andhra Pradesh."
+    },
+    {
+      "siteSlug": "biraja-temple-jajpur",
+      "order": 11,
+      "role": "standard",
+      "note": "Verse 11: 'Odhyayam Girijadevi' — Biraja (Girija/Viraja) at Jajpur, Odisha."
+    },
+    {
+      "siteSlug": "manikyamba-draksharamam",
+      "order": 12,
+      "role": "standard",
+      "note": "Verse 12: 'Manikya Dakshavatake' — Draksharamam, Konaseema district, Andhra Pradesh."
+    },
+    {
+      "siteSlug": "kamakhya-temple",
+      "order": 13,
+      "role": "standard",
+      "note": "Verse 13: 'Harikshetre Kamarupa' — Kamakhya on Nilachal Hill, Guwahati, Assam."
+    },
+    {
+      "siteSlug": "madhaveshwari-alopi-prayagraj",
+      "order": 14,
+      "role": "claimant",
+      "note": "Verse 14: 'Prayage Madhaveshwari' — claimed at Prayagraj by both Alopi Devi and Lalita Devi (alongside Kalyani Devi)."
+    },
+    {
+      "siteSlug": "jwalamukhi-temple",
+      "order": 15,
+      "role": "standard",
+      "note": "Verse 15: 'Jwalayam Vaishnavi Devi' — Jwalamukhi, Kangra district, Himachal Pradesh."
+    },
+    {
+      "siteSlug": "mangala-gauri-gaya",
+      "order": 16,
+      "role": "standard",
+      "note": "Verse 16: 'Gaya Mangalyagaurika' — Mangala Gauri, Gaya, Bihar."
+    },
+    {
+      "siteSlug": "vishalakshi-varanasi",
+      "order": 17,
+      "role": "standard",
+      "note": "Verse 17: 'Varanasyam Vishalakshi' — Mir Ghat, Varanasi, Uttar Pradesh."
+    },
+    {
+      "siteSlug": "sharada-peeth-neelum",
+      "order": 18,
+      "role": "standard",
+      "note": "Verse 18: 'Kashmireshu Saraswati' — Sharada Peeth at Sharda in the Neelum Valley."
+    }
+  ],
+  "countInTradition": 18,
+  "variantsNote": "While the Sanskrit stotra text fixes the eighteen place-and-goddess pairs in order, several modern temple identifications remain genuinely contested across regional traditions: (1) 'Pradyumne Shrinkhala Devi' (verse 3) has no intact living temple at Pandua in Hooghly (where a medieval shrine once stood beside the Bari Masjid/minar site) and is alternatively claimed at Sringeri or Chotila; (2) 'Ujjayinyam Mahakali' (verse 9) is identified variously with Ujjain's Harsiddhi Mata temple or its Gadkalika/Mahakali shrines; (3) 'Prayage Madhaveshwari' (verse 14) is claimed in Prayagraj by Alopi Devi, Lalita Devi and Kalyani Devi; and (4) 'Lankayam Shankari Devi' (verse 1) lost its historic Trincomalee shrine in 1624, with modern worship continuing at the Koneswaram-Shankari complex. Because three of the eighteen slots carry `claimant` roles, this circuit is marked `disputed`.",
+  "sources": [
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "D. C. Sircar, The Śākta Pīṭhas (JRASB Letters Vol. XIV, 1948, full text)",
+      "url": "https://ia601901.us.archive.org/31/items/TheSaktaPithasDCSirkar/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Royal Asiatic Society of Bengal / Internet Archive"
+    },
+    {
+      "title": "Kamakhya Temple",
+      "url": "https://kamrupmetro.assam.gov.in/tourist-place-detail/218",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kamrup Metropolitan District, Government of Assam"
+    },
+    {
+      "title": "Vishalakshi Temple, Varanasi",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/vishalakshi-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Places of Interest (Alopi Devi and Lalita Devi, Prayagraj)",
+      "url": "https://prayagraj.nic.in/top-attractions/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Prayagraj District, Government of Uttar Pradesh"
+    }
+  ],
+  "verification": {
+    "status": "disputed",
+    "notes": "Verified all eighteen stotra verses verbatim against the opened Sanskrit text of the Ashtadasha Shakti Peetha Stotram ('Lankayam Shankari Devi...' through 'Kashmireshu Saraswati', catalogued as traditional), D. C. Sircar's critical study The Sakta Pithas (1948), and official district and Incredible India pages, alongside all eighteen researched member records (fifteen verified, three disputed). Marked `disputed` because three stotra slots (Pradyumna/Shrinkhala, Ujjayini/Mahakali, Prayaga/Madhaveshwari) have contested on-the-ground shrine identifications (`role: claimant`).",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Alongside the longer Tantric and Puranic catalogues of fifty-one or one hundred and eight Shakti Peethas, a concise Sanskrit devotional hymn — beginning 'Lankayam Shankari Devi Kamakshi Kanchikapure' and traditionally ascribed to Adi Shankaracharya — gained wide liturgical currency, especially in peninsular and western India. Its nine couplets invoke eighteen regional goddess seats stretching from Lanka, Kanchipuram, Mysuru, Alampur, Srisailam, Kolhapur, Mahur, Pithapuram and Draksharamam across the south and Deccan, to Ujjain, Jajpur (Odra), Kamakhya, Prayaga, Jwalamukhi, Gaya, Varanasi and Sharada in Kashmir across central, eastern and northern South Asia.",
+  "significance": "Recited in daily Shakta devotion and inscribed on temple walls at major Deccan and Andhra shrines (such as Alampur Jogulamba, Srisailam Bhramaramba, Pithapuram Puruhutika and Draksharamam Manikyamba), the eighteen-peetha canon bridges Sri Vidya, Puranic Sati-pitha tradition and regional gramadevata/kuladevata worship."
+}

@@ -1,0 +1,154 @@
+{
+  "id": "thiruvellarai-pundarikakshan",
+  "slug": "thiruvellarai-pundarikakshan",
+  "name": "Pundarikakshan Perumal Temple, Thiruvellarai",
+  "altNames": [
+    "Thiruvellarai",
+    "Tiruvellarai",
+    "Thiruvellarai Temple",
+    "Pundarikaksha Perumal Temple",
+    "Surya Narayanan"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Pundarikakshan (Pundarikaksha Perumal, Vishnu, standing, east-facing)",
+    "Pankajavalli Thayar (Shenbagavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 390064431 'Sri Pundarikaksha Perumal Koil (Thiruvellarai)' (the mapped Vaishnava place_of_worship wall, extent 10.95484-10.95650 N, 78.66680-78.66836 E): the record's pin sits inside the mapped footprint - the pin is KEPT and now justified by the feature",
+      "TN Temples Project map link 10.955381, 78.667976 - about 75 m from the pin, agreeing closely",
+      "The Wikipedia infobox value 10.956000, 78.667694 - about 78 m away, the third independent witness; the three agree within about 80 m"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvellarai",
+    "district": "Tiruchirappalli",
+    "lat": 10.95569,
+    "lng": 78.66783,
+    "note": "Exact: the seed's 'exact' class - which had rested on lead-only witnesses - is now justified honestly by the mapped temple feature containing the pin, with two further independent temple-level witnesses within 80 m. The pin does not move. The seed's GeoNames village point is superseded by the mapped feature (and the seed's GeoNames entry not re-opened). The taluk note stands as it was: Manachanallur is per the GeoNames administrative record, not confirmed by an official source - disclosed. Separations a validation script asserts: about 10.6 km from the srirangam-ranganathaswamy pin and about 9.6 km from the uthamarkoil pin - both far beyond the 1 km band."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Divya Desam on a white-rock hillock - vellarai means 'white rock' - about 20-27 km north of Tiruchirappalli, where Vishnu is worshipped standing as Pundarikakshan with Pankajavalli (Shenbagavalli) Thayar. Sung by two Alvars - Periyalvar (eleven verses, including the eighth decad of his Thirumozhi) and Thirumangai Alvar (thirteen verses, including the Periya Thirumozhi 5.3 decad whose every verse closes 'He stands at sacred Vellarai') - it preserves Pallava rock-cut caves, a fort-like granite enclosure, twin solar entrances and a rare swastika-shaped temple tank, and is traditionally held older than Srirangam itself.",
+  "legend": [
+    {
+      "text": "King Sibi Chakravarti chased a white boar into a hole in the rock; on the sage Markandeya's advice he poured milk into it, and Vishnu appeared. Asked to bring 3,700 Vaishnava families from the north to build and serve the temple, the king found on arrival that one had died on the way - and Vishnu himself, incognito among the Vaishnavas, made up the number.",
+      "attributedTo": "The sthala puranam, as told in the published temple accounts (the lead article, Dinamalar and the TN Temples Project)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar corpus",
+        "text": "Two Alvars sang the shrine, verified from the opened e-texts with the spelling discovery that settles it - the name is வெள்ளறை with the strong retroflex ற, the form earlier variant searches had missed. Thirumangai Alvar: the Periya Thirumozhi 5.3 decad, ten verses each ending 'He stands at sacred Vellarai' (the verb matching the standing deity), plus verse 10.1.4 and one mention in each of his two Tirumadals - thirteen verses. Periyalvar: the eighth decad of his Thirumozhi, ten verses with the refrain 'Vellarai's standing Lord', plus one further verse - eleven. The twenty-four verses match the eleven-and-thirteen figures the listings carry.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "8th-9th century CE",
+        "text": "Two rock-cut caves in the temple's southern part carry three Pallava inscriptions - two of Nandivarman II (732-796) and one of Dantivarman (796-847) - with the temple's completion credited to Dantivarman's reign; Pallava panels of Narasimha and Varaha survive. The field account instead attributes the second cave to Raja Raja Chola I - the divergence disclosed, no inscription opened here.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Chola to Vijayanagara",
+        "text": "A Chola inscription of Parantaka I records an endowment to the Krishna and Rukmini shrines; later Pandyas, Hoysalas and Vijayanagara kings added to the temple, and flood damage was repaired by a merchant around 1262-63 (the whole dynasty layer per the lead account alone). The swastika-shaped tank was built by Kamban Araiyan under Dantivarman - 800 CE per the lead, 805 per the field account - and is maintained by the Tamil Nadu Department of Archaeology (lead-level).",
+        "confidence": "probable",
+        "sources": [
+          5,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Chithirai chariot festival with its community feast (March-April)",
+    "The Panguni Brahmmotsavam on Tiruvonam",
+    "The Aavani Srijayanthi procession and Gajendra Moksham"
+  ],
+  "visiting": {
+    "howToReach": "About 20-27 km from Tiruchirappalli on the Thuraiyur road via Mannachanallur, with frequent buses from Tiruchi's Chathiram bus stand; Trichy is the railhead and airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; the decad 5.3 read in the Tamil - ten verses, every one ending 'Thiruvellarai's standing Lord', the spelling வெள்ளறை that settles the corpus search)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (verse 10.1.4 read in the Tamil - the further Vellarai reference)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (Thirumangai's Tirumadals)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the Siriya Thirumadal's 'Vellarai' in its desam enumeration, and the Periya Thirumadal's 'within Vellarai, upon the stone tomb' - read in the Tamil)"
+    },
+    {
+      "title": "Periyalvar's Thirumozhi (verses 1-473)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the eighth decad read in the Tamil - ten verses with the 'Vellarai's standing Lord' refrain, plus one further verse: Periyalvar's eleven)"
+    },
+    {
+      "title": "Pundarikaksha Perumal, Tiruvellarai, Tiruchirappalli",
+      "url": "https://tntemplesproject.in/2018/12/23/pundarikaksha-perumal-tiruvellarai-tiruchirappalli/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (promoted from the seed's lead type: a substantive field account - the caves with the second-cave Chola attribution, the tank of 805, the older-than-Srirangam claim, the Sibi tradition, the echoing pillars, the map-link coordinate)"
+    },
+    {
+      "title": "Pundarikakshan Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Pundarikakshan_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Pallava inscriptions with their reign dates, the Parantaka endowment and the dynastic layer, the swastika tank of Kamban Araiyan with the 800 CE date, the 3,700-Vaishnavas telling, the steps' Gita symbolism, the one-visit-equals-108 saying, the coordinate witness)"
+    },
+    {
+      "title": "Sri Pundarikakshan temple (Dinamalar page 182)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=182",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the steps symbolism with the five-elements addition, the legend, the festivals, the timings)"
+    },
+    {
+      "title": "OpenStreetMap way 390064431: Sri Pundarikaksha Perumal Koil (Thiruvellarai)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/390064431",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple wall whose footprint contains the record's pin)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's two stated needs - a primary source and a second independent coordinate source - are met and exceeded: four opened Project Madurai corpus files settle the Alvar evidence with the retroflex-spelling discovery (twenty-four verified verses across two Alvars, the decad read in the Tamil with its standing-Lord refrain), and the coordinate question closes with the mapped OSM temple wall containing the pin plus two independent witnesses within 80 m - so the seed's 'exact' class, which had rested on lead-only agreements, is now justified on the proper basis with the pin unmoved. The famous two-flights steps telling is honestly excluded (in no opened source), as are the mother-temple phrasing and the swan tank; the elder-than-Srirangam claim is carried in the sources' own 'older' wording with the sibling record unaffected. The dynastic layer stays probable at lead level with the cave-attribution divergence disclosed. The srirangam and uthamarkoil separations (10.6 and 9.6 km) are asserted and held.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The sanctum of the standing, east-facing Pundarikakshan rises on a fifteen-metre artificial hill within rectangular granite walls enclosing eight shrines and six of seven water bodies; the Vimalaakkruthi vimana crowns it and the rajagopuram stays unfinished. Two six-monthly entrances - the Uttarayana and Dakshinayana gates, keyed to the sun's course - lead toward the sanctum, and the steps to it are said to represent the eighteen chapters of the Bhagavad Gita, then the four Vedas, then (in Dinamalar's telling) the five elements. The swastika-shaped tank with its four 51-step gateways lies south-west, and the pillar sculptures of Krishna are counted among the earliest known in Tamil Nadu.",
+  "significance": "A Divya Desam sung by two Alvars - Periyalvar's eleven verses and Thirumangai's thirteen - and traditionally held OLDER than the Srirangam temple, so that one visit here is said to equal visiting all 108 Desams (the Srirangam record of this atlas makes no counter-claim; the two stand distinct). Vedanta Desika revered the shrine in his Hamsa Sandesam, and the acharyas Uyyakondar and Engalazhwan were born here.",
+  "ritualsNote": "The temple keeps hours of roughly 07:00-13:15 and 15:30-20:00, with verses recited twice before the echoing pillars.",
+  "variants": "THE SPELLING FINDING: the e-text form is வெள்ளறை with the strong retroflex ற (வெள்ளரை once, in the Siriya Thirumadal) - the form that earlier variant searches missed, and the key to the corpus verification. The verse counts are now e-text-verified: Thirumangai thirteen (the 5.3 decad, 10.1.4, and the two Madals) and Periyalvar eleven (the Thirumozhi's eighth decad plus one) - matching the listings' eleven-and-thirteen figures. NOT VERIFIED in any opened source and not carried: the famous 'two flights of eighteen steps, one white and one black, with ascent rules' telling (the opened symbolism is simply eighteen steps for the Gita's chapters, four for the Vedas, five for the elements); the 'MOTHER of Srirangam' phrasing (the sources say 'older than Srirangam', and this record uses exactly that); and a swan-shaped tank (the tank is swastika-shaped). The tank's date varies (800 CE per the lead against 805 per the field account); the second cave's attribution varies (Pallava per the lead's inscription reading against Raja Raja Chola I per the field account) - both divergences disclosed. ASI protection status is unverified (the tank's Tamil Nadu Archaeology Department maintenance is lead-level). No 'Periyalvar 4.3' decad numbering is asserted - the e-text verifies only 'the eighth decad of his Thirumozhi'. Name variants: Thiruvellarai / Tiruvellarai / Tiruvallarai (GeoNames); Pundarikakshan / Pundarikaksha; Pankajavalli / Shenbagavalli / Pangaya Chelvi; Surya Narayanan and Sveta Varaha Kshetram (traditional glosses). Failed fetches: none this pass."
+}

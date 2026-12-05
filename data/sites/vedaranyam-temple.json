@@ -1,0 +1,154 @@
+{
+  "id": "vedaranyam-temple",
+  "slug": "vedaranyam-temple",
+  "name": "Vedaranyeswarar Temple, Vedaranyam",
+  "altNames": [
+    "Tirumaraikadu",
+    "Thirumaraikadu",
+    "Thirumaraikadar Temple",
+    "Vedaranyeswarar Temple",
+    "Vedaranyeswaraswamy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Vedaranyeswarar)",
+    "Parvati (Vedanayaki, also called Veena Vadavidushi)",
+    "Tyagaraja (Bhuvani Vidangar, Sapta Vidanga)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 154235617 (Maraikkadar Kovil / Vedaranyam Temple, mapped temple polygon; centroid)",
+      "TN Temples Project listing (10.375056, 79.850425; about 30 m from the polygon)",
+      "Institut Francais de Pondichery gazetteer: 10 deg 22 min N, 79 deg 51 min E (a degree-minute rounding of the same point)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Vedaranyam",
+    "district": "Nagapattinam",
+    "lat": 10.37519,
+    "lng": 79.8502,
+    "note": "The pin is the mapped temple polygon. The seed's second witness (Wikipedia 10.367, 79.85, about 900 m south) is superseded: that figure is the IFP gazetteer's degree-minute value (10 deg 22 min N), which rounds the temple's own position and was never an independent survey point. The temple tank adjoins the complex; the Mapcarta memorial note in the seed was misleading."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Vedaranyeswarar or Thirumaraikadar temple at Vedaranyam (Tirumaraikadu, 'forest of the Vedas') on the coast of Nagapattinam district is a Paadal Petra Sthalam sung by Sambandar, Appar and Sundarar and the seventh of the Sapta Vidanga shrines, whose processional Tyagaraja is Bhuvani Vidangar, said to dance the Hamsapadha natanam. Its famously closed doors that opened to Appar's hymn and closed to Sambandar's are re-enacted in the Masi Magam festival.",
+  "legend": [
+    {
+      "text": "The four Vedas are said to have worshipped Shiva here in the form of deer in this forest, giving the place its name, Vedaranyam or Tirumaraikadu, 'forest of the Vedas'; the temple's doors are said to have stayed shut for long until Appar's hymn opened them, closing again when Sambandar sang, the event the Masi festival re-enacts.",
+      "attributedTo": "Local Shaiva and Nayanar hagiographic tradition, as reported by the TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "In the Sapta Vidanga tradition the seven Vidanga images of Shiva reached King Muchukunda from Indra; the image installed here is Bhuvani Vidangar, whose dance is the Hamsapadha natanam, graceful as a swan.",
+      "attributedTo": "Sapta Vidanga tradition, per the TN Temples Project's list of the seven shrines"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola period (9th to 11th centuries)",
+        "text": "The Institut Francais de Pondichery lists the temple's epigraphic corpus as ARE 1904 numbers 415-503, about 89 inscriptions. The TN Temples Project records consecration patronage from Aditya I after the Tiruppurambiyam settlement, with later records of Parantaka; grants of Rajaraja I, Rajendra I and Kulottunga I appear in temple accounts whose inscription texts were not opened, so royal attributions stay probable.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "era": "Later patronage",
+        "text": "Templenet records Nayak-era and Maratha patronage among the inscriptions, and Paranjothi Munivar, the author of the Tiruvilaiyadal Puranam, is counted a son of this town. The temple is administered today by the HR&CE department (TM014589, Arulmigu Vedaranyeswaraswamy Temple).",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Masi Magam Brahmotsavam, twenty-nine days, with the re-enacted opening of the doors, the Lord's procession to the sea on the Magam star day and the procession of the 63 Nayanars",
+    "Aadi Pooram, ten days, dedicated to the goddess",
+    "Skanda Sashti",
+    "Pradosham observances with large crowds"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the commonly recommended window on this coast.",
+    "howToReach": "Vedaranyam sits on the Nagapattinam coast, about 45 km from Nagapattinam and 35 km from Thiruthuraipoondi by road, with buses from Thanjavur as well; guides list a town railway station while the town article reports the 1919 branch line discontinued, so rail should be confirmed locally. Tiruchirappalli is the nearest airport (about 135 km).",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14589"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Vedaranyeswaraswamy Temple, Vedaranyam (HR&CE, TM014589)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14589",
+      "type": "official",
+      "accessed": "2026-11-23",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "IFP Digital Tevaram: Maraikkaadu, stalam 230 (gazetteer and patikams)",
+      "url": "https://www.ifpindia.org/digitaldb/site/digital_tevaram/U_TEV/ALPH_230.HTM",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "Institut Francais de Pondichery"
+    },
+    {
+      "title": "Vedaranyeswarar, Vedaranyam, Nagapattinam",
+      "url": "https://tntemplesproject.in/2014/12/06/vedaranyeswarar-vedaranyam-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Sapta Vitanga sthalams: maragatha lingam and Muchukunda Chakravarti",
+      "url": "https://tntemplesproject.in/2020/05/03/sapta-vitanga-sthalams-maragatha-lingam-and-muchukunda-chakravarti/",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Thiru Marai Kadar Temple, Vedaranyam",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=515",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Vedaranyam Shivastalam (Templenet)",
+      "url": "http://www.templenet.com/Tamilnadu/s229.html",
+      "type": "secondary",
+      "accessed": "2026-11-23",
+      "publisher": "Templenet"
+    },
+    {
+      "title": "OpenStreetMap way 154235617 (Maraikkadar Kovil / Vedaranyam Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/154235617",
+      "type": "primary",
+      "accessed": "2026-11-23",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Vedaranyeswarar Temple / Vedaranyam",
+      "url": "https://en.wikipedia.org/wiki/Vedaranyeswarar_Temple",
+      "type": "lead",
+      "accessed": "2026-11-23",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from HR&CE (TM014589 temple page opened; history/inscription subpages render JS-empty, recorded), the IFP Digital Tevaram stalam 230 page (primary, opened; KT125, Maraikkaadu, gazetteer coordinates and patikam listing), TNTP (temple page + the Sapta Vidanga list page, both opened; the seven and their Vidangar names and dances re-confirmed against the batch-20 settlement), Dinamalar (opened; festival text verbatim checked), Templenet and OSM. CORPUS: verse-level through IFP (Sambandar 4 decads, Appar 5, Sundarar 1; an apocryphal velli pattu is listed separately); the 'sung in all seven Thirumurais' seed claim is now substantiated by IFP book numbering with the 'only temple' uniqueness left unasserted; Dinamalar's singer-field omission of Appar recorded in variants. The doors legend is kept at the Appar-opened/Sambandar-closed level the opened pages state; specific decad names seen in one agent account were not verbatim on the opened English page and are not written. COORDINATES: exact at the mapped temple polygon (OSM way 154235617), TNTP 30 m away; the seed's Wikipedia witness is superseded and explained in the note as the IFP degree-minute rounding. Consort name corrected to Vedanayaki / Veena Vadavidushi. Royal grant attributions stay probable (no epigraphic text opened; ARE 1904 415-503 corpus via IFP). Rail-access dispute hedged in visiting.",
+    "lastChecked": "2026-11-23"
+  },
+  "architecture": "A Dravidian complex of three prakarams with five-tiered gopurams on the east and west and the Manikarnika tank at the west entrance. The east-facing granite lingam is worshipped alongside a maragatham (emerald) lingam at the Thyagesar shrine twice daily; images of the 63 Nayanars and ten later saints stand in the corridors, the Navagrahas sit in a single row, and the wall sculpture behind the sanctum shows the divine wedding, with a Saraswati figure unusually without her veena and yaali pillars whose balls are said to roll.",
+  "rebuilding": "The stone structure belongs to the Chola building centuries with the Nayak and Maratha patronage recorded by Templenet; no dated later rebuilding appears in the opened sources. The town's 1930 salt satyagraha, led by C. Rajagopalachari from Tiruchirappalli to this coast, is commemorated by a memorial in the town.",
+  "significance": "The 125th Paadal Petra Sthalam south of the Kaveri (KT125 in the IFP numbering). Corpus verified at verse level through the IFP Digital Tevaram: Sambandar has four decads here, Appar five and Sundarar one, so hymns addressed to Tirumaraikadu indeed span all seven books of the Tevaram; Dinamalar's singer field omits Appar, which its own festival text contradicts, and the oft-repeated claim that this is the only temple so honoured is left unasserted. The temple is the seventh Sapta Vidanga shrine (Bhuvani Vidangar, Hamsapadha natanam), the settled seven being Tiruvarur, Tirunallar, Nagapattinam, Tirukkaravasal, Tirukkuvalai, Tiruvaimur and Vedaranyam. Deva Bhakta Sabha is counted the twelfth of the sixteen Shiva sabhas by Dinamalar.",
+  "ritualsNote": "Twice-daily puja at the maragatham lingam of the Thyagesar shrine; sea baths at Thai, Aadi and Mahalaya amavasya and the Mahodaya snanam are the town's ritual calendar around the temple.",
+  "variants": "The inscription count is 88 in one temple account against about 89 in the IFP ARE listing. Dinamalar's 'Singers' field names only Sundarar and Sambandar, against the IFP corpus that gives Appar five decads. The consort's name appears as Vedanayaki in Tamil usage and Veena Vadavidushi in Sanskrit renderings. Rail access is disputed between guides and the town article (branch line reportedly discontinued)."
+}

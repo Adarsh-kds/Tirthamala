@@ -1,0 +1,153 @@
+{
+  "id": "meenakshi-sundareswarar-madurai",
+  "slug": "meenakshi-sundareswarar-madurai",
+  "name": "Meenakshi Sundareswarar Temple, Madurai",
+  "altNames": [
+    "Meenakshi Amman Temple",
+    "Meenakshi Temple",
+    "Meenakshi Sundareshwarar Temple",
+    "Arulmigu Meenakshi Sundareswarar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Meenakshi",
+    "Shiva (Sundareswarar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox for Meenakshi Temple (9°55′11″N 78°07′10″E)",
+      "findlatitudeandlongitude.com geocoder entry for Meenakshi Temple, Madurai (9.919466, 78.119026)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Madurai",
+    "district": "Madurai",
+    "lat": 9.9195,
+    "lng": 78.1192,
+    "altitudeM": 144
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Meenakshi Sundareswarar Temple lies on the south bank of the Vaigai in the old city of Madurai, Tamil Nadu, and is dedicated to the goddess Meenakshi and to Shiva as Sundareswarar. Its present form, with fourteen gateway towers and a large pillared complex, comes mainly from the Nayak period of the sixteenth and seventeenth centuries.",
+  "legend": [
+    {
+      "text": "According to the Thiruvilaiyadal Puranam, a text dated by published accounts to the sixteenth century, the Pandya king Malayadhwaja and his queen Kanchanamalai performed a sacrifice to obtain a son. A girl with three breasts appeared from the fire. It was foretold that the extra breast would vanish when she met her husband, and it did so when she met Shiva, who had come to Madurai as Sundareswarar. She was recognised as Meenakshi, an incarnation of Parvati, and the two were married in a great ceremony attended by gods and other beings. The temple commemorates this marriage.",
+      "attributedTo": "Thiruvilaiyadal Puranam, as summarised in published accounts of the temple"
+    },
+    {
+      "text": "Local tradition says that the god Indra found a lingam at this place, which made the site holy and led to a temple being raised over it.",
+      "attributedTo": "Local tradition, as recorded by Incredible India (Ministry of Tourism)"
+    },
+    {
+      "text": "The Sundareswarar shrine is counted as the Velli Ambalam, the silver hall, one of the five sabhas where Shiva is believed to have danced. Its image of Nataraja is shown with the right leg raised, in reverse of the usual pose, which the tourism authority notes as unusual.",
+      "attributedTo": "Pancha Sabhai tradition of Tamil Shaivism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early and Pandya periods",
+        "text": "Britannica says the temple is said to date originally to about the fourth century CE, while another summary notes references to it in early Tamil texts from about the sixth century. The Pandya king Sadayavarman Kulasekaran I, in the years around 1190 to 1216, is credited by published accounts with a gateway tower at the entrance of the Sundareswarar shrine. These early dates come from secondary summaries, and the pre-Pandya origin is a matter of tradition.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Early 14th century",
+        "text": "The temple was attacked in the raid of Malik Kafur, dated 1310 by the tourism authority and 1311 in another account, and its wealth was looted. Devotees restored the sanctuary, and the tourism authority describes the temple murals as saved in the fourteenth century after the attack.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "14th century",
+        "text": "After Madurai passed to the Vijayanagara empire, the prince Kumara Kampana is reported to have rebuilt the temple, around 1378.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "16th and 17th centuries (Nayak period)",
+        "text": "Britannica states that the temple took its present form in the sixteenth and seventeenth centuries. Vishwanatha Nayak, who ruled from 1529 to 1564, is credited with expanding the complex, and his minister Ariyanatha Mudaliar with supervising the thousand-pillar hall, dated about 1569 by two sources. Tirumala Nayak, a later Nayak ruler, is credited by published accounts with adding further halls.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chithirai Thiruvizha, including the Meenakshi Thirukalyanam (celestial wedding) and the temple-car procession; sources place it in Chithirai, between March and May",
+    "Teppa Thiruvizha, when the images are floated across the Potramarai Kulam",
+    "Avani Moola Utsavam, devoted to the sacred acts of Sundareswarar",
+    "Navaratri, when the goddess is displayed in nine forms",
+    "Weekly Friday evening swing ceremony (unjal)"
+  ],
+  "visiting": {
+    "bestSeason": "November to February, when temperatures are milder. The April festival is the most crowded time.",
+    "closedSeason": "The temple is open through the year.",
+    "howToReach": "The temple is in the centre of Madurai, which has an airport, a major railway junction and road links across Tamil Nadu. The temple-car processions circle the four streets around the complex."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Meenakshi Amman Temple",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/meenakshi-amman-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India (Incredible India)"
+    },
+    {
+      "title": "Meenakshi Amman Temple",
+      "url": "https://www.britannica.com/topic/Meenaskshi-Amman-Temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Meenakshi Temple",
+      "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Meenakshi Temple Madurai: History, Architecture and Dravidian Heritage",
+      "url": "https://anantamias.com/meenakshi-temple/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Anantam IAS"
+    },
+    {
+      "title": "Meenakshi Temple, Madurai coordinates",
+      "url": "https://www.findlatitudeandlongitude.com/l/meenakshi+temple,+madurai/1072480/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "findlatitudeandlongitude.com"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: Incredible India confirms Indra's lingam, Malik Kafur 1310, mural restoration, reversed Nataraja pose, 14 gopurams, musical pillars; Britannica confirms 4th century tradition, 16th to 17th century form, 14 gopuras, 52 m south tower, 985 pillars; Wikipedia and the study guide confirm the dates, dimensions, consecrations and 1,500 figures. Coordinates 9.919466, 78.119026 (geocoder) and the Wikipedia infobox agree. Corrected: Sadayavarman is credited with a gateway tower, not the earliest masonry; Vishwanatha Nayak expanded rather than fortified; removed Tirumala Nayak reign years, which sources give as 1623 to 1655 (Wikipedia) and were stated as 1623 to 1659. Could not re-check: Ashta Shakti Mandapam, Potramarai Kulam details, Britannica naming of Nayak rulers (not in the fetched summary). Current management body not stated. | Exact-data pass 2026-10-04: altName 'Velli Ambalam' removed: it is the Rajata Sabha (silver hall) within the Sundareswarar shrine, not another name for the temple. HR&CE listing title seen: 'Arulmigu Meenakshi Sundaraswarar Temple, Madurai 625001' (added as altName). Rajata Sabha membership confirmed by Wikipedia's Pancha Sabhai table and the Meenakshi Temple article. Coordinates: Wikipedia 9.9197, 78.1194 and GeoNames Madurai 9.919, 78.120 agree with the stored value. No change to verified status.",
+    "lastChecked": "2026-10-04"
+  },
+  "nameDevanagari": "मीनाक्षी सुंदरेश्वर मंदिर",
+  "architecture": "The temple is a leading example of the Nayak school of Dravidian architecture. It covers about 5.7 hectares, with its main enclosure some 240 metres on each side. There are fourteen gopurams, four outer and ten inner. The south tower is the tallest at about 52 metres, or 170 feet, and carries more than fifteen hundred painted figures on nine tiers, according to summaries. Two main sanctums stand side by side, the shrine of Meenakshi and the shrine of Sundareswarar. The Ayiram Kal Mandapam holds 985 carved pillars, and some of its pillars produce musical notes when tapped. The Ashta Shakti Mandapam shows eight forms of the goddess on its pillars. The tank called Potramarai Kulam, the Golden Lotus, is surrounded by colonnades, and its walls carry murals of Shiva's sacred acts. The tourism authority also mentions painted scenes from the Thiruvilaiyadal Puranam.",
+  "rebuilding": "Published lists record consecration ceremonies, kumbhabhishekam, in 1974, 1995 and 2009, while another account refers to a major one in the years 1959 to 1963, so the sequence is best checked with the temple administration.",
+  "significance": "The temple is the religious centre of Madurai and among the most important goddess-centred shrines of Tamil Nadu. It is also counted among the Pancha Sabhai, the five halls of Shiva's dance, through the Velli Ambalam. The annual celebration of the wedding of Meenakshi and Sundareswarar draws very large crowds and shapes the ritual calendar of the city.",
+  "ritualsNote": "Worship follows six services a day, each with bathing, decoration, food offering and lamp offering, for both Meenakshi and Sundareswarar. Timings and dress rules are set by the temple administration and are not given here.",
+  "variants": "Accounts differ on the date of Malik Kafur's raid (1310 or 1311), on the origin of the temple (fourth century CE by tradition, sixth century in early Tamil texts, masonry from about 1190 to 1216), on the date of the thousand-pillar hall (about 1569 in one source, otherwise placed in the Nayak period), and on which consecrations took place (1974, 1995 and 2009 in one list, 1959 to 1963 in another). The Thiruvilaiyadal Puranam is dated to the sixteenth century in one summary, and some works of this name are dated differently."
+}

@@ -1,0 +1,135 @@
+{
+  "id": "konark-sun-temple",
+  "slug": "konark-sun-temple",
+  "name": "Konark Sun Temple",
+  "altNames": [
+    "Konarak",
+    "Surya Deul",
+    "Sun Temple, Konark",
+    "Black Pagoda (name used by European sailors)",
+    "Arka Kshetra"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "saura"
+  ],
+  "deities": [
+    "Surya"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "UNESCO World Heritage Centre listing (19°53'15\"N 86°5'41\"E)",
+      "Mapcarta (OpenStreetMap-based, 19.88756 N 86.09449 E)"
+    ],
+    "state": "Odisha",
+    "city": "Konark",
+    "district": "Puri",
+    "lat": 19.88756,
+    "lng": 86.09449
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Konark Sun Temple on the Odisha coast was built in the 13th century under the Eastern Ganga king Narasimhadeva I as a stone chariot for the sun god Surya. Its ruined sanctuary and richly carved hall are a UNESCO World Heritage Site.",
+  "legend": [
+    {
+      "text": "Tradition preserves the story of the master builder Bisu Moharana, who is said to have worked for twelve years with about 1,200 artisans on the temple, and whose young son is said to have contributed to the completion of the work.",
+      "attributedTo": "Local Odia tradition, as summarised in the UNESCO World Heritage listing"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "13th century (reign of Narasimhadeva I, 1238-1264)",
+        "text": "The temple was built under the Eastern Ganga ruler Narasimhadeva I. UNESCO gives his reign as 1238-1264, while other reference works place the building work at about 1250.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "After the 13th century",
+        "text": "The main sanctuary tower and its roof fell in ruin by the 19th century, and the causes are not settled in published accounts. The pyramid-roofed entrance hall survived and was packed with stone and sand in the early 20th century as a preservation measure.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "1984 to present",
+        "text": "The site was inscribed on the UNESCO World Heritage List in 1984 and is protected under India's Ancient Monuments and Archaeological Sites and Remains Act of 1958, with conservation overseen by the Archaeological Survey of India. A project to remove the fill from the entrance hall and restore it began in 2022.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chandrabhaga Mela (held around February, according to published accounts)"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from about October to March are generally more comfortable on this hot, humid coast.",
+    "howToReach": "Konark lies about 35 km north-east of Puri and is reached by road from Puri and Bhubaneswar. Bhubaneswar has the nearest airport, and Puri and Bhubaneswar are the main railway stations."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sun Temple, Konârak",
+      "url": "https://whc.unesco.org/en/list/246",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "UNESCO World Heritage Centre"
+    },
+    {
+      "title": "Sun Temple of Konark",
+      "url": "https://www.britannica.com/topic/Konark-Sun-Temple",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Konark Sun Temple",
+      "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Konark Sun Temple map",
+      "url": "https://mapcarta.com/36691992",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Konark",
+      "url": "https://www.britannica.com/place/Konark",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+      "title": "Sun Temple at Konark: history, architecture, cultural significance",
+      "url": "https://www.iasgyan.in/daily-current-affairs/sun-temple-at-konark-history-architecture-cultural-significance",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "IASGyan"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified: UNESCO (official) and Britannica (two pages) agree on identity, builder (Narasimhadeva I), period and state; coordinates agree between UNESCO and Mapcarta (OSM-based). Dimension detail from Britannica; chlorite images, Navagraha panel and 1900-1903 sand fill come only from non-official educational summaries and are hedged in the text. Horse count and exact date are shown as variants. No ASI page could be opened (robots block). Seed circuit membership not checked here.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The temple is conceived as a colossal chariot of the sun god, standing on the shore of the Bay of Bengal. UNESCO describes 24 decorated wheels and six horses, while Britannica and other reference works describe twelve pairs of wheels and seven horses, so the published counts of the horses differ. The complex includes the sanctuary (vimana) with its lost tower, the pyramid-roofed hall (jagamohana), and a separate dance hall (natamandira) on a raised platform. Britannica notes that what stands today rises to roughly 30 metres, whereas the complete building is thought to have exceeded 60 metres, which gives some idea of how much has been lost. Descriptive accounts mention three images of Surya in dark chlorite stone set in the sanctuary walls to face the sun at morning, noon and evening, and a carved panel of the nine planets. The walls carry dense sculpture of musicians, dancers, animals and couples in the Odishan tradition, and the dance hall reliefs include musical instruments of the period. The wheels are carved as detailed spoked discs, and popular accounts say they can be read as sundials, a claim that is repeated widely but was not checked against a scholarly study.",
+  "rebuilding": "The temple is a ruin, not a living place of daily worship. Its hall was filled in during the early 20th century, in work usually dated to about 1900 to 1903, to keep it standing, and conservation work by the Archaeological Survey of India continues, with buffer zones around the monument regulating new development. Popular accounts add that the sand fill and the salt-laden sea air have stressed the stonework, which is why the fill is now being removed under careful engineering supervision. Accounts of that project describe it as slow, and its progress should be checked against current official announcements.",
+  "significance": "Konark is one of the great works of Odishan temple architecture and the best-known monument of the Sun temple tradition in India. Its chariot design expresses the solar deity's daily journey across the sky in stone. Britannica calls it the culmination of the Odishan school. Popular accounts add that European sailors once used the tall ruin as a landmark and nicknamed it the Black Pagoda, a detail reported in general writing and not established here from a primary text.",
+  "ritualsNote": "The sanctuary no longer houses a worshipped image. Pilgrims gather on the nearby coast at the Chandrabhaga festival for a ritual bath.",
+  "variants": "Published accounts differ on the number of stone horses (six in the UNESCO description, seven in Britannica and other reference works) and on the exact date of construction (reign of Narasimhadeva I, 1238-1264, versus about 1250). The cause and date of the collapse of the main tower are not settled."
+}

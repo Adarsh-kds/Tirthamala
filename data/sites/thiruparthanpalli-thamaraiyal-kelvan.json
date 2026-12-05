@@ -1,0 +1,173 @@
+{
+  "id": "thiruparthanpalli-thamaraiyal-kelvan",
+  "slug": "thiruparthanpalli-thamaraiyal-kelvan",
+  "name": "Thamaraiyal Kelvan Temple, Thiruparthanpalli",
+  "altNames": [
+    "Parthanpalli",
+    "Thiruparthanpalli",
+    "Tiruparthanpalli",
+    "Parthasarathy Perumal Temple, Thirunangur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Thamaraiyal Kelvan (Parthasarathy, Vishnu)",
+    "Tamarai Nayagi Thayar (Senkamalavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project map pin (11.170024, 79.797273); single independent witness",
+      "OpenStreetMap/photon searches for the temple and the whole Thirunangur cluster return empty — no second mapped witness exists",
+      "GeoNames refused on daily quota; not available this pass"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thiruparthanpalli)",
+    "district": "Mayiladuthurai",
+    "note": "Sirkazhi taluk, east of the Nangur cluster towards Poompuhar. The pin rests on one witness and stays approximate by rule; its position relative to the verified Thiruvellakulam sibling (~3.5 km west) matches the sources' geography.",
+    "lat": 11.17002,
+    "lng": 79.79727
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Thamaraiyal Kelvan Temple at Thiruparthanpalli is the eleventh of the eleven Divya Desams of Thirunangur (Nangur), near Sirkazhi in Mayiladuthurai district, Tamil Nadu. Vishnu is worshipped here as Parthasarathy Perumal — 'Thamaraiyal Kelvan', the lord of the lotus-goddess, an epithet Thirumangai Alvar applies to him in the first verse of the single decad he devoted to this shrine — with Chengamala (Senkamala) Valli Thayar as consort. A small west-facing temple with a three-tiered gopuram, it stands a little apart from the other Nangur shrines on the way towards Poompuhar, and takes part in the celebrated joint Garuda Sevai of the eleven Thirunangur temples in the month of Thai.",
+  "legend": [
+    {
+      "text": "After Daksha's sacrifice, when Sati died, Shiva danced the ferocious Rudra Tandavam at Nangur between the Maniyaru and the Kaveri; each time his hair touched the ground a further Rudra sprang up, until there were eleven. To pacify him, Vishnu appeared as Paramapada Nathar and, at Shiva's request, manifested in eleven forms — the eleven Thirunangur Divya Desams — each paired with one of the Rudra Peethams; Parthanpalli's pair is the Aghora Peetham at Sembanthaniruppu.",
+      "attributedTo": "Thirunangur sthala tradition as reported by TN Temples Project (overview article)"
+    },
+    {
+      "text": "Arjuna, hunting in the south, asked the sage Agastya — in penance here — for water, and the water vanished as it touched his hands; the sage rebuked him: for everything else the Pandavas had asked Krishna. Arjuna prayed, Krishna came, and with his sword (khadga) split the ground, releasing the Ganga as the temple's Khadga Pushkarini; the deity is believed to have come from Kurukshetra. Since Krishna as Parthasarathy instructed Arjuna here, the place is called Parthan-palli, 'palli' taken as school.",
+      "attributedTo": "Temple sthala puranam as reported by TN Temples Project"
+    },
+    {
+      "text": "Dasaratha performed the putrakameshti sacrifice here, and Vishnu with Sridevi and Bhudevi arose from the fire; a sculpture in the temple shows him with one foot in the flames.",
+      "attributedTo": "Temple sthala puranam as reported by TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (conventional dating circa 6th to 9th century CE)",
+        "text": "Mangalasasanam by Thirumangai Alvar alone — PT 4.8 (1318-1327), verified at verse level with the Kaliyan signature closing the decad. The attribution of Poigai Alvar found in the seed (on TN Temples Project's word) is REFUTED: the complete Mudal Thiruvandhadhi and the rest of Project Madurai's parts 1-3 contain no Parthanpalli or Nangur reference whatsoever.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "Medieval Chola (attributed)",
+        "text": "The Nangur cluster's oldest temples are dated to the reign of Parantaka I on the authority of the Tamil Nadu gazetteers (per Wikipedia's lead); Tamil Wikipedia's '10th century' is flagged citation-needed. No inscription is reported for this temple in any opened source — the dating is carried as attributed, not epigraphic.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Late 19th to 20th century",
+        "text": "The joint eleven-temple Garuda Sevai is said to have been instituted in the later part of the nineteenth century, expanding the older Thai-amavasya festival (a single detailed participant account; attributed).",
+        "confidence": "traditional",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "2020",
+        "text": "Administrative district changed from Nagapattinam to Mayiladuthurai (older sources, including TN Temples Project's pages, still say Nagapattinam).",
+        "confidence": "certain",
+        "sources": [
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Thirumangai Alvar Mangalasasana Utsavam of the eleven Nangur Divya Desams in Thai (January-February), anchored on the Thai new-moon day, with all eleven Perumals on Garuda vahanams at the Narayana Perumal temple and the Alvar and Kumudavalli Nachiyar on the hamsa vahanam — the night procession drew over 50,000 in 2016 (The Hindu)",
+    "Adi and Thai amavasya observances and Tirukkartikai (per the Tamil Wikipedia dataset entry)"
+  ],
+  "visiting": {
+    "howToReach": "Thiruparthanpalli lies about 13 km from Sirkazhi, a little outside the main Nangur cluster on the road towards Poompuhar (Nangur itself is 10-11 km south-east of Sirkazhi and about 23 km north-east of Mayiladuthurai). Sirkazhi is the practical road base; for lodging, Mayiladuthurai (25 km) has budget and mid-range options. Darshan roughly 8-10 a.m. and 5-7 p.m.; there is no accommodation at Nangur itself.",
+    "bestSeason": "Thai (January-February) for the eleven-temple Garuda Sevai; winter generally for temple travel."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham, Part 2 (Periya Thirumozhi 948-2081, Kausalya Hart translation)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0622_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Periya Thirumozhi - Fourth Centum (index) and 4.8 decad page",
+      "url": "https://divyaprabandham.koyil.org/index.php/2022/11/periya-thirumozhi-4/",
+      "type": "primary",
+      "publisher": "divyaprabandham.koyil.org",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nangur Vishnu Temples",
+      "url": "https://en.wikipedia.org/wiki/Nangur_Vishnu_Temples",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Periya Thirumozhi 4.8 pasuram 1327 (Tamil, printed-edition based)",
+      "url": "https://www.prabhandham.in/pasuram/1327",
+      "type": "primary",
+      "publisher": "prabhandham.in",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Parthasarathy Perumal, Tirunangur (Parthanpalli)",
+      "url": "https://tntemplesproject.in/2019/12/19/parthasarathy-perumal-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Glittering Garuda Seva lights up Thirunangoor (11 February 2016)",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/glittering-garuda-seva-lights-up-thirunangoor/article8220989.ece",
+      "type": "secondary",
+      "publisher": "The Hindu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Thiru Nangur 11 Garuda Sevai (12 March 2017)",
+      "url": "https://prtraveller.blogspot.com/2017/03/thiru-nangur-11-garuda-sevai.html",
+      "type": "secondary",
+      "publisher": "PR Traveller (temple-travel blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, Part 3 (2082-2970; Mudal Thiruvandhadhi complete)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0623_eng.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Periya Thirumozhi 4.8 (Tamil full text)",
+      "url": "https://www.uveda.org/divya-prabandam/PT/4/8/",
+      "type": "primary",
+      "publisher": "uveda.org",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). Corpus verified at verse level across FOUR independent text families: PT 4.8 = pasurams 1318-1327, decad 'kavaLa yAnai' (do not confuse with PT 10.3.1, which coincidentally opens with the same words in a Rama decad), refrain 'pArthanpaLLi pADuvALA' in all ten verses, Kaliyan signature closing; 4.7 Thiruvellakulam and 4.9 Thiruvindalur confirmed as the neighbours — the Thirunangur eleven's consecutive-decad structure completed. CORRECTION RECORDED AGAINST REINTRODUCTION: TN Temples Project's Poigai Alvar attribution is REFUTED by the complete corpus (zero Parthanpalli/Nangur occurrences in parts 1-3, including Poigai's whole Mudal Thiruvandhadhi); Thirumangai is the sole author. Thayar name settled as Senkamala/Chengamala Valli (two witnesses); the seed's 'Tamarai Nayagi/Padmagala Nayagi' appears in NO opened source — dropped, recorded. Garuda Sevai tithi variance carried: Wikipedia lead says the sevai is ON Thai amavasya; the 2017 participant account places Manjal Kuli on amavasya and the Garuda Sevai the following night; the 2016 Hindu report documents the night event without a tithi. The 19th-century institution of the joint sevai is single-source (attributed). No epigraphy exists in opened sources — the Parantaka I dating is gazetteer-attributed. Coordinates: approximate, single-witness (TNTP) — photon empty for the entire Nangur cluster (even the verified sibling returns nothing), GeoNames quota-blocked; honest limitation disclosed. Same-name guard held: distinct from Triplicane's Parthasarathy (a separate PT decad 13 and a separate record); distinct from all Thirunangur siblings.",
+    "lastChecked": "2026-11-17"
+  },
+  "significance": "Periya Thirumozhi 4.8 (pasurams 1318-1327) is sung entirely on this temple, and nowhere else in the corpus does any verse name Parthanpalli — verified at verse level across four independent text families (the Project Madurai Hart translation, the koyil.org centum index, uveda.org and prabhandham.in, the last headed expressly 'the 11th of the Thirunangur Tirupatis'). The decad is a nayaki-bhava poem in a mother's voice — decad name 'kavaLa yAnai', from the opening verse's image of Krishna breaking the rice-ball-eating elephant's tusks — each verse closing 'my daughter sings Parthanpalli'. It completes the run of eleven consecutive decads (PT 3.8-4.8) that Thirumangai dedicated one each to the eleven Nangur shrines, of which the atlas's verified Thiruvellakulam is the tenth (4.7).",
+  "architecture": "A small, west-facing Vaishnava temple with a three-tiered rajagopuram. The sanctum houses Parthasarathy Perumal, four-armed with a dagger tucked into the waist-band — pointedly contrasted by TN Temples Project with the two-armed Parthasarathy of Triplicane — along with an unusual 'Kolavilli Ramar' murti noted as unheard of elsewhere. Separate shrines serve Chengamala Valli Thayar, Garuda, Arjuna and Hanuman; the temple tank is the Khadga Pushkarini (Ganga Teertham) of the legend, and notable sculptures include the Krishna-Arjuna Gitopadesam group and the Dasaratha-yaga vision of Vishnu stepping from the fire. No inscriptions are reported in the opened sources.",
+  "rebuilding": "No rebuilding or renovation information was found in any opened source; recorded as an honest gap.",
+  "ritualsNote": "Worship follows the Pancharatra agama with two daily services; darshan hours of roughly 8-10 a.m. and 5-7 p.m. are listed by TN Temples Project with the temple Bhattars' contact. The temple is an HR&CE principal temple under hereditary trustees; the priests' names are published locally."
+}

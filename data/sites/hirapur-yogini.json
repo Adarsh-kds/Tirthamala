@@ -1,0 +1,148 @@
+{
+  "id": "hirapur-yogini",
+  "slug": "hirapur-yogini",
+  "name": "Chausath Yogini Temple, Hirapur",
+  "altNames": [
+    "Chausathi Yogini Temple, Hirapur",
+    "Hirapur Yogini Temple",
+    "Mahamaya Temple, Hirapur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Chausathi Yoginis",
+    "Mahamaya",
+    "Bhairavas"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "IGNCA heritage inventory OR/KDA/13, Chausathi Yogini Temple, Hirapura, page1:20d13m30sN,85d52m44sE =20.225,85.87888889; https://ignca.gov.in/asi_reports/orkhurda040.pdf",
+      "Independent2018 own-work photograph by Paramanu Sarkar: camera-location summary20d13m29.89sN,85d52m43.4sE =20.22496944,85.87872222, about18m away. EXIF gives20d13m29.93sN,85d52m43.54sE, about14m away. https://commons.wikimedia.org/wiki/File:Chausathi_Jogini_Temple,_Hirapur,_Odisha_02.jpg. Camera position is not a surveyed monument centroid.",
+      "UNESCO Tentative List6804 Hirapur coordinate exactly repeats the photo-summary DMS, so independence cannot be assumed. Old Wikipedia20.22652,85.8756 is about383m northwest and rejected. Odisha Tourism's embedded-map20.22495688,85.87616567 is a camera centre, not adopted as a shrine pin."
+    ],
+    "state": "Odisha",
+    "city": "Hirapur",
+    "district": "Khordha",
+    "lat": 20.225,
+    "lng": 85.87888889,
+    "note": "Approximate reference for the identified circular temple from IGNCA's monument inventory, supported by a separately authored geotagged photograph about 14-18 m away. This replaces the old point about 383 m northwest. Whole-second inventory precision and camera-position limits make an approximate label appropriate; the point is not a surveyed doorway or sanctum."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Hirapur's Chausathi Yogini Temple is a small circular, open-air sanctuary near Bhubaneswar in Odisha's Khordha district. Dark stone goddess figures line the interior, while a central pavilion carries yogini and Bhairava images. The living shrine is also known as Mahamaya Temple. Its construction is generally placed around the ninth to early tenth century.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Ninth to early tenth century: stylistic dating",
+        "text": "Odisha Tourism gives a ninth-century attribution, while IGNCA's monument inventory favours the early tenth century on architectural and sculptural grounds. Sahapedia notes the absence of a secure foundation inscription and treats Queen Hira's patronage as a possibility. The precise year 864 is not established.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Modern documentation from 1953",
+        "text": "Menka Rai's 2020 archaeological study and Prithwiraj Misra's Manushi account credit K. N. Mahapatra with documenting the temple in 1953. This marks its entry into modern scholarship, rather than proving that local worship began then or had previously disappeared.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Basanti Durga Puja",
+    "Dashahara / Durga Puja"
+  ],
+  "visiting": {
+    "howToReach": "Travel by road from Bhubaneswar to Hirapur near Balakati. IGNCA describes the village approach from the Balakati-Hanspal road near the Bhargavi. Bhubaneswar is the principal rail and airport gateway. Use current Odisha Tourism information and local directions for the final approach and opening arrangements.",
+    "bestSeason": "October to March is the cooler period recommended by Odisha Tourism.",
+    "officialUrl": "https://odishatourism.gov.in/en/places/chausathi-yogini-temple-hirapur"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chausathi Yogini Temple, Hirapur",
+      "url": "https://odishatourism.gov.in/en/places/chausathi-yogini-temple-hirapur",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Odisha Tourism; selected claims checked against inventory and scholarship"
+    },
+    {
+      "title": "Heritage inventory OR/KDA/13: Chausathi Yogini Temple, Hirapura",
+      "url": "https://ignca.gov.in/asi_reports/orkhurda040.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Indira Gandhi National Centre for the Arts, monument documentation"
+    },
+    {
+      "title": "Yoginis and Bhairavas, Aparna Nambiar",
+      "url": "https://www.sahapedia.org/yoginis-and-bhairavas",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Sahapedia, referenced heritage study"
+    },
+    {
+      "title": "Temples of Chausatha Yogini in Odisha: An Iconographical Study, Menka Rai,2020",
+      "url": "https://www.heritageuniversityofkerala.com/JournalPDF/Volume8.2/61.pdf",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Heritage: Journal of Multidisciplinary Studies in Archaeology 8.2,985-1001"
+    },
+    {
+      "title": "Shiva and His Consorts: The Yoginis of Hirapur, Prithwiraj Misra",
+      "url": "https://manushi.in/wp-content/uploads/2022/11/pdfs_issues/PDF%20file%20118/5.%20Shiva%20and%20His%20Consorts.pdf",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Manushi 118,13-18"
+    },
+    {
+      "title": "Mothers, Lovers & Others: Hirapur iconographic study, Monalisa Behera",
+      "url": "https://www.sahapedia.org/mothers-lovers-others-study-of-the-chausathi-yogini-temple-hirapur",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Sahapedia"
+    },
+    {
+      "title": "Minutes of NMA 500th RGP meeting,18 November 2025, Hirapur cases 48,49,52,53",
+      "url": "https://www.nma.gov.in/showfile.php?lang=1&level=1&lid=2002&ls_id=1614",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "National Monuments Authority; protection and works context"
+    },
+    {
+      "title": "Serial nomination of Chausath Yogini Temples, Tentative List 6804",
+      "url": "https://whc.unesco.org/en/tentativelists/6804/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "UNESCO World Heritage Centre, India submission"
+    },
+    {
+      "title": "Chausathi Jogini Temple, Hirapur, Odisha 02:2018 own-work photograph and GPS metadata",
+      "url": "https://commons.wikimedia.org/wiki/File:Chausathi_Jogini_Temple,_Hirapur,_Odisha_02.jpg",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Paramanu Sarkar, Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Primary IGNCA OR/KDA/13 inventory, official tourism/NMA and independent Rai2020/Manushi studies establish identity, surviving sculpture arrangement, qualified date and worship. Replace864/fixed-Hiradevi foundation with9th/early10th stylistic range and unproven patron. Replace56-survivor/central-Kali claim with60 wall and3 pavilion yoginis, one pavilion yogini missing, plus Bhairavas; counts describe documentary observations, not a fresh inventory. Mahamaya alias added. Tourism calls1953 scholar Kedarnath Panigrahi; Rai/Manushi credit K.N.Mahapatra, adopted. Avoid erroneous Sahapedia27.3m height and its64-wall-niche wording; prefer measured IGNCA inventory. UNESCO point duplicates2018 photo-summary DMS; not two independent witnesses. IGNCA inventory and independent phone photo agree within14-18m; approximate given whole-second/camera precision. Old pin moved383m; tourism embed camera centre not a shrine point. Endowments502, ASI inventory timeout and MDPI429 not adopted as opened evidence. No image asset, original ritual reconstruction or completed2025 works claimed. Evidence:research/five-sites-chandi-devi-to-hirapur-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "The sandstone enclosure has a laterite foundation and an east-facing entrance. IGNCA records 60 yogini niches around the inner wall. The central rectangular mandapa has four Bhairava figures and places for four further yoginis, with one yogini missing when documented. Nine Katyayani figures occupy exterior niches, and guardians flank the entrance. The goddess images are carved mainly in dark chlorite. Mahamaya is the presiding goddess; a lone central Kali image is not an adequate description of this arrangement.",
+  "significance": "The sanctuary preserves an unusual architectural setting for a group of yoginis and Bhairavas. Their varied mounts, poses and attributes reveal a diverse goddess pantheon. Scholarly interpretations of individual figures are not always unanimous. Hirapur belongs to India's 2025 Chausath Yogini Tentative List submission to UNESCO; tentative inclusion is distinct from World Heritage inscription.",
+  "rebuilding": "IGNCA records renovation and conservation by the Archaeological Survey of India. The current sanctuary therefore includes conserved fabric. NMA's 2025 minutes discuss surrounding visitor facilities and renovations; recommendations for work do not prove that those projects have been completed.",
+  "ritualsNote": "The heritage inventory records Durga observances and yajna. Rai's study describes modern Mahamaya worship with homa and offerings, based partly on discussion with a priest. These accounts establish a living shrine without demonstrating that every historical yogini ritual continues today. Confirm the current festival programme locally.",
+  "variants": "Tourism's Hiradevi attribution is retained as a traditional or scholarly possibility, not an inscription-proven founder or 864 construction date. IGNCA, Manushi and scholarly descriptions support 60 wall yoginis plus three surviving pavilion yoginis and a missing fourth; the old 56-survivor claim is omitted. Mahamaya, Kali and the several Bhairava images should not be collapsed into one centrally placed statue. Broad numerical claims that only four yogini temples survive in India are excluded."
+}

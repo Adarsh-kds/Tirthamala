@@ -1,0 +1,154 @@
+{
+  "id": "thiruneermalai-neervanna",
+  "slug": "thiruneermalai-neervanna",
+  "name": "Neervanna Perumal Temple, Thiruneermalai",
+  "altNames": [
+    "Tiruneermalai",
+    "Thiruneermalai Temple",
+    "Thoyadri",
+    "Neervannan Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Neervanna Perumal (standing)",
+    "Animamalar Mangai Thayar",
+    "Narasimha, Ranganatha and Trivikrama (hill shrines)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 369823071 'Sri Neer Vanna Perumal Temple' (the mapped base-temple building, vaishnavism-tagged): centroid 12.96261, 80.11366 - the adopted pin (Photon mirrors the same feature)",
+      "Corroborating: the hill shrine has its own mapped feature (OSM way 335568735) at 12.96359, 80.11446, with the Wikipedia complex coordinate 12.963681, 80.114686 about 25 m from it - the 'exact' two-witness bar is met for the HILL shrine, and it corroborates the complex geometry",
+      "The record's previous pin (12.9625, 80.1136, the Wikipedia town value) happens to fall on the base-temple footprint - the move of about 14 m is cosmetic, now anchored to a named mapped feature"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruneermalai",
+    "district": "Chengalpattu",
+    "lat": 12.96261,
+    "lng": 80.11366,
+    "note": "Approximate, honestly: the base temple has one independent mapped witness, so the record keeps the honest class even though the complex geometry is well constrained (the hill shrine 140 m north-east up the mapped steps-way; the town node 220 m off). The pin deliberately marks the BASE temple - the record's anchor deity Neervanna - with the hill shrines part of its scope, per the four-posture framing. District: Chengalpattu; the locality has been within the Tambaram Municipal Corporation (Pammal zone) since November 2021. Postal-code variants 600070 (OSM) and 600132 (Wikipedia) conflict and neither is asserted."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thiruneermalai, a rocky hill on Chennai's south-western edge near Pallavaram (Chengalpattu district, within the Tambaram Municipal Corporation since 2021), is a Divya Desam where Vishnu is worshipped in four postures across one temple complex. At the hill's foot stands Neervanna Perumal - 'the water-hued one', facing east - with Animamalar Mangai Thayar, Kalyana Ramar and Andal in separate shrines; a stepped path climbs to three hill shrines, Ranganatha reclining, Narasimha seated and Trivikrama striding. Thirumangai Alvar sang the hill in a ten-verse decad, Periya Thirumozhi 2.4, whose opening verse itself names the four postures - standing, seated, reclining, striding - a rarity among the 108 Divya Desams.",
+  "legend": [
+    {
+      "text": "The hill was once surrounded by water - neer-malai, 'water hill', Sanskritised as Thoyagiri or Toyatri, 'water mountain'. When Thirumangai Alvar came for darshan he found the hill flooded and waited six months for the water to drain; the place where he stayed is called Thirumangai Alwarpuram.",
+      "attributedTo": "Temple tradition (the Divyadesam account; the sthala purana as recorded by Chandramouli, cited in the lead article)"
+    },
+    {
+      "text": "Sage Valmiki, after composing the Ramayana, worshipped Ranganatha and the hill shrines; descending, he yearned for Rama's darshan, and Vishnu appeared as Rama - with Lakshmi as Sita, Adishesha as Lakshmana, the conch as Bharata, the discus as Shatrughna and Garuda as Hanuman.",
+      "attributedTo": "Temple tradition (the Divyadesam account; Chandramouli)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (about the 8th century)",
+        "text": "Thirumangai Alvar sang the hill in Periya Thirumozhi 2.4 - ten verses (running nos. 1078-1087), each closing 'Neermalaiye', the last signed by his name Kaliyan - the opening verse itself enumerating the four postures. Further passing mentions in his corpus (a Periya Thirumozhi verse and the Tirumadal) complete the Alvar evidence.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Chola-Pandya period",
+        "text": "The temple retains inscriptions of the Chola and later Pandya kings recording endowments; no opened source gives dated reigns.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Neervanna's Brahmotsavam in Panguni (mid-March to mid-April)",
+    "Ranganatha's Brahmotsavam in Chittirai (mid-April to mid-May)",
+    "Panguni Uttiram for Ranganayaki and Masi Uttiram for Animamalar Mangai"
+  ],
+  "visiting": {
+    "howToReach": "About 4 km from Pallavaram railway station, near Chromepet and Tambaram on the Chennai suburban rail network; the hill shrines are reached by steps."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nalayira Divya Prabandham part II incl. Periya Thirumozhi pt 1 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; the Thiruneermalai decad 2.4 read in the Tamil - ten verses 1078-1087 with the Neermalaiye refrain, the four-posture opening of verse 1078 and the Kaliyan signature of 1087)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part II (contd.), Periya Thirumozhi pt 2",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: three further passing Neermalai mentions, all Thirumangai - PTM 2.7.8, a later verse, and the short work)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (Thiruvandhadis incl. Bhoothathalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the decisive negative check: the Bhoothathalvar section contains no Neermalai verse - the seed-era 'Bhoothath, 1 verse' claim is unsupported by the corpus)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part I (Periyalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (negative check: no occurrence)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part Ib (Andal)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (negative check: no occurrence)"
+    },
+    {
+      "title": "Tiruneermalai Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/chennai/tiruneermalai-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divyadesam.com (the deity list with the four postures, the water-hill and Valmiki legends, the tanks and vimanas)"
+    },
+    {
+      "title": "Thiruneermalai (temple complex)",
+      "url": "https://en.wikipedia.org/wiki/Thiruneermalai_(temple_complex)",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (citing Chandramouli 2003 and the Census operations: the base-and-hill arrangement, the Thirumangai six-month wait, the inscriptions report, the twin Brahmotsavams, the complex coordinate)"
+    },
+    {
+      "title": "Thiruneermalai (town)",
+      "url": "https://en.wikipedia.org/wiki/Thiruneermalai",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the district and the Tambaram Municipal Corporation status since November 2021, the Pammal zone)"
+    },
+    {
+      "title": "OpenStreetMap way 369823071: Sri Neer Vanna Perumal Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/369823071",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped base-temple building)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub is grounded in five opened Project Madurai corpus files: the decad itself (PT 2.4, ten verses with the Neermalaiye refrain - whose opening verse names all four postures, primary confirmation of the record's core claim) plus the part-2 passing mentions and three negative checks that settle the Alvar question (Thirumangai alone; the Bhoothath claim declined). The secondary layer is the Divyadesam account and the complex article (itself citing Chandramouli 2003) with the town lead for the corporation status. The four-posture arrangement is stated from both the iconographic sources and the hymn. Coordinates: the pin moves a cosmetic 14 m onto the mapped base-temple way (approximate honestly kept - one independent base-temple witness, though the hill shrine's own feature-plus-coordinate pair at 140 m constrains the complex); the hill and base are both described without conflating them into other records. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "The one Divya Desam of the Chennai region where Vishnu's four classical postures are enshrined in a single kshetra - the arrangement the Alvar's own refrain celebrates, standing, seated, reclining and striding.",
+  "nameNative": "திருநீர்மலை",
+  "architecture": "A fifteen-acre complex of two temples. The three-acre foothill Neervanna temple has a double prakaram with Garuda facing the deity; the hill shrines are reached by a stepped path, with the Ranga vimana over the reclining Ranganatha on Adishesha. Four temple tanks - the Kshira, Karunya (said to have sprung from Narasimha's tears moved by Prahlada's prayer), Siddha and Swarna pushkarinis - and the Neerazhi and Vasantha mandapams at the kulakarai complete the complex.",
+  "ritualsNote": "Worship follows the Vaikhanasa agama.",
+  "variants": "The Alvar attribution is corrected from the opened corpus: Thirumangai ALONE - one ten-verse decad (PT 2.4) plus passing mentions - with the Bhoothathalvar claim finding zero verses in the opened Thiruvandhadhi text and declined (the devotional-list figure 'Thirumangai 19 + Bhudathalwar 1 = 20' is contradicted by the e-text and dropped; the lead article repeats the Bhoothath claim via Chandramouli and is recorded, not followed). The seed-era caution on names stands: 'Thothadri/Totadri' also names Nanguneri's Vanamamalai, a separate Divya Desam - deliberately not carried as an altName here though one account applies it. Name variants: Tiruneermalai/Thiruneermalai, Thoyagiri, Toyatri/Thoyadri, Neervannan/Neer Vanna Perumal, and the epithet Neelamugil Vannan. District: Chengalpattu (older sources say Chennai-metro or pre-2019 Kanchipuram); the locality entered the Tambaram Municipal Corporation in November 2021. PIN conflicts (600070 vs 600132) are recorded. An 'Ashta Svayam Vyakta Kshetra' line in the lead article is unreferenced and excluded; a frog tradition sometimes retold for the hill appears in NO opened source and is not carried. The locality's notified megalithic site status reaches this record only lead-level. Failed fetches: greenmesg.org (bot wall), both HR&CE portal forms (no portal exists), one TNTP URL form (404), two empty web searches, and the Dinamalar id was not located."
+}

@@ -1,0 +1,116 @@
+{
+  "id": "sitamarhi",
+  "slug": "sitamarhi",
+  "name": "Sitamarhi (Punaura Dham)",
+  "altNames": [
+    "Punaura Dham"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sita"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 245750329 'Sitamarhi' (place=town, Wikidata-linked): 26.59428, 85.50043 - the adopted pin, the mapped town node",
+      "The Wikipedia infobox town value 26.59417, 85.50056 - about 20 m away, agreeing (lead lineage, disclosed as such)"
+    ],
+    "state": "Bihar",
+    "city": "Sitamarhi",
+    "district": "Sitamarhi",
+    "lat": 26.59428,
+    "lng": 85.50043,
+    "note": "Approximate, the kind-town pattern made honest: the record is a TOWN record and the pin marks the mapped town node, with the Punaura Dham shrine named and located in prose (about 5 km west by the official road figure; the mapped Punaura village node 26.58434, 85.46166 sits 4.0 km west-south-west - the geometry cross-check). The shrine itself is unmapped in OSM (the searches were empty - a recorded negative), so no shrine-level pin is possible without inventing it; the town value with the Dham disclosed is the honest form. The seed's 'area' class upgrades to approximate on the mapped town node. Old-pin movement: about 20 m - effectively none, a grounding of the same value. Separations a validation script asserts: about 44.9 km from janakpur-janaki-mandir (26.73041, 85.92566) and 44.8 km from janakpur-shakti-peetha (26.72845, 85.9249) - the India-Nepal Sita landscape carried as distinct sites with the border never blurred - and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Sitamarhi, a Tirhut-division town of north Bihar close to the Nepal border, is the Mithila of the Bihar side's Sita-janmabhoomi tradition: its shrine of Punaura Dham, about 5 km west in Punaura village, marks the Sita-Kund where the tradition says King Janaka found the infant Sita as he ploughed the famine-driven field. The claim is contested by Janakpur in Nepal, whose Janaki Mandir this atlas also records - both are matters of tradition, carried here as exactly that, and a daily trust bus strings the two into one devotional arc across the border.",
+  "legend": [
+    {
+      "text": "A severe famine drove King Janaka to plough the ground himself for a sacrificial field; from the furrow at Punaura the infant Sita was found - at the Sita-Kund - and, furrow-born (sita meaning furrow), was named and adopted as Janaka's daughter.",
+      "attributedTo": "Ramayana tradition as localized in Mithila, restated by Bihar Tourism and the press accounts (the Valmiki e-text sarga was not opened this pass - carried as tradition, not corpus-verified)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "2019: the Sita Rasoi",
+        "text": "The Mahavir Mandir Trust's Shri Mahavir Sthan Nyas Samiti opened a Sita Rasoi - a free kitchen - at Punaura Dham on 27 January 2019, for pilgrims from outside the district.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "2025 to the present: the temple trust",
+        "text": "Bihar formed the Shree Janaki Janm Bhumi Punaura Dham Mandir Nyas Samiti, headed by the Chief Secretary, by gazette notification, to build a grand temple 'on the lines of the Ram temple in Ayodhya' - 17 acres on site and 50 more being acquired, the design unveiled in June 2025 per the dated press.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ram Navami (Chaitra)",
+    "Sita Navami / Janaki Navami (Vaishakha)",
+    "Vivah Panchami, in connection with Janakpur's re-enactment"
+  ],
+  "visiting": {
+    "howToReach": "Punaura lies about 5 km west of Sitamarhi town; auto-rickshaws and buses run from the town, and a daily Mahavir Mandir Trust bus runs Punaura Dham - Haleshwar Sthan - Panthpakar - Janakpur (Nepal) and back. Pilgrims crossing to Nepal require travel documents.",
+    "bestSeason": "September to April.",
+    "officialUrl": "https://tourism.bihar.gov.in/en/destinations/sitamarhi/punaura-dham"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Punaura Dham (destination page)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/sitamarhi/punaura-dham",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Bihar (opened live: the Sita-Kund birth honour in the state's own words, the 5-km geography, the Pundrik ashram link, the Sita Rasoi of 27 January 2019, the Janakpur bus, the season)"
+    },
+    {
+      "title": "Bihar govt. constitutes trust to build temple at Sita's birthplace",
+      "url": "https://www.thehindu.com/news/national/bihar/bihar-govt-constitutes-trust-to-build-temple-at-sitas-birthplace/article69741054.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu, 27 June 2025, Amit Bhelari (the dated record of the trust formation: the Ayodhya-lines framing, the 17+50 acres, the committee under the Chief Secretary)"
+    },
+    {
+      "title": "OpenStreetMap node 245750329: Sitamarhi",
+      "url": "https://www.openstreetmap.org/api/0.6/node/245750329",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped town node - the pin basis; the Punaura village node 4 km west as the geometry cross-check)"
+    },
+    {
+      "title": "Sitamarhi",
+      "url": "https://en.wikipedia.org/wiki/Sitamarhi",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened this pass - disclosed; the town value of the old pin)"
+    },
+    {
+      "title": "GeoNames search: Punaura",
+      "url": "https://www.geonames.org/search.html?q=Punaura&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the recorded negative that Punaura Dham itself was not located)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated gap - no official source - closes on the Bihar Tourism destination page opened live (the state's own Punaura Dham page) plus the dated June 2025 Hindu piece for the trust formation; the documented layer (2019 Sita Rasoi, 2025 trust) is certain, the furrow-birth layer traditional with its sources named. Coordinates: the kind-town pattern - the mapped town node with the shrine named and located in prose, the OSM shrine-negative recorded, the seed's 'area' upgraded to approximate on the mapped node. The Janakpur contest carried neutrally with both sibling separations asserted at ~45 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "The Punaura Dham complex holds the Janaki Mandir - described by Bihar Tourism as an ancient temple - beside the Sita-Kund water body associated with the birth, with the Sita Rasoi of 2019; a grand temple and pilgrim precinct are now designed (the design's details unverified this pass). A separate Janaki temple stands in the town itself, about 1.5 km from the station - the two are distinct and both are named here to avoid confusion.",
+  "significance": "The district town gives its name to the district and anchors the Bihar side of the Mithila pilgrimage; a daily trust bus strings Punaura Dham, Haleshwar Sthan, Panthpakar and Janakpur into one devotional arc across the border. A standard member of this atlas's Ramayana circuit - an editorial selection of places associated with the story of Rama, with no single canonical route claimed.",
+  "ritualsNote": "Devotees remove footwear; the complex draws its biggest crowds around the Sita observances, and pilgrims commonly continue to Janakpur for the Vivah Panchami re-enactment.",
+  "variants": "THE JANAKPUR CONTEST IS CARRIED NEUTRALLY IN BOTH DIRECTIONS: this record's subject is the Bihar-side Punaura claim (the state's own Sita-Kund honour and the 2025 government trust), and the sibling janakpur-janaki-mandir record carries Janakpur's own 'traditional birthplace' phrasing - neither asserted as the settled fact, exactly the peetha-contest discipline applied to the Ramayana landscape. The Valmiki e-text layer was NOT opened (two sarga URLs failed - the furrow motif carried as tradition from the official and press retellings, not as corpus). The district's golden-pot telling, the havan-mandap details, the 13 December 2023 foundation-stone event and the 882.87-crore/67-acre/159-ft approval figures (July-August 2025 press) remain UNVERIFIED LEADS - seen in search extracts, not opened, not carried. The distance to Punaura varies (the official 'about 5 km' road figure against the 4.0-km great-circle to the village node) - carried as the two figures they are. TWO Janaki temples exist (the town one and Punaura's) - both named to avoid confusion. The festivals list is carried from the prior draft with the observances named per the accounts, not yet confirmed from official calendar text - disclosed."
+}

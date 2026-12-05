@@ -1,0 +1,155 @@
+{
+  "id": "jwalamukhi-temple",
+  "slug": "jwalamukhi-temple",
+  "name": "Jwalamukhi Temple",
+  "altNames": [
+    "Jwala Ji",
+    "Jawalamukhi",
+    "Jawala Mata Mandir",
+    "Jwala Devi Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Jwala Devi",
+    "Vaishnavi Devi (name in the stotra)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox (31.8752 N 76.3243 E)",
+      "GeoNames record for Jawala Mukhi town (31 52 28 N, 76 19 12 E, about 0.4 km away)"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Jawalamukhi",
+    "district": "Kangra",
+    "lat": 31.8752,
+    "lng": 76.3243,
+    "altitudeM": 600
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "Jwalamukhi Temple, in the Kangra district of Himachal Pradesh, is a Shakta shrine where the goddess is worshipped in the form of natural flames that burn from fissures in the rock rather than as a carved image. Tradition names it as the place where Sati's tongue fell.",
+  "legend": [
+    {
+      "text": "The Kangra district and state temple pages both state that the tongue of Sati fell here after her body was divided following her self-immolation at her father Daksha's sacrifice, making the shrine one of the Shakti Peethas. Lists of Peethas differ between texts, and the sources opened do not name the text behind this attribution or a Bhairava for this site.",
+      "attributedTo": "Peetha tradition, as stated by the Government of Himachal Pradesh temple pages"
+    },
+    {
+      "text": "An older strand of local belief, noted in published accounts, holds that the flames are the mouth of the goddess whose body is worshipped at the Vajreshwari temple in Kangra.",
+      "attributedTo": "Local tradition as reported in secondary literature"
+    },
+    {
+      "text": "According to tradition recorded by the district authorities, the Emperor Akbar tried to put out the flames and failed, and then acknowledged the power of the goddess and made an offering. A related local story says that the gold umbrella over the sanctum was linked to this episode. These are traditional accounts and not documented events.",
+      "attributedTo": "Kangra district and state temple pages (local tradition)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional origins",
+        "text": "The district tourism page credits the Pandavas with first building or restoring the shrine, and the state temples site attributes its founding to a ruler named Bhumi Chand who is said to have found the flames. Neither claim is supported by an inscription in the sources opened.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "14th to 16th century",
+        "text": "A secondary account reports that the 14th-century chronicler Shams-i Siraj mentions Jwalamukhi by name in connection with the campaign of Sultan Firuz Shah Tughlaq in the Kangra region, and that in the 16th century the chronicler Abul Fazl described mountain lights here like lamps. These are the earliest datable literary references found, and the chronicles themselves were not opened.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Later patronage",
+        "text": "The district page notes contributions by Maharaja Ranjit Singh of the Sikh kingdom, and a secondary account records that a silver-plated door was donated by Kharak Singh. The state temples page also reports a visit by Jahangir in 1620, but its other dated claims could not be cross-checked and are not repeated here.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chaitra Navratri",
+    "Sharad Navratri",
+    "Gupta Navratri in Magha and Ashadha",
+    "New Year puja on Chaitra Shukla Pratipada"
+  ],
+  "visiting": {
+    "bestSeason": "The district page recommends March to June for pleasant weather; Navratri periods draw the largest crowds.",
+    "howToReach": "The temple is about 50 km from Dharamshala in the Kangra valley. The nearest airport is Gaggal, roughly 46 to 50 km away, and the nearest broad-gauge rail head is Pathankot; a smaller station, Jwalamukhi Road Ranital, also serves the area. The site is reached by road from Kangra, Pathankot and Chandigarh.",
+    "officialUrl": "http://kangratemples.hp.gov.in/shri-jawala-mata-mandir/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Jawalamukhi Mata Temple",
+      "url": "https://hpkangra.nic.in/tourist-place/shri-jawalamukhi-mata-temple/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "District Kangra, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Shri Jawala Mata Mandir",
+      "url": "http://kangratemples.hp.gov.in/shri-jawala-mata-mandir/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Kangra Temples, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Jwalamukhi temple, Himachal Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Jwalamukhi_temple,_Himachal_Pradesh",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "GeoNames, Jawala Mukhi (populated place, Kangra)",
+      "url": "https://www.geonames.org/search.html?q=Jwalamukhi&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text, traditionally attributed to Adi Shankara)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-10-04",
+      "publisher": "Sanskrit Documents"
+    },
+    {
+      "title": "Peetha Nirnaya Tantra, Shakti Peetha Stotram: list of 51 peethas with body part, Devi and Bhairava",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/index.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    },
+    {
+      "title": "Jwalamukhi Shakti Peetha (Peetha Nirnaya Tantra, verse 8)",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/agamas/peetha_nirnaya_tantra/shakti_peethas/jwalamukhi_shakti_peetha.php",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Green Message"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official Himachal Pradesh pages (district and state temples site) agree on the tongue-of-Sati tradition, the nine flames, Navratri and the location in Kangra. Coordinates: Wikipedia infobox and a GeoNames town record about 0.4 km apart, so accuracy stays approximate. The state page's 1765 and Ranjit Singh gold claim is deliberately omitted. The 14th and 16th century chronicle references rest on a secondary account (not a listed independent source) and the chronicles were not opened, so they are hedged as probable; no primary or scholarly edition was found. Founder disagreement (Pandavas vs Bhumi Chand) is recorded as traditional. No text or Bhairava named. Left as draft for editorial review of the secondary-account passages despite meeting the word count. | Exact-data pass 2026-10-04: stotra and Peetha Nirnaya (verse 8) agree on place (Jwala, Kangra district) and the Himachal government pages agree on the tongue tradition; goddess name differs between the lists (Vaishnavi vs Siddhida). Hindupedia's 'head' conflicts and is recorded as a variant. Coordinates two sources 0.4 km apart.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The shrine is unusual in having no image of the goddess in the sanctum. The district page describes about nine natural flames burning from rock crevices, each identified in local belief with a goddess, and the state temples page lists these as Mahakali, Annapurna, Chandi, Hinglaj, Vidhya Basni, Mahalakshmi, Saraswati, Ambika and Anji Devi. The sanctum lies beneath a domed building with gilded pinnacles, and a secondary account describes the outer form as a blend of styles and the domed roof as gold-covered.",
+  "rebuilding": "The present buildings are much later than the traditional foundation and reflect successive patronage by regional rulers. The state temples page reports that a form of the goddess as an image was installed in the 20th century, which suggests continuing changes to worship; this detail comes from one source only.",
+  "significance": "Jwalamukhi is a prominent shrine of the Kangra hills and is named as a Shakti Peetha by the Government of Himachal Pradesh. Its worship of a natural flame, without a carved image, sets it apart from most temples of the goddess, and it draws pilgrims especially at the Navratri periods.",
+  "ritualsNote": "The state temples page says worship follows three graded offering schemes, panchopachara, dashopachara and shodashopachara, and that the priestly duties are held by the hereditary Bhojak community. Aarti is offered several times a day.",
+  "variants": "The stotra reads 'Jwalayam Vaishnavi Devi'. The Peetha Nirnaya list names Jwalamukhi with the tongue (jihva), the goddess Siddhida and the Bhairava Unmatta; the stotra table at Hindupedia gives the head. The founding is attributed by different local accounts to the Pandavas or to a ruler called Bhumi Chand."
+}

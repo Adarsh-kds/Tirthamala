@@ -1,0 +1,114 @@
+{
+  "id": "koviladi-appakkudathaan",
+  "slug": "koviladi-appakkudathaan",
+  "name": "Appakkudathaan Perumal Temple, Koviladi",
+  "altNames": [
+    "Thirupper Nagar",
+    "Thiruppernagar",
+    "Tiruppernagar",
+    "Appalarangam",
+    "Appala Ranganathar Temple",
+    "Appalarenganathar Swamy Temple",
+    "Appakudathan Temple",
+    "Koviladi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Appakkudathaan Perumal (Appala Ranganathan, Vishnu, reclining)",
+    "Kamalavalli Nachiyar (also Indira Valli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project directions target, https://tntemplesproject.in/2018/12/24/appakudathan-koviladi-thanjavur/ : 10.839276,78.889066",
+      "Vinayaraj original photograph, 24 December 2023, https://commons.wikimedia.org/wiki/File:Appakkudathaan_Perumal_Temple_ttkcvrvb122k23iph_(32).jpg : camera location 10.839360,78.888690, corroborated by EXIF"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Koviladi",
+    "district": "Thanjavur",
+    "lat": 10.83928,
+    "lng": 78.88907,
+    "note": "Identified temple-site reference, corroborated by an independently geotagged photograph about 42 metres west of the published directions point. This does not establish a surveyed sanctum or entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Appakkudathaan Perumal Temple at Koviladi, traditionally called Tirupper Nagar, is a Divya Desam dedicated to Vishnu as the reclining Appala Ranganatha. The deity's pot of appam connects its distinctive image with the temple's food-offering tradition.",
+  "legend": [
+    {
+      "text": "In the account recorded by Dinamalar, King Upamanyu is instructed by Durvasa to feed people as relief from a curse. Vishnu arrives as an elderly guest, consumes the prepared meal and asks for a pot of appam. Receiving it brings the king release. Other retellings associate Uparicharavasu with the place; these devotional narratives should not be treated as dated royal history.",
+      "attributedTo": "Temple tradition recorded by Dinamalar, with a variant preserved by TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Medieval inscriptional record",
+        "text": "A National Sanskrit University teaching survey reports inscriptions associated with Aditya Chola and lists records numbered 283, 300, 301 and 303 of 1901. These are references to recorded inscriptions, not dates of construction. Without a directly examined edition establishing their interpretation, they support a cautious account of medieval patronage rather than a precise foundation chronology.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "An exact foundation date and a securely documented sequence of rebuilding have not been established. Religious explanations of the name Koviladi should be distinguished from evidence for the building's age."
+  },
+  "festivals": [
+    "Panguni Uthiram car festival and Theerthavari, as recorded by Dinamalar",
+    "Vaikuntha Ekadashi"
+  ],
+  "visiting": {
+    "howToReach": "Koviladi is reached by road in Thanjavur district, with Tiruchirappalli serving as a regional transport base. Dinamalar describes the approach through Kallanai towards Tirukattupalli. Confirm local services and opening arrangements before travelling; the map reference identifies the temple site rather than a surveyed entrance."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "M31: 108 Divya Desam, slides 28-30",
+      "url": "https://nsktu.ac.in/wp-content/uploads/2022/01/M31-108-Divya-Desam-Prof-Korada-subrahmanyam.pdf",
+      "type": "official",
+      "publisher": "Prof. Korada Subrahmanyam, National Sanskrit University, Tirupati",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Sri Appakudathan temple, Koviladi",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=349",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Appakudathan, Koviladi, Thanjavur",
+      "url": "https://tntemplesproject.in/2018/12/24/appakudathan-koviladi-thanjavur/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Appakkudathaan Perumal Temple: original geotagged photograph, 24 December 2023",
+      "url": "https://commons.wikimedia.org/wiki/File:Appakkudathaan_Perumal_Temple_ttkcvrvb122k23iph_(32).jpg",
+      "type": "primary",
+      "publisher": "Vinayaraj, Wikimedia Commons",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Appakkudathaan Perumal Temple: discovery and comparison",
+      "url": "https://en.wikipedia.org/wiki/Appakkudathaan_Perumal_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked official university survey, Dinamalar, attributed temple guide and independent original photographic GPS. The university slides are a teaching compilation, not an inscription edition; their close overlap with encyclopedia material is not counted as independent epigraphic or coordinate proof. Retained Thanjavur district against the slides' Trichy label, corroborated by Dinamalar and the indexed HR&CE TM014219 identity. HR&CE full-page opens timed out, so no newly opened official visitor URL asserted. Removed unsupported precise founding age and ritual-exclusivity claim; legends retain variant king identities. Two independent map witnesses are the guide's directions target and Vinayaraj's original EXIF point, about 42 m apart; exact means temple site, not surveyed sanctum. Evidence: research/five-sites-abhayapradhan-to-aravindalochana-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "architecture": "The reclining Vishnu faces west and holds the appam pot. Dinamalar names the sanctum superstructure Indira Vimana and records the consort names Indiradevi and Kamalavalli. The raised sanctuary and gateway belong to the temple's built setting; their individual construction phases should not be assigned to a dynasty without specific evidence.",
+  "significance": "Koviladi is recognised in the Divya Desam tradition and among the Pancharanga shrines associated with Ranganatha and the Kaveri region. The university survey associates it with Periyalvar, Thirumangai, Thirumalisai and Nammalvar. Published Pancharanga lists vary, so this entry's membership does not settle the composition or ordering of every list.",
+  "variants": "Dinamalar's appam story names Upamanyu, while TN Temples Project tells an Uparicharavasu narrative. Both are attributed temple traditions. Pancharanga compilations also differ in their other members; no circuit list is revised in this place review.",
+  "ritualsNote": "Appam is central to the shrine's name and devotional practice. Treat claims that an offering or custom exists nowhere else with caution. Worshippers should confirm the current offering arrangements directly at the temple."
+}

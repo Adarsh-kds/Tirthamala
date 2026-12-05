@@ -1,0 +1,96 @@
+{
+  "id": "kanjanur-agniswarar",
+  "slug": "kanjanur-agniswarar",
+  "name": "Agniswarar Temple, Kanjanur",
+  "altNames": [
+    "Kanjanoor",
+    "Agneeswarar Temple, Kanjanur",
+    "Agnipureeswarar Temple",
+    "Kanjanur Shukra Sthalam",
+    "Tirukkanjanur"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha"
+  ],
+  "deities": [
+    "Shiva (Agniswarar / Agneeswarar), worshipped in the Shukra association",
+    "Karpagambigai (Karpagambal, Parvati)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "TN Temples Project temple direction target11.046332,79.494359: https://tntemplesproject.in/2019/12/19/agneeswarar-kanjanoor-thanjavur/, checked2026-10-31.",
+      "Sathiyaraj original photograph,27October2018, camera11.045949,79.494585: https://commons.wikimedia.org/wiki/File:Kanjanur_Sukkiran_Temple.jpg, checked2026-10-31; approximately49m from guide target."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanjanur",
+    "lat": 11.04633,
+    "lng": 79.49436,
+    "district": "Thanjavur",
+    "note": "Temple-site point corroborated by an independent geotagged original photograph. Replaces the old approximate classification; the encyclopedia point about2km north and village-centre coordinates are excluded."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Agniswarar Temple at Kanjanur in Thanjavur district is a Shiva sanctuary associated with Shukra, or Venus, in the Kaveri-delta Navagraha pilgrimage. The presiding deity is Agniswarar, accompanied by Karpagambigai; Shiva himself is worshipped in the shrine's Venus association. [1, 2]",
+  "legend": [
+    {
+      "text": "The municipal tourism account links the name Agniswarar with Agni worshipping Shiva here. It also records the belief that Brahma witnessed the divine marriage of Shiva and Parvati at the site. These are temple-origin narratives, rather than dated accounts of construction. [1]",
+      "attributedTo": "Kanjanur sthala-purana tradition recorded by Thanjavur City Municipal Corporation"
+    },
+    {
+      "text": "The illustrated guide tells how Shiva subdued Sukracharya by holding him within himself, explaining the shrine's association with Shukra. It also associates the place with a vision of Shiva's dance granted to the sage Parasara. [2]",
+      "attributedTo": "Local Shaiva tradition recorded by TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [],
+    "notes": "Kanjanur is recognised in published temple accounts as a Paadal Petra Sthalam of the Tamil Shaiva hymn tradition. The sources reviewed do not establish a precise foundation year for the standing temple. The earlier Chola and Vijayanagara construction sequence is not retained as a demonstrated chronology. [2, 3]"
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach Kanjanur by road from Kumbakonam or Mayiladuthurai. The temple guide supplies routes of about19 kilometres from Kumbakonam and20 kilometres from Mayiladuthurai. Use the Kanjanur in Thanjavur district, since other villages share the name. [2]",
+    "officialUrl": "https://thanjavurcorporation.org/tourism/temples-of-importance/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Temples of Importance: Sukra Navagrahastalam, Kanjanur",
+      "url": "https://thanjavurcorporation.org/tourism/temples-of-importance/",
+      "type": "official",
+      "publisher": "Thanjavur City Municipal Corporation",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Agneeswarar, Kanjanoor, Thanjavur: illustrated guide",
+      "url": "https://tntemplesproject.in/2019/12/19/agneeswarar-kanjanoor-thanjavur/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Sri Agneeswarar Temple, Kanjanoor",
+      "url": "https://temple.dinamalar.com/new.php?id=907",
+      "type": "secondary",
+      "publisher": "Dinamalar temple guide",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Kanjanur Sukkiran Temple: original geotagged photograph,27October2018",
+      "url": "https://commons.wikimedia.org/wiki/File:Kanjanur_Sukkiran_Temple.jpg",
+      "type": "primary",
+      "publisher": "Sathiyaraj / Wikimedia Commons",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, principal Shiva/Parvati deities, Venus association and absence of separate Shukra shrine cross-checked with municipal account and illustrated guide. Thanjavur district supported by municipal context and Dinamalar. Independent2018photo within49m confirms guide map target; old erroneous encyclopedia point rejected. Municipal page has unrelated/incorrect planetary descriptions; only clear temple-specific statements used. Guide basic table says Sundarar while tags include Appar; no exact hymn/saint attribution is newly asserted without primary collation. Removed unsupported foundation/dynastic chronology and separate Shukra deity implication. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The temple guide describes a Nataraja hall known as Mukti Mandapam, with stone images of Nataraja and Sivakamasundari. The principal sanctuary belongs to Shiva, and the municipal account explicitly distinguishes its Shukra association from having a separate Venus shrine. [1, 2]",
+  "significance": "Kanjanur is a Navagraha destination for Venus within the Kumbakonam pilgrimage region. This planetary association is part of an established Shiva temple, rather than a reason to identify Shukra as its principal independent image. [1]",
+  "ritualsNote": "Devotees approach the shrine for Shukra-related worship and parihara observances. These are religious practices; no promised astrological outcome is asserted. [1]"
+}

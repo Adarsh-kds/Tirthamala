@@ -1,0 +1,151 @@
+{
+  "id": "thiruthanka-deepaprakasa",
+  "slug": "thiruthanka-deepaprakasa",
+  "name": "Deepa Prakasa (Vilakkoli Perumal) Temple, Thiruthanka",
+  "altNames": [
+    "Thiruthanka",
+    "Tiruththanka",
+    "Thooppul",
+    "Deepaprakasar Temple",
+    "Vilakkoli Perumal Temple",
+    "Tooppul",
+    "Thooppul Vedanta Desikan Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Deepaprakasa Perumal (Vishnu)",
+    "Maragathavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 368620309 (shrine building)",
+      "Wikipedia infobox (within ~10 m; lineage may overlap OSM)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram (Thooppul, Vishnu Kanchi)",
+    "district": "Kanchipuram",
+    "note": "Standalone shrine at Thooppul in Vishnu Kanchi, about 250 m from Thiruvelukkai and 2.2 km west of the Varadaraja Perumal complex; it is NOT within the Varadaraja complex.",
+    "lat": 12.82444,
+    "lng": 79.70565
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Thooppul near Kanchipuram is the Divya Desam of Thiruthanka, where Vishnu is honoured as Deepa Prakasa, the light of the lamp, and where the Sri Vaishnava teacher Vedanta Desika was born.",
+  "legend": [
+    {
+      "text": "When Saraswati's curse plunged Brahma's yajna in darkness, Vishnu appeared there as the light of a lamp, a legend shared by four Kanchipuram temples with this among them. Another tradition holds that Desika is the bell of Tirupati's Venkatachalapati born among men.",
+      "attributedTo": "Temple sthala purana as recorded by the HR&CE pages and devotional directories"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Chola-Vijayanagara expansions (reported)",
+        "text": "An inscription of the reign of Rajaraja III (1223 CE) and Vijayanagara-period expansion are reported; the epigraphic detail survives only in accounts not opened here.",
+        "confidence": "probable",
+        "sources": [
+          8
+        ]
+      },
+      {
+        "era": "1268-1369 (Desika tradition)",
+        "text": "Vedanta Desika was born at Thooppul in 1268 and lived to 1369 by the temple's own account; his son Nayina Varadachariar installed the Desika icon and is said to have completed the temple's construction.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          4
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Purattasi Desika Brahmotsavam",
+    "Chithirai Revathi Desika Avatara Utsav"
+  ],
+  "visiting": {
+    "howToReach": "At Thooppul in Vishnu Kanchi, 1-2 km from the Kanchipuram bus stand; the utsava processions tie a visit easily to the Varadaraja Perumal temple.",
+    "officialUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1827"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Vilakoliperumal Temple and Thoopul Vedantha Desikan Temple (HR&CE, TM001827)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1827",
+      "type": "official",
+      "accessed": "2026-11-17",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Periya Thirumozhi 10.1.2)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Thirunedunthandakam 13)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Thiruthanka (divya desam page)",
+      "url": "https://www.uveda.org/divya-desam/thiruthank%C4%81/",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Uveda.org"
+    },
+    {
+      "title": "Vilakkoli Perumal Temple (Dinamalar)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=270",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Temples of Kanchipurum (2003 feature)",
+      "url": "https://web.archive.org/web/20041120084751/http://www.thehindu.com/thehindu/fr/2003/11/21/stories/2003112101380600.htm",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "The Hindu (via Wayback)"
+    },
+    {
+      "title": "thiru-thaNkA (Divya Desam)",
+      "url": "https://www.acharya.org/dd/t/thiru-thaNkA.html",
+      "type": "secondary",
+      "accessed": "2026-11-17",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "OpenStreetMap way 368620309 (Vilakkoli Perumal / Dipaprakasha)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/368620309",
+      "type": "primary",
+      "accessed": "2026-11-17",
+      "publisher": "OpenStreetMap contributors"
+    },
+    {
+      "title": "Tiruththanka",
+      "url": "https://en.wikipedia.org/wiki/Tiruththanka",
+      "type": "lead",
+      "accessed": "2026-11-17",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM001827, whose official name is 'Arulmigu Vilakoliperumal Temple and Thoopul Vedantha Desikan Temple'), the Divya Prabandham e-texts (PT 10.1.2 and Thirunedunthandakam 13, with uveda.org and acharya.org as witnesses). CO-LOCATION RESOLVED: the shrine is standalone at Thooppul with its own OSM footprint, about 2.2 km west of the Varadaraja complex, so no pin overlap arises. Honest corpus negatives: 'தூப்பூல்' never occurs in the canon (the hymns say 'தண்கா'), and Thiruthangal (Pandya country) verses in PT 5.6.2 and elsewhere were checked and excluded as false positives; a Nammalvar credit in one directory is unsupported. Coordinates: OSM building and Wikipedia agree within about 10 m but the second witness is Wikipedia-family, so approximate, disclosed. The record name now carries the deity (renamed from 'Thiruthanka Temple, Kanchipuram'); the slug is unchanged.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A Dravidian temple with its own two- or three-tier rajagopuram (sources differ), two precincts, a Srikara vimana and the Saraswathi Theertham outside. Shrines hold Maragathavalli Thayar, Andal, Lakshmi Hayagriva (Desika's own worship-image), Garuda and the Alvars, with the south-facing Desika shrine showing abhaya mudra.",
+  "rebuilding": "A samprokshanam (re-consecration) formed part of the 2003 wave of Kanchipuram temple festivals; no earlier rebuilding records were opened.",
+  "significance": "One of the 108 Divya Desams, Thirumangai Alvar's Periya Thirumozhi 10.1.2 ('we shall go and see him at cool Thiruthanka') and Thirunedunthandakam 13, which names the 'lamp-light' and the 'emerald one' together, are its two verses, matching the HR&CE register's count of two mangalasasana verses. The temple is honoured as Vedanta Desika's birthplace, where tradition says he composed the Saranagati Deepika.",
+  "ritualsNote": "The festival calendar binds the shrine to the Varadaraja temple: in Purattasi the utsava deity's Brahmotsavam includes a visit, in Vaikasi Varadaraja's utsavar comes to the Desika shrine for three days, and Chithirai Revathi marks the Desika Avatara festival.",
+  "variants": "The moolavar is standing facing west in most accounts against a seated reading in two; the rajagopuram is two-tier in some accounts and three-tier in others; a Nammalvar credit found in one directory is corpus-absent."
+}

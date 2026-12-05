@@ -1,0 +1,187 @@
+{
+  "id": "thirukkandam-devaprayag-purushottama",
+  "slug": "thirukkandam-devaprayag-purushottama",
+  "name": "Purushottama Perumal Temple, Devaprayag",
+  "altNames": [
+    "Thirukkandam Kadinagar",
+    "Thirukkandamenum Kadinagar",
+    "Kandamenum Kadinagar",
+    "Kandam",
+    "Raghunath Temple, Devprayag",
+    "Devprayag"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Purushottama (Neelamegha) Perumal, enshrined in the Raghunath temple",
+    "Pundarikavalli Thayar",
+    "Raghunathji (Rama, the temple's local worship)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 886110186 - the only OSM-mapped building at the confluence head (an unnamed structure about 11 by 9 m), centroid 30.14619, 78.59901 - the adopted pin, on the ridge where the officials place the temple",
+      "The OSM map extract of the confluence (the worship node at the sangam and the building on the ridge above it), with Incredible India's placement of the temple above the confluence",
+      "The lead article's description used positionally only ('uphill on the confluence') - its own printed coordinate is rejected as defective"
+    ],
+    "state": "Uttarakhand",
+    "city": "Devaprayag",
+    "district": "Tehri Garhwal",
+    "lat": 30.14619,
+    "lng": 78.59901,
+    "note": "Approximate, honestly, with the basis fully disclosed: the named-feature route failed (OSM carries no named Raghunath temple here - photon three queries empty, Nominatim empty, Overpass refused), so the pin rests on the only mapped building at the ridge where the official page places the temple; and the Wikipedia/Wikidata coordinate (30.14556, 78.56444) is DEFECTIVE - about 3.4 km west in open country - and is rejected (the seed had already declined it). The pin moves about 339 m from the seed's GeoNames town-centre value onto the temple ridge. CONSTRAINT a validation script asserts: the pin sits 137 m north-east of the verified devprayag sangam record's pin (30.14552, 78.59781) - inside the 100 m-2 km near-neighbour band, the two records distinct (the sibling owns the confluence; this record owns the shrine above it); the mapped sangam worship node itself, one metre from the sibling's pin, is deliberately not used."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Raghunathji temple at Devaprayag, Tehri Garhwal district, Uttarakhand, stands on the ridge above the meeting of the Alaknanda and Bhagirathi, where the river first takes the name Ganga - the shrine the devotional lists know as the Himalayan Divya Desam of Thirukkandamenum Kadinagar. Locally the presiding deity is Raghunathji, Rama himself; the Sri Vaishnava listings know the moolavar as Purushottama or Neelamegha Perumal, standing and east-facing, with Pundarikavalli Thayar. The devotional lists attribute its mangalasasanam to Periyalvar - an attribution the opened Alvar corpus does not sustain, and which this record carries as the lists' reading.",
+  "legend": [
+    {
+      "text": "Rama is believed to have performed penance here to be freed of the brahma-hatya of killing Ravana; Brahma, Dasharatha and the sage Bharadvaja are also said to have done tapas at this confluence, and the mythical Sarasvati is believed to flow beneath the deity.",
+      "attributedTo": "Local tradition, as recorded by the temple article and the devotional listing"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "9th-10th century (claimed)",
+        "text": "The temple is said to have been in existence from the 9th to 10th centuries, and the devotional tradition attributes the Raghunathji idol to Adi Shankara in the 8th century - datings carried as claimed and traditional.",
+        "confidence": "traditional",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Garhwal royal patronage, 16th-17th century",
+        "text": "Temple inscriptions are reported to record a bell donated by Sahaj Pal (1551), a copper plate of Raja Man Shah (1610) and door inscriptions of Prithvi Pat Shah (1664) - reported via the lead article's citation of a historical study not opened here.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1803: the earthquake and restoration",
+        "text": "The temple suffered damage in the devastating Garhwal earthquake of 1803 and was subsequently restored - the same disaster the verified devprayag confluence record documents from the 1808 Raper survey. (The lead article's 1893 date conflicts with the official 1803 and is dropped, as the sibling already ruled.)",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Present",
+        "text": "The temple is administered by the Uttarakhand Tourism Development Board (per the lead account) and remains a stop on the Rishikesh-Badrinath route.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "On the Rishikesh-Badrinath road, about 73 km from Rishikesh (the railhead) and roughly 90 km from Jolly Grant airport, Dehradun; regular buses and taxis, then the steps up from the confluence.",
+    "bestSeason": "October to April, per the national tourism guide.",
+    "officialUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/new-tehri/devprayag"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Devprayag (destination page)",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/new-tehri/devprayag",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (opened live: the Rama dedication, the placement above the confluence, the 1803 earthquake damage and restoration, the kunds, the access and season)"
+    },
+    {
+      "title": "Raghunath Temple, Devprayag",
+      "url": "https://en.wikipedia.org/wiki/Raghunath_Temple,_Devprayag",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the Raghunathji-Rama and Lakshmi-as-Sita framing; the 9th-10th-century claim citing Alter; the Sahaj Pal/Man Shah/Prithvi Pat Shah patronage datings citing Rawat's study; the UTDB administration; its printed coordinate is DEFECTIVE and rejected - disclosed)"
+    },
+    {
+      "title": "Devprayag - Sri Neelamega Perumal Temple (Thirukkandam)",
+      "url": "https://www.divyadesam.com/hindu/temples/devaprayag-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divyadesam.com (the carrier of the devotional layer: the Neelamegha-Purushottaman moolavar with Pundarikavalli Thayar, the Mangala Vimanam, the Kadinagar naming, the Shankara attribution, the 'Periyalvar, eleven pasurams' claim this record carries attributed and unverified)"
+    },
+    {
+      "title": "Periyalvar's Thirumozhi (Project Madurai e-text)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: the entire work searched - no sthala occurrence)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 2 (Tirucchanda Viruttam and works)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: zero matches for the Kandam name forms)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: the only 'Kann-' hits are other sthalas - Tirukkannapuram, Tirukkannangudi, Tirukkannamangai - never this shrine)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (the Iyarpa and Thirumangai's short works)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence)"
+    },
+    {
+      "title": "Tiruvaymoli part 1 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence)"
+    },
+    {
+      "title": "Tiruvaymoli part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no occurrence - the complete opened corpus yielding nothing for any Kandam/Kadinagar form)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Devaprayag confluence",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=78.5940,30.1420,78.6120,30.1520",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the sangam worship node and the ridge building in their map context)"
+    },
+    {
+      "title": "OpenStreetMap way 886110186: the ridge building",
+      "url": "https://www.openstreetmap.org/api/0.6/way/886110186",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the only mapped building at the confluence head - the pin basis, with its unnamed-ness disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The record verifies as the Raghunath temple of Devaprayag - its identity, history and position grounded on the official Incredible India page (the Rama dedication, the 1803 earthquake certain period, the placement above the confluence) with the lead article's patronage datings carried probable-attributed and the devotional listing as the devotional layer. The Divya Desam attribution is honestly scoped: the seven-file corpus search found the sthala name NOWHERE, so the mangalasasanam claims ride entirely on the lists and are carried attributed - the Thiruppiruthi discipline applied with the opposite outcome, disclosed in full. Coordinates: approximate with every basis disclosed - the named-feature route failed, the pin rests on the only mapped ridge building where the officials place the temple, the defective lead coordinate is rejected, and the sangam sibling's 100 m-2 km band is asserted and held at 137 m (the sibling owns the confluence, this record the shrine above it).",
+    "lastChecked": "2026-11-14"
+  },
+  "nameNative": "திருக்கண்டமெனும் கடிநகர்",
+  "significance": "Counted in the devotional lists as one of the 108 Divya Desams (the Vada Nadu group) under the name Thirukkandamenum Kadinagar - an identification the lists assert but the opened Alvar corpus does not sustain (see the verification note); the divya-desams circuit of this atlas carries it as member order 68. The sthala's own witness is the living Rama worship above the Ganga's birthplace.",
+  "architecture": "Built of massive stone blocks in a Himalayan idiom: a pyramidal tower over the sanctum crowned by a white cupola and golden finial, one precinct enclosing the central granite standing image of Raghunathji, with smaller shrines of Badrinath, Adi Shankara, Shiva, Sita and Hanuman around it.",
+  "ritualsNote": "The mangalasasanam attribution - Periyalvar in eleven pasurams, per the devotional listings - was NOT located in the opened e-texts and is carried as the lists' claim, never asserted. The temple keeps the customary Himalayan observances of the Rishikesh-Badrinath route.",
+  "variants": "THE CORPUS ABSENCE IS THE HEADLINE CAVEAT: the sthala name occurs NOWHERE in the opened corpus - seven Project Madurai files searched for Kandam/Thirukkandam/Kadinagar/Thirukkan forms (the whole Periya Thirumozhi, Periyalvar's Thirumozhi, the Tirucchanda Viruttam file, the Iyarpa with Thirumangai's short works, and both Tiruvaymoli parts); every hit is another sthala (Tirukkannapuram, Tirukkannangudi, Tirukkannamangai) or a common word ('neck', 'I saw', 'sacred eye'). So the devotional listing's 'Periyalvar, eleven pasurams' and the lead list's four-Alvar credit are both UNVERIFIED and are carried as the lists' reading - never asserted. The caveat is bounded: one editorial e-text rendering, with absence not disproof - spellings outside the searched forms remain logically possible. This mirrors the Thiruppiruthi method with the opposite result (there the decad was found and the location disputed; here the location is the verified official fact and the hymn is unfound). The temple's own layers stand: the local Raghunathji-Rama worship (official) against the devotional Neelamegha-Purushottaman framing (the listing) - both carried. The 1803 earthquake date (official) overrides the lead's conflicting 1893, as the sibling record already ruled. Name variants: Thirukkandam / Kadi(na)gar / Tirukantamenum Kadi Nagar / Raghunathji Temple. The lead's 'Dravidian/Deula' architecture label is lead-grade and not carried. The defective Wikipedia/Wikidata coordinate (~3.4 km west) is rejected, recorded so it is not reintroduced. Failed fetches (honest list): photon x3 and Nominatim (empty), Overpass (refused), the Commons photo metadata (no GPS in the category's files), and tehri.nic.in not re-opened (the sibling verified it on 2026-11-09)."
+}

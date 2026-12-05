@@ -1,0 +1,53 @@
+{
+  "id": "shani-temples",
+  "slug": "shani-temples",
+  "name": "Notable Shani Temples",
+  "altNames": [],
+  "traditions": [
+    "navagraha"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of the two principal pilgrimage sanctuaries in this atlas especially associated with Shani (Saturn): Shani Shingnapur in Maharashtra and Tirunallar in Puducherry.",
+  "members": [
+    {
+      "siteSlug": "shani-shingnapur",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "darbaranyeswarar-tirunallar",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shri Shaneshwar Devasthan, Shanishingnapur — Official Website",
+      "url": "https://www.shanidev.com/",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Shri Shaneshwar Devasthan Trust, Shani Shingnapur"
+    },
+    {
+      "title": "Places of Interest: Sri Saneeswara Bhagavan / Darbaranyeswarar Temple, Tirunallar",
+      "url": "https://karaikal.gov.in/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Karaikal District, Government of Puducherry"
+    },
+    {
+      "title": "History of Sri Saneeswara Bagwan Temple and Sri Darbharanyeswara Temple",
+      "url": "https://thirunallarutemple.org/?page_id=4170",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Sri Darbaranyeswaraswamy Devasthanam, Tirunallar"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against the opened Shri Shaneshwar Devasthan Trust portal (shanidev.com), Karaikal District's official Places of Interest page, and the Tirunallar Devasthanam history page, together with both verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "In Hindu jyotisha and Puranic lore, Shanaischara (Shani, Saturn) is revered as an impartial dispenser of karmic justice whose planetary transits (such as Sade Sati and Sani Peyarchi) prompt special vows, sesame-oil offerings and pilgrimage. The two shrines gathered here represent contrasting northern-Deccan and southern-delta traditions: at Shani Shingnapur in Nevasa taluka of Ahilyanagar (formerly Ahmednagar) district, Maharashtra, a self-manifested black stone slab stands on an unroofed platform (chauthara) in a village famous for houses traditionally built without lockable doors; at Tirunallar in Karaikal (Puducherry), the Tevaram-sung Chola-era Shiva temple of Darbaranyeswarar houses a celebrated shrine of Saneeswara Bhagavan tied to the legend of King Nala's relief at Nala Tirtham.",
+  "significance": "Saturday crowds, Shani Amavasya and Shani Jayanti fairs at Shani Shingnapur, and the roughly two-and-a-half-year Sani Peyarchi transit congregations at Tirunallar make both shrines major national centres of planetary propitiation.",
+  "variantsNote": "This page is an editorial grouping of this atlas rather than a traditional list; Tirunallar is simultaneously the seventh member of the Kaveri-delta Navagraha Temples and one of the Sapta Vidanga Sthalams. Other prominent Shani shrines in India (such as Kokilavan near Kosi Kalan in Braj, Shanichara in Morena, Madhya Pradesh, and Yerdanur/Mandapalli in Telugu regions) lie outside the current two-site selection."
+}

@@ -1,0 +1,136 @@
+{
+  "id": "thiruvanthipuram-devanatha-perumal",
+  "slug": "thiruvanthipuram-devanatha-perumal",
+  "name": "Devanatha Perumal Temple, Thiruvanthipuram",
+  "altNames": [
+    "Thiruvahindrapuram",
+    "Tiruvahindrapuram",
+    "Tiruvendipuram",
+    "Thiruvaheendrapuram",
+    "Devanathaswamy Temple",
+    "Devanatha Swamy Temple, Thiruvanthipuram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Devanatha Perumal (Devanathan, Vishnu)",
+    "Hemambujavalli Thayar (Senkamalavalli, Vaikunthanayaki)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project, named Devanatha temple Current location link: https://www.google.com/maps?daddr=11.745056%2C79.709246&saddr=My+Location; adopted 11.74506,79.70925",
+      "Cuddalore district tourism Direction target https://www.google.com/maps/dir//11.74633,79.709684 is approximately 149m north-northeast; a broad precinct reference, not independent proof of the main sanctum",
+      "Wikipedia Devanathaswamy temple infobox: decimal 11.744815,79.708986, approximately 39m southwest of the selected point; provenance independence unestablished"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvanthipuram",
+    "district": "Cuddalore",
+    "note": "Approximate reference for the main Devanatha temple beside the Gadilam river at Thiruvahindrapuram. The Lakshmi Hayagriva shrine on Oushadagiri is a separate hill shrine associated with the same sacred precinct. The district's direction target lies north of this point; an entrance or sanctum has not been independently surveyed.",
+    "lat": 11.74506,
+    "lng": 79.70925
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Devanatha Perumal Temple at Thiruvahindrapuram, also called Thiruvanthipuram, is a Divya Desam near Cuddalore. Vishnu is worshipped as Devanatha and Lakshmi as Hemambujavalli; the sacred setting includes the Gadilam river and Oushadagiri hill.",
+  "legend": [
+    {
+      "text": "Local temple tradition relates that Adishesha brought forth water for Vishnu before Garuda returned with water of his own. The Sesha Tirtha well and the river called Garuda Nadi preserve the two devotees' association with the place.",
+      "attributedTo": "Thiruvahindrapuram sthala-purana as retold by N. R. Venkatesan in Ramanuja.org's temple guide"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar hymn tradition",
+        "text": "Thirumangai Alvar's Periya Thirumozhi 3.1.1 names Thiruvayindhirapuram as Vishnu's abode and evokes its flowering gardens. The hymn establishes the place's devotional identity without dating the standing buildings.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "Medieval endowments",
+        "text": "The district administration and historian Chithra Madhavan describe Chola, Pandya and other inscriptions recording gifts to the temple. These support a history of continued patronage and expansion, rather than a single securely dated foundation.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chithirai Brahmotsavam",
+    "Purattasi Vedanta Desika Utsavam",
+    "Vaikuntha Ekadashi"
+  ],
+  "visiting": {
+    "howToReach": "Thiruvahindrapuram is reached by road from Cuddalore on the Panruti side. Tiruppapuliyur is a convenient railway approach to Cuddalore; continue by local transport to the temple.",
+    "officialUrl": "https://cuddalore.nic.in/tourist-place/devanathaswamy-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Devanathaswamy temple, Thiruvahinthirapuram",
+      "url": "https://cuddalore.nic.in/tourist-place/devanathaswamy-temple/",
+      "type": "official",
+      "publisher": "Cuddalore District Administration, Government of Tamil Nadu",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Thirumangai Alvar, Periya Thirumozhi 3.1.1: text and translation",
+      "url": "https://divyaprabandham.koyil.org/index.php/2022/05/periya-thirumozhi-3-1-1/",
+      "type": "primary",
+      "publisher": "KOYIL, edition and commentary by Sarathy",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Deity revered by Azhvar and Acharya, 3 September 2019",
+      "url": "https://www.newindianexpress.com/opinions/2019/Sep/03/deity-revered-by-azhvar-and-acharya-2028410.html",
+      "type": "secondary",
+      "publisher": "Chithra Madhavan, The New Indian Express",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Tiruvahindrapuram: history and sthala-purana",
+      "url": "https://ramanuja.org/sri/Tiruvahindrapuram/History",
+      "type": "secondary",
+      "publisher": "Ramanuja.org, with sthala-purana by N. R. Venkatesan",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Sri Devanatha Perumal temple: festivals and access",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=499",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devanatha Perumal, Tiruvaheendrapuram: named map destination",
+      "url": "https://tntemplesproject.in/2019/12/18/devanatha-perumal-tiruvaheendrapuram-cuddalore/",
+      "type": "lead",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Devanathaswamy temple, Thiruvanthipuram: coordinate comparison",
+      "url": "https://en.wikipedia.org/wiki/Devanathaswamy_temple,_Thiruvanthipuram",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity, Hemambujavalli aliases, main-temple versus hill-shrine scope, hymn association, broad epigraphic history and Desika connection checked against directly opened Cuddalore district material, primary Periya Thirumozhi 3.1.1, Chithra Madhavan and the Ramanuja.org guide. Festivals checked in Dinamalar. Government and encyclopedia prose overlap, so they are not counted as independent historical witnesses. HR&CE TM020367 pages timed out and are not adopted as read. Exact foundation, inscription count, exclusive Hayagriva claims and volatile timings omitted. Named main-temple map point selected without averaging; district directions are about 149m north and do not establish the same sanctum. Prior exact label reduced to D15 approximate. Slug, tier, images and circuit memberships preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The main temple is built in the Dravidian tradition. It contains a shrine for Vedanta Desika as well as a Rama shrine. The associated Lakshmi Hayagriva shrine stands on Oushadagiri, distinct from the Devanatha sanctum below.",
+  "significance": "Vedanta Desika's association is central to this Sri Vaishnava pilgrimage. His Devanayaka Panchashat praises Devanatha, while Raghuvira Gadyam is connected with Rama worship here. Senkamalavalli and Vaikunthanayaki are further names used for the goddess.",
+  "ritualsNote": "Processions and festival observances form part of the temple's living worship. Confirm current arrangements locally, including access to the hill shrine."
+}

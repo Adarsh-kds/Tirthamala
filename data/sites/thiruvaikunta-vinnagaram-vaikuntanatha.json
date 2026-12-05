@@ -1,0 +1,127 @@
+{
+  "id": "thiruvaikunta-vinnagaram-vaikuntanatha",
+  "slug": "thiruvaikunta-vinnagaram-vaikuntanatha",
+  "name": "Vaikuntanatha Perumal Temple, Thiruvaikunta Vinnagaram",
+  "altNames": [
+    "Vaikunta Vinnagaram",
+    "Thiruvaikunda Vinnagaram",
+    "Vaikuntanathar Temple, Thirunangur",
+    "Vaikunta Nathan Perumal Temple",
+    "Paramapada Nathan"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vaikuntanatha Perumal (Vishnu, seated)",
+    "Vaikuntavalli Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Veludharan field account's place marker for Divya Desam 33 Sri Vaikundanathar Temple (11.1798942, 79.7785859)",
+      "TN Temples Project (11.179844, 79.778605; about 6 m away)",
+      "OpenStreetMap way 379060481 (Vaishnava place of worship; centroid about 18 m away - see note on its mislabel)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thiruvaikunta Vinnagaram)",
+    "district": "Mayiladuthurai",
+    "note": "Three independent witnesses agree within about 18 m, so the pin is exact. HAZARD DISCLOSED: the OSM way is mislabelled 'Thiru Nandipura Vinnnagaram' (a mapper typo of 2015) but is this temple's building, as the two field POIs prove; Wikipedia's coordinate (11.1775, 79.77917) is a ~270 m outlier and is rejected.",
+    "lat": 11.17989,
+    "lng": 79.77859
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Vaikuntanatha Perumal temple at Thiruvaikunta Vinnagaram in the Thirunangur belt near Sirkazhi is one of the eleven Thirunangur Divya Desams, where Vishnu sits as Vaikuntanatha on Adisesha and Thirumangai Alvar's refrain salutes 'the Vaikunta Vinnagaram of Nangur'.",
+  "legend": [
+    {
+      "text": "The Thirunangur tradition tells that after Shiva's fury at Daksha's sacrifice, Vishnu took eleven forms at these shrines to cool him; this place is linked with the worship of the eleven Rudras, and with Indra, the sage Uthanga and king Uparicharavasu.",
+      "attributedTo": "Thirunangur sthala tradition, as recorded by the TN Temples Project and field accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early Pallava to Chola (field assessment)",
+        "text": "A field assessment judges the shrine possibly of 7th-8th century Pallava origin with Chola-period reconstruction; no inscription is transcribed in any opened source, so the dating stays traditional and unconfirmed.",
+        "confidence": "traditional",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "19th to 21st centuries",
+        "text": "Renovations and consecrations are recorded in 1860 (jeernodharana), 1962 (Chetty charities), 1978 (Government with Ramanuja Jeeyar) and an ashtabandhana kumbhabhishekam in 2000, with a Dravida Veda patasala founded in 2001; the temple is administered under the Thirunangur Ezhu Koil Adheenam.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikunta Ekadasi",
+    "The Thirunangur Mangalasasana Utsavam on Thai amavasai: the eleven utsava images ride Garuda vahanas with Thirumangai Alvar and Kumudavalli on the hamsa vahana, pasurams sounding at each shrine before the night assembly at Thirumanimadam"
+  ],
+  "visiting": {
+    "howToReach": "About 10 km from Sirkazhi and 3 km off the Chennai-Nagapattinam highway; Mayiladuthurai is about 26 km.",
+    "bestSeason": "November to February."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Vaikuntanathar, Thirunangur (TN Temples Project)",
+      "url": "https://tntemplesproject.in/2019/12/19/vaikuntanathar-tirunangur-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Vaikunta Nathan Perumal temple (Dinamalar, id 360)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=360",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Dinamalar"
+    },
+    {
+      "title": "Sri Vaikundanathar temple, Thiruvaikunta Vinnagaram (field account)",
+      "url": "https://veludharan.blogspot.com/2023/07/sri-vaikundanathar-temple-sri-vaikunta.html",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "Veludharan (field documentation)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt II (Periya Thirumozhi 3.9)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "Irandamayiram index (Periya Thirumozhi decads)",
+      "url": "http://acharya.org/dp/svDp.php?dp=2",
+      "type": "secondary",
+      "accessed": "2026-11-22",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "OpenStreetMap way 379060481 (Vaishnava place of worship, Thirunangur)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/379060481",
+      "type": "primary",
+      "accessed": "2026-11-22",
+      "publisher": "OpenStreetMap contributors"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Relaunched after a rate-limit death; completed on the single relaunch. Verified from the TN Temples Project, Dinamalar and Veludharan's field account (which supplied the decisive Google-Maps place POI), the Project Madurai e-text and the acharya.org index. No HR&CE page exists to open (two searches; the register is polluted by an unrelated Canadian board) - recorded; no TN Tourism or Incredible India page found. COORDINATE RESOLUTION: three independent witnesses within ~18 m (field POI, TNTP, mapped OSM building) - exact; Wikipedia's 11.1775 is a ~270 m outlier and rejected; the OSM way's 'Nandipura Vinnagaram' name tag is a 2015 mapper typo, disproven by the two field POIs, and the mislabel is disclosed rather than silently trusted. CORPUS RESOLVED: PT 3.9.1-10 with the Nangur-Vaikunta-Vinnagaram refrain (PM + acharya); Periyalvar/Thirumalisai credits refuted (encyclopedic text only). POSTURE CONFIRMED: seated on Adisesha; Vaikuntavalli Thayar within the garbhagriha (no separate shrine). Thirunangur belt guard: nearest verified siblings Thirusemponsaikoil ~190 m and Thiruvanpurushothamam ~225 m - distinct shrines, correctly separate records.",
+    "lastChecked": "2026-11-22"
+  },
+  "architecture": "An east-facing temple of garbhagriha, antarala, ardha and maha mandapam on a pada-bandha adhishthanam, under an eka-tala Vesara vimana called Ananda Sathyavaththaka; the entrance arch carries shankha and chakra, and a shrine of Visvaksena stands in the single prakaram. The sanctum holds Vaikuntanatha seated on Adisesha with Sridevi, Bhudevi and Niladevi, and Vaikuntavalli Thayar is worshipped within the garbhagriha itself, without a separate shrine.",
+  "significance": "One of the 108 Divya Desams and one of the eleven Thirunangur Tirupathis, equated in the tradition with Vaikuntha (Paramapada) itself. Corpus verified at verse level: Thirumangai Alvar's Periya Thirumozhi 3.9, ten verses (running numbers 1228-1237), whose refrain salutes 'the Vaikunta Vinnagaram of Nangur' - confirmed in the Project Madurai e-text and the acharya.org Irandamayiram index. Credits to Periyalvar and Thirumalisai Alvar found in encyclopedic text are unsupported by any opened source and are excluded.",
+  "ritualsNote": "Worship follows the Pancharatra agama with four daily rituals.",
+  "variants": "This is the Thirunangur Vaikunta Vinnagaram only - not Srivaikuntam's Kallapiran (Nava Tirupati), not Kanchipuram's Parameswara Vinnagaram, not Sirkazhi's Trivikrama, and not the Nandipura Vinnagaram (Nathan Kovil) of Kumbakonam, despite the OSM mislabel noted above. Wikipedia's Periyalvar and Thirumalisai credits and an 'adi magam' festival are unverified and excluded. Older accounts file the village under Nagapattinam district; the current district is Mayiladuthurai."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "thirukkavalampadi-gopalakrishna",
+  "slug": "thirukkavalampadi-gopalakrishna",
+  "name": "Gopalakrishna Perumal Temple, Thirukkavalampadi",
+  "altNames": [
+    "Thirukavalampadi",
+    "Thirukkavalambadi",
+    "Tirukkavalampadi",
+    "Kavalampadi",
+    "Gopalakrishnan Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Gopalakrishna Perumal (Vishnu as Krishna)",
+    "Senkamala Nachiyar (Madavaral Mangai)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Tamil Virtual Academy temple inventory TVA_TEM_000149: actual named map iframe query q=11.1920923,79.7961399, https://maps.google.com/maps?hl=es%3Bz%3D14&output=embed&q=11.1920923%2C79.7961399 . Acquired from the inventory's published target, not a viewport centre; map endpoint returned cache miss.",
+      "TN Temples Project named temple directions daddr=11.192134,79.796161: https://tntemplesproject.in/2019/12/19/gopalakrishnan-tirunangur-nagapattinam/ ; https://www.google.com/maps?daddr=11.192134%2C79.796161&saddr=My+Location . Close agreement with TVA target; both use Google-linked mapping, so independent survey provenance is not established."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunangur (Thirukkavalampadi)",
+    "district": "Mayiladuthurai",
+    "note": "Approximate reference for the Gopalakrishna temple at Thirukkavalampadi near Thirunangur. It is a distinct shrine among the area's eleven Divya Desams. Published named map targets agree locally, but do not establish a surveyed entrance or sanctum.",
+    "lat": 11.19209,
+    "lng": 79.79614
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Gopalakrishna Perumal Temple at Thirukkavalampadi is one of the Thirunangur Divya Desams near Sirkazhi in Mayiladuthurai district. Krishna is worshipped here as Gopalakrishna, with the traditional Thayar names Madavaral Mangai and Senkamala Nachiyar.",
+  "legend": [
+    {
+      "text": "The shrine's devotional accounts connect Krishna and Satyabhama with the celestial garden and the bringing of the parijata tree. Periya Tirumozhi 4.6.8 praises Krishna's victory over Indra and the removal of the heavenly tree, then addresses him at Kavalampadi. This is a sacred narrative of Krishna's protection, rather than a dated account of temple construction.",
+      "attributedTo": "Tirumangai Alvar's Periya Tirumozhi 4.6.8 and the temple tradition described by Tamil Virtual Academy"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar devotional tradition",
+        "text": "Tirumangai Alvar addresses Kavalampadi in Periya Tirumozhi 4.6, a decad conventionally numbered 1298–1307. R. K. K. Rajarajan's scholarly survey independently includes the place among Tirumangai's sacred venues. This textual association establishes its pilgrimage identity, without dating the present buildings.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ],
+    "notes": "The opened evidence does not establish an original foundation year, a dated building inscription or a secure rebuilding sequence."
+  },
+  "festivals": [
+    "Thirunangur Garuda Sevai and Tirumangai Alvar Mangalasasana festival in Thai (January-February)"
+  ],
+  "visiting": {
+    "howToReach": "Approach through Sirkazhi and continue towards Thirunangur. Ask specifically for Thirukkavalampadi Gopalakrishna, since the area's other Divya Desams are separate temples. Confirm current worship and festival arrangements locally.",
+    "officialUrl": "https://tamildigitallibrary.in/Articles/வழிபாட்டுத்%20தலம்-149-திருக்காவளம்%20பாடி%20கோபாலகிருஷ்ணப்%20பெருமாள்%20கோயில்"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Thirukkavalampadi Gopalakrishna Perumal: temple inventory TVA_TEM_000149",
+      "url": "https://tamildigitallibrary.in/Articles/வழிபாட்டுத்%20தலம்-149-திருக்காவளம்%20பாடி%20கோபாலகிருஷ்ணப்%20பெருமாள்%20கோயில்",
+      "type": "official",
+      "publisher": "Tamil Virtual Academy, Tamil Digital Library, uploaded 25 September 2017",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Periya Tirumozhi 4.6, verses 1298-1307: primary hymns and later commentary in a devotional compilation",
+      "url": "https://rvenkatesan2307.com/wp-content/uploads/2021/05/Divya-Desam-Thirukkavalambadi.pdf",
+      "type": "primary",
+      "publisher": "Tirumangai Alvar; thirteen-page compilation hosted by R. Venkatesan, original verse distinguished from uncredited later explanations",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Historical sequence of the Vaishnava Divyadesas, Acta Orientalia 74 (2013), printed pp45,50",
+      "url": "https://www.wisdomlib.org/uploads/journals/acta-orie/vol-74-2013/4468-3923-13440.pdf",
+      "type": "primary",
+      "publisher": "R. K. K. Rajarajan; public scholarly PDF via Wisdom Library",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "108 Tirupathi Anthathi 38: original Tamil, named Sadagopan rendering and separate Sampath Kumaran guide",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876049.html",
+      "type": "primary",
+      "publisher": "Pillai Perumal Iyengar; Varadachari Sadagopan translation via Wisdom Library; additional guide distinguished",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Gopalakrishnan, Tirunangur: local account and actual temple directions",
+      "url": "https://tntemplesproject.in/2019/12/19/gopalakrishnan-tirunangur-nagapattinam/",
+      "type": "lead",
+      "publisher": "TN Temples Project, personal temple research site",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "About district: current Mayiladuthurai administrative context",
+      "url": "https://mayiladuthurai.nic.in/about-district/",
+      "type": "official",
+      "publisher": "Mayiladuthurai District Administration, Government of Tamil Nadu",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Actual Tamil Virtual Academy inventory body/map target, primary Periya Tirumozhi 4.6 compilation, Rajarajan2013 printed45/50, 108Andhadhi38 and TN Temples Project read. Independent official and scholarly evidence supports shrine, deity titles and Tirumangai attribution. The hymns' Tamil extraction is partly legacy-encoded, but romanization and relevant text4.6.8 are readable; later commentary not mistaken for the original verse or an identified modern author. KOYIL4.6.8 only search-indexed; full open/find cache miss, not counted as read primary witness. TVA's broad8th-16th-century dynastic field does not provide a dated foundation; no exact foundation or gateway tiers invented. TVA dates to2017 and names old Nagapattinam district; current Mayiladuthurai retained. TVA lists HRCE as protecting institution, but a shrine-specific live HRCE page was not acquired. Do not describe private directory as official booking. Consort titles separated from uncertain physical sanctum layout; differing vimana names omitted. Named TVA target11.1920923,79.7961399 agrees with personal research directions11.192134,79.796161; both Google-linked, no independent exact survey, D15 approximate. Stable slug, kind, tier, tradition, aliases, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The traditional descriptive guide presents Gopalakrishna standing and facing east, accompanied by Rukmini and Satyabhama. It names the sacred water as Tadamalar Poigai. Accounts disagree about a separate Thayar sanctum, so that layout is not asserted here; the consort titles do not themselves establish another building.",
+  "significance": "The temple joins Krishna devotion with the Alvar hymns and the collective pilgrimage of Thirunangur's eleven Divya Desams. Pillai Perumal Iyengar's later 108 Tiruppathi Andhadhi also praises the Lord of Kavalampadi. Each shrine retains its own identity within the group.",
+  "variants": "Madavaral Mangai and Senkamala Nachiyar are traditional Thayar titles. Descriptive accounts also name Rukmini and Satyabhama beside Krishna. Sources differ about a separate Thayar shrine and the vimana name, so no definitive layout or tower name is asserted. The primary decad and scholarly attribution support Tirumangai; other Alvar names in copied lists are not adopted."
+}

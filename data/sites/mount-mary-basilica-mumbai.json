@@ -1,0 +1,147 @@
+{
+  "id": "mount-mary-basilica-mumbai",
+  "slug": "mount-mary-basilica-mumbai",
+  "name": "Basilica of Our Lady of the Mount, Bandra",
+  "altNames": [
+    "Mount Mary Church",
+    "Mount Mary Basilica",
+    "Our Lady of the Mount"
+  ],
+  "kind": "church",
+  "traditions": [
+    "christian"
+  ],
+  "deities": [
+    "Mary"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap church building way 281241933, via Mapcarta: 19.04657, 72.82264 (https://mapcarta.com/W281241933)",
+      "GCatholic named basilica record 756, full Plus Code 7JFJ2RWC+JW: cell centre 19.0465625, 72.8223125 (https://gcatholic.org/churches/asia/0756)"
+    ],
+    "state": "Maharashtra",
+    "city": "Bandra West, Mumbai",
+    "district": "Mumbai Suburban",
+    "lat": 19.04657,
+    "lng": 72.82264,
+    "note": "The pin identifies the basilica building, not a surveyed doorway or the nearby Ave Maria Cottage. The independently published church references are about 34 metres apart. Hill approaches and fair-time pedestrian arrangements require local checking."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Basilica of Our Lady of the Mount is a Roman Catholic pilgrimage church on a hill at Bandra West, Mumbai. Its present building opened in 1904, and its September Marian celebrations are associated with the Bandra Fair.",
+  "legend": [
+    {
+      "text": "The shrine's traditional account describes damage to Mary's wooden image during a raid, followed by its repair with the addition of the Child Jesus. The miraculous details of this account belong to devotional tradition.",
+      "attributedTo": "Basilica's institutional history"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sixteenth to eighteenth centuries",
+        "text": "The basilica's history traces the shrine to a Jesuit oratory around 1570, its enlargement in 1640, and rebuilding in 1761. These dates describe successive places of worship on the hill, rather than the age of the current church. The account records interrupted public devotion between 1741 and 1761, in a period of political instability and a shortage of priests.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1902–1954",
+        "text": "Construction of the present church began in 1902 and was completed in 1904. The shrine acquired its own rector in 1943 and minor-basilica status under Pius XII in 1954. The church history also records the crowning of the Marian image that year; the coronation and the basilica designation are distinct events.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "9 February 1986",
+        "text": "John Paul II delivered an Angelus address at the basilica. The original Vatican text confirms both the venue and date and recalls Paul VI's earlier visit.",
+        "confidence": "certain",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Nativity of Mary, 8 September",
+    "Bandra Fair, associated with the September feast; consult the annual programme"
+  ],
+  "visiting": {
+    "howToReach": "Approach Bandra West from Bandra railway station and continue by local road transport to Mount Mary Road. The final approach is on a hill, with road and stepped routes; check local traffic and pedestrian directions during the fair. Refer to the shrine for current services and access information.",
+    "officialUrl": "https://www.mountmarybasilicabandra.in/index.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mount Mary: institutional history",
+      "url": "https://www.mountmarybasilicabandra.in/history.html",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Basilica of Our Lady of the Mount"
+    },
+    {
+      "title": "Mount Mary: architecture",
+      "url": "https://www.mountmarybasilicabandra.in/Architecture.html",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Basilica of Our Lady of the Mount"
+    },
+    {
+      "title": "Bandra Fair 2025: Mount Mary's Basilica after restoration, Debjani Paul, 24 August 2025",
+      "url": "https://www.mid-day.com/amp/sunday-mid-day/article/ahead-of-bandra-fair-2025-mount-marys-basilica-in-bandra-awaits-you-after-restoration-23590852",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Mid-day"
+    },
+    {
+      "title": "John Paul II: Angelus at Mount Mary, 9 February 1986",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/angelus/1986/documents/hf_jp-ii_ang_19860209.html",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Holy See"
+    },
+    {
+      "title": "Basilica of Our Lady of the Mount, church 756",
+      "url": "https://gcatholic.org/churches/asia/0756",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "GCatholic"
+    },
+    {
+      "title": "Mount Mary Church: OSM way 281241933",
+      "url": "https://mapcarta.com/W281241933",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta / OpenStreetMap contributors"
+    },
+    {
+      "title": "Mount Mary Basilica: welcome and visitor approach",
+      "url": "https://www.mountmarybasilicabandra.in/index.html",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Basilica of Our Lady of the Mount"
+    },
+    {
+      "title": "About Mumbai Suburban District",
+      "url": "https://mumbaisuburban.gov.in/en/about-district/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Mumbai Suburban District Administration"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Reviewed institutional history/architecture, original 1986 Vatican address, independent 2025 restoration reporting, district identity and named church-location records. Adopt 1761, retain the 1954 decree/celebration date distinction and omit unsupported destruction/fisherman details. Do not copy the official timeline's inconsistent Mahim Causeway dating. Mid-day's first-hand conservation account supersedes older interior descriptions where changed. OSM church geometry and GCatholic's separately published Plus Code corroborate the identified basilica site; exact is not survey-grade entrance precision. The shrine's footer Location short-link resolves to Ave Maria Cottage, not the church, and was excluded as church coordinate evidence. Gazetteer page retrieval failed twice; not claimed read. No image assets or circuit records changed. Full evidence: research/five-sites-mount-mary-to-thirukannamangai-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "rebuilding": "Independent reporting based on visits and interviews with conservation architects documents roof work in 2023–2024 and subsequent interior restoration. The church reopened to worshippers in August 2025. Work exposed and conserved teak previously covered with paint, addressed water ingress, and restored a canvas painting of Mary above the sanctuary. Older descriptions of a uniformly blue interior or a replacement panel above that arch therefore need to be read in their historical context.",
+  "architecture": "The church has a stone facade with twin spired towers, pointed arches and an Ave Maria emblem above the entrance. Its nave combines masonry with teak columns, galleries and a timber ceiling. A raised sanctuary contains the image of Mary with the Christ Child. The basilica's architectural account describes a bell inscribed with the older place-name Bandora and the date 1852. These features distinguish the main church from the separate oratory opposite it.",
+  "significance": "Mount Mary is both an active Catholic shrine and a place of pilgrimage within the religious life of Bandra. Its church, Marian image, neighbouring oratory and surrounding fair occupy related but distinct spaces. The Vatican address treats the shrine as an expression of Marian devotion in India; this is a religious significance, not a claim that every reported favour has been independently established.",
+  "ritualsNote": "Mass and personal prayer remain central to the shrine. Use the basilica's own notices for services and the annual feast programme; fair arrangements and access routes can differ from ordinary visiting days.",
+  "variants": "The institutional history gives 1761 for rebuilding, rather than the 1760 found in some summaries. GCatholic records a basilica decree on 4 October 1954, while the shrine's timeline associates the status with December celebrations. These are different source attributions; the original decree has not been examined here. The history of the current building should also be distinguished from devotional stories about the Marian image."
+}

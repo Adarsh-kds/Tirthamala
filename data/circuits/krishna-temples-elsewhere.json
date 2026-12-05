@@ -1,0 +1,96 @@
+{
+  "id": "krishna-temples-elsewhere",
+  "slug": "krishna-temples-elsewhere",
+  "name": "Krishna Sites Beyond Braj",
+  "altNames": [],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of major Krishna pilgrimage centres across India outside the Braj region, gathered as a convenience of this atlas rather than a traditional list.",
+  "members": [
+    {
+      "siteSlug": "dwarkadhish-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "bet-dwarka",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "nathdwara-shrinathji",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "dakor-ranchhodraiji",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "udupi-krishna-matha",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "pandharpur-vithoba",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "jagannath-temple-puri",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "kurukshetra",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "guruvayur-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "khatu-shyam-temple",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "sanwaliya-seth-temple",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dwarkadhish Temple",
+      "url": "https://devbhumidwarka.nic.in/tourist-place/dwarkadhish-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Devbhumi Dwarka District, Government of Gujarat"
+    },
+    {
+      "title": "Udupi Shri Krishna Matha — Official Temple Website",
+      "url": "https://shrikrishnamatha.org/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Udupi Shri Krishna Matha"
+    },
+    {
+      "title": "Pandharpur",
+      "url": "https://solapur.gov.in/en/tourist-place/pandharpur/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Solapur District, Government of Maharashtra"
+    },
+    {
+      "title": "Guruvayoor Sree Krishna Temple, Thrissur",
+      "url": "https://www.keralatourism.org/destination/guruvayoor/74/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Kerala"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened official portals from Devbhumi Dwarka District, Udupi Shri Krishna Matha, Solapur District (Pandharpur), and Kerala Tourism (Guruvayur), together with all eleven already-verified member records. Explicitly framed as an atlas convenience outside Braj rather than a traditional numbered list.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Beyond his childhood landscape of Mathura and Vrindavan in Braj, devotion to Krishna generated distinct regional temple traditions across western, eastern, northern and southern India. In Gujarat and Rajasthan, royal Dwarka and island Bet Dwarka recall the Mahabharata and Harivamsa narratives of Krishna's coastal kingdom, while haveli and temple networks carry images and lineages tied to Braj and Dwarka — including Pushtimarg's Shrinathji at Nathdwara (enshrined in Mewar in the seventeenth century), Ranchhodraiji at Dakor, Khatu Shyam (venerated as Barbarika blessed with Krishna's name Shyam) in Sikar, and Sanwaliya Seth in Chittorgarh.\n\nElsewhere in the subcontinent, Kurukshetra in Haryana commemorates the Bhagavad Gita discourse on the Mahabharata battlefield; Jagannath at Puri in Odisha centres eastern Vaishnava worship around Krishna alongside Balabhadra and Subhadra; Pandharpur on the Bhima in Maharashtra anchors the Varkari bhakti movement around Vitthala (Vithoba); and Udupi (founded by Madhvacharya in Karnataka) and Guruvayur in Kerala lead southern Krishna temple ritual.",
+  "significance": "Each sanctuary anchors its own regional calendar and sampradaya — from the Ashadhi and Kartiki Ekadashi vari to Pandharpur, Ratha Yatra at Puri, and the biennial Paryaya transfer at Udupi, to Janmashtami, Annakut and Ekadashi observances at Dwarka, Nathdwara, Dakor and Guruvayur — illustrating the geographic and liturgical breadth of Krishna bhakti outside Braj.",
+  "variantsNote": "This page is an editorial grouping of this atlas, not a scriptural or traditional pilgrimage circuit. Several members (Dwarka, Puri, Kurukshetra) simultaneously belong to traditional circuits such as the Char Dham, Sapta Puri and Major Tirthas, while Braj-region shrines are grouped separately under Braj 84 Kos Parikrama."
+}

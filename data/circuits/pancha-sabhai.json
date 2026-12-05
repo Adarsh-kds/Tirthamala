@@ -1,0 +1,88 @@
+{
+  "id": "pancha-sabhai",
+  "slug": "pancha-sabhai",
+  "name": "Pancha Sabhai",
+  "altNames": [
+    "Five Halls of Nataraja",
+    "Pancha Sabhai Sthalams"
+  ],
+  "traditions": [
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Five historic Shiva temples in Tamil Nadu — Chidambaram, Madurai, Tiruvalangadu, Tirunelveli and Courtallam — celebrated as the five sacred dance halls (sabhas) of Shiva as Nataraja.",
+  "members": [
+    {
+      "siteSlug": "thillai-nataraja-chidambaram",
+      "role": "standard",
+      "note": "Kanaka Sabhai / Pon Ambalam (Gold Hall) — Ananda Tandava at Chidambaram, Cuddalore district."
+    },
+    {
+      "siteSlug": "meenakshi-sundareswarar-madurai",
+      "role": "standard",
+      "note": "Rajata Sabhai / Velli Ambalam (Silver Hall) — Sandhya Tandava (with right foot raised) at Madurai."
+    },
+    {
+      "siteSlug": "vadaranyeswarar-tiruvalangadu",
+      "role": "standard",
+      "note": "Ratna Sabhai (Ruby / Gem Hall) — Urdhva Tandava at Tiruvalangadu, Tiruvallur district."
+    },
+    {
+      "siteSlug": "nellaiappar-tirunelveli",
+      "role": "standard",
+      "note": "Tamra / Thamira Sabhai (Copper Hall) — Nellaiappar temple at Tirunelveli."
+    },
+    {
+      "siteSlug": "kutralanathar-courtallam",
+      "role": "standard",
+      "note": "Chitra Sabhai (Picture / Painted Hall) — Kutralanathar precinct at Courtallam, Tenkasi (formerly Tirunelveli) district."
+    }
+  ],
+  "countInTradition": 5,
+  "variantsNote": "The five-hall canon (Chidambaram, Madurai, Tiruvalangadu, Tirunelveli, Courtallam) is uniform across Tamil Shaiva sources. Only Sanskrit/Tamil hall names alternate (Kanaka/Pon, Rajata/Velli, Ratna/Rathina, Tamra/Thamira, Chitra) alongside minor variations in the Sanskrit names given to the specific tandavas at Tirunelveli and Courtallam.",
+  "sources": [
+    {
+      "title": "Nataraja Temple, Chidambaram",
+      "url": "https://cuddalore.nic.in/tourist-place/chidamabaram/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Cuddalore District, Government of Tamil Nadu"
+    },
+    {
+      "title": "Meenakshi Amman Temple, Madurai",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/meenakshi-amman-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Temple History — Arulmigu Vadaranyeeswarar Temple, Tiruvalangadu (Rathna Sabai) [TM001518]",
+      "url": "https://thiruvalangaduvadaranyeshwarar.hrce.tn.gov.in/hrcehome/history.php?tid=1518",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Hindu Religious & Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Arulmigu Nellaiyappar Arultharum Gandhimathi Amman Temple, Tirunelveli Town",
+      "url": "https://tirunelveli.nic.in/arulmigu-nellaiyappar-arultharum-gandhimathi-amman-temple-tirunelveli-town/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tirunelveli District, Government of Tamil Nadu"
+    },
+    {
+      "title": "Arulmigu Thirukkutralanathasamy Temple, Courtallam",
+      "url": "https://tirunelveli.nic.in/arulmigu-thirukkutralanathasamy-templecourtallam/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tirunelveli District, Government of Tamil Nadu"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened official HR&CE, district and Incredible India pages covering all five dance halls (Chidambaram Kanaka Sabhai, Madurai Velli Ambalam, Tiruvalangadu Rathna Sabai, Tirunelveli Thamira Sabhai, and Courtallam Chitra Sabhai), alongside all five verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "All five temples are ancient Paadal Petra Sthalams glorified in the Tamil Tirumurai — from Karaikkal Ammaiyar's early bhakti decades at Tiruvalangadu to the Tevaram hymns of Sambandar, Appar and Sundarar — and expanded under Chola, Pandya and Nayak royal patronage. Tamil Shaiva tradition assigns each sanctuary a distinct hall material and cosmic tandava dance: the golden hall (Kanaka or Pon Sabhai) of Ananda Tandava at Chidambaram, the silver hall (Rajata Sabhai or Velli Ambalam, where Nataraja reverses his raised foot in the Sandhya/kaal-maari-aadiya posture) at Madurai, the ruby/gem hall (Ratna Sabhai) of Urdhva Tandava at Tiruvalangadu, the copper hall (Tamra or Thamira Sabhai) at Tirunelveli, and the painted pavilion (Chitra Sabhai, adorned with mural panels) at Courtallam.",
+  "significance": "Uniting sculptural bronze casting, mural painting and architectural woodwork with Shaiva Siddhanta theology of cosmic creation, preservation, dissolution, concealment and grace (panchakritya), the Pancha Sabhai draw major congregations especially during Margazhi Tiruvathirai (Arudra Darshan) and Natyanjali."
+}

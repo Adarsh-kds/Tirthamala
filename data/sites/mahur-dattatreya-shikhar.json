@@ -1,0 +1,99 @@
+{
+  "id": "mahur-dattatreya-shikhar",
+  "slug": "mahur-dattatreya-shikhar",
+  "name": "Dattatreya Shikhar, Mahur",
+  "altNames": [
+    "Mahur Datta Shikhar",
+    "Datta Shikhar"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "dattatreya"
+  ],
+  "deities": [
+    "Dattatreya"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named hill-shrine feature ekmukhi datta mandir, mahur, OpenStreetMap node 3913334039 via https://mapcarta.com/N3913334039: 19.81623,77.93011. Described between Renuka Mata temple to the north and Anusaya temple to the south. One acquired mapped feature; no independent precise coordinate witness established."
+    ],
+    "state": "Maharashtra",
+    "city": "Mahur",
+    "district": "Nanded",
+    "lat": 19.81623,
+    "lng": 77.93011,
+    "note": "Approximate reference for the Datta hill shrine, replacing the Mahur town point about 3.6km north. The nearby Renuka and Anasuya temples are separate destinations. One named temple feature is mapped; no surveyed sanctum or confirmed entrance is claimed. Check the final hill approach locally."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Datta Shikhar is the hill shrine of Dattatreya near Mahur in Maharashtra's Nanded district. It belongs to a wider pilgrimage landscape that also contains the separate Renuka Devi and Anasuya temples. The Datta shrine should not be confused with Mahur town or Mahurgad fort.",
+  "legend": [
+    {
+      "text": "Local tradition identifies Mahur with Dattatreya's birth to Atri and Anasuya. The Nanded Census handbook recounts the story of Brahma, Vishnu and Shiva appearing as infants and Anasuya receiving a child embodying their qualities. This sacred narrative is distinct from the documented age of the temple building.",
+      "attributedTo": "Datta Janma fair tradition recorded in the Nanded District Census Handbook, Census 2011"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Documented hill shrine and fair",
+        "text": "The Nanded Census handbook describes an old stone temple on the hill and an annual Datta Janma fair at Mahoor. It gives a building date as Samvat 1297 without clearly identifying the calendar. That statement is retained as a source limitation, without converting it into a certain Common Era foundation year.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Datta Jayanti / Datta Janma fair in Margashirsha"
+  ],
+  "visiting": {
+    "howToReach": "Reach Mahur by road in Nanded district, then continue to the Datta hill shrine. Allow for a separate hill approach rather than using the town or Renuka temple as the final destination. A government order concerning lift and skywalk works is not confirmation that those facilities are operating.",
+    "bestSeason": "State tourism recommends the cooler months, October to March.",
+    "officialUrl": "https://maharashtratourism.gov.in/temple/mahur/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "District Census Handbook, Nanded, Census 2011, Part A: Datta Janma Fair at Mahoor, PDF page 101",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/810/download/2890/DH_2011_2715_PART_A_DCHB_NANDED.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Directorate of Census Operations, Maharashtra; Census of India"
+    },
+    {
+      "title": "Mahur: separate hill shrines, Datta Jayanti and general access",
+      "url": "https://maharashtratourism.gov.in/temple/mahur/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Department of Tourism, Government of Maharashtra"
+    },
+    {
+      "title": "Forest-land diversion for amenities at Renuka, Dattatreya and Anusuya temples, 30 October 2023",
+      "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/English/202310301726410319.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Revenue and Forest Department, Government of Maharashtra, FLD-2723/C.R.02/F-10"
+    },
+    {
+      "title": "Named Datta shrine, OpenStreetMap node 3913334039",
+      "url": "https://mapcarta.com/N3913334039",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap-derived feature"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Primary Nanded Census handbook PDF page 101 and independent state tourism establish hill-shrine identity and Datta fair. Public Census PDF could not be extracted by web tool due octet-stream; authorised native download after sandbox failure, text read directly with pypdf. Samvat 1297 not converted without calendar evidence. Remove fort-only twelfth-century history and implication that Datta shrine itself is the Renuka Shakta peetha. Actual named OSM Datta temple replaces town point 3.6km away; approximate under D15, one acquired feature, independently surveyed coordinate unavailable. 2023 forest order confirms distinct temples and current Mahur taluka, not completed lift/skywalk operation. Self-identifying mahurgad.in Sansthan pages opened as leads, but domain ownership was not independently authenticated; no payment/contact data adopted, official visitor URL uses government tourism. Gazetteer PDF and forest-clearance timeline returned 502, not counted as read. Identifiers, tier, images and circuits preserved. Evidence: research/five-sites-dagdusheth-to-dehu-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "significance": "Mahur is a recognised centre of Dattatreya devotion. Its Datta, Renuka and Anasuya shrines participate in a shared pilgrimage setting while retaining distinct identities and devotional associations.",
+  "architecture": "The documented shrine occupies a hilltop in Mahur's temple landscape. The census description calls it a stone building. The fort's age, the architecture of Renuka Devi's temple and the layout of Anasuya's shrine do not establish the age or plan of Datta Shikhar.",
+  "ritualsNote": "The census handbook records the birth-anniversary fair ending on Margashirsha's bright full moon. State tourism also describes bhajans, kirtans and religious discourses for Datta Jayanti at the Dattatreya temple. Check local notices for current arrangements.",
+  "variants": "The Census handbook's Samvat 1297 date lacks an identified era and independently examined inscription, so no precise founding year or named founder is asserted. Its old reference to Kinwat tahsil is historical administrative wording; the 2023 government order identifies Mahur taluka. Datta Shikhar, Anasuya, Renuka and Mahurgad fort are not interchangeable names for one shrine."
+}

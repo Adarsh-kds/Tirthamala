@@ -1,0 +1,138 @@
+{
+  "id": "shani-shingnapur",
+  "slug": "shani-shingnapur",
+  "name": "Shani Shingnapur",
+  "altNames": [
+    "Shani Shinganapur",
+    "Shingnapur Shani Temple",
+    "Shani Shingnapur Devasthan"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha"
+  ],
+  "deities": [
+    "Shani"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 514921627 'Shani Shingnapur Temple' (hindu place_of_worship): 19.38173, 74.85788 - the adopted pin, the mapped shrine platform",
+      "Photon resolving the same node as the top hit (OSM-derived, not independent - disclosed)",
+      "The trust's own site, opened live: no coordinates, but its address PIN 414105 matches the temple node's postcode - the corroboration (not a coordinate witness, stated as such)"
+    ],
+    "state": "Maharashtra",
+    "city": "Shani Shingnapur",
+    "district": "Ahilyanagar (formerly Ahmednagar)",
+    "lat": 19.38173,
+    "lng": 74.85788,
+    "note": "Approximate, honestly: the mapped shrine platform with no second genuinely independent coordinate witness (the trust site exposes no coordinates; the village node 60 m away is the same dataset's) - the PIN match and the aarti-time corroboration support the identification of the node but do not meet the exact bar; basis disclosed. The pin moves about 4.8 km east-south-east from the seed's two-decimal village guess onto the shrine itself. Separations a validation script asserts: about 58.7 km from the shirdi-sai-baba-temple pin (both Ahilyanagar-district sites, ~70 km by road - never conflated) and >100 m from every other record. The seed's 'pointed rod' legend detail is unconfirmed in opened sources (the state page says a stick) - corrected in the legend text."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Shri Shaneshwar Devasthan at Shani Shingnapur, in Shingnapur village of Nevasa taluka, Ahilyanagar (formerly Ahmednagar) district, Maharashtra, is India's best-known shrine to Shani, the deity of the planet Saturn. The deity is not a carved idol in a sanctum but a roughly five-and-a-half-foot black stone, regarded as self-emerged, standing on an open raised platform - the chauthara - with no roof above it: in the founding telling, Shani himself set the condition of remaining forever under the open sky. The village around it is famous for its tradition of houses without doors or locks, held to be under Shani's protection, and the worship is chiefly the devotees' own.",
+  "legend": [
+    {
+      "text": "After heavy rain, villagers found a large black stone floating in the Panasnala river; when a shepherd prodded it with a stick it is said to have bled, and that night Shani appeared in the shepherd's dream asking to be installed in the village - on the condition that he remain under the open sky, with no shelter above him ever.",
+      "attributedTo": "Maharashtra Tourism, retelling the local tradition"
+    },
+    {
+      "text": "The doorless village is tied to the belief that Shani, the guardian deity, instantly punishes any theft - so houses and shops traditionally have no doors or locks, and a UCO Bank branch that opened without locks upheld the custom.",
+      "attributedTo": "The District Administration of Ahilyanagar ('so claim the residents' - the district's own framing of it as the residents' claim) and Maharashtra Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Undated (traditional)",
+        "text": "The shrine's origin rests entirely on the legend of the floating stone; no opened source gives a documented founding date, and none is invented here.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "2016: the platform opened to all",
+        "text": "After a campaign for women's entry led by Trupti Desai's Bhumata Brigade, the Bombay High Court held on 1 April 2016 that women's entry to places of worship is a fundamental right; on 8 April 2016, Gudi Padwa, the temple trust opened the sacred platform to all devotees, ending a restriction the dated press places at 'several decades' (the '400 years' of one headline appeared in no opened report).",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shri Shaneshchar Jayanti (Shani Jayanti)",
+    "Shani Amavasya, the new-moon Saturdays that draw the greatest crowds",
+    "The Dnyaneshwari Parayan, Chaitra Shuddha Dashami to Vadya Pratipada, held annually per the trust"
+  ],
+  "visiting": {
+    "howToReach": "By road about 35 km from Ahmednagar, 70 km from Shirdi, 160 km from Pune and 300 km from Mumbai, with MSRTC buses; the nearest railheads are Rahuri 32 km, Ahmednagar 35 km and Shrirampur 54 km; the nearest airports Aurangabad (about 90 km) and Pune, with Shirdi's limited.",
+    "bestSeason": "November to February; Saturdays and Amavasya days are the busiest.",
+    "officialUrl": "https://www.shanidev.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shani Shinganapur (temple page)",
+      "url": "https://maharashtratourism.gov.in/temple/shani-shinganapur/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Department of Tourism, Government of Maharashtra (opened live: the five-and-a-half-foot stone on its platform, the floating-stone and bleeding legend, the oil abhishek, the doorless village and the lockless bank, the Saturday-Amavasya crowds, the distances)"
+    },
+    {
+      "title": "Shani-Shinganapur (District Ahilyanagar, archived)",
+      "url": "https://web.archive.org/web/20260617065022/https://ahilyanagar.maharashtra.gov.in/en/tourist-place/shani-shinganapur/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "District Administration Ahilyanagar (the live page transport-errored; the Wayback capture of 17 June 2026 used: 'The village has no doors. No theft ever occurs here, so claim the residents' - the district's own framing - the slab-of-rock statement, the self-performed puja)"
+    },
+    {
+      "title": "Shani Shingnapur temple lifts curb on women",
+      "url": "https://www.thehindubusinessline.com/news/national/shani-shingnapur-temple-lifts-curb-on-women/article8451412.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu BusinessLine, 8 April 2016, PTI (the dated record of the 2016 events: the Bombay High Court's 1 April holding, the trust's Gudi Padwa opening of the platform, the 'several decades' framing of the restriction)"
+    },
+    {
+      "title": "Shri Shaneshwar Devasthan (the trust's own site)",
+      "url": "https://www.shanidev.com/",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Shri Shaneshwar Devasthan Sansthan (opened live - the trust's own voice: the timings and aartis, the Jayanti, the address with PIN 414105 matching the temple node's postcode)"
+    },
+    {
+      "title": "OpenStreetMap node 514921627: Shani Shingnapur Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/514921627",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped shrine platform - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Shani Shingnapur",
+      "url": "https://photon.komoot.io/api/?q=Shani%20Shingnapur&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (resolving the same node as the top hit - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Shani Shingnapur",
+      "url": "https://en.wikipedia.org/wiki/Shani_Shingnapur",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened this pass - disclosed; the seed's sole source, superseded by the officials, press and trust layer)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt on the four layers the record needed: the state tourism temple page live, the district administration's own page via Wayback (with its honest 'so claim the residents' framing of the doorless tradition), the trust's own site live (the primary, with the PIN corroboration), and the dated PTI press for the 2016 events - carried with the unopened sequel matters explicitly excluded and the consult-notices caution. Coordinates: the mapped shrine platform, correcting the seed's village guess 4.8 km, approximate with the one-witness-short basis disclosed; the shirdi separation asserted at 58.7 km. The circuit's two-member reality (with Tirunallar) is stated per the circuit's own editorial framing.",
+    "lastChecked": "2026-11-15"
+  },
+  "significance": "Widely regarded as Maharashtra's foremost Shani shrine and a major navagraha-related pilgrimage centre, drawing thousands on Saturdays and new-moon days, with Shani Amavasya the peak. A member of this atlas's Notable Shani Temples grouping - an editorial collection, alongside the Tirunallar shrine, a convenience of this atlas, not a traditional list.",
+  "architecture": "Architecture here is a deliberate absence: the swayambhu stone stands on a raised open platform - no roof, no walls, no sanctum - flanked by a trishula, Nandi and a Hanuman figure; the district page notes plainly that 'the idol is only a slab of the rock'. Surrounding gateways and a prasadalaya serve the pilgrims; no temple building shelters the deity.",
+  "ritualsNote": "Worship is chiefly the devotees' own oil abhishek over the stone, with black sesame and flowers - the district page notes pilgrims perform the puja themselves. The temple opens 4 am to 10.30 pm with aartis at 4.30 am, noon and sunset.",
+  "variants": "THE 2016 LAYER IS CARRIED FROM DATED PRESS ONLY, neutrally: the High Court's 1 April holding, the trust's 8 April Gudi Padwa opening, the 'several decades' of the restriction - while the unopened headline figures ('a 400-year-old ban') and the unopened sequel events (bench names, the 2018 Trust Act, the 2025 state takeover and the December 2025 High Court set-aside, all seen only in search snippets) are NOT carried; the legal position has been changing and pilgrims should consult current notices. The trust's name is Shri Shaneshwar Devasthan (the 'Sansthan' of the earlier note not found in the opened sources). The legend's instrument is a stick per the state page (the seed's 'pointed rod' unconfirmed - corrected). The distances conflict within the state page itself (Ahmednagar 35 km in prose against 43 in its table). The PIN records disagree (the village node carries 414607 against the temple and trust's 414105). Name spellings: Shingnapur/Shinganapur/Shanishingnapur; Nevasa/Newasa; Ahilyanagar/Ahmednagar. Failed fetches (honest list): the state page under the shani-shingnapur spelling (404 - the correct slug is shani-shinganapur) and the live district page (transport error; the single clean Wayback capture used)."
+}

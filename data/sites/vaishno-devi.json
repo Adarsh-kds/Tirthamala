@@ -1,0 +1,124 @@
+{
+  "id": "vaishno-devi",
+  "slug": "vaishno-devi",
+  "name": "Vaishno Devi Temple",
+  "altNames": [
+    "Mata Vaishno Devi",
+    "Trikuta Devi",
+    "Vaishnavi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Vaishno Devi (Vaishnavi)",
+    "Mahakali",
+    "Mahalakshmi",
+    "Mahasaraswati"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Mapcarta (OpenStreetMap-derived point for Vaishno Devi Temple)",
+      "Wikipedia infobox (33.030, 74.948, about 0.4 km away)"
+    ],
+    "state": "Jammu and Kashmir",
+    "city": "Katra",
+    "district": "Reasi",
+    "lat": 33.0274,
+    "lng": 74.9454,
+    "altitudeM": 1585,
+    "note": "The shrine stands on Trikuta hill, about 12 km by track from the base town of Katra."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "draft",
+  "summary": "Vaishno Devi is a cave shrine on Trikuta hill above Katra in the Reasi district of Jammu and Kashmir, where the goddess is worshipped as three natural stone forms, and it is one of the most visited pilgrimage sites in India.",
+  "legend": [
+    {
+      "text": "In the popular account, a young goddess called Vaishnavi withdrew to the Trikuta hills for penance and was pursued by a tantric named Bhairon Nath. She led him past a series of sites on the route and finally, in a cave, took a fierce form and ended the chase by severing his head. The cave is where she is believed to remain as three natural stone forms.",
+      "attributedTo": "Local pilgrim tradition, as summarised by the Ministry of Tourism and the Shrine Board"
+    },
+    {
+      "text": "A separate devotional account says Vaishnavi met Rama during his forest exile, asked to marry him, and was told to continue her austerities in the Trikuta hills until he returned in a later age.",
+      "attributedTo": "Devotional tradition recorded in popular accounts of the shrine"
+    },
+    {
+      "text": "Another tradition credits a Brahmin named Shridhar with learning of the cave in a vision of the goddess and organising a feast in her honour, which leads into the Bhairon Nath story.",
+      "attributedTo": "Local tradition of the Katra region"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Antiquity (traditional)",
+        "text": "Tourism material states that the Trikuta hill is alluded to in very old texts and that the Mahabharata connects Arjuna with worship of the goddess here. These are traditional attributions; the sources opened for this record do not cite an inscription or excavation that dates the cave shrine itself.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1986 onwards",
+        "text": "The Shri Mata Vaishno Devi Shrine Board was constituted in August 1986 and, according to its own website, operates under the Jammu and Kashmir Shri Mata Vaishno Devi Shrine Act of 1988. It took over management of the yatra and the route.",
+        "confidence": "certain",
+        "sources": [
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Shardiya Navaratri (autumn)",
+    "Chaitra Navaratri",
+    "Diwali"
+  ],
+  "visiting": {
+    "bestSeason": "Autumn to early spring is cooler on the climb; Navaratri is the busiest period, and crowds are heavy then.",
+    "closedSeason": "The shrine is approached year-round; the route can be affected by heavy rain, snow or landslides, and the Shrine Board may regulate entry at peak times.",
+    "howToReach": "Katra is the base town, served by road and by a railhead; Jammu has the nearest major airport and railway hub. From Katra the shrine is about 12 km along a track that can be walked, with other modes provided by the Shrine Board.",
+    "officialUrl": "https://www.maavaishnodevi.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shri Mata Vaishno Devi Shrine Board official website",
+      "url": "https://www.maavaishnodevi.org/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shri Mata Vaishno Devi Shrine Board"
+    },
+    {
+      "title": "Vaishno Devi Temple, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/jammu-and-kashmir/jammu/vaishno-devi-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Vaishno Devi Temple (map point), Mapcarta",
+      "url": "https://mapcarta.com/N4192372021",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    },
+    {
+      "title": "Vaishno Devi Temple, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official sources (Shrine Board; Ministry of Tourism) agree on location (Katra, Reasi, Trikuta hill), the three pindis, Navaratri, the 12 km track and altitude about 1,585 m. Shrine Board date (Aug 1986; Act of 1988) from its own site. Coordinates: two points about 0.4 km apart (Mapcarta and Wikipedia), so accuracy is set to approximate and Mapcarta point used. Legends differ between sources (Bhairon Nath pursuit; Rama meeting; Shridhar feast) and are attributed as tradition. No primary inscription or excavation source found for the cave's antiquity. Not a classical Sati peetha; Wikipedia's Shakta pitha list does not clearly include it. Word count is under the Tier A minimum of 600, so the page stays draft. | Owner-feedback exact-data pass 2026-10-04: Identity pass: Katra, Reasi, J&K consistent; coordinates two sources within about 0.4 km.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The sanctum is a natural cave rather than a built temple. Inside, the goddess is represented by three rock formations called pindis, identified with Mahakali, Mahalakshmi and Mahasaraswati, sitting on a low rock base. Pilgrims enter through a narrow passage, and additional tunnels have been cut in modern times to handle the numbers who come.",
+  "rebuilding": "There is no old built temple to rebuild. The modern story of the site is one of management and infrastructure: the Shrine Board, formed in 1986, developed the track from Katra, rest facilities and other ways of reaching the shrine, and pilgrim numbers rose sharply afterwards according to published figures.",
+  "significance": "Vaishno Devi is among the most visited Hindu shrines in India. It is not one of the classical Sati peethas; it belongs to a separate, regional tradition of the goddess in the Jammu hills, and this atlas lists it with notable Devi temples rather than with the peetha lists.",
+  "ritualsNote": "The pilgrimage is the central act: devotees climb from Katra to the cave, taking in sites along the way linked to the goddess's story, and pay their respects before the three pindis. Rules on entry and the order of darshan are set by the Shrine Board and change, so visitors should check its official notices."
+}

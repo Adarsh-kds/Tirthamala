@@ -1,0 +1,162 @@
+{
+  "id": "nalhateswari-temple",
+  "slug": "nalhateswari-temple",
+  "name": "Nalhateswari Temple, Nalhati",
+  "altNames": [
+    "Nalhateshwari",
+    "Nalateshwari",
+    "Nalateswari",
+    "Nalahati Shakti Peetha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Kalika (Nalateswari)",
+    "Yogesha (Bhairava)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikimedia Commons GPS-tagged photographs of the temple (three photos, 21 November 2020, cluster spread within about 44 m): the sanctum-side photo 24.296532, 87.827034, the main-gate photo 24.296331, 87.826981, the Kali image photo 24.296307, 87.826683 - one photographer, hence one witness lineage, disclosed",
+      "Negative checks: OpenStreetMap has no temple feature (two map extracts over the town; photon empty) and the temple's Wikidata item carries no coordinate",
+      "The previous pin was the GeoNames town centre, about 209 m north-east of the photo cluster - town-level corroboration of the same settlement"
+    ],
+    "state": "West Bengal",
+    "city": "Nalhati",
+    "district": "Birbhum",
+    "lat": 24.29643,
+    "lng": 87.8269,
+    "note": "Approximate: the shrine is located at temple level by one GPS-photograph lineage (three photos agreeing within 44 m), with no mapped OSM or Wikidata feature to give a second independent witness - the single-lineage basis is disclosed. The pin moves about 209 m south-west from the record's previous town-centre value onto the photo cluster. Reference points: the OSM village node about 860 m east, Nalhati Junction station about 1.6 km east. Tarapith - this atlas's separate tarapith-temple record, which Sircar's own index ties to a different pitha (Tara, at 'Tarapur near Nalahati') - lies about 15-23 km away and is not conflated."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Nalhateswari (Nalateswari) Temple stands on a low hillock at Nalhati town in Birbhum district, West Bengal, and gives the town its name. Counted among the 51 Shakta pithas, it preserves the pitha tradition of Sati's nala - a tubular bone, rendered as her throat or windpipe in the popular telling - falling here. The goddess is Kalika, worshipped as Nalateswari, with Yogesha as the pitha's Bhairava. Unusually for a pitha claim, the classical grounding is direct: Sircar's critical edition of the pitha literature carries the Nalahati row - nala, Kali, Yogesha (Yogisha in variant recensions) - and his index itself identifies it with Nalhati in Birbhum.",
+  "legend": [
+    {
+      "text": "The pitha texts read at Nalahati the fallen nala - a tubular bone of Sati, popularly her throat - with the goddess Kali and the Bhairava Yogesha; Sircar's critical edition confirms the row and identifies the pitha with Nalhati in Birbhum. Local tradition says Kamdev, guided by a dream, discovered the goddess's larynx in the forest here, and the town takes its name from the deity. Water poured on the idol is said to be drunk by the nala and never to overflow.",
+      "attributedTo": "Pithanirnaya tradition as critically edited by D. C. Sircar, The Sakta Pithas; the discovery legend and the drinking-water wonder per the temple trust's own account and local telling"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Origins (undated)",
+        "text": "The shrine's foundation is not dated in any opened source. Popular accounts place the pitha's discovery in the forest long ago - the trust's legend sets it in the 252nd Bengali year - and describe the spot as an earlier ground of tantric practice, with Kamdev as discoverer.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "era": "18th century onward",
+        "text": "Zamindar patronage is remembered but the attributions genuinely conflict: Rani Bhabani of Natore is credited with the temple or its Ganesha shrine at the entrance (a parallel tradition names Ramsharan Sharma); rebuilding after the 1897 earthquake is linked to Maharaja Ranajit Singha of Nashipur; and the temple's trustee secretary credits Rani Rashmoni with its present form. All are carried as attributed traditions, none certain; the trust has in recent times rebuilt and added pilgrim lodges.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kali Puja",
+    "Durga Puja, with the Navami sacrifice",
+    "Sharadiya Navaratri",
+    "Purnima observances"
+  ],
+  "visiting": {
+    "howToReach": "Nalhati Junction on the Sahibganj loop (with the Nalhati-Azimganj branch) serves the town; NH 14 and SH 7 pass through, Rampurhat is the nearby major station, Tarapith about 15 km away, and autos and e-rickshaws reach the hill. Kolkata has the nearest major airport.",
+    "bestSeason": "Year-round; the Pujas bring the largest crowds.",
+    "officialUrl": "https://nalateswari.com/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/TheSaktaPithas/The-Sakta-Pithas-D-C-Sirkar_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Nalahati Pitha row - nala, Kali, Yogesha with the Yogisha recension variant - his index's identification of it with Nalhati in Birbhum, the Upapitha row, the separate Nalasthana entry, and the distinct Tara row at 'Tarapur near Nalahati')"
+    },
+    {
+      "title": "Nalateswari Temple (trust site, home)",
+      "url": "https://nalateswari.com/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Joy Maa Nalateswari / the temple trust (the nala-throat tradition, the Kamdev discovery legend with its 252nd Bengali year, the Jogesh Bhairab shrine, the timings)"
+    },
+    {
+      "title": "Recent Developments (trust site)",
+      "url": "https://nalateswari.com/recent-developments.",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "The temple trust (Rani Bhavani's Ganesha shrine, the recent rebuilding and guest houses)"
+    },
+    {
+      "title": "সতীপীঠের অন্যতম নলাটেশ্বরী (Aaj Tak Bangla)",
+      "url": "https://bangla.aajtak.in/dharm-religion/story/history-and-untold-facts-sati-pith-nalateshwari-temple-249002-2020-11-03",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Aaj Tak Bangla (trustee secretary Shuvabrata Sinha: the Rani Rashmoni attribution for the present form, the tantric past, the 365-day anna-bhoga, the Navami and Kali Puja sacrifices, the pilgrim lodges)"
+    },
+    {
+      "title": "Nalhati",
+      "url": "https://en.wikipedia.org/wiki/Nalhati",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the town named for the temple; the temple and the Ana Shahid Baba mazar on the hill; the nala-as-throat rendering)"
+    },
+    {
+      "title": "Atla and Nalhateswari (travelogue)",
+      "url": "https://www.ghumakkar.com/atla-and-nalhateswari/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Ghumakkar (the aatchala terracotta temple, the four-foot trinetra idol with golden tongue, Rani Bhavani's eight-serpent Ganesha)"
+    },
+    {
+      "title": "Tarapith - Temple town",
+      "url": "https://www.meer.com/en/6102-tarapith-temple-town",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Meer (S. Chakraborty: the 15 km Tarapith separation, the charchala idol of stone with vermilion and silver features, the Rani Bhawani and Ramsharan Sharma variants)"
+    },
+    {
+      "title": "Nalhateshwari Shakti Peeth guide",
+      "url": "https://www.divinemandir.com/shakti-peeth/nalhateshwari-shakti-peeth.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divine Mandir (Kalika/Yogesh pairing, the Parvati Pahar, Lalita Kund, the 1897-earthquake reconstruction tradition with Ranajit Singha of Nashipur, the festival calendar)"
+    },
+    {
+      "title": "Wikimedia Commons: GPS-tagged photographs of Nalateswari Temple",
+      "url": "https://commons.wikimedia.org/wiki/Category:Nalateswari_Temple",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikimedia Commons (three GPS-tagged photos of the temple complex, 21 November 2020, agreeing within about 44 m - the shrine-level coordinate evidence)"
+    },
+    {
+      "title": "GeoNames: Nalhati",
+      "url": "https://www.geonames.org/search.html?q=nalhati&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the town centre retained from the record's earlier sources - the previous pin's value; not re-opened this pass, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's robot-blocked Green Message primary is superseded by Sircar opened in full - and this record is the favorable case for a pitha claim: his index itself identifies the Nalahati row (nala - Kali - Yogesha) with Nalhati in Birbhum, so the classical grounding is direct rather than a modern equation. The official layer is the temple trust's own site (both pages opened: the legend, the Bhairava shrine, the timings, the recent works); the secondary layer is a Bengala press piece quoting the trustee, two travel/heritage accounts and a pitha guide, with the conflicting patronage attributions presented as traditions and the unsupported Badyakar claim dropped. Coordinates: shrine-level at last - the pin moves 209 m off the town centre onto a cluster of three GPS-tagged Commons photographs (one photographer, hence one witness lineage; no OSM or Wikidata feature exists - the single-lineage basis and the negative checks are disclosed), honestly approximate. Tarapith distinctness is textual (Sircar's separate Tara row) and geographic (about 15 km). Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "variants": "The classical row is now Sircar-first, superseding the robot-blocked Green Message edition (whose reading his text confirms): Nalahati - nala (a tubular bone, not the literal 'throat' of popular rendering, though the string 'nalatika' appears nowhere in his text) - Kali - Yogesha, with the Yogisha recension variant, an Upapitha row (Siranali - Sephalika - Yogisha), and a separate Nalasthana Upapitha entry that Sircar says is 'probably Nalahati mentioned separately'. Builder attributions genuinely conflict and none is imposed: Rani Bhabani of Natore (temple or Ganesha shrine), Ramsharan Sharma (parallel tradition), Ranajit Singha of Nashipur (post-1897-earthquake rebuilding), Rani Rashmoni (the trustee's own present-form attribution); the seed-era Badyakar-family claim was found in no opened source and is dropped. Discovery dating varies wildly (the 252nd Bengali year against 'about 1400 years'; an 844 Bangabda figure also circulates) and none is adopted. Tarapith is textually distinct (the Tara row at Tarapur near Nalahati). Failed fetches: the seed's Green Message page (robot-blocked), bengali.news18.com (403), devotionalindia.com (payload too large), two WB Tourism URLs (404), the Birbhum district gallery page (transport error, no Wayback snapshot).",
+  "architecture": "A Bengai aatchala-style temple with terracotta work, raised on the Parvati Pahar hillock. The sanctum holds a vermilion-covered stone form about four feet tall with three eyes and a golden tongue; a Ganesha seated within eight serpents marks the approach; and the precinct includes the Lalita Kund, a sacred tree and the shrine of the pitha's Bhairava, Yogesha.",
+  "significance": "One of Birbhum's sati-pithas in local reckoning and a station of the West Bengal Shakti-pitha circuit, often paired with Tarapith some 15 km away - yet textually distinct from it: Sircar's edition gives Nalahati its own firm row (nala - Kali - Yogesha) separate from Tara's, which it places at Tarapur near Nalahati.",
+  "ritualsNote": "The sanctum opens around 05:30 (the trust notes 04:30 visits on special days). Rice anna-bhoga is offered all 365 days, with night bhoga on Kali Puja; animal sacrifice continues on Durga Navami and Kali Puja; Tuesday and Saturday are the specially auspicious days."
+}

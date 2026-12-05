@@ -1,0 +1,169 @@
+{
+  "id": "kushinagar",
+  "slug": "kushinagar",
+  "name": "Kushinagar",
+  "altNames": [
+    "Kusinara",
+    "Kusinagara",
+    "Kushinagara",
+    "Kusinagar",
+    "Kushi Nagar",
+    "Kusavati (older name per district page)"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia infobox for Kushinagar (26°44'28\"N 83°53'17\"E)",
+      "GeoNames, Kushinagar populated place (26°44'28\"N 83°53'12\"E)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Kushinagar",
+    "district": "Kushinagar",
+    "lat": 26.7411,
+    "lng": 83.8881,
+    "note": "Town-level point; the monuments lie within the town, the Ramabhar Stupa about 1.5 km east of the Mahaparinirvana Temple. The two listings agree within about 150 m."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Kushinagar in eastern Uttar Pradesh is the ancient Kusinara, where the Buddhist canon says the Buddha passed into final nirvana; the site is marked by the Mahaparinirvana Temple with its reclining Buddha and by the Ramabhar Stupa, and it is counted among the four great Buddhist pilgrimage places.",
+  "legend": [
+    {
+      "text": "The Mahaparinibbana Sutta, the Pali account of the Buddha's last journey, says that he came to the sala grove of the Mallas near Kusinara, that the twin sala trees burst into bloom out of season, and that he there announced to his attendant Ananda that he would pass into final nirvana that night. It is the canonical account behind the pilgrimage, and the sutta belongs to the Buddhist textual tradition, not to a modern historical record.",
+      "attributedTo": "Mahaparinibbana Sutta (Digha Nikaya 16), in the translation by Sister Vajira and Francis Story"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional: the Buddha's final nirvana",
+        "text": "Buddhist tradition places the Buddha's death, the parinirvana, at Kusinara, in the territory of the Mallas, and the Mahaparinibbana Sutta describes the days leading to it. Tradition also identifies the place of cremation with the Ramabhar Stupa. The district administration and the Uttar Pradesh government portal both repeat this, and the district page adds that the ancient city was also called Kusavati.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "6th century BCE to about the 12th century CE",
+        "text": "The district page says that Kushinara was the capital of the Mallas, one of the sixteen great realms of the 6th century BCE, and that it later lay within the Maurya, Shunga, Kushana, Gupta, Harsha and Pala domains and remained a significant city until about the 12th century CE, after which it faded.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Ashoka to the 11th century: stupas and monasteries",
+        "text": "A university study guide says Ashoka visited the place and raised stupas and a pillar, that monastery remains span roughly the 4th to the 11th century, and that a monastery with a Buddha chapel was built in the 10th or 11th century. We could not check this against an excavation report, so it is held as probable. A lead source adds that a copper plate bearing the Nidanasutta, found in the excavations, says a man named Haribala installed the reclining statue; we did not date the statue.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          1
+        ]
+      },
+      {
+        "era": "1861 to 1910: rediscovery",
+        "text": "Alexander Cunningham, the first Archaeological Surveyor, identified the site, and the excavator A. C. L. Carlleyle exposed the main stupa and the reclining Buddha, about 6.1 m long, in 1876. J. Ph. Vogel carried out further excavations between 1904 and 1907, according to the district administration. Another lead source dates the excavation of the large Ramabhar mound to 1910.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4,
+          1
+        ]
+      },
+      {
+        "era": "20th century revival",
+        "text": "A Burmese monk, Chandra Swami, arrived in 1903 and revived worship at the shrine, according to the district page. The study guide says Burmese donors supported the restoration of the main stupa in 1927 and that the Government of India completed the present Mahaparinirvana Temple in 1956, for the 2,500th anniversary of the Buddha. A travel guide gives 1965; the earlier date is used here. Kushinagar became a separate district on 13 May 1994.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          4,
+          3
+        ]
+      }
+    ],
+    "notes": "Only one canonical text and one lead source could be used. Archaeological dates need checking against the Archaeological Survey of India or an excavation report."
+  },
+  "festivals": [
+    "Buddha Purnima, the full moon of Vaisakha, associated with the Buddha's birth, enlightenment and death"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from about October to March are generally the most comfortable in eastern Uttar Pradesh.",
+    "closedSeason": "Not seasonally closed.",
+    "howToReach": "Kushinagar lies in the Kushinagar district of eastern Uttar Pradesh on the national highway about 53 to 55 km east of Gorakhpur, which is the nearest large railway junction; it is reached by road from there."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Maha-parinibbana Sutta: Last Days of the Buddha (Digha Nikaya 16), translated by Sister Vajira and Francis Story",
+      "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html",
+      "type": "primary",
+      "accessed": "2026-09-30",
+      "publisher": "Access to Insight"
+    },
+    {
+      "title": "Kushinagar",
+      "url": "https://en.wikipedia.org/wiki/Kushinagar",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "History of Kushinagar",
+      "url": "https://kushinagar.nic.in/history",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Kushinagar district administration, Uttar Pradesh"
+    },
+    {
+      "title": "Kushi Nagar",
+      "url": "https://nri.up.gov.in/en/article/kushinagar",
+      "type": "official",
+      "accessed": "2026-10-04",
+      "publisher": "Government of Uttar Pradesh (NRI portal)"
+    },
+    {
+      "title": "Description and Short History (Asia 250 Buddhist Sites)",
+      "url": "https://blogs.ubc.ca/asia250buddhistsites/?p=9",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "University of British Columbia, student project"
+    },
+    {
+      "title": "GeoNames: Kushinagar",
+      "url": "https://www.geonames.org/search.html?q=Kushinagar&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames"
+    },
+    {
+      "title": "Kushinagar (travel guide)",
+      "url": "https://en.wikivoyage.org/wiki/Kushinagar",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "Wikivoyage"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked 2026-10-04. Sources: Mahaparinibbana Sutta (primary scripture; Kusinara sala grove), Kushinagar district administration page and Uttar Pradesh government NRI page (official, they agree on Malla capital, Cunningham/Carlleyle 1876, Vogel 1904-07, Chandra Swami 1903, district 1994), UBC Asia 250 study guide (secondary; Ashoka, 1927, 1956). Wikipedia and Wikivoyage are leads only. Coordinates: Wikipedia and GeoNames agree to about 150 m at town level, accuracy approximate (no shrine-level point). Variants: Mahaparinirvana Temple date 1956 (study guide) vs 1965 (travel guide); the Wikipedia-derived 1861-1876 excavation range and the Haribala copper-plate statement are lead-only and hedged. Not checked: ASI protection details and the Xuanzang/Faxian accounts. The identification of Kusinara with the modern town follows Cunningham and the official pages; no alternative claimant was found in the sources opened.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The Mahaparinirvana Temple houses a reclining figure of the Buddha, about 6.1 m long and carved from red sandstone, showing the posture of the parinirvana. The Ramabhar Stupa, about 1.5 km to the east, is a large brick stupa with votive stupas and monastery remains around it, and is kept in a gated park. A separate shrine at Matha Kuar, described by a travel guide as the place of the Buddha's last teaching, holds a statue about three metres high. Modern temples built by Buddhist communities of other countries, among them Thai, Japanese, Chinese, Burmese and Sri Lankan temples, stand in the town, and a museum displays finds from the excavations.",
+  "significance": "Kushinagar is one of the four holy places of the Buddha's life, the place of the parinirvana, and a stage on the Buddhist pilgrimage circuit with Lumbini, Bodh Gaya and Sarnath. The identification of modern Kushinagar with Kusinara rests on nineteenth-century archaeology and on the textual tradition. Pilgrims from East and South-East Asia in particular visit, and the number of national temples reflects this.",
+  "variants": "The Mahaparinirvana Temple is dated to 1956 by a university study guide and to 1965 by a travel guide. Excavation dates differ between accounts (1861 to 1876 in one lead account, 1876 in the official pages, 1904 to 1907 and 1910 for later campaigns).",
+  "nameDevanagari": "कुशीनगर",
+  "rebuilding": "The standing Mahaparinirvana Temple is a modern structure, completed in 1956 by the Government of India, built close to the ruined main stupa that Carlleyle exposed and that Burmese donors helped restore in 1927. The ancient city itself is known today chiefly through excavation, so the visible monuments combine ancient remains, early twentieth century restoration and modern construction.",
+  "ritualsNote": "Pilgrims commonly walk around the reclining image and the Ramabhar Stupa, offer flowers, and chant or meditate. Practice differs between the national temples. Visitors should check current arrangements locally before travelling."
+}

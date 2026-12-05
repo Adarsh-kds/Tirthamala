@@ -1,0 +1,220 @@
+{
+  "id": "sammed-shikharji",
+  "slug": "sammed-shikharji",
+  "name": "Sammed Shikharji",
+  "altNames": [
+    "Shikharji",
+    "Parasnath Hills",
+    "Parasnath Hill",
+    "Sammeta Shikhara"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "jain"
+  ],
+  "deities": [
+    "Twenty Tirthankaras",
+    "Parshvanatha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "The Wikipedia infobox summit-area value 23.96111, 86.13708 - the record's existing pin, retained",
+      "OpenStreetMap way 1013206474 'Shikharji' (religion=jain, wikidata-linked): the mapped shrine complex spanning about 2.3 km east-west (23.9571-23.9693 N, 86.1259-86.1479 E), centroid about 0.7 km north-west of the pin - the enclosing feature",
+      "OpenStreetMap node 4560511847 'Parasnath Hills' (natural=peak, ele 1365) at 23.96362, 86.12857, about 0.9 km west-north-west - the cartographic summit",
+      "A community places page's embedded map link repeating 23.9611, 86.1371 exactly"
+    ],
+    "state": "Jharkhand",
+    "city": "Parasnath Hill, Madhuban",
+    "district": "Giridih",
+    "lat": 23.9611,
+    "lng": 86.1371,
+    "altitudeM": 1365,
+    "note": "AREA, deliberately unchanged: the record's scope is the whole mountain with its tonk circuit, and the mapped Shikharji way encloses the entire ridge - a mountain record's pin marks the summit shrine cluster (the Parshvanatha tonk vicinity on the ridge's eastern high ground), not a single building, so the area class stands. The pin does not move; what changes is the witness basis - the seed's single Wikipedia source is now four witnesses, with the ~0.9 km spread between the article value and the cartographic peak node recorded rather than adjudicated. No other atlas record is nearby (Pavapuri, the nearest Jain sibling, is roughly 150 km north-east); the generic >100 m guard applies and is trivially held."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Sammed Shikharji, on Parasnath Hill above Madhuban in Giridih district, Jharkhand, is the supreme Jain tirtha, revered alike by Digambaras and Shvetambaras: the hill where twenty of the twenty-four Tirthankaras - from Ajitanatha to Parshvanatha - are held to have attained moksha, only four of the twenty-four finding liberation elsewhere. At about 1,365 m it is Jharkhand's highest peak (figures vary from 1,350 to 1,370 m across the sources); its ridge carries thirty-one tonks, footprint shrines holding no images, shared by both orders - and the mountain takes its modern name from Parshvanatha, whose summit tonk crowns the range at the golden peak tradition calls the Suvarnabhadra Kuta.",
+  "legend": [
+    {
+      "text": "Twenty Tirthankaras attained liberation on this hill, ending with Parshvanatha, whose nirvana at the golden summit - the Suvarnabhadra Kuta - tradition dates to 772 BCE; the mountain has carried his name ever since.",
+      "attributedTo": "Jain tradition (the 772 BCE date is the traditional reckoning)"
+    },
+    {
+      "text": "When the liberation sites could no longer be identified, the goddess Padmavati revealed in Jagat Seth Kushalchand's dream that places marked with a saffron swastika were nirvana spots, the swastika count giving each Tirthankara's rank.",
+      "attributedTo": "Jain tradition, as told by the JainKnowledge community account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early references",
+        "text": "The earliest literary reference to Shikharji as a tirth is placed in the Jnatadharmakatha, a core Shvetambara agama; a thirteenth-century Kalpa Sutra manuscript depicts Parshvanatha's nirvana here.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "1583-1768",
+        "text": "Emperor Akbar's firman of 1583 entrusted the hill to the Jain community under Acharya Harivijaya Suri; the Jagat Seth banking family of Murshidabad took up its care from 1725, and Jagat Seth Mahtabchand rebuilt the main temple in 1768.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          4,
+          3
+        ]
+      },
+      {
+        "era": "1825: the consecration of the sites",
+        "text": "Jagat Seth Kushalchand consecrated the identified liberation sites of all twenty Tirthankaras with stupas and footprints, and built the Jal Mandir, the Madhuban temples and dharamsalas, inaugurated in 1825 under Acharya Dharam Suri.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "1918-1930s",
+        "text": "In 1918 Seth Badridas Mukeem of Calcutta and Bahadur Singh Dugar of Murshidabad purchased the hill for the Anandji Kalyanji trust for Rs 242,000 (9 March 1918); storm-damaged shrines were rebuilt in 1925-33, with a further restoration completing in 2017.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "era": "1984-2025: sanctuary and dispute",
+        "text": "The Parasnath Wildlife Sanctuary was notified in 1984 and an eco-sensitive zone declared in 2019; after Jain protests the Union environment ministry on 5 January 2023 stayed all tourism and eco-tourism activity in the zone, constituting a monitoring committee with two Jain and one tribal member; in May 2025 the Jharkhand High Court upheld restrictions on commercial tourism, alcohol and non-vegetarian food on the hill while acknowledging the Santhal claim. The legal position has been changing; pilgrims should consult current official notices.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          5,
+          10
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Moksha Saptami (Shravan Shukla Saptami) - Parshvanatha's nirvana day, kept at the summit tonk",
+    "An annual Sammed Shikhar fair draws devotees (per the lead account)"
+  ],
+  "visiting": {
+    "howToReach": "Parasnath station on the Grand Chord (Howrah-Delhi line) is about 25 km from Madhuban; Giridih is the road base; airports at Deoghar (about 107 km) and Ranchi (about 180 km).",
+    "bestSeason": "October to March, per the community accounts.",
+    "officialUrl": "https://giridih.nic.in/tourist-place/parasnath"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shikharji",
+      "url": "https://en.wikipedia.org/wiki/Shikharji",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (re-opened: the tonk list, the 1583/1768/1825/1918 datings, the 27/57 km parikrama figures, the dispute timeline; used where flagged)"
+    },
+    {
+      "title": "Parasnath (tourist place)",
+      "url": "https://giridih.nic.in/tourist-place/parasnath",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration Giridih, Government of Jharkhand (opened live - the official layer the earlier pass lacked: the twenty-Tirthankara framing, the gumti/tuk shrine description, the Marang Buru Santhal layer, the access)"
+    },
+    {
+      "title": "MoEFCC press release, 5 January 2023 (via Wayback)",
+      "url": "https://web.archive.org/web/20251013175928/https://www.pib.gov.in/PressReleasePage.aspx?PRID=1888910",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Press Information Bureau, Ministry of Environment, Forest and Climate Change, Government of India (the stay order itself - the live page 403s; the Wayback capture used: clause 3 of S.O.2795(E) of 2 August 2019 stayed forthwith, all tourism and eco-tourism activity, the 1984 sanctuary, the monitoring committee with two Jain and one tribal member)"
+    },
+    {
+      "title": "History of Sammet Shikharji",
+      "url": "https://jainknowledge.com/media-information/158/jain_stories/History-of-Sammet-Shikharji",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "JainKnowledge community account (a community site, flagged as such - the Jagat Seth chronology, the 9 March 1918 purchase for Rs 242,000, the 1825 inauguration, the rebuilds; its datings largely mirror the lead and are carried as corroboration, not independent scholarship)"
+    },
+    {
+      "title": "Shikharji (Sammed Shikhar)",
+      "url": "https://adisthan.com/places/shikharji",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Adisthan community places site (the four-elsewhere list - Ashtapad, Champapuri, Girnar, Pawapuri - resting on this source alone and attributed; the yatra practice; Moksha Saptami; the embedded map coordinate)"
+    },
+    {
+      "title": "Explained: Jain community protests",
+      "url": "https://www.thehindu.com/news/national/jain-protests-notification-sammed-shikharji-parasnath-hill-giridih-shetrunjaya-bhavnagar/article66346041.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the neutral dispute summary: the 2023 protests and the ministry's response)"
+    },
+    {
+      "title": "Centre stays all tourist activities at Sammed Shikharji",
+      "url": "https://www.outlookindia.com/national/centre-stays-all-tourist-activities-in-sammed-shikharji-jain-community-welcomes-decision-news-251357",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Outlook India (retained from the seed, not re-opened this pass - disclosed; the 2023 stay report)"
+    },
+    {
+      "title": "Parshvanatha (Britannica)",
+      "url": "https://www.britannica.com/topic/Parshvanatha",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica (retained from the seed, not re-opened - disclosed; the historical-evidence framing for Parshvanatha, about 250 years before Mahavira)"
+    },
+    {
+      "title": "Sammed Shikharji (Jain Heritage Centres)",
+      "url": "https://www.jainheritagecentres.com/jainism-in-india/jharkhand/sammed-shikharji/",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Jain Heritage Centres (retained from the seed, not re-opened - disclosed; the pilgrim-account layer)"
+    },
+    {
+      "title": "Parasnath Hills (CPREEC eco-heritage)",
+      "url": "https://ecoheritage.cpreec.org/?p=6760",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "CPR Environmental Education Centre, MoEF programme (retained from the prior pass, not re-opened - disclosed; the eco-heritage framing and the 1,350 m figure variant)"
+    },
+    {
+      "title": "Inside Jharkhand HC's decision on preserving the sanctity of Parasnath Hill (Jyot v. State of Jharkhand, 2 May 2025)",
+      "url": "https://www.scconline.com/blog/?p=350228",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "SCC Online (retained from the prior pass, not re-opened this pass - disclosed; the May 2025 High Court judgment commentary carried in the record's modern period)"
+    },
+    {
+      "title": "Shri Sammed Shikharji removed from eco-tourism zone and tourism",
+      "url": "https://www.drishtiias.com/state-pcs-current-affairs/shri-sammed-shikharji-removed-from-eco-tourism-zone-and-tourism/print_manually",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "Drishti IAS (retained from the prior pass, not re-opened - disclosed; the dispute's policy summary)"
+    },
+    {
+      "title": "OpenStreetMap way 1013206474: Shikharji",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1013206474",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped Jain complex enclosing the tonk ridge - the area-class witness)"
+    },
+    {
+      "title": "OpenStreetMap node 4560511847: Parasnath Hills (peak)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/4560511847",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the cartographic summit, ele 1365)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The earlier pass's stated gaps all close: the official layer (the Giridih district page opened live, the PIB stay order itself as primary via Wayback), the dated tonk history (the 1583 firman, the 1725/1768 Jagat Seth care, the 1825 consecration, the 1918 purchase - corroborated across the lead and the community accounts), and the coordinate witnesses (from one Wikipedia source to four, with the mapped enclosing way and the cartographic peak). The 2023 access dispute is carried neutrally from the primary release plus The Hindu, with the 2025 High Court ruling from the retained legal commentary; the four-elsewhere list and the community datings are attributed, never asserted. The pin stays deliberately area-class for a mountain record whose scope is the whole tonk circuit; the single-source gap is closed while the position is unchanged.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A forested hill range rising about 1,365 m (the sources give 1,350 to 1,370 m), the highest in Jharkhand. Along the ridge stand thirty-one tonks - small white shrines enshrining carved footprints (charan) in black or white marble and, in most, no images at all, which is why Digambara and Shvetambara pilgrims worship at the same shrines. The Parshvanatha tonk, two-storeyed, stands on the Suvarnabhadra Kuta at the summit, its footprint marked by a chatra; the marble Jal Mandir on the ridge serves pilgrims' bathing; temple complexes of both orders, with the Bhomiyaji shrine, stand at Madhuban below.",
+  "significance": "Held the most important of all Jain tirthas and one of the Shvetambara Pancha Tirth; a standard member of this atlas's Major Jain Tirthas grouping - an editorial collection that is a convenience of this atlas, not a traditional list. The hill is shared sacred ground: the Santhals know it as Marang Buru, the hill of the deity, and keep a Baisakh full-moon festival there.",
+  "ritualsNote": "The yatra is the worship: pilgrims leave Madhuban between 2 and 4 in the morning, climb nine kilometres along the Gandharva Nala, and walk the 27 km circuit of tonks barefoot in a single day (eight to twelve hours), offering rice and almonds; dolis - carried chairs - serve those who cannot walk, and no one stays on the hill overnight.",
+  "variants": "The four-elsewhere list (Rishabhanatha at Ashtapad, Vasupujya at Champapuri, Neminatha at Girnar, Mahavira at Pawapuri) rests on the Adisthan community page alone and is carried attributed to it. Height variants: 1,365 m (the peak node and the record's retained altitudeM) against 1,350 m (the district page) and 1,370 m (the lead citing Jharkhand Tourism) - none adjudicated; a 1,371 m forest-department snippet was unopened and not cited. The tonk count is 31 in the opened accounts; a '24 shrines' figure in an unreachable chief-ministerial page snippet is uncitable and not carried. The Jagat Seth datings differ across the community accounts (1752/1822 titles in one against 1725/1768/1825 in the lead) - the 1825 consecration and the 1918 purchase agree across three sources and are the carried spine. A '9 Tirthankaras' figure in an unopened travel snippet is not carried. The seed's rebuilding field is folded into the 1984-2025 history period (the sanctuary, the 2023 stay, the 2025 High Court ruling, the consult-current-notices caution). The 2025 High Court item rests on the record's existing SCC Online source, unopened this pass, disclosed. Failed fetches (honest list): the chief ministerial Parasanth page (live transport error; the 2024/2026 Wayback captures 404), the PIB live page (403 twice - the Wayback capture used), Incredible India (no Parasnath page found in two searches)."
+}

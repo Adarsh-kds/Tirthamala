@@ -1,0 +1,166 @@
+{
+  "id": "takht-kesgarh-sahib",
+  "slug": "takht-kesgarh-sahib",
+  "name": "Takht Sri Kesgarh Sahib, Anandpur Sahib",
+  "altNames": [
+    "Kesgarh Sahib"
+  ],
+  "kind": "gurdwara",
+  "traditions": [
+    "sikh"
+  ],
+  "deities": [
+    "Guru Granth Sahib"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 480025122 'Gurdwara Takht Sri Kesgarh Sahib' (centroid 31.235057, 76.4989665)",
+      "Wikipedia infobox (31°14′6″N 76°29′56″E), about 10 m apart"
+    ],
+    "state": "Punjab",
+    "city": "Anandpur Sahib",
+    "district": "Rupnagar",
+    "lat": 31.23506,
+    "lng": 76.49897,
+    "note": "First coordinates for this record, previously unverified. The Encyclopaedia of Sikhism's town-level pin (31°13′N, 76°32′E) concurs at city resolution, about 2.5 km off."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Takht Sri Kesgarh Sahib stands on a hillock at Anandpur Sahib in Rupnagar district, Punjab, and is one of the five takhts — the seats of highest religious authority in Sikhism. It marks the site of the Kesgarh fort where, according to Sikh tradition, Guru Gobind Singh inaugurated the Khalsa on Baisakhi 1699 through the amrit ceremony and the Five Beloved Ones. The town around it was founded in 1665 by Guru Tegh Bahadur as Chakk Nanaki on land purchased from the hill state of Kahlur, and the site is revered as the birthplace of the Khalsa. The present white-marble gurdwara complex was built in 1936-44 over the earlier fort site and displays weapons venerated as relics of the tenth Guru; its spring festival, Hola Mohalla, is the town's largest annual gathering.",
+  "legend": [
+    {
+      "text": "At the Baisakhi congregation assembled in the Kesgarh fort, Guru Gobind Singh appeared before the sangat with a drawn sword and asked for a head; after repeated calls, five volunteers came forward one by one — Daya Ram, Dharam Das, Mohkam Chand, Himmat and Sahib Chand, from different castes and regions of India. The Guru took each behind an enclosure and returned each time with a bloodied sword, then brought all five back alive, dressed alike. He prepared amrit — sweetened water sanctified by hymns and stirred with a double-edged khanda — administered it to the Five as the panj piare, and then, with folded hands, begged amrit from their hands himself; Gobind Rai became Gobind Singh. A linked tradition records that when Bhai Jaita brought the severed head of Guru Tegh Bahadur from Delhi, the Guru received it at this ground, declaring it the ground for founding the Panth. These accounts are the tradition's own; their broad outline is widely accepted, while day-level details and the size of the assembly belong to the tradition layer — the opened sources describe the gathering only as massive or in the thousands, and no larger figure is asserted here.",
+      "attributedTo": "Sikh tradition, as preserved in the gurbilas literature (notably Kuir Singh's Gurbilas Patshahi 10, the source the Encyclopaedia of Sikhism cites for the sword-call sequence) and retold by the SGPC and district accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1665 to 1675",
+        "text": "Guru Tegh Bahadur purchased land at Makhowal from the hill state of Kahlur (Bilaspur) and founded a new settlement on 19 June 1665, named Chakk Nanaki after his mother, moving there from Kiratpur 8 km away. In 1675 Kashmiri Brahmans came to him here seeking protection from religious persecution; he left for Delhi, where he was executed on 11 November 1675 under Aurangzeb's orders. His young successor received and cremated the severed head, brought back at personal risk by Bhai Jaita — commemorated by a gurdwara within the town.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "1685 to 1705",
+        "text": "After years at Paonta on the Yamuna and the battle of Bhangani (1688), Guru Gobind Singh returned to the town, which he renamed Anandpur, and raised a ring of forts against the hill rajas — Kesgarh at the centre with Anandgarh, Lohgarh, Holgarh, Fatehgarh and Taragarh around it. At Holgarh in spring 1701 he instituted the hola-mohalla martial gathering. Repeated assaults by hill chiefs and Mughal contingents culminated in the siege of May 1705; the Guru evacuated Anandpur on the night of 5-6 December 1705.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "1699",
+        "text": "On Baisakhi day — 30 March 1699 by the Encyclopaedia of Sikhism's reckoning, with some official accounts giving 13 April — a large assembly gathered in the Kesgarh fort, summoned after instructions to the sangats to set aside the masands and come mounted. Here, by tradition, occurred the sword-call, the offering of the five heads, the preparation of amrit, the initiation of the panj piare and the inauguration of the Khalsa; several thousand more are recorded to have received initiation on following days.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "era": "1705 to 1923",
+        "text": "After the evacuation an Udasin was left in charge of the shrines; the town later passed under the local Sodhi family's management. In the Gurdwara Reform (Akali) movement the Anandpur shrines were occupied by Akalis on 12 January 1923 and formally handed over to the SGPC by the local Sodhis on 15 March 1923.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1936 to present",
+        "text": "The present white-marble complex over the Kesgarh fort site was constructed in 1936-44 under the supervision of Sant Hari Singh Kaharpuri, replacing the earlier fort-era structures; a conservation historiography of Anandpur is blunt that 20th-century kar seva rebuilding destroyed the original fort fabric — the historicity lies in the ground and the tradition, not in standing masonry. A large divan hall was added in the 1980s, and a set of the Guru's weapons taken to England after 1849 was returned and displayed for the 1966-67 tercentenary of his birth.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Hola Mohalla (the day after Holi, in Feb-March) — the town's signature festival, instituted by Guru Gobind Singh at Holgarh in 1701 as a martial answer to Holi, with a week of congregations, kirtan and Nihang displays of gatka, tent-pegging and bareback horsemanship, culminating in the mahalla procession from the takht to Holgarh",
+    "Baisakhi (March-April) — anniversary of the 1699 founding of the Khalsa, kept with amrit sanchar initiations and large congregations",
+    "Nihang Olympics (March, alongside Hola Mohalla) — martial-arts and horsemanship demonstrations of the Nihang order"
+  ],
+  "visiting": {
+    "howToReach": "Anandpur Sahib has its own railway station on the Rupnagar-Nangal stretch, the nearest railhead for the shrine. By road the town lies on the Rupnagar-Nangal road, roughly 40 km north of Rupnagar town and some 78-100 km from Chandigarh by road (sources differ); the nearest airport is Chandigarh. October-March is the comfortable season; Hola Mohalla and Baisakhi are the peak times, though crowds are vast. The Virasat-e-Khalsa museum — a short walk from the takht — presents Sikh history and is closed Mondays.",
+    "bestSeason": "October to March; Hola Mohalla and Baisakhi for the living tradition."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Takht Sri Kesgarh Sahib",
+      "url": "https://en.wikipedia.org/wiki/Takht_Sri_Kesgarh_Sahib",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Five Takht Sahibs",
+      "url": "https://sgpc.net/five-takht-sahibs/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Takhat Sri Keshgarh Sahib, Sri Anandpur Sahib (SGPC)",
+      "url": "https://sgpc.net/five-takht-sahibs/takhat-sri-keshgarh-sahib-sri-anandpur-sahib/",
+      "type": "official",
+      "publisher": "Shiromani Gurdwara Parbandhak Committee",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Anandpur (Encyclopaedia of Sikhism entry)",
+      "url": "https://www.thesikhencyclopedia.com/anandpur/",
+      "type": "secondary",
+      "publisher": "The Sikh Encyclopedia (Encyclopaedia of Sikhism, Punjabi University, Patiala — web reproduction)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Roopnagar — The Birthplace of the Khalsa (destination page)",
+      "url": "https://punjabtourism.punjab.gov.in/en/our-destination/rupnagar-place-of-bliss/",
+      "type": "official",
+      "publisher": "Directorate of Tourism & Cultural Affairs, Government of Punjab",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Hola Mohalla Festival, Roopnagar",
+      "url": "https://punjabtourism.punjab.gov.in/en/up-coming-events/hola-mohalla-festival-2026/",
+      "type": "official",
+      "publisher": "Directorate of Tourism & Cultural Affairs, Government of Punjab",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Keshgarh Sahib (district tourist-place page)",
+      "url": "https://rupnagar.nic.in/tourist-place/sri-keshgarh-sahib-sri-anandpur-sahib/",
+      "type": "official",
+      "publisher": "District Administration Rupnagar (NIC, Government of India)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 480025122 (Gurdwara Takht Sri Kesgarh Sahib)",
+      "url": "https://openstreetmap.org/api/0.6/way/480025122",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). SGPC/institutional layer opened Kesgarh-specific, with Punjab Tourism (two pages) and the Rupnagar district page as further officials, and the Encyclopaedia of Sikhism Anandpur entry (Punjabi University text via a self-declared web reproduction — mirror status disclosed; the university's own host was not opened) as the scholarly spine. 1699 date variance carried, not silently resolved: 30 March per the Encyclopaedia (kept), 13 April per the district page. Crowd figures NOT asserted — no opened source states '30,000'; the encyclopaedia says 'massive'/'several thousands'. Hola Mohalla origin attested two ways: 'spring 1701' (encyclopaedia) and '22 February 1701' (Punjab Tourism). The 1923 SGPC-handover and 1936-44 construction dates rest on the single scholarly layer. Kar-seva destruction of the original fort fabric carried from a conservation study via the lead, disclosed as lead-attributed. Virasat-e-Khalsa name-checked from the opened Punjab Tourism page, not absorbed. FIRST COORDINATES for this record: exact — the mapped OSM footprint and the Wikipedia infobox agree within about 10 m, the encyclopaedia's town pin concurring at city level; the record previously had no coordinates at all (unverified). Road distance from Chandigarh carried as a range (78-100 km, sources differ). No authentic takht-run website exists — SGPC is the institutional web presence; unofficial directories were examined and not cited.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "The shrine crowns a hillock on the main Rupnagar-Nangal road, reached by a cobbled path and steps through a Darshani Deorhi gateway into an open marbled quadrangle. Because the site slopes, the complex sits on two levels held by retaining walls: the lower level holds the two-storeyed gateway, offices and a roughly 30-metre-square courtyard, while the main building stands about 2.5 m higher — a 16-metre-square hall with a balcony, enclosing a 5.5-metre-square sanctum where the relic weapons are displayed on a low platform. Above the sanctum rises a fluted lotus dome with a gilded pinnacle and a gilded khanda finial, with domed kiosks at the hall's corners; the Guru Granth Sahib is seated under a canopy outside the sanctum. A large divan hall (1980s) stands about 150 m east for festival congregations; a sarovar lies at ground level to the west near the road, and rows of pilgrim accommodation — including a serai of roughly 200 rooms — clothe the lower slopes.",
+  "significance": "The principal shrine of Anandpur Sahib, whose jathedar sits ex-officio on the SGPC. Its authority rests on the 1699 Baisakhi tradition: the conversion of the sangat into the Khalsa, the initiation of the panj piare, and — in the tradition's own telling — the Guru's request to be admitted to their ranks, the moment Sikhs count as the founding of the Khalsa brotherhood with its five symbols. The takht stood at the centre of the ring of forts (Anandgarh, Lohgarh, Holgarh, Fatehgarh, Taragarh) raised by Guru Gobind Singh around the town, and its sanctum displays weapons preserved as relics of the tenth Guru. The beat of the Ranjit Nagara, the great ceremonial drum, is sounded here in a tradition continuing today.",
+  "rebuilding": "The early fort structures did not survive: the shrine's present form dates from the SGPC era, built in white marble in 1936-44 under Sant Hari Singh Kaharpuri, with the neighbouring fort-gurdwaras rebuilt at various points through the 1970s-80s and a large divan hall added in the 1980s. A published conservation study of Anandpur records that kar seva rebuilding erased most original fort fabric.",
+  "ritualsNote": "The Ranjit Nagara, the great kettle-drum of the Khalsa tradition, is beaten at the takht — a practice both the SGPC and Punjab Tourism describe as unbroken. In the inner sanctum, weapons venerated as Guru Gobind Singh's own are displayed: the Encyclopaedia lists a khanda, a katar dagger, a saif sword, a muzzle-loading musket, a karpa barchha spear and a nagani, alongside the set repatriated from England in 1966-67; a district page counts 'twelve weapons' in all — the lists vary slightly between official accounts, and the relics are presented as an attributed tradition. Round-the-clock langar is served; the town of Anandpur Sahib observes municipal restrictions on non-vegetarian food and alcohol."
+}

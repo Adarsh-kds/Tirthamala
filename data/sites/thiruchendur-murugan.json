@@ -1,0 +1,170 @@
+{
+  "id": "thiruchendur-murugan",
+  "slug": "thiruchendur-murugan",
+  "name": "Thiruchendur Murugan Temple",
+  "altNames": [
+    "Tiruchendur",
+    "Tiruchendur Murugan Temple",
+    "Subramania Swamy Temple, Tiruchendur",
+    "Thiruchendur Subramaniya Swamy Temple",
+    "Tiruchiralaivai",
+    "Senthilandavar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "kaumara"
+  ],
+  "deities": [
+    "Murugan (Senthilandavar / Subramania Swamy)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 96361284 'Thiruchendur Murugan Temple' (centroid 8.4960214, 78.1292033; the mapped walled complex)",
+      "HR&CE temple-site embedded map point (8.4965059, 78.1286933) — an independent government witness inside the footprint",
+      "Wikipedia infobox (8.49583, 78.12917), within the same footprint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Tiruchendur",
+    "district": "Thoothukudi",
+    "lat": 8.49602,
+    "lng": 78.1292,
+    "note": "The pin moves about 10 m onto the mapped complex centroid; the prior seed pin (8.49592, 78.12935) was Mapcarta/OSM-derived (one lineage) and is superseded by the three-witness set."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Thiruchendur (Tiruchendur) is the seashore abode of Murugan in Thoothukudi district, Tamil Nadu — the one among the six Arupadai Veedu that stands on the coast rather than a hill, at the eastern edge of the town where the Gulf of Mannar's waves nearly touch the walls and the sanctum is cut into the living red sandstone of the cliff. Administered by the HR&CE department as Arulmigu Subramania Swamy Temple (TM038271), it is the site most intimately bound to Murugan's victory over the asura Surapadman: the six-day Kanda Sashti festival climaxes here with Soorasamharam, the sea-shore re-enactment of the slaying, drawing lakhs of devotees, with the Lord called Senthilandavar, Jeyanthinathar — the Lord of Victory.",
+  "legend": [
+    {
+      "text": "The asura Surapadman, fortified by boons won from Shiva, oppressed the devas; Murugan encamped at this coast, sent Veerabahu as envoy, and on the sixth day of battle pursued Surapadman as he took the form of a vast mango tree in the sea. Murugan's vel split the tree; one half became his peacock mount and the other the rooster on his banner. After the victory Murugan worshipped Shiva here — the shrine Vishwakarma was asked to build — to expiate the killing, and stayed at the place thenceforth called Jayanthipuram, the city of victory.",
+      "attributedTo": "The Tamil Kanda Puranam tradition as recounted by the temple's HR&CE history page and the 1948 devasthanam monograph"
+    },
+    {
+      "text": "The utsava bronzes of Shanmukha and Nataraja, carried off by the Dutch, were thrown into a storm-tossed sea and revealed to Vadamalaiyappa Pillai in a dream — at a spot marked by a floating lime fruit and a circling kite — and recovered from the water for re-installation.",
+      "attributedTo": "Local tradition of the 17th-century Dutch episode (see history)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Sangam era (poem dated by scholars c. 3rd century CE; tradition earlier)",
+        "text": "Tiruchendur appears in early Tamil poetry as Tirucchiralaivay: the second shrine praised in Nakkeerar's Tirumurukarrupatai, where the god smiles with Valli amid the waves. Continuity with today's temple is traditional; the 1948 monograph also quotes Purananuru, Akananuru and Silappatikaram in praise of 'Chenthil' by the sea.",
+        "confidence": "probable",
+        "sources": [
+          5,
+          4
+        ]
+      },
+      {
+        "era": "9th to 13th centuries (Pandya patronage)",
+        "text": "A Varaguna Pandya inscription of c. 875 CE endowed 1,400 gold kasus invested with village assemblies (HR&CE inscription list; the 1948 monograph identifies the records); later Pandya records include a Kollam 621 land-sale to a shrine of Nakkiradeva — the poet deified — and the Kollam 650 style Tirubhuvana-Mahadevi-Chaturvedi-Mangalam for the town.",
+        "confidence": "certain",
+        "sources": [
+          4,
+          3
+        ]
+      },
+      {
+        "era": "1646 to 1653 (the Dutch episode)",
+        "text": "During the Dutch-Portuguese war the Dutch East India Company occupied and fortified the temple and in 1648 left carrying the utsava bronzes of Shanmukha (Arumuga Nainar) and Siva Nataraja, demanding ransom. On the documentary account Batavia ordered restitution and the idols were returned and re-installed in January 1651 (Thai 23); popular tradition instead remembers a storm at sea, the idols cast overboard, and their recovery by Vadamalaiyappa Pillai with re-installation in 1653, commemorated by his inscription of that year. Sources differ on the occupation's exact span (1646-48, or a 1649 capture) and on 1651 vs 1653 for the restoration — variance disclosed, nothing invented.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          0
+        ]
+      },
+      {
+        "era": "18th century (Travancore and the gopuram)",
+        "text": "Maharaja Marthanda Varma of Travancore (r. 1729-58) endowed the Udaya-Marthanda kattalai, the first morning service, which continues. The great nine-storey west gopuram is traditionally ascribed to Desikamurthi Thambiran of the Tiruvavaduthurai Adhinam, 'about 300 years ago'; the oft-repeated year 1723 appears in NO opened source and is dropped.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          3
+        ]
+      },
+      {
+        "era": "1868 to 1941 (the granite rebuilding)",
+        "text": "Seeing the original soft sandstone crumbling in the salt air, the sanyasi Mouna Swami began a reconstruction in April 1868 that continued under Kasi Swami (1872-84) and Arumuga Swami (1910-40) — seventy-two years in all — rebuilding the temple of three prakaras in hard granite. The present monolithic Subrahmanyam was consecrated with Ashtabandhana on 8 February 1909, and the completed renovation received its kumbhabhishekam on 26 June 1941; on 14 November 1946 the temple was opened to all Hindu communities. (The seed's 1951-52 kumbhabhishekam appears in no opened source — dropped.) A further Ashtabandhana kumbhabhishekam followed on 2 July 2009 (HR&CE).",
+        "confidence": "certain",
+        "sources": [
+          4,
+          3
+        ]
+      },
+      {
+        "era": "1923 to 2016",
+        "text": "A branch railway, still the line's terminus, reached Tiruchendur in 1923; in 2016 the temple became the fourth in Tamil Nadu to receive ISO certification.",
+        "confidence": "certain",
+        "sources": [
+          4,
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Kanda Sashti (Aippasi, October-November) — six days from the new moon, with Soorasamharam on the Sashti evening: Jeyanthinathar in warrior form at the sea-shore slaying Soorapadman amid Vetrivel chants, the devotees' sea-dip ending the fast, and Murugan's Thirukkalyanam with Deivanai the next day",
+    "Vaikasi Visakam (May-June) — twelve days, temple opening at 1 a.m., kavadi and first-fruit offerings",
+    "Masi and Avani brahmotsavams (February-March; August-September) — twelve-day chariot festivals ending in the Theppam float, with Shanmukha's processions to the shore mandapas; also Vasantha, Thai Poosam and Panguni Uthram (Valli's thirukalyanam)"
+  ],
+  "visiting": {
+    "howToReach": "On the coast at the eastern end of Tiruchendur town, Thoothukudi district: 40 km by road from Thoothukudi city, 45 km from Thoothukudi airport, and 1.5 km from Tiruchendur railway station — the terminus of the 1923 branch line — with the temple bus stand about 100 m from the gopuram. Open continuously about 4:00 a.m.-9:00 p.m., earlier on festival days.",
+    "bestSeason": "Year-round; Soorasamharam (October-November) is the most charged — and crowded — time."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Subramania Swamy Temple [TM038271] — About / History / Speciality / Towers / Consecration / Inscriptions / Tanks / Location",
+      "url": "https://tiruchendurmurugan.hrce.tn.gov.in/hrcehome/index_temple.php?tid=38271",
+      "type": "official",
+      "publisher": "HR&CE Department, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tiruchendur witnesses grand Soorasamharam amid chants by lakhs of devotees (15 November 2026)",
+      "url": "https://www.thehindu.com/news/cities/Madurai/tiruchendur-witnesses-grand-soorasamharam-amid-chants-by-lakhs-of-devotees/article71705092.ece",
+      "type": "secondary",
+      "publisher": "The Hindu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Subramaniya Swamy Temple, Tiruchendur",
+      "url": "https://en.wikipedia.org/wiki/Tiruchendur_Murugan_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "J. M. Somasundaram Pillai, Tiruchendur — The Sea-shore Temple of Subrahmanyam (1948, full text)",
+      "url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZIdkJxy/TVA_BOK_0009160_Tiruchendur_djvu.txt",
+      "type": "primary",
+      "publisher": "Addison Press, Madras (archive.org scan)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Tirumurukarrupatai (Project Madurai e-text, Tamil)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0067.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap way 96361284 (Thiruchendur Murugan Temple)",
+      "url": "https://www.openstreetmap.org/api/0.6/way/96361284",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (seventeenth). OFFICIAL LAYER: eight HR&CE pages for TM038271 on the temple's own subdomain (a strong institutional first for this record) — the 875 CE Varaguna Pandya inscription and 13th-century Pandya records from the inscription page; the Soorasamharam and Valli cave and Nazhi Kinaru from the speciality page; the 2009 kumbhabhishekam from the consecration table; the embedded government map point as an independent coordinate witness. LITERARY LAYER: the Tirumurukarrupatai e-text opened and the second section (Tirucchiralaiwai, lines 78-124) verified verbatim, with the poem's site order establishing the 'second' ordinal. DATED MONOGRAPH: the 1948 devasthanam history (full text at archive.org) anchors the Dutch episode (both chronologies: documentary 1651 return vs traditional 1653 recovery, Vadamalaiyappa's inscription quoted), the 1868-1941 granite rebuilding with its dated consecrations, the 84 Tiruppugazh stanzas and the 24 tirthas; dated press (The Hindu, 15 November 2026) witnesses the living Soorasamharam. SEED PHANTOMS DROPPED, recorded against reintroduction: the '1723' gopuram year (no opened source; HR&CE and the monograph say 'about 300 years') and the '1951-52' kumbhabhishekam (no opened source; the attested ones are 1909, 1941 and 2009). CONFLATION CAUGHT: the TN tourism portal's 'Sri Subramaniya Swami Temple' destination page is Kancheepuram's Kumara Kottam, NOT Tiruchendur — examined and excluded. Vink's Brill study of the Dutch coast (cited by Wikipedia) was 429-blocked — disclosed; the monograph's quotation of the records carries the claim instead. Coordinates: exact — the mapped complex, the government map point and the infobox all fall within one footprint.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "The complex measures about 91 m north-south by 65 m east-west, with the principal entrance facing south and two prakarams. The sanctum is a cave hewn into the red sandstone cliff, its walls showing the living rock; the moolavar Subrahmanyam as Senthilnathar stands in granite facing east with a Sivalinga (Jagannatha) beside him — the linga Murugan himself is said to have worshipped. A distinct shrine of Shanmukha with Valli and Deivayanai faces the entrance across the court, with separate vimana-shrines for the two consorts and a rock-cut Vishnu shrine (Venkatesa with Ranganatha) against the cliff on the north. The mela-gopuram rises nine storeys on the west — about 137 ft by the 1948 survey, given as 157 ft (nine floors) on the HR&CE page — with fading frescoes of Manikkavachakar's life on its upper storeys and a clock-bell of 1839-40. The Shanmukha Vilasam (124 columns), the Vasantha Mantapa and the Theppakulam float tank stand along the shore and within; beyond the walls lies the cave sacred to Valli and the Nazhi Kinaru freshwater spring-well.",
+  "ritualsNote": "Pilgrims bathe in the sea before worship — the ocean itself is counted first among the tirthas — and then at Nazhi Kinaru, the freshwater spring by the shore; the 1948 monograph names twenty-four shore tirthas. The day's first worship is the Udayamarthanda abhishekam, the Travancore endowment. The distinctive prasadam is the paneer-leaf vibhuti, linked in tradition to Adi Sankara and the completing of the gopuram; the temple serves postal prasadam and operates festival lodges.",
+  "significance": "One of the six abodes of Murugan and the second in the order in which Nakkeerar's Tirumurukarrupatai sings them — the poem's second section (lines 78-124) praises Tirucchiralaivay, 'the sacred place of the everlasting waves', where the elephant-borne six-faced, twelve-armed god smiles with Valli (verified in the Project Madurai e-text); classical Tamil poetry quoted by the 1948 temple monograph adds Purananuru 55, Akananuru 266 and Silappatikaram 24, and Arunagirinathar left some 84 Tiruppugazh stanzas on the place. A Pandya inscription of c. 875 CE (Varaguna) endowed the temple 1,400 gold kasus; the modern complex rose through a 72-year granite rebuilding by a line of sanyasis (1868-1941). Soorasamharam is attested for THIS site at every layer — HR&CE's own speciality list, the 1948 monograph's ritual description and dated press — the mirror-image of Swamimalai, where the same observance was rightly excluded as unattested.",
+  "rebuilding": "The 1868-1941 sanyasi rebuilding in granite (Mouna Swami, Kasi Swami, Arumuga Swami) replaced the decayed sandstone; consecrations 8 February 1909, 26 June 1941 and 2 July 2009. The Dutch-damaged utsava bronzes restored 1651/1653 per the two chronologies."
+}

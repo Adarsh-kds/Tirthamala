@@ -1,0 +1,64 @@
+{
+  "id": "swaminarayan-and-vallabh-sites",
+  "slug": "swaminarayan-and-vallabh-sites",
+  "name": "Swaminarayan and Vallabh Sampradaya Sites",
+  "altNames": [],
+  "traditions": [
+    "vaishnava"
+  ],
+  "kind": "editorial",
+  "ordered": false,
+  "description": "An editorial grouping of foundational pilgrimage centres of the Pushtimarg (Vallabha) and Swaminarayan Vaishnava sampradayas in Rajasthan and Gujarat, gathered as a convenience of this atlas.",
+  "members": [
+    {
+      "siteSlug": "nathdwara-shrinathji",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "vadtal-swaminarayan",
+      "role": "standard"
+    },
+    {
+      "siteSlug": "gadhada-gopinathji",
+      "role": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rajsamand Tourist Destinations (Shrinathji, Nathdwara)",
+      "url": "https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/rajsamand.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Department of Tourism, Government of Rajasthan"
+    },
+    {
+      "title": "Tirthrajshree Swaminarayan Temple, Vadtal",
+      "url": "https://kheda.nic.in/tourist-place/tirthrajshree-swaminarayan-temple-vadtal/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kheda District, Government of Gujarat"
+    },
+    {
+      "title": "Shree Gopinathji Maharaj Temple, Gadhpur (Gadhada)",
+      "url": "https://www.svg.org/temples/temples-india/temple-gadhpur1/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Swaminarayan Vadtal Gadi (SVG)"
+    },
+    {
+      "title": "The Vachanamrut (English translation, Gadhada sections)",
+      "url": "https://www.swaminarayan.faith/media/3819/vachnamrut-english.pdf",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Swaminarayan Sampradaya"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Editorial grouping (`kind: editorial`) verified against opened Rajasthan Tourism (Rajsamand / Nathdwara Shrinathji), Kheda District (Vadtal Swaminarayan Temple), Swaminarayan Vadtal Gadi (Gadhada Gopinathji), and the English Vachanamrut PDF (primary), alongside all three verified member records. Explicitly noted that Pushtimarg and the Swaminarayan Sampradaya are two distinct traditions grouped here editorially.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Two influential early-modern and nineteenth-century Vaishnava movements shaped temple ritual, devotional music and architecture across Gujarat and Mewar. In the Pushtimarg ('Path of Grace') founded by Vallabhacharya (1479–1531), the self-manifested Govardhan image of Shrinathji was escorted from Braj to Mewar in the late seventeenth century and enshrined in a fortified haveli at Nathdwara north of Udaipur under Maharana Raj Singh's protection. Three centuries later in Gujarat, Sahajanand Swami (Swaminarayan, 1781–1830) personally supervised the consecration of stone shikharbaddha mandirs including Laxminarayan Dev at Vadtal in Kheda district (1824, seat of the Southern or Laxminarayan Dev Gadi) and Gopinathji Maharaj at Gadhada in Botad district (1828, where Swaminarayan resided for over two decades and delivered a large share of the Vachanamrut).",
+  "significance": "Illustrating haveli seva (eight daily jhankis, pichwai textiles and seasonal Annakut) at Nathdwara alongside Swaminarayan shikharbaddha temple liturgy and sampradaya governance at Vadtal and Gadhada, these three centres draw millions of Gujarati and Rajasthani Vaishnava devotees.",
+  "variantsNote": "This page is an editorial convenience of this atlas combining two distinct Vaishnava sampradayas — Vallabha Pushtimarg and the Swaminarayan Sampradaya — rather than a single traditional circuit. Other original Swaminarayan mandirs consecrated by Sahajanand Swami (Ahmedabad Kalupur, Bhuj, Dholera and Junagadh) as well as Pushtimarg's eighty-four baithakjis and seven principal nidhi-swarup havelis exist outside the current three-site selection."
+}

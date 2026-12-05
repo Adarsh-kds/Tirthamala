@@ -1,0 +1,186 @@
+{
+  "id": "aranmula-parthasarathy",
+  "slug": "aranmula-parthasarathy",
+  "name": "Parthasarathy Temple, Aranmula",
+  "altNames": [
+    "Thiruvaranvilai",
+    "Thiruvaranmula",
+    "Aranmula Sree Parthasarathy Temple",
+    "Aranmula Parthasarathy Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Parthasarathy (Thirukkuralappan)",
+    "Padmasani Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 288286054 'Aranmula Parthasarathy Temple' (the mapped temple precinct polygon, about 95 by 118 m): centroid 9.328056, 76.687755 - the adopted pin",
+      "The Wikipedia infobox value 9.328111, 76.687889 - about 15 m north-east",
+      "The DTPC Pathanamthitta page's embedded map value 9.328100, 76.687837 - about 9 m north-east (with the caveat disclosed: the DTPC text partly echoes Wikipedia, so this witness may not be fully independent - the mapped OSM feature is the load-bearing witness)"
+    ],
+    "state": "Kerala",
+    "city": "Aranmula",
+    "district": "Pathanamthitta",
+    "lat": 9.32806,
+    "lng": 76.68776,
+    "note": "Exact: the mapped temple precinct polygon with two published values 9-15 m away. The record's previous pin (9.3281, 76.6878) moves about 6 m onto the mapped centroid - a confirmation, and the class rises from approximate to exact. A stray mapped house node 700 m north-north-west (a photon duplicate) was identified and rejected. The Pamba-river sibling records all stand well beyond the asserted 1 km band: chengannur-thrichittatt 9.17 km, thiruvanvandoor-pambanaiyappan 11.97 km, thiruvalla-sri-vallabha 14.63 km - fellow Divya Desams of the region, distinct shrines."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "On the south bank of the Pamba at Aranmula in Pathanamthitta district, Kerala, stands one of the state's great Krishna shrines, where the deity is Parthasarathy - Krishna as Arjuna's charioteer in the Mahabharata war. A Divya Desam known to the Tamil Alvar canon as Thiruvaran-vilai, it anchors a heritage village whose calendar turns on snake boats, feasts and the Sabarimala jewel procession - and whose metal mirrors, the Aranmula Kannadi, carry a Geographical Indication tag.",
+  "legend": [
+    {
+      "text": "After the crowning of Parikshit, the five Pandavas each installed an image of Krishna on the Pamba; Arjuna's shrine is Aranmula, built - in the telling - to expiate his killing of Karna. The five temples of the Chengannur region are attributed to the five brothers in this tradition (Thrichittatt to Yudhishthira, Thrippuliyur to Bhima, Aranmula to Arjuna, Thiruvanvandoor to Nakula, Thrikkodithanam to Sahadeva).",
+      "attributedTo": "Mahabharata-linked local tradition, as given by Kerala Tourism, the DTPC account and the lead article"
+    },
+    {
+      "text": "The image crossed the river on a raft of six bamboo pieces (aru mula), giving the village its name; a variant telling adds a seventh pole lost upstream at Mulavoor Kadavu, and a third reading derives the name from arin-villai.",
+      "attributedTo": "Local tradition (the six-bamboo raft per Kerala Tourism; the variants per the lead article)"
+    },
+    {
+      "text": "The image shows Krishna in the rage of the ninth day at Kurukshetra, when he seized the Sudarshana chakra to shield Arjuna from Bhishma's arrows.",
+      "attributedTo": "Local tradition, as given in the lead article citing printed sources"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age",
+        "text": "Nammalvar sang the shrine as Thiruvaran-vilai in the decad Tiruvaymoli 7.10 - verses 7.10.4 to 7.10.10 each name the place - placing it within the Alvar corpus. The corpus search of the complete Periya Thirumozhi finds no Thirumangai verse for it: the attribution sometimes carried is unsupported by the opened corpus.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Early 18th century",
+        "text": "The wall paintings inside the temple are dated to the early 18th century; the shrine is administered by the Travancore Devaswom Board.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Aranmula Uthrittathi Vallam Kali - the snake-boat race on the Pamba in Chingam (Onam season), with the palliyodam vessels and the Thiruvonathoni tradition of the provision boat",
+    "Valla Sadya season in Chingam, linked to Ashtami Rohini",
+    "The annual utsavam from Atham in Makaram, ending on Thiruvonam, with Garuda vahanam on the fifth day",
+    "Khandavanadahanam in Dhanus (carried from the lead article only)"
+  ],
+  "visiting": {
+    "bestSeason": "August-September for the Valla Sadya and the boat race; the Mandala season for the Thanka Anki procession.",
+    "howToReach": "By road from Chengannur (the nearest main railhead) or Pathanamthitta; Thiruvananthapuram airport is about 116 km away.",
+    "officialUrl": "https://www.keralatourism.org/destination/aranmula-parthasarathy-temple/564/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tiruvaymoli part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; the decad 7.10 read in the Tamil - verses 7.10.4-7.10.10 each naming Thiruvaran-vilai, the decisive Alvar evidence)"
+    },
+    {
+      "title": "Tiruvaymoli part 1 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: no Aran-vilai occurrence in songs 2791-3342)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check, part one: no Aran-vilai variant across verses 948-1447)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check, part two: no occurrence through verse 2031 - the complete work searched, the basis for declining the Thirumangai attribution)"
+    },
+    {
+      "title": "Aranmula Sree Parthasarathy Temple (destination page)",
+      "url": "https://www.keralatourism.org/destination/aranmula-parthasarathy-temple/564/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Kerala (re-opened this pass - the page returned empty to the standard fetch twice and opened via a direct raw fetch with a browser user-agent, disclosed; the temple and name legend, the Pandava-five framing, the Valla Sadya with its sixty-four dishes, the murals, the Thanka Anki)"
+    },
+    {
+      "title": "Aranmula Vallamkali (event page)",
+      "url": "https://www.keralatourism.org/event/aranmula-vallamkali/34/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Kerala (also opened via raw fetch: the Uthrittathi race in Chingam, the palliyodams, the Thiruvonathoni origin tale, the Nilakkal re-dedication tradition)"
+    },
+    {
+      "title": "Aranmula water regatta symbolises Kerala's rich cultural heritage: Vice-President",
+      "url": "https://thehindu.com/news/national/kerala/aranmula-water-regatta-symbolises-keralams-rich-cultural-heritage-vice-president-c-p-radhakrishnan/article71407845.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the GI-tagged Aranmula Kannadi, the reported 'nearly 1,800 years' heritage claim, the 2026 race)"
+    },
+    {
+      "title": "Aranmula Parthasarathy Temple (destination page)",
+      "url": "https://www.dtpcpathanamthitta.com/destination/aranmula-parthasarathy-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Tourism Promotion Council, Pathanamthitta (the embedded map coordinate; the 6th-9th century Alvar-canon framing; the Mahabharata attribution)"
+    },
+    {
+      "title": "Aranmula Parthasarathy Temple",
+      "url": "https://en.wikipedia.org/wiki/Aranmula_Parthasarathy_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the iconography with the Sudarshana-chakra rage form, the steps and murals, the utsavam details, the Kannadi origin tradition, the Thirumangai attribution now refuted by the corpus, the coordinate witness)"
+    },
+    {
+      "title": "Aranmula Parthasarathy Temple (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/kerala/pathanamthitta/aranmula-parthasarathy-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (retained from the seed's earlier verification, not re-opened this pass - disclosed; the six-bamboo raft naming was already tied to it)"
+    },
+    {
+      "title": "Thiruvaaran Vilai - Sri Kuralappa Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/kerala/vaaranvilai-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "Divyadesam.com (retained from the seed: the Nammalvar ten-verses count, now confirmed by the opened corpus)"
+    },
+    {
+      "title": "OpenStreetMap way 288286054: Aranmula Parthasarathy Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/288286054/full",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple precinct polygon)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's blockers - one-source coordinates and no primary text - are both cleared: four opened Project Madurai corpus files settle the Alvar evidence (Nammalvar's 7.10 decad read in the Tamil; the Thirumangai attribution refuted by the complete-work search), and the coordinate problem is solved by the mapped OSM temple precinct polygon with the two published values 9-15 m away (the DTPC-Wikipedia echo caveat disclosed, the mapped feature load-bearing). The official layer is three strong pages (two Kerala Tourism - with the raw-fetch workaround disclosed - and the DTPC with its embedded map), plus The Hindu for the GI Kannadi and the race; the Incredible India page is retained from the seed with its non-reopening disclosed. The Pandava framing, the raft etymology and the chakra-rage iconography are carried as attributed tradition; the 1,800-year figure stays a reported claim. The three Pamba-river siblings stand 9-15 km away, well beyond the asserted band, and were not edited.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Kerala style: a two-storeyed gopuram with its kottupura, the rectangular kshetra-madilluka with four gate towers (the eastern flight of eighteen steps; fifty-seven steps descending north to the Pamba), a metal flagpost, and the circular sreekovil on a granite base beneath a conical tiled roof, with wood carvings from the Ramayana and Mahabharata, the vilakkumaadam lamp wall and the early-18th-century murals. The roughly six-foot standing four-armed Vishnu is counted the tallest Krishna image in Kerala's temples.",
+  "rebuilding": "It is managed by the Travancore Devaswom Board.",
+  "significance": "One of the 108 Divya Desams - the primary evidence being Nammalvar's Tiruvaymoli 7.10, which names Thiruvaran-vilai in verses 4 to 10 of the decad. The temple safeguards Ayyappan's golden Thanka Anki and is a halt of the Pandalam-Sabarimala Thiruvabharanam procession each Mandala season.",
+  "ritualsNote": "The Valla Sadya serves up to sixty-four dishes to the snake-boat crews through the month of Chingam - the rowers demand their extras in Vanchippattu boat song, and feeding them is itself the offering. The deity is honoured as Annadana Prabhu, the lord of the gift of food.",
+  "nameNative": "திருவாறன்விளை",
+  "variants": "The Alvar question the seed carried as an open variant is settled from the opened corpus: NAMMALVAR alone - the Tiruvaymoli 7.10 decad, verses 4-10 naming Thiruvaran-vilai - while the lead article's added Thirumangai ('eleven hymns') is refuted by the complete Periya Thirumozhi search (both parts, zero occurrences of any Aran-vilai variant); the e-text spells the name with the retroflex r (வாறன் விளை), commonly transliterated Thiruvaran Vilai. The Pandava-five list is verified as tradition - and corrects an assumption: Thiruvalla is NOT among the five (the list runs Thrichittatt, Thrippuliyur, Aranmula, Thiruvanvandoor, Thrikkodithanam). The etymology variants (six bamboos per the officials; the seven-pole/Mulavoor Kadavu and arin-villai variants per the lead) are all carried. The lead article contradicts itself on the eastern steps (18 in one section, 20 in another) - recorded. The 'nearly 1,800 years' heritage figure is a reported claim from a Vice-Presidential speech, not a dating, and is not asserted. The utsavam details, the Khandavanadahanam and the annadanam traditions rest on the lead article alone and are flagged as such. Operational disclosure: the two Kerala Tourism pages returned empty to the standard fetch twice each and were opened via direct raw fetch with a browser user-agent - the same URLs, the workaround recorded; pathanamthitta.nic.in was deliberately not attempted (three officials already opened). The Thayar's name (Padmasani Nachiyar) rests on the listing layer already in the seed and is retained. No sibling records were edited."
+}

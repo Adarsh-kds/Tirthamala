@@ -1,0 +1,77 @@
+{
+  "id": "shankaracharya-peethas",
+  "slug": "shankaracharya-peethas",
+  "name": "Shankaracharya Peethas",
+  "altNames": [
+    "Four Amnaya Mathas",
+    "Chaturamnaya Peethams"
+  ],
+  "traditions": [
+    "other",
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "The four cardinal Advaita Vedanta monastic seats (Amnaya Peethams) traditionally attributed to Adi Shankaracharya: Sringeri in the south, Dwarka in the west, Govardhan Matha at Puri in the east, and Jyotirmath at Joshimath in the north.",
+  "members": [
+    {
+      "siteSlug": "sringeri-sharada-peetham",
+      "role": "standard",
+      "note": "Dakshinamnaya (Southern Seat) on the Tunga at Sringeri, Karnataka — associated with the Yajur Veda and Sureshwara."
+    },
+    {
+      "siteSlug": "dwarka-sharada-peetham",
+      "role": "standard",
+      "note": "Paschimamnaya (Western Seat) at Dwarka, Gujarat — associated with the Sama Veda and Padmapada."
+    },
+    {
+      "siteSlug": "govardhan-matha-puri",
+      "role": "standard",
+      "note": "Purvamnaya (Eastern Seat) at Puri, Odisha — associated with the Rig Veda and Hastamalaka."
+    },
+    {
+      "siteSlug": "jyotirmath",
+      "role": "standard",
+      "note": "Uttaramnaya (Northern Seat) at Joshimath, Chamoli district, Uttarakhand — associated with the Atharva Veda and Totaka."
+    }
+  ],
+  "countInTradition": 4,
+  "sources": [
+    {
+      "title": "The Amnaya Peethams",
+      "url": "https://www.sringeri.net/history/amnaya-peethams",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Dakshinamnaya Sri Sharada Peetham, Sringeri"
+    },
+    {
+      "title": "Shardapith Temple, Dwarka",
+      "url": "https://devbhumidwarka.nic.in/tourist-place/shardapith-temple/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Devbhumi Dwarka District, Government of Gujarat"
+    },
+    {
+      "title": "About Govardhan Matha",
+      "url": "https://www.govardhanpeeth.org/en/about-us-en/about-govardhan-matha",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Purvamnaya Sri Govardhan Peetham, Puri"
+    },
+    {
+      "title": "Jagadguru Shankaracharya Uttaramnaya Badari Jyotirmath",
+      "url": "https://badarijyotirmath.org/",
+      "type": "primary",
+      "accessed": "2026-12-05",
+      "publisher": "Badari Jyotirmath Peetham Seva Samiti"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against Sringeri Sharada Peetham's official Amnaya Peethams account (enumerating all four cardinal mathas and their traditional disciple appointments), Devbhumi Dwarka District's Shardapith page, Puri Govardhan Peetham's institutional history, and the Badari Jyotirmath portal, alongside all four verified member records. Documented Kanchi Kamakoti Peetham's separate tradition, disciple-swap recensions, chronological differences, and Jyotirmath's modern succession dispute neutrally in variantsNote.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "In Advaita Vedanta hagiography and Mathamnaya literature, the eighth-century philosopher Adi Shankaracharya established four cardinal monasteries at Sringeri (Karnataka), Dwarka (Gujarat), Puri (Odisha) and Jyotirmath/Joshimath (Uttarakhand), entrusting them respectively to his four principal disciples — Sureshwara, Padmapada, Hastamalaka and Totaka — and pairing each seat with one of the four Vedas and a mahavakya ('great Upanishadic saying'). Historically, Sringeri's continuous institutional archive and Vijayanagara royal grants are richly documented from the fourteenth century onward (beginning with the 1338 Vidyashankara temple era), while Puri and Dwarka maintained longstanding regional monastic lineages and Jyotirmath in Garhwal underwent twentieth-century revival in the 1940s followed by protracted succession litigation.",
+  "significance": "Serving as pontifical seats headed by Shankaracharyas within the Dashanami sannyasa order, the four Amnaya Peethams anchor Smarta-Advaita Vedic scholarship, Sharada Navaratri and Vyasa Puja observances, and monastic links with the four cardinal Char Dham regions.",
+  "variantsNote": "While the four-amnaya scheme (Sringeri, Dwarka, Puri, Jyotirmath) forms the standard Chaturamnaya framework, Kanchi Kamakoti Peetham at Kanchipuram in Tamil Nadu is also widely revered in South India under its own tradition that Adi Shankara established a central Sarvajna/Kamakoti seat there. Within the four cardinal seats, some Mathamnaya recensions swap the first-disciple assignments of Padmapada and Hastamalaka between Dwarka and Puri, traditional monastic chronologies place Shankara centuries earlier than modern Indological dating (eighth century CE), and the headship of Jyotirmath has been contested among rival claimants since the mid-twentieth century."
+}

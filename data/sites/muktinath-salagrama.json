@@ -1,0 +1,177 @@
+{
+  "id": "muktinath-salagrama",
+  "slug": "muktinath-salagrama",
+  "name": "Muktinath (Salagrama)",
+  "altNames": [
+    "Salagrama",
+    "Thiru Saligramam",
+    "Thirusalagramam",
+    "Muktinarayan",
+    "Chumig Gyatsa",
+    "Muktikshetra"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava",
+    "buddhist"
+  ],
+  "deities": [
+    "Vishnu as Muktinarayan (Divya Desam name: Srimurthy / Sri Moorthy Perumal)",
+    "Sridevi Nachiyar",
+    "Avalokiteshvara (Buddhist tradition)"
+  ],
+  "location": {
+    "country": "Nepal",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 301702502 ('Vishnu Temple', amenity=place_of_worship, religion=hindu): the mapped temple building, centroid 28.81680, 83.87175, inside the walled compound relation tagged Muktinath (wikidata Q1025465)",
+      "UNESCO-independent witnesses around the building: the OSM/GNS node 'Muktinath / Chumik Gyatsa' at 28.81692, 83.87145 (about 32 m) and the '108 holy springs' node about 17 m away",
+      "Wikipedia / Wikidata Q1025465: 28.817083, 83.871694 - about 32 m north (kept as corroboration; some provenance overlap with GNS acknowledged)"
+    ],
+    "state": "Gandaki Province",
+    "city": "Muktinath",
+    "district": "Mustang",
+    "lat": 28.8168,
+    "lng": 83.87175,
+    "note": "The pin is the mapped temple building itself, with the shrine's own features (the 108-springs node 17 m away) and two further points within 32 m (exact; the provenance chains of the Wikidata and GNS values may overlap, disclosed, but all witnesses sit within 35 m of the surveyed building). The old pin moves 32 m south onto the building. Ranipauwa village lies about 700 m west, the Jwala Mai / Dhola Mebar fire shrine about 190 m south-west, and the old Muktinath hamlet about 600 m north-west - the fire shrine and village are distinct features, not the pin."
+  },
+  "outsideIndia": true,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "At about 3,750-3,800 m in Nepal's Mustang district, below the Thorong La pass, Muktinath is a Himalayan shrine of Vishnu as Muktinarayan, 'the lord of liberation', honoured simultaneously by Tibetan Buddhists as Chumig Gyatsa, the 'hundred springs' seat of Avalokiteshvara and Padmasambhava. Hindu tradition links it to the shaligrama stones of the Kali Gandaki river, each revered as a form of Vishnu turned to stone, and counts it among the 108 Divya Desams and the eight self-manifested shrines; Thirumangai Alvar sang ten verses here and Periyalvar two. The same compound holds the 108 waterspouts of the Muktidhara and the eternally burning natural-gas flame of the Jwala Mai (Dhola Mebar) shrine, so that pilgrims speak of fire and water together at one of the world's highest temples.",
+  "legend": [
+    {
+      "text": "Vaishnava tradition counts this place, called Thiru Saligramam, among the 108 Divya Desams and the eight self-manifested shrines of Vishnu: the springs are held to gather the waters of all 108 abodes of Vishnu, and the ammonite shaligrama stones of the nearby Kali Gandaki are worshipped as Vishnu himself turned to stone.",
+      "attributedTo": "Sri Vaishnava tradition; the hymns of Thirumangai Alvar (Periya Thirumozhi 1.5) and Periyalvar, read in the opened e-texts"
+    },
+    {
+      "text": "Tibetan Buddhist tradition names the site Chumig Gyatsa: Padmasambhava blessed it on his way to Tibet, and the eighty-four mahasiddhas consecrated its 108 springs with water brought from Lake Manasarovar, their planted staffs becoming the poplar grove; the mountain itself is the mandala of Chakrasamvara, home of the twenty-one Taras and the dakinis.",
+      "attributedTo": "Tibetan Buddhist tradition, as written down by the abbot Jampal Rabgye Rinpoche of Muktinath in The Clear Mirror (translated 2001)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1789-1815",
+        "text": "Mustang came under Nepal's Hindu Shah dynasty in 1789, and the present three-tiered pagoda was built around 1814-15 at the initiative of Queen Subarna Prabha Devi, who also arranged Hindu priestly service, on the site of an earlier temple locally attributed to the kings of Jumla; the gold-faced murti is dated by art-historical accounts to the sixteenth or early seventeenth century.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          6,
+          8
+        ]
+      },
+      {
+        "era": "1818",
+        "text": "The Tibetan yogi Shabkar visited Muktinath in 1818 and stayed several days, as his autobiography records - an independent eyewitness of the shared shrine's working.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "era": "1929-2012",
+        "text": "The temple was renovated in 1929 and substantially overhauled in 2012; in 2003 followers of Swaminarayan - who by tradition performed penance here in the late eighteenth century - funded the compound wall.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Janai Purnima, the fullest pilgrim day",
+    "Ram Navami",
+    "Vijaya Dashami",
+    "Yartung, the end-of-summer festival of August-September with horse races"
+  ],
+  "visiting": {
+    "bestSeason": "Spring and autumn; winter is severe at this altitude.",
+    "howToReach": "Fly Pokhara-Jomsom, then road or a five-hour walk to Muktinath; buses also reach the valley from Beni and Jomsom, and the site lies on the Annapurna Circuit across Thorong La (5,380 m).",
+    "officialUrl": "https://muktinath.org/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Muktinath, Mustang",
+      "url": "https://ntb.gov.np/muktinath--mustang",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Nepal Tourism Board (re-opened live: the 3,800 m site facts, the 108 spouts, the Jwala Mai flame, the priest-and-nun care, the access)"
+    },
+    {
+      "title": "A Brief Introduction to Muktinath",
+      "url": "https://muktinath.org/muktinath/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Muktinath Foundation International with the Sree Mukti Kshetra Development and Conservation Committee (the shrine's own foundation: the 1815 Subarna Prabha founding, the Chumig Gyatsa lore, Shabkar's 1818 visit, the Salagrama-identity doubts)"
+    },
+    {
+      "title": "The Clear Mirror (trans. Ngawang Zangpo, 2001)",
+      "url": "https://muktinath.org/buddhism/mirror1.htm",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Muktinath Foundation International (the indigenous pilgrimage guide by the late abbot Jampal Rabgye Rinpoche: Padmasambhava, the eighty-four mahasiddhas and the 108 springs)"
+    },
+    {
+      "title": "Periya Thirumozhi e-text (Thirumangai Alvar)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 1.5, verses 988-997, each closing with the Chalakkiramam refrain, read in the Tamil)"
+    },
+    {
+      "title": "Periyalvar Thirumozhi e-text",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0005_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (verses 206 and 399 naming Chalakkiramam, read in the Tamil)"
+    },
+    {
+      "title": "Perumal Thirumozhi e-text (Kulasekhara Alvar)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (searched in full: no Salagrama verses - the Kulasekhara attribution sometimes given is not corroborated and is dropped)"
+    },
+    {
+      "title": "Muktinath: An Exemplar of Religious Symbiosis",
+      "url": "https://www.buddhistdoor.net/features/muktinath-an-exemplar-of-religious-symbiosis",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Buddhistdoor Global (2015 on-site feature: the priest-and-nun ritual day, the 1814/1929/2012 dates, the festivals, Dhola Mebar = Jwala Mai)"
+    },
+    {
+      "title": "Thiru Salagramam - Sri Moorthy Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/nepal/salagramam-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Divyadesam.com (the 2+10 Mangalasasanam count, the Swayam Vyakta ('Suyambhu') listing, and the Damodar Kund alternative; also happens to call Muktinath 'one of the 51 Sakthi Peetams' - a lead-level statement recorded for the parked gandaki-chandi blocker, no evidence manufactured)"
+    },
+    {
+      "title": "Muktinath",
+      "url": "https://en.wikipedia.org/wiki/Muktinath",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the image-dating and 1814-15 framing, lead-level)"
+    },
+    {
+      "title": "OpenStreetMap map extract: Muktinath temple compound",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=83.8695,28.8155,83.8735,28.8185",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building, compound and springs)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Re-opened the Nepal Tourism Board page live (official) and added the shrine's own foundation site with its local committee named (official: the 1815 founding, Shabkar's 1818 visit, the renovation sequence, the Salagrama-identity doubts) plus The Clear Mirror, the abbot's indigenous pilgrimage guide, in translation (primary for the Buddhist tradition). The Divya Desam claim is now grounded in three opened Project Madurai e-texts: Thirumangai's decad 1.5 and Periyalvar's two verses read in the Tamil, and Kulasekhara's corpus searched in full with zero matches (the attribution dropped). The shared-shrine framing is documented by an on-site feature (priest-and-nun ritual day) and the officials. The gandaki-chandi blocker discipline held: its lead-level mention in one devotional listing is recorded, nothing more. Coordinates: the pin moves 32 m onto the mapped OSM temple building with the springs node 17 m and two further points within 32 m (exact, provenance overlap between Wikidata and GNS acknowledged); Ranipauwa village, the fire shrine and the old hamlet are recorded as distinct features. Altitude left as a range in prose. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A small three-tiered pagoda in Newari style with a golden pinnacle, crowning a walled compound of mixed Hindu shrines and Buddhist gompas: the 108 bull-headed (gaumukh) spouts of the Muktidhara line the courtyard wall, with the Lakshmi and Sarasvati kunds in front, and the Dhola Mebar (Jwala Mai) fire gompa and the Narsingh (Mharme Lhakhang) gompa stand nearby.",
+  "significance": "One of the very great shared Hindu-Buddhist shrines of the Himalaya and one of Nepal's principal pilgrimage goals; a Sri Vaishnava Divya Desam sung by two Alvars - Thirumangai's decad 1.5 and Periyalvar's two verses, both verified in the opened e-texts - and one of the twenty-four tantric places of Tibetan Buddhism, tended for centuries by a lineage of Nyingma nuns.",
+  "nameNative": "திருச்சாளக்கிராமம்",
+  "variants": "The Alvar evidence is now primary-verified and trimmed: Thirumangai's ten verses (Periya Thirumozhi 1.5, running nos. 988-997, each ending in the Chalakkiramam refrain) and Periyalvar's two (nos. 206 and 399); the Kulasekhara attribution found in no opened e-text is dropped. The e-text spelling is சாளக்கிராமம் / திருச்சாளக்கிராமம், matching the record's native name. The identity of Thiru Saligramam itself carries an honest doubt: divyadesam.com names Damodar Kund on the Kali Gandaki as an alternative, and the shrine foundation notes a Varaha Purana reading (ch. 144) that treats Muktikshetra and Salagrama as distinct places fifteen yojanas apart - the doubt is retained, not resolved. The founding date is 1814 or 1815 across sources; the murti's sixteenth-to-early-seventeenth-century dating is art-historical; elevations differ (3,750 / 3,762 / 3,800 m - no single value asserted and altitudeM left unset). The Gandaki-Chandi / Shakti-pitha association appears only at lead level in one devotional listing and is recorded as such; the parked gandaki-chandi-shaktipeeth blocker is untouched. A 1927 curiosity placing 'Muktinath' at 17,000 ft near the Nora Pass (Gherwal) is a different site entirely. Failed fetches recorded: two archive.org filenames (404), OAPEN and DOAB (transport), an AUP book page (404 - Walters 2020 not opened), two PDFs (unsupported types), one Buddhistdoor mirror (transport; the main site worked), and all three web searches returned empty.",
+  "ritualsNote": "The day is shared: a Hindu priest opens with morning puja and closes with evening aarti, while a Buddhist nun (the 'Jhuma') serves the deity and both communities of devotees through the day; pilgrims bathe beneath all 108 spouts."
+}

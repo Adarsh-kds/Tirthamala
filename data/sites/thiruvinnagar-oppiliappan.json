@@ -1,0 +1,143 @@
+{
+  "id": "thiruvinnagar-oppiliappan",
+  "slug": "thiruvinnagar-oppiliappan",
+  "name": "Oppiliappan Temple, Thiruvinnagar",
+  "altNames": [
+    "Uppiliappan Koil",
+    "Oppiliappan Koil",
+    "Oppiliappan Temple",
+    "Thiruvinnagaram",
+    "Thiruvinnagar",
+    "Tulasi Vanam",
+    "Akasa Nagaram",
+    "Markandeya Kshetram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Oppiliappan (Vishnu, standing)",
+    "Bhumidevi Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 354486777 ('Oppliappan Temple', place_of_worship, wikidata-linked) - the mapped temple footprint, centroid 10.96134, 79.43161 (extent 10.96103-10.96169 N, 79.43118-79.43205 E)",
+      "TN Temples Project field pin 10.961476, 79.432197 - about 66 m north-east of the way centroid",
+      "A second mapped OSM way 175569627 ('Sri Oppilayappan temple') - its centroid lies 9 m from the first way's, mapping the same temple twice"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thirunageswaram (Oppiliappan Koil)",
+    "district": "Thanjavur",
+    "lat": 10.96134,
+    "lng": 79.43161,
+    "note": "Exact: the mapped temple footprint with an independent field-visit pin 66 m away. The record's previous pin (10.96152, 79.43189, from the Wikipedia infobox and the TNTP pin) already sat inside the mapped footprint; the adopted value moves about 36 m onto the way centroid - a confirmation, not a correction. The neighbour tirunageswaram-naganathaswamy record (the Naga-Shiva shrine) lies about 360 m north - near neighbours, distinct shrines, never conflated. Kumbakonam taluk. The Nangur 'vinnagaram' Divya Desams (Parameswara Vinnagaram, Vaikuntha Vinnagaram) share the old name's second element but are different temples far away."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Oppiliappan temple at Thiruvinnagar (Thirunageswaram, six km east of Kumbakonam, Thanjavur district, Tamil Nadu) is a Divya Desam of Vishnu sung by two Alvars - Nammalvar and Thirumangai Alvar - and famed for the tradition that every offering to its Lord is cooked without salt. The goddess Bhumidevi, in the tradition a young girl raised by the sage Markandeya, stands beside the standing Perumal with no separate shrine of her own; the temple is held in tradition to be the elder-brother shrine of Tirupati's Venkatachalapati.",
+  "legend": [
+    {
+      "text": "The sage Markandeya, praying for Lakshmi to be born as his daughter, found and raised a divine girl child under a tulasi plant - Bhumidevi. Vishnu came as an old man to seek her hand; told the girl was too young to judge even the salt in her cooking, he vowed to accept food without salt for ever. The marriage followed - giving the place its names Markandeya Kshetram and Tulasi Vanam, and the temple its saltless offerings.",
+      "attributedTo": "Temple tradition as told by the TN Temples Project (linked to the Brahmanda Purana) and Dinamalar"
+    },
+    {
+      "text": "Because the bride remains a young girl, Bhumidevi has no separate shrine: she stands beside the standing Oppiliappan - on his right - and accompanies him in every procession, per Markandeya's condition that the Lord never part from her.",
+      "attributedTo": "Temple tradition (Dinamalar and the TN Temples Project)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (about the 6th-9th centuries) onward",
+        "text": "Thiruvinnagar received mangalasasanam from two Alvars, both verified in the opened e-texts: Nammalvar's Tiruvaymoli 6.3 (eleven verses, each closing 'the Lord of sacred Thiruvinnagar') and Thirumangai Alvar's Periya Thirumozhi 6.1-6.3 (three full decads, thirty verses, with the Vinnagar refrain) - fixing its standing among the 108 Divya Desams. Nammalvar's verse 6.3.9 names the deity in three of his five forms - Ponnappan, Maniappan, Muthappan.",
+        "confidence": "certain",
+        "sources": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "Medieval attributions (traditional)",
+        "text": "Published accounts attribute the early temple fabric to the medieval Cholas and report inscriptions of Rajendra Chola I, with later Nayak patronage; no inscription was opened for this record, so the dynasty attributions stay traditional.",
+        "confidence": "traditional",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Brahmotsavam in Purattasi, Aipasi and Panguni",
+    "Monthly Tiruvonam star lamps",
+    "Avani Tiruvonam Udaya Garuda Sevai"
+  ],
+  "visiting": {
+    "howToReach": "At Thirunageswaram, six km east of Kumbakonam by road (bus, auto or taxi); Kumbakonam is the railhead and Trichy the airport. Darshan hours about 06:00-13:00 and 16:00-21:00."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; decads 6.1-6.3 read in the Tamil - thirty verses with the Thiruvinnagar refrain, the decisive Alvar evidence)"
+    },
+    {
+      "title": "Tiruvaymoli part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (decad 6.3 read in the Tamil - eleven verses, with verse 6.3.9 naming Ponnappan, Maniappan and Muthappan)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check: the 'vinnagaram' hits here are the Nangur pair - Parameswara Vinnagaram 2.9 and Vaikuntha Vinnagaram 3.9 - not this temple)"
+    },
+    {
+      "title": "Oppiliappan, Tirunageswaram, Thanjavur",
+      "url": "https://tntemplesproject.in/2019/12/23/oppiliappan-tirunageswaram-thanjavur/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (a substantive field-visit account: the sthala puranam, the five forms, the Ahoratra Pushkarini, the field pin)"
+    },
+    {
+      "title": "Sri Oppiliappan temple (Dinamalar page 426)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=426",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the legend and the no-salt rule, the five forms, the festivals, the timings, the Tirupati kinship, the Thanjavur-district address)"
+    },
+    {
+      "title": "Oppiliappan Temple (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oppiliappan_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the seed's lead, re-checked; its Alvar list adds Poigai and Peyalvar, unverified in the opened corpus and declined)"
+    },
+    {
+      "title": "OpenStreetMap way 354486777: Oppliappan Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/354486777",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple footprint)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The all-lead seed is grounded in four opened Project Madurai e-text files: the two decisive decads (Thirumangai PT 6.1-6.3 and Nammalvar TVM 6.3) plus the negative checks (PT part 1's vinnagarams are the Nangur pair; TVM part 1 carries no occurrence) - settling the Alvar question the seed had left unresolved (Poigai/Peyalvar declined), and corroborating the five-form tradition from Nammalvar's own verse. The secondary layer is the TNTP field account (promoted from lead: substantive, with the puranam and the pin) and Dinamalar. The no-salt rule and the child-bride arrangement are carried as temple tradition per both. Coordinates: exact and now on the mapped OSM footprint with the TNTP pin 66 m away - the previous Wikipedia/TNTP mean already sat inside the footprint, so the 36 m move is a confirmation; the tirunageswaram-naganathaswamy sibling stays 360 m north, satisfying the distinctness band. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A Dravidian temple with a five-tiered rajagopuram, a granite enclosure and the Suddhananda vimana over the sanctum. The Lord is worshipped in five forms - Vinnagarappan in the sanctum, Ponnappan the processional image, Maniappan and Ennappan in the prakarams, and Muthappan, whose shrine is no longer extant; the outer prakaram carries art depicting all 108 Divya Desams. The Ahoratra Pushkarini is the one temple tank where tradition permits a dip by night as well as by day.",
+  "significance": "One of the 108 Divya Desams, sung by two Alvars; regarded in tradition as the elder-brother shrine of Tirupati's Venkatachalapati, with a suprabhatam of its own, and worship here is held equal in merit to worship at Tirumala.",
+  "ritualsNote": "All neivethyam and prasadam are prepared without salt, in memory of the marriage bargain - taking salted food into the temple is counted a sin. Markandeya's association draws longevity and Mrityunjaya homas; the monthly Tiruvonam star is kept with lamps, and the Avani Tiruvonam brings the Udaya Garuda Sevai with the Lord's bath in the Nattaru channel.",
+  "variants": "The Alvar attribution is settled from the opened e-texts: Thirumangai (Periya Thirumozhi 6.1-6.3, thirty verses) and Nammalvar (Tiruvaymoli 6.3, eleven verses) - forty-one verified verses in all - while the lead article's additional Poigai and Peyalvar credits are unverified boilerplate and are declined, and greenmesg's '47 pasurams' figure appeared only in search results and is not cited. The Nangur namesakes (Parameswara Vinnagaram PT 2.9, Vaikuntha Vinnagaram PT 3.9) were checked and kept distinct - they are different temples. The name is read both as 'Uppiliappan' (uppu-illa, the Lord without salt) and 'Oppiliappan' (the incomparable one); both derivations are carried. The Tirupati relationship is kinship-tradition (elder brother of Srinivasa), not identity - the deity is Oppiliappan, and the 'Then Tirupati' epithet appeared only in unopened snippets. The Chola and Rajendra-Chola inscription claims of the seed era remain unopened and stay traditional. Tank-name variants: Ahotra / Ahoratra / Ahoraathra Pushkarini; OSM carries three spellings of the temple's own name (Oppliappan, Oppilayappan). Failed fetches: both HR&CE portal forms (oppiliappanswamytemple.tnhrce.in and oppiliappan.hrce.tn.gov.in) transport-errored, so no officialUrl is recorded."
+}

@@ -48,6 +48,5 @@ next-env.d.ts
 
 # unhide these when deploying on production
 *.md
-/data
 /research
 /scripts

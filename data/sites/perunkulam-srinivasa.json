@@ -1,0 +1,162 @@
+{
+  "id": "perunkulam-srinivasa",
+  "slug": "perunkulam-srinivasa",
+  "name": "Srinivasa Perumal Temple, Perunkulam",
+  "altNames": [
+    "Thirukkulandai",
+    "Thirukkulanthai",
+    "Perungulam",
+    "Mayakoothar Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Srinivasa Perumal (processional: Mayakkoothan)",
+    "Alamelumangai Thayar",
+    "Kulandaivalli (Kamalavalli) Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project pin (8.641834, 77.99396); the Wikipedia/Wikidata point (8.641806, 77.993944) is the same import and is not counted independent",
+      "OpenStreetMap has no feature for this temple; the Perungulam village node (8.6411, 77.9976) corroborates the locality only"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Perunkulam",
+    "district": "Thoothukudi",
+    "lat": 8.6418,
+    "lng": 77.994,
+    "note": "All close witnesses (TN Temples Project, Wikipedia, a Google Maps place link) cluster within about 5 m and may share one origin, so the pin stays approximate despite tight agreement."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Srinivasa Perumal Temple at Perunkulam (Thirukkulandai) on the Thamirabarani near Srivaikuntam is the Nava Tirupati shrine associated with Shani (Saturn), where Nammalvar's Thiruvaimozhi 8.2.4 hails 'Then-kulandai of the rampart walls' and its dancing Lord. Vishnu is worshipped as Srinivasa Perumal, with Mayakkoothan as the processional image.",
+  "legend": [
+    {
+      "text": "The demon Asmasuran (Acchamasaran) practised magic and tormented the devas; at their request Vishnu rode Garuda to battle him, broke his limbs and danced (koothu) upon him, winning the name Mayakkoothan; Garuda, who bore him to the fight, is honoured beside the processional image ever after.",
+      "attributedTo": "Sthala purana of Thirukkulandai as retold by TN Temples Project, Divyadesam.com and a 2019 site-visit account"
+    },
+    {
+      "text": "Kamalavathi (Kamaladevi), daughter of the brahmin Vedasaran, performed penance here to wed Vishnu; the Lord appeared and received her as a gem upon his chest beside the Kaustubha, and because a young maiden (balikai) had performed tapas here the place gained the name Balikavanam. A variant retelling makes the rescued party Vedasaran's wife Kumudhavalli, carried off to the Himalayas and freed with Garuda's help.",
+      "attributedTo": "Sthala purana as retold by Divyadesam.com and TN Temples Project, with the abduction variant in published encyclopaedic accounts"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Alvar age (conventional dating circa 6th to 9th century CE)",
+        "text": "Sung by Nammalvar in a single verse of the Thiruvaimozhi (8.2.4), verified verse-by-verse in the Project Madurai e-text; the temple thereby counts among the 108 Divya Desams.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          6
+        ]
+      },
+      {
+        "era": "Pandya period with later Vijayanagara and Nayak work",
+        "text": "Local building tradition attributes the core temple to the Pandyas with Vijayanagara and Nayak expansion, including yazhi-pillar mandapas and a donor relief of that era; no dated inscription could be opened to confirm this layer.",
+        "confidence": "traditional",
+        "sources": [
+          6
+        ]
+      },
+      {
+        "era": "1998",
+        "text": "Renovation and repainting completed with reconsecration on 9 December 1998.",
+        "confidence": "probable",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikasi Garuda Sevai, the joint Nava Tirupati festival at Azhwar Thirunagari",
+    "Nammalvar pasuram recital across the nine shrines",
+    "Shani Peyarchi worship"
+  ],
+  "visiting": {
+    "howToReach": "Perunkulam lies 11 to 15 km from Srivaikuntam (sources differ), about 5 km from Alwar Thirunagari, 40 to 46 km from Tirunelveli and roughly 32 km from Thoothukudi on the Tirunelveli-Tiruchendur route; buses stop at Srivaikuntam and the nearest railway stations are Srivaikuntam and Tirunelveli. There is no lodging at the village; stay at Tirunelveli or Thoothukudi.",
+    "bestSeason": "Vaikasi (May-June) for the nine-shrine Garuda Sevai; Margazhi (December-January) for early-morning darshan."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Divya Desam (list of the 108 temples)",
+      "url": "https://en.wikipedia.org/wiki/Divya_Desam",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Mayakoothar, Perunkulam, Tirunelveli",
+      "url": "https://tntemplesproject.in/2016/12/23/mayakoothar-perunkulam-tirunelveli/",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Thirukkulanthai - Sri Srinivasa Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/navatirupathi/kulandhai-temple.shtml",
+      "type": "secondary",
+      "publisher": "Divyadesam.com",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "GeoNames search: Perunkulam",
+      "url": "https://www.geonames.org/search.html?q=Perunkulam&country=IN",
+      "type": "secondary",
+      "publisher": "GeoNames",
+      "accessed": "2026-10-05"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, Part V: Thiruvaymozhi songs 3343-4000 (e-text)",
+      "url": "http://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, Part IV: Thiruvaymozhi 1.1-5.10 (e-text, negative checks)",
+      "url": "http://www.projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "publisher": "Project Madurai",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Srinivasa Perumal / Sri Mayakoothar Temple, Thirukulandhai (site visit, June 2019)",
+      "url": "https://veludharan.blogspot.com/2019/08/srinivasa-perumal-temple-sri.html",
+      "type": "secondary",
+      "publisher": "Veludharan (heritage blog)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Srinivasa Perumal Temple, Tirukulandhai",
+      "url": "https://en.wikipedia.org/wiki/Srinivasa_Perumal_Temple,_Tirukulandhai",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Nava Tirupati",
+      "url": "https://en.wikipedia.org/wiki/Nava_Tirupati",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). Corpus method: Thiruvaimozhi 8.2.4 (Project Madurai e-text, song 3577) is the ONLY TVM verse naming Then-kulandai — 'one pasuram' confirmed exactly; negative checks: TVM 3.3 is Thiruvengadam, 9.2 Thiruppulingudi, 6.3 Srivaikuntam, 6.7 Thirukkolur, 8.2.6 Kudandhai (Kumbakonam) — all distinct; an independent site-visit account quotes the same verse (spelling variant 'then kulathai'), a second verse-level witness. Note the e-text splits words across line breaks, hiding naive substring matches. Corrections: the hard Nava Tirupati ordinal is DROPPED (sequence lists differ from the planetary scheme, which TN Temples Project orders seventh/Shani); Moolavar is STANDING per Divyadesam.com and the site visit, against one lead account saying seated — standing adopted, conflict disclosed. Thayar reconciliation: Alamelumangai = Alarmelmangai = Padmavathi (transliteration variants); Kamalavalli/Kamaladevi is the legend's maiden shown on the Lord's chest. Exclusions recorded: Vaikunta Ekadasi and a float festival were NOT confirmed for this temple in any opened source and are not asserted. Coordinates: approximate — TNTP/Wikipedia/Google cluster within 5 m but may share origin; OSM lacks the temple (village node 370 m away corroborates locality only). Same-name pair guard held: no opened source conflates this record with thiruvellakulam-srinivasa (Annan Koil, Mayiladuthurai district, about 300 km away); the only within-hymn hazard is 8.2.6 Kudandhai, documented as distinct. HR&CE temple-list PDF failed to fetch (official listing unverified).",
+    "lastChecked": "2026-11-17"
+  },
+  "nameNative": "திருக்குளந்தை",
+  "significance": "One of the 108 Divya Desams and one of the nine Nava Tirupati temples of the Thamirabarani belt, where enumerations of the ordinal differ (sequence lists and the planetary scheme order it differently), so the shrine is best identified as the Shani sthalam of the nine rather than by a fixed position. Its mangalasasanam is a single verse — Thiruvaimozhi 8.2.4, opening 'matak-kodi matil then-kulandai' — verified in the Project Madurai e-text as the only Thiruvaimozhi verse naming this sthalam, which confirms the listing count of one pasuram. Tradition links the shrine to Vishnu's Kurma (tortoise) aspect and to Brihaspati's darshanam, and the temple found later fame in Divya Kavi Pillai Perumal Aiyangar's 108 Tirupati Antati.",
+  "architecture": "An east-facing Dravidian temple of two prakarams enclosed by a rectangular granite wall pierced by a three-tier rajagopuram, with dwajasthambam, balipeedam and Garuda in line before sanctum, antarala, ardha and maha mandapas with yazhi pillars. The Moolavar Srinivasa Perumal stands facing east with Lakshmi — Kamaladevi of the legend — shown upon his chest and no separate Thayar shrine; the processional Mayakkoothan is flanked by Sridevi, Bhudevi and Niladevi. The vimana is the Ananda Nilayam and the temple tank gives the village its name, Perungulam, 'the great tank'. A Nagar sannidhi and a Sri Venkata Mudayan sannidhi stand in the prakara.",
+  "rebuilding": "The temple was renovated and repainted, with kumbhabhishekam on 9 December 1998; the Vijayanagara-Nayak mandapas and donor relief over a Pandya core rest on a single visited account without epigraphic corroboration.",
+  "ritualsNote": "Worship follows the Tenkalai tradition under Tamil Nadu HR&CE administration. As the Shani parihara sthalam of the Nava Tirupati, the temple draws devotees seeking relief from Sanidosham, and like all Nava Tirupati shrines it keeps no separate Navagraha shrines — the Lord himself figures as the planet."
+}

@@ -1,0 +1,113 @@
+{
+  "id": "bet-dwarka",
+  "slug": "bet-dwarka",
+  "name": "Bet Dwarka",
+  "altNames": [
+    "Beyt Dwarka",
+    "Bet Shankhodhar",
+    "Shankhodhar"
+  ],
+  "kind": "site",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Krishna"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Wikipedia infobox (island, 22.4494 N 69.1172 E)",
+      "GeoNames island record (22.4555 N 69.1007 E)"
+    ],
+    "state": "Gujarat",
+    "city": "Bet Dwarka island",
+    "district": "Devbhumi Dwarka",
+    "lat": 22.453,
+    "lng": 69.109,
+    "note": "Point is a central position on an island about 8 km long; the main temples are not individually located."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Bet Dwarka is an inhabited island off the Okha coast in Devbhumi Dwarka district, Gujarat, linked in tradition with Krishna's Dwarka and with marine archaeological finds of the Late Harappan period.",
+  "legend": [
+    {
+      "text": "According to Hindu tradition the island was part of the ancient city of Dwarka, the abode of Krishna, and was his residence or the old port of his kingdom. One tradition links the name Shankhodhar to Krishna lifting a conch here; another tells of a gift received from his friend Sudama.",
+      "attributedTo": "Local and Puranic tradition, as summarised by the Government of India tourism portal"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Bronze Age to Late Harappan",
+        "text": "Marine and coastal explorations around the island are reported to have found pottery, a seal and a copper fishhook of Late Harappan character, together with stone anchors, indicating a long-used maritime site. The exact dating of each find should be taken from the excavation reports rather than from summaries.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Late 15th century",
+        "text": "Historical accounts of the Gujarat sultan Mahmud Begada's attack on Dwarka in 1473 describe the island fortress of Bet as a place of refuge for the local ruler and his followers.",
+        "confidence": "probable",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "bestSeason": "October to March, when the weather is pleasant.",
+    "howToReach": "The island lies about 2 km across the sea from Okha, which has the nearest railway station; visitors cross by ferry, and a road bridge across the strait was opened in 2024. Jamnagar has the nearest airport."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Beyt Dwarka, Incredible India",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/beyt-dwarka",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Bet Dwarka - Dandi Hanuman",
+      "url": "https://devbhumidwarka.nic.in/tourist-place/bet-dwarka-dandi-hanuman/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "District Devbhumi Dwarka, Government of Gujarat"
+    },
+    {
+      "title": "Bet Dwarka",
+      "url": "https://en.wikipedia.org/wiki/Bet_Dwarka",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Dwarkadhish Temple",
+      "url": "https://en.wikipedia.org/wiki/Dwarkadhish_Temple",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "GeoNames: Bet Dwarka",
+      "url": "https://www.geonames.org/search.html?q=Bet+Dwarka&country=IN",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "GeoNames"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Audit 2026-09-30: island identity, Krishna/Sudama and conch traditions and the Late Harappan finds (seal, jar, copper fishhook, anchors) re-checked against Incredible India (official); the district page confirms the Dandi Hanuman shrine about 5 km from the main Krishna temple and a 2.1 km ferry. Island size, 18th-century temple date, and the 2024 bridge rest on Wikipedia only. The 1473 refuge at Bet is in the Dwarkadhish Temple Wikipedia page (source 3), not the Bet Dwarka page; source index corrected. Could not re-check the GeoNames coordinate (search page). The two coordinate sources differ by about 1.8 km on an island 8 km long, so accuracy is area. Etymologies of Bet differ between sources and are not asserted. | Names/identity pass 2026-10-04: Identity: a separate island site; not a duplicate of Dwarka or the Dwarkadhish Temple. | Owner-feedback exact-data pass 2026-10-04: Identity pass: unchanged.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The island is about 8 km long and roughly 2 km wide, and its principal shrines, including the Keshavraiji and Dwarkadhish temples, are reported to date largely from around the end of the 18th century. A separate Hanuman shrine, Dandi Hanuman, stands several kilometres from the main Krishna temple.",
+  "significance": "Bet Dwarka is an important stop on the Dwarka pilgrimage, traditionally visited along with the town of Dwarka on the mainland. Its antiquity is also of interest to archaeologists of the western Indian coast.",
+  "ritualsNote": "Worship is offered to Krishna, and pilgrims reach the island by boat or, since 2024, by road bridge from Okha."
+}

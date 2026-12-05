@@ -1,0 +1,190 @@
+{
+  "id": "thirumoozhikkalam-sookthinatha",
+  "slug": "thirumoozhikkalam-sookthinatha",
+  "name": "Sookthinatha Perumal Temple, Thirumoozhikkalam",
+  "altNames": [
+    "Thirumoozhikkulam Lakshmana Perumal Temple",
+    "Thirumoozhikulam",
+    "Moozhikkalathappan",
+    "Thiru Moozhi Kalathan",
+    "Lakshmana Perumal Temple, Thirumoozhikkulam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Sookthinatha Perumal (Moozhikkalathappan; locally Lakshmana Perumal)",
+    "Madhuraveni Nachiyar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 136539874 'Thirumoozhikkulam Sree Lakshmana Perumal Temple' (amenity=place_of_worship): extent 10.187559-10.1879849 N, 76.3268363-76.3273672 E - the pin is its centroid, the adopted basis",
+      "The Wikipedia infobox value 10.187835, 76.327099 - about 7 m north-east, inside the same footprint (the seed's own source, now corroborated by the mapped feature)"
+    ],
+    "state": "Kerala",
+    "city": "Thirumoozhikkulam, near Aluva",
+    "district": "Ernakulam",
+    "lat": 10.18777,
+    "lng": 76.3271,
+    "note": "Exact: the mapped named temple with the infobox witness 7 m away inside the same footprint - the class the seed's single-source pin lacked. A third near-agreement (a Google place 5 m off) was seen only in a search snippet whose page was not opened - disclosed but NOT counted as a witness; Photon resolves the same way (OSM-derived, disclosed). The pin moves about 8 m south-south-west onto the centroid - the seed's pin already lay inside the mapped footprint, so this is a grounding, not a relocation. Separations a validation script asserts: about 16.90 km from thrikkakara-vamana (10.0355, 76.3295 - a needs-review sibling, untouched this batch) and >100 m from every other record, nothing else within ~17 km. THE NALAMBALAM QUARTET IS NEVER CONFLATED: Thriprayar (Rama), Irinjalakuda (Bharata), Moozhikkulam (Lakshmana - this record) and Payammal (Shatrughna) are four distinct shrines; this atlas holds no records for the other three, and they are name-checks only."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "At Moozhikkulam near Aluva in Ernakulam district, where the Chalakudy (Poorna) river country begins, stands the rare Vishnu shrine honoured as Lakshmana's own - Sookthinatha Perumal, 'the lord of the sacred word', with Maduraveni Nachiyar. A Malai Nadu Divya Desam, it is the only one of the four Nalambalam temples of Rama and his brothers that the Alvar canon claims, and the one temple of the Kerala quartet where Nammalvar's messenger-songs settle: the Tiruvaymozhi 9.7 decad sends its envoys to bees, clouds and swans in the shrine's name.",
+  "legend": [
+    {
+      "text": "Bharata came to the forest to bring Rama home; Lakshmana, suspecting treachery, nearly killed him - innocence revealed, the brothers embraced, and their soft words named the place tiru-mozhi-kalam, the place of sacred words.",
+      "attributedTo": "Ramayana tradition (carried by the encyclopaedic account citing the IITS commentary and by the Dinamalar temple page)"
+    },
+    {
+      "text": "Sage Harita prayed here at the dawn of the Kali age; Vishnu's counsel - the sacred words, the Sri Sukthi - gave the deity his name Sookthinatha.",
+      "attributedTo": "Temple tradition (Dinamalar and the encyclopaedic account)"
+    },
+    {
+      "text": "Four idols Krishna had worshipped at Dvaraka washed ashore when the sea took the city; Vakkay Kaimal, guided by a dream, installed them across the four temples - Rama at Thriprayar, Bharata at Irinjalakuda, Lakshmana here, Shatrughna at Payammal.",
+      "attributedTo": "Local tradition (the encyclopaedic account; a Dinamalar variant naming 'Sage Vakelwa' - carried as the variant)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar corpus (about the 7th-9th centuries)",
+        "text": "Nammalvar's mangalasasanam, corpus-verified in the opened e-texts: the Tiruvaymozhi 9.7 decad - ten verses, every one naming the place, signed in the poet's Satagopa name, the messenger-songs to the bees, clouds and swans - with the preceding decad's close (9.6.11) also naming it: eleven verses in all, reconciling the listings' 'ten versus eleven' divergence exactly. Thirumangai Alvar names the lord thrice in passing (Periya Thirumozhi 7.1.6, Tirunedunthandakam 10, Periya Tirumadal 64) - epithet-mentions, not a dedicated hymn, the substance behind the listings' 'three paasurams'.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "18th-19th century",
+        "text": "The shrine is named in works of the Kerala Vaishnava corpus such as the 108 Tirupathi Anthathi - the literary afterlife of the decad, carried as tradition.",
+        "confidence": "traditional",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "The present administration",
+        "text": "The temple is administered under the Travancore Devaswom Board - the Kerala High Court's own record names it at Moozhikkulam, Kurumassery P.O., in a 2025 proceeding.",
+        "confidence": "certain",
+        "sources": [
+          8
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Vaikuntha Ekadashi and the Thiruvonam days",
+    "The ten-day Chithirai Tiruvonam aarattu utsavam (Medam, April-May)",
+    "The Karkidakam Nalambala Darshanam (mid-July to mid-August, with the state's special bus services)"
+  ],
+  "visiting": {
+    "howToReach": "On the Aluva-Mala route, about 9 km from Angamaly (Kalady) station and about 12 km from Nedumbassery airport.",
+    "bestSeason": "Karkidakam (mid-July to mid-August) for the Nalambalam circuit."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Tiruvaymoli, part 2 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the Kalyanasundaram e-text - the decisive primary: the 9.7 decad read in the Tamil with every verse naming the place and the Satagopa signature, plus 9.6.11, the eleventh verse)"
+    },
+    {
+      "title": "Tiruvaymoli, part 1 (Nammalvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the negative check: zero matches in the earlier centums)"
+    },
+    {
+      "title": "Periya Thirumozhi, part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the 7.1.6 epithet-mention 'the lamp of Tirumoozhikkalam' found inside the Thirunaraiyur decad)"
+    },
+    {
+      "title": "Periya Thirumozhi, part 1 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the negative check: zero matches)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham, part 4",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "Project Madurai (the further Thirumangai mentions: Tirunedunthandakam 10 and Periya Tirumadal 64)"
+    },
+    {
+      "title": "Thirumoozhikkulam Lakshmana Perumal Temple",
+      "url": "https://en.wikipedia.org/wiki/Thirumoozhikkulam_Lakshmana_Perumal_Temple",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened: the etymology and the Harita telling, the Nalambalam quartet with the Dvaraka idols and Vakkay Kaimal, the architecture in Kerala-mode detail including the Kuttiyattam, the 108 Tirupathi Anthathi naming)"
+    },
+    {
+      "title": "Sri Lakshmana Perumal temple (Dinamalar)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=107",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Dinamalar temple pages (the deity names - Lakshmana Perumal, Tirumoozhi Kalathan, Sookthinathan - the Harita variant, the Chithirai Tiruvonam festival, the timings; its 'Bharatapuzha' river note is wrong and is not carried)"
+    },
+    {
+      "title": "Come Karkidakam, pilgrims cover four temples in a day",
+      "url": "https://www.thehindu.com/news/national/kerala/come-karkidakam-pilgrims-cover-four-temples-in-a-day-in-search-of-solace/article69818852.ece",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Hindu (the dated reporting of the Nalambala Darshanam: the shelters of over 5,000, the annadanam of about 3,000 daily)"
+    },
+    {
+      "title": "Temple Advisory Committee vs State of Kerala (Kerala HC, 2025)",
+      "url": "https://indiankanoon.org/doc/163419335/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "High Court of Kerala, 2025:KER:23480, via Indian Kanoon (the court's own record: the temple's legal name, the Moozhikkulam/Kurumassery address, the Travancore Devaswom Board administration - the official layer)"
+    },
+    {
+      "title": "OpenStreetMap way 136539874: Thirumoozhikkulam Sree Lakshmana Perumal Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/way/136539874",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple - the exact-class basis)"
+    },
+    {
+      "title": "Photon geocoder: Thirumoozhikkulam temple",
+      "url": "https://photon.komoot.io/api/?q=Thirumoozhikkulam%20temple&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the same way's resolution - OSM-derived, disclosed)"
+    },
+    {
+      "title": "Sri Moozhikkalathaan Perumal Temple",
+      "url": "https://www.divyadesam.com/hindu/temples/kerala/moozhikkalam-temple.shtml",
+      "type": "secondary",
+      "accessed": "2026-10-05",
+      "publisher": "Divyadesam.com (retained from the seed, not re-opened - disclosed; the devotional listing)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The stub's stated need - full research, nothing verified - closes on five corpus files opened at verse level (the decad, the eleventh verse, the three epithet-mentions, and two negative checks: the strongest alvar-layer work of this batch with Thiruvalla and Thirukannapuram), the Kerala High Court's own record as the official layer (the legal name, the address, the Devaswom administration), the dated Hindu reporting of the Nalambalam circuit, and the mapped temple grounding the class to exact (the seed's pin already inside the footprint, now with the 7 m witness). The Lakshmana framing and the quartet carried with the other three temples as name-checks only; the thrikkakara separation asserted at 16.90 km.",
+    "lastChecked": "2026-11-15"
+  },
+  "nameNative": "திருமூழிக்களம்",
+  "significance": "One of the 108 Divya Desams and of the thirteen Malai Nadu shrines of this atlas's circuit (order 79); counted the only Vishnu temple named for Lakshmana; and the third halt of the Nalambala Darshanam of Karkidakam, when thousands a day cover the four brother-temples in a single day's circuit.",
+  "architecture": "Kerala mode, east-facing: no gateway tower, an arch off the main road; the Kshetra-Madilluka rectangular enclosure with the metal-plated dvajasthambam, the Chuttuambalam, the Nallambalam, the pyramidal Namaskara Mandapa, the Thevrapura and the Balithara; the circular sreekovil on a granite base with laterite wall and conical terracotta-tiled roof (the Soundarya Vimanam); shrines of Shiva-Dakshinamurthy, Krishna, Bhagavathy and Ayyappa; and a Kuttiambalam where Kuttiyattam - the ancient Sanskrit drama - survives among the few temples that keep it.",
+  "ritualsNote": "The offerings are palpayasam, unniyappam and elluthiri; the child-boon Tiruvonam puja is booked a year ahead; thanks are given as the sandal-paste alankaram; the annadanam serves about 3,000 daily in the Karkidakam season.",
+  "variants": "THE ALVAR QUESTION SETTLES CLEANLY IN THE CORPUS: Nammalvar alone holds the decad (Tiruvaymozhi 9.7, ten verses) with 9.6.11 the eleventh - the listings' 'ten versus eleven' reconciled exactly - while Thirumangai's 'three paasurams' are epithet-mentions (PT 7.1.6, TNDT 10, PTM 64), not a dedicated hymn; the search path (the moozhikku letter-forms catching the Tirumoozhikkalam family) is stated for the record. A field blog's verse-numbered triad is two-thirds confirmed, its third number unconfirmed in the opened part 4 (possibly a slip for 2776) - not carried. DECLINED FROM THE LEADS: the 'sealed tongue' etymology and the Vamana link (in no opened source); the copper roof (the sources say terracotta tile); the anakkottil and chuttuvilakku (not in the opened descriptions). Dinamalar's 'Bharatapuzha' river is wrong - the Chalakudy (Poorna), corrected. The timings diverge (the current pages' 5-11 and 5-8 against an older 4-10 and 4-7) - carried as the divergence. UNOPENED LEADS DISCLOSED: a pilgrim-guide's 1790 Tipu-era fire, the Travancore renovations and the Vattezhuthu inscriptions arrived only via search snippets and await a future pass; no Kerala Tourism page was found for this temple. Failed fetches (honest list): one self-inflicted malformed URL on a corpus file (corrected and opened)."
+}

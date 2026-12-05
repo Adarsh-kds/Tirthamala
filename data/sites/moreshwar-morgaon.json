@@ -1,0 +1,167 @@
+{
+  "id": "moreshwar-morgaon",
+  "slug": "moreshwar-morgaon",
+  "name": "Moreshwar Temple, Morgaon",
+  "altNames": [
+    "Mayureshwar",
+    "Shri Mayureshwar Mandir",
+    "Mayureshwar Temple",
+    "Moreshwar",
+    "Morgaon Ganpati"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha (Mayureshwar / Moreshwar)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 1559273042 ('Shri Mayureshwar Mandir Morgaon'): centroid 18.2781436, 74.3174985",
+      "OpenStreetMap relation 12369086 ('Shri Moreshwar Temple', wikidata-linked): centroid 18.2781417, 74.3174717 - 3 m away, but both OSM features were added by one editor in a single changeset (disclosed), so they count as one shrine-level witness",
+      "GeoNames village Morgaon, Pune > Baramati: 18.2783, 74.3172 - about 36 m, an independent but village-level witness"
+    ],
+    "state": "Maharashtra",
+    "city": "Morgaon",
+    "district": "Pune",
+    "lat": 18.27814,
+    "lng": 74.31749,
+    "note": "Approximate on the Ranjangaon precedent: the mapped OSM temple is the pin, but its two representations share one author and the only independent corroboration is village-level. The previous pin (18.2761, 74.3214, the Wikipedia/Wikidata value) was the outlier - 472 m north-east of the OSM building and of GeoNames - and the correction moves the pin 472 m back onto the temple. Taluka: Baramati."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Shri Mayureshwar (Moreshwar) Temple at Morgaon, on the left bank of the Karha river in Pune district's Baramati taluka, Maharashtra, is the first and last stop of the Ashtavinayaka pilgrimage and the foremost seat - the adhya pitha - of the Ganapatya tradition. Its object is a swayambhu image of Ganesha as Mayureshwar, the peacock-riding slayer of the demon Sindhu: seated with a left-curving trunk, four arms and three eyes, diamonds at the navel and eyes, beneath a raised cobra hood and a thick coat of vermilion, flanked by Riddhi and Siddhi. The yatra is deemed complete only by returning here after the other seven shrines, each of which has its own record in this atlas.",
+  "legend": [
+    {
+      "text": "In the Treta Yuga, says the Ganesha Purana, Ganesha was born to Shiva and Parvati at Lenyadri after Parvati's twelve-year penance, and riding a peacock that sprang from a mango-tree egg he took the name Mayureshvara. The demon Sindhu, born of a solar mantra and given an ever-full bowl of amrita by the Sun, had swallowed the bowl to guard it and terrorised the worlds. Ganesha destroyed his army, cut his general Kamalasura into three, then split Sindhu open and emptied the bowl; Brahma is said to have built the shrine at Morgaon and married Siddhi and Buddhi to Ganesha, who later gave his peacock to Skanda.",
+      "attributedTo": "Ganesha Purana, as retold by John Grimes and Sivaya Subramuniyaswami (their retellings cited in the lead article; the Purana itself not opened)"
+    },
+    {
+      "text": "Brahma, cleansed at the Turiya Tirtha, stumbled at Morgaon, and the water spilt from his pot became the Karha river.",
+      "attributedTo": "Ganapatya tradition (Grimes, cited in the lead article)"
+    },
+    {
+      "text": "The village name comes from mora, peacock, for the birds that once lived here.",
+      "attributedTo": "Local tradition (Gunaji's yatra account and Maharashtra Tourism)"
+    },
+    {
+      "text": "A Nandi being transported to a Shiva temple settled itself before Ganesha at Morgaon and refused to move - hence the unusually placed Nandi in the courtyard.",
+      "attributedTo": "Local tradition (Subramuniyaswami, cited in the lead article)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "14th-15th century (dating disputed)",
+        "text": "Moroba - Morya - Gosavi, founder of the Dev family of Chinchwad, worshipped his beloved Ganesha at Morgaon before the deity's transfer to Chinchwad, as the 1885 gazetteer records; a tree on the pradakshina path is shown as his penance spot and his descendants long controlled the shrine's affairs. His own dates are genuinely disputed - the lead article reports estimates from the thirteenth to the seventeenth century - and Anne Feldhaus's judgment (cited there, not opened directly) is that the temple likely does not pre-date the seventeenth century, when Morya Gosavi popularised it.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "18th century",
+        "text": "The temple flourished under Peshwa patronage - donations of land and cash and structural additions - and a fine domed rest-house was built in 1792, the year Captain Moor described a large town with a handsome temple here; the central hall is credited to the Patwardhans of Kurundwad.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "The shrine is administered by the Chinchwad Devasthan Trust, which also runs the Chinchwad, Theur and Siddhatek temples.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ganesh Chaturthi, with celebrations running to Ashvin Shukla 10",
+    "Ganesh Jayanti (Magha Shukla 4)",
+    "Vijayadashami",
+    "Sankashti Chaturthi",
+    "Somavati Amavasya",
+    "Kartik Purnima"
+  ],
+  "visiting": {
+    "howToReach": "Roughly 65-80 km south-east of Pune by road (published figures vary); state buses run from Swargate, the nearest railhead is Jejuri about 17 km away, and Pune is the airport.",
+    "bestSeason": "The cooler months; Chaturthi days and the festival season bring the largest crowds.",
+    "officialUrl": "https://maharashtratourism.gov.in/ashtavinayak/morgaon/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Morgaon (Ashtavinayak)",
+      "url": "https://maharashtratourism.gov.in/ashtavinayak/morgaon/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Maharashtra Tourism, Government of Maharashtra (re-opened live: the first-and-last-stop standing, the peacock-Sindhu legend, swayambhu image, festivals, distances)"
+    },
+    {
+      "title": "Gazetteer of the Bombay Presidency XVIII: Poona III (1885), Places - M",
+      "url": "https://web.archive.org/web/20091016101207/http://www.maharashtra.gov.in/pdf/gazeetter_reprint/Poona-III/places_m.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Gazetteers Department, Government of Maharashtra (via Wayback; Moroba Gosavi's worship here, the Karha left bank, the 1792 rest-house, Captain Moor's description, the tortoise-pattern floor)"
+    },
+    {
+      "title": "Ganesha Temple, Morgaon",
+      "url": "https://en.wikipedia.org/wiki/Ganesha_Temple,_Morgaon",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (a Good Article citing Grimes, Subramuniyaswami, Feldhaus and Gunaji - the iconography and gate symbolism rest on those citations, flagged as second-hand)"
+    },
+    {
+      "title": "Historical Monuments (Pune district)",
+      "url": "https://web.archive.org/web/20090403052840/http://pune.gov.in/history/monuments2.htm",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Pune Collectorate (via Wayback; the swayambhu serpent-hooded image, worship times, the Chinchwad-Pune palkhi, the Sindhu tradition)"
+    },
+    {
+      "title": "OpenStreetMap way 1559273042: Shri Mayureshwar Mandir Morgaon",
+      "url": "https://www.openstreetmap.org/api/0.6/way/1559273042",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple building)"
+    },
+    {
+      "title": "OpenStreetMap relation 12369086: Shri Moreshwar Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/relation/12369086",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the temple multipolygon, wikidata-linked; same changeset as the way - disclosed in the location note)"
+    },
+    {
+      "title": "GeoNames: Morgaon (Pune > Baramati)",
+      "url": "https://www.geonames.org/search.html?q=Morgaon&country=IN",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the village point retained from the record's earlier sources; the village-level coordinate witness, not re-opened this pass)"
+    },
+    {
+      "title": "Wikidata item Q6912006 (Moreshwar Temple)",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q6912006.json",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (documents the outlier coordinate lineage that the previous pin reproduced)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Re-opened Maharashtra Tourism's Morgaon page live (official) and added two archival officials/primaries: the 1885 Poona III gazetteer via Wayback (Moroba Gosavi, the 1792 rest-house, Captain Moor, the tortoise floor) and the Pune collectorate's monuments page via Wayback (swayambhu image, worship times, palkhi). The lead article's Good Article supplies the Grimes/Subramuniyaswami-sourced iconography and the Feldhaus dating, with those second-hand dependencies flagged; the Feldhaus and Courtright books themselves could not be opened (403 / lending-restricted - recorded). No construction date is invented; the chronology runs Morya Gosavi (disputed dates, probable) - Peshwa-era flourishing with the certain 1792 rest-house - modern trust administration. Coordinates: the old Wikipedia-derived pin was a 472 m outlier against both OSM and GeoNames and is corrected onto the mapped OSM temple; the class is honestly approximate because the two OSM features share one author/changeset and the independent witness is village-level (Ranjangaon precedent). The 'Bahamani period' claim is dropped as unsupported. Failed fetches recorded: Google Books twice (403, 429), Courtright on archive.org (lending-restricted), a Commons image (no EXIF).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A black-basalt temple within a high stone wall whose four corners carry minarets. Four gates face the cardinal directions, each bearing a Ganesha form of the four yugas linked to the four aims of life - Ballalvinayaka (east, dharma), Vighnesh (south, artha), Chintamani (west, kama) and Mahaganapati (north, moksha). The courtyard holds twin deepmalas, a six-foot mouse, the Nagara-khana and the unusually placed Nandi; the gazetteer notes floor stones laid in the pattern of a great tortoise. Around the sabha-mandapa stand twenty-three images, among them the eight Mudgala Purana avatars in the corners, Sakshi Vinayaka and Nagna Bhairava. In the garbhagriha the swayambhu Ganesha sits with left-curving trunk, four arms and three eyes, diamonds at navel and eyes, beneath a cobra hood, thickly coated in vermilion (which devotees say peels cleanly at long intervals - the years 1882 and 1788 are cited), flanked by Riddhi and Siddhi with the mouse and peacock before him.",
+  "significance": "The Mudgala Purana devotes twenty-two chapters to Morgaon, and the Ganesha Purana counts Mayurapuri among the three supreme Ganesha seats - the only one on earth. As the adi shrine the Ashtavinayaka yatra both starts and must end here; Maharashtra Tourism and the Pune collectorate record the Chaturthi palkhi arriving from Chinchwad-Pune.",
+  "ritualsNote": "Worship is offered thrice daily (about 7 am, noon and 8 pm per the collectorate's listing), and devotees may themselves perform abhishekam on the image; the traditional sequence is Nagna Bhairava first, then Mayureshwar, then Sakshi Vinayaka. On both great Chaturthis a palkhi comes from Chinchwad.",
+  "variants": "The image's facing is an unresolved variance: Maharashtra Tourism says east, the lead article's scholarly citations say north - both recorded. Morya Gosavi's dates are disputed across the thirteenth to seventeenth centuries, and Feldhaus's seventeenth-century terminus for the building (cited in the lead article; her book itself 403-blocked and Courtright's lending-restricted, both disclosed) stays probable, not certain. The vermilion-peeling years (1882, 1788) are temple tradition. The old note's 'Bahamani period' build claim was found in no opened source and is dropped. The four gates bear the yuga forms tied to the purusharthas - not, as one earlier lead had it, gates 'facing the other Ashtavinayak'. Distances from Pune vary (65 km in the lead article, 80 km in the tourism page). Consort spellings Riddhi/Siddhi and Buddhi/Siddhi both occur. The seven sibling Ashtavinayaka records (ranjangaon, siddhatek, pali, mahad, theur, ozar, lenyadri) exist in this atlas and are referenced, not merged."
+}

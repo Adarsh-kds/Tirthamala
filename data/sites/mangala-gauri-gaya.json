@@ -1,0 +1,155 @@
+{
+  "id": "mangala-gauri-gaya",
+  "slug": "mangala-gauri-gaya",
+  "name": "Mangla Gauri Temple, Gaya",
+  "altNames": [
+    "Mangala Gauri",
+    "Mangla Gauri Shakti Peeth",
+    "Sarvamangala (Gaya)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Mangala Gauri (Sarvamangala)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 7045718085 ('Maa Mangla Gauri Temple', tourism=attraction, on Mangla Gauri Mandir Rd, postcode 823001): 24.7749497, 85.0024913",
+      "Wikipedia / Wikidata Q6749050 coordinate 24.775139, 85.002306 - about 28 m north-east"
+    ],
+    "state": "Bihar",
+    "city": "Gaya",
+    "district": "Gaya",
+    "lat": 24.77495,
+    "lng": 85.00249,
+    "note": "The pin is the OpenStreetMap node named for the temple, with the Wikipedia point 28 m away (exact; both are crowd-maintained databases and no government map was opened, disclosed). The previous single-source pin was the Wikipedia value and moves 25 m onto the named node. The Vishnupad temple record lies about 2.4 km north-north-east and Mahabodhi is in Bodh Gaya town some 9 km south - no conflation. The hill is Mangalagauri Hill, one of Gaya's four sacred hills (Mangala-Gauri, Shringa-Sthan, Ram-Shila and Brahmayoni per the district site); it is distinct from Brahmayoni Hill."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Mangla (Mangala) Gauri is a small hilltop temple of the Goddess on Mangalagauri Hill in Gaya town, Bihar, revered as one of the eighteen great Shakti Peethas of the Ashtadasha tradition - the stotra names the seat 'Gaya Mangalya Gaurika'. State and national tourism material and the district administration all identify the shrine with the fall of Sati's breast, worshipped as a symbol of nourishment and benevolence; the classical pitha lists, however, tell a different story - Sircar's edition of the Pithanirnaya has no Gaya row at all, and Gaya's goddess appears there only in a late 108-pitha list as 'Mangala - the Ganga or Gaya'. Pilgrims who come to Gaya for ancestral rites at the Vishnupad commonly climb the hill for darshan, and newly married couples in particular seek the goddess's blessing here.",
+  "legend": [
+    {
+      "text": "In the widely told Sati narrative, Vishnu's discus divided the goddess's body as Shiva carried it, and at Gaya her breast fell - the ground here is held to be the goddess herself, worshipped as nourishment and benevolence. The sanctum shows two rounded stones that the district administration's listing describes as symbolising the breasts of Sati.",
+      "attributedTo": "Popular Shakta tradition as stated by Bihar Tourism, Incredible India and the Gaya district website (the classical pitha lists do not carry this claim - see history)"
+    },
+    {
+      "text": "The Devi Bhagavata Purana, in its chapter on the sacred places of the Goddess, names 'Mangala in Gaya Kshetra' among the Devi's favoured seats - a place-and-goddess association with no body-part narrative.",
+      "attributedTo": "Devi Bhagavata Purana 7.38 (Vijnanananda translation, read on Wisdom Library)"
+    },
+    {
+      "text": "The Ashtadasha (eighteen) Shakti Peetha Stotra names the seat 'Gaya Mangalya Gaurika'; its traditional attribution to Adi Shankara is unestablished, and the text carries no limb story.",
+      "attributedTo": "Ashtadasha Shakti Peetha Stotra (Sanskrit text read on Sanskrit Documents)"
+    },
+    {
+      "text": "Nearby Bhimvedi preserves an imprint held to be Bhima's knee-mark, where he is said to have performed shraddha for his ancestors.",
+      "attributedTo": "Bihar Tourism, presenting local tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Textual presence",
+        "text": "The Devi Bhagavata Purana (7.38) places Mangala at Gaya among the Devi's sacred places, and the Ashtadasha stotra names the seat Gaya Mangalya Gaurika. In Sircar's critical edition of the Pithanirnaya, the classical 51-pitha table has no Gaya entry at all - the breast (stana) falls at Jalandhara there (with a variant reading at Ramagiri), and the goddess Mangala belongs to Ujjayini with the Bhairava Kapileshvara - while Gaya's goddess appears only in the late 108-pitha list of the Brihan-Nilatantra as 'Mangala - the Ganga or Gaya', with no limb and no Bhairava. The breast-at-Gaya tradition is thus modern devotional and official literature, not the classical lists.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "era": "15th century",
+        "text": "Bihar Tourism and Incredible India date the present temple to the 15th century. A popular account adds a cave-style shrine of about 1300 under an ascetic; no primary evidence for it was found, and it stays unverified tradition. No ASI protection record could be confirmed either way.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Navaratri, both Chaitra and Sharadiya, the autumn celebration chief - the main pilgrimage season",
+    "The Tuesday Mangala Gauri vrata of married women"
+  ],
+  "visiting": {
+    "bestSeason": "The cooler months from October to February are the most comfortable; Navaratri is the busiest period.",
+    "howToReach": "In Gaya town, a few kilometres from Gaya Junction (GAYA) and about 8 km from Gaya airport; auto- and cycle-rickshaws reach the hill base, then steps (or the motorable road) to the top.",
+    "officialUrl": "https://tourism.bihar.gov.in/en/destinations/gaya/mangala-gauri"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Mangala Gauri (destination page)",
+      "url": "https://tourism.bihar.gov.in/en/destinations/gaya/mangala-gauri",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Bihar Tourism (Department of Tourism, Government of Bihar)"
+    },
+    {
+      "title": "Mangla Gauri Temple, Gaya",
+      "url": "https://www.incredibleindia.gov.in/en/bihar/gaya/mangla-gauri-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India (Ministry of Tourism, Government of India)"
+    },
+    {
+      "title": "D. C. Sircar, The Sakta Pithas (critical edition, full text)",
+      "url": "https://archive.org/download/in.ernet.dli.2015.367514/2015.367514.The-Sakta_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Royal Asiatic Society of Bengal / Motilal Banarsidass (via Internet Archive; the Pithanirnaya table - no Gaya row, breast at Jalandhara, Mangala at Ujjayini - and the late 108-list's 'Mangala - the Ganga or Gaya')"
+    },
+    {
+      "title": "Devi Bhagavata Purana 7.38 (Vijnanananda translation)",
+      "url": "https://www.wisdomlib.org/hinduism/book/devi-bhagavata-purana/d/doc57429.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Wisdom Library ('Mangala in Gaya Kshetra')"
+    },
+    {
+      "title": "Ashtadasha Shakti Peetha Stotram (Sanskrit text)",
+      "url": "https://sanskritdocuments.org/doc_z_misc_shankara/shaktipITha.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Sanskrit Documents ('gaya mangalya-gaurika'; the Shankara attribution is traditional)"
+    },
+    {
+      "title": "Places of Interest (Gaya district)",
+      "url": "https://gaya.nic.in/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "District Administration, Gaya (the four-hills list and the two-rounded-stones description)"
+    },
+    {
+      "title": "Mangla Gauri Temple",
+      "url": "https://en.wikipedia.org/wiki/Mangla_Gauri_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (its 1300 CE cave and founder claims are unsourced and are not asserted)"
+    },
+    {
+      "title": "OpenStreetMap node 7045718085: Maa Mangla Gauri Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7045718085",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Re-opened all four key seed sources live (Bihar Tourism, Incredible India, the Devi Bhagavata passage, the Ashtadasha stotra) and added the decisive scholarly layer: Sircar's edition opened in full text, showing the Pithanirnaya 51-table has no Gaya row (breast at Jalandhara, variant Ramagiri; Mangala at Ujjayini), that the Kalika Purana's 7-pitha list likewise gives the breasts to Jalandhara, and that Gaya's goddess appears only in the late 108-list as 'Mangala - the Ganga or Gaya' - so the record's breast tradition is now explicitly attributed to modern official and devotional literature with the classical variance stated, and any future citation of a 'Sircar Gaya row' is pre-empted. The Gaya district places-of-interest page (official) supplies the hill identity and the two-rounded-stones detail; the greenmesg edition in the old source list is robot-blocked (disclosed) and is dropped in favour of Sircar. Coordinates: the record's long-standing blocker (single Wikipedia coordinate) is resolved - the OpenStreetMap node named for the temple stands 28 m from the Wikipedia point, giving two witnesses at shrine level (exact), with the pin moved 25 m onto the named node; distinctness from the Vishnupad (2.4 km) and Mahabodhi records confirmed. Tier A word gate cleared. Failed fetches recorded: asi.nic.in Patna-circle page (payload too large - ASI status undetermined), a dedicated temple page on gaya.nic.in (404; the places-of-interest page used), mapcarta (403), a Google Books page (about-page only), and both web-search calls returning empty.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A small east-facing sanctum atop Mangalagauri Hill, reached by flights of steps and by a motorable road, housing the symbol of the Goddess - the two rounded stones - together with ancient relief sculptures. Subsidiary shrines serve Shiva, Durga, Dakshina Kali and Mahishasuramardini, and other accounts add Kali, Ganesha and Hanuman; Bihar Tourism lists Bhimvedi, with Bhima's knee-mark, as part of the site.",
+  "rebuilding": "The published material we could open gives no documented rebuilding history beyond the 15th-century date of the present shrine. Modern tourism development has made the site easier to reach, but no dated works are recorded in our sources.",
+  "significance": "Within largely Vaishnava Gaya - the great pinda-dana centre around the Vishnupad temple - Mangla Gauri is the city's principal Shakta focus, counted in the Ashtadasha list of eighteen. Bihar Tourism singles out newly married couples, who seek the goddess's blessing for a blessed marriage; the divergence between the classical lists and the living tradition (Gaya absent from the Pithanirnaya's fifty-one, central to the eighteen) is itself part of the shrine's story.",
+  "ritualsNote": "Tuesday is the chief devotional day: women fast and offer sixteen bangles, seven fruits and five sweets for the welfare of the family, per Incredible India. Modest dress, removal of footwear and silence are requested. The temple keeps roughly 06:00-20:00 hours.",
+  "variants": "Name forms: Mangala Gauri / Mangla Gauri / Maa Mangla Gauri; the stotra's 'Mangalya Gaurika'; the Devi Bhagavata's 'Mangala'. Note that Sircar's Ujjayini row pairs the goddess Mangala with the Bhairava Kapileshvara - a different pitha, not to be merged with Gaya. Bihar Tourism's own At-a-Glance panel says '51 Shakti Peethas' while its text says 'eighteen Maha Shakti Peethas' - an internal inconsistency recorded as it stands. Unverified and not asserted: the c. 1300 cave-shrine origin and the founder 'Maadho Giri Ji Maharaj' (unsourced infobox claims); the Padma, Vayu, Agni and Markandeya Purana mentions (titles asserted by officials, passages not opened); the Mahabharata Vana-Parva Gaya-mahatmya link to this shrine (Sircar's note concerns the region's geography, not the temple); ASI protected-monument status (asi.nic.in exceeded fetch limits - undetermined). The Gayatri Hill claim in some guidebook lore is not this shrine; the hill is Mangalagauri Hill, distinct from Brahmayoni."
+}

@@ -1,0 +1,155 @@
+{
+  "id": "nageshwar-dwarka",
+  "slug": "nageshwar-dwarka",
+  "name": "Nageshwar Jyotirlinga, Dwarka",
+  "altNames": [
+    "Nageshvara",
+    "Nageswar",
+    "Nageshwar Mahadev",
+    "Nageshvara Jyotirlinga",
+    "Nageshwara",
+    "Nagesvara",
+    "Nagesha",
+    "Nageshwar Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Nageshwar, Nagesha)",
+    "Parvati (Nageshwari)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap temple building and place-of-worship footprint, way 1313040081, via Mapcarta: 22.33594,69.08697, https://mapcarta.com/W1313040081, checked 2026-10-31.",
+      "Bhakti Bharat illustrated temple listing: 22.335921,69.086888, https://www.bhaktibharat.com/en/mandir/nageshwar-jyotirlinga, checked 2026-10-31; a separately published temple point approximately 9 metres from the OSM building point."
+    ],
+    "state": "Gujarat",
+    "city": "Nageshwar, near Dwarka",
+    "district": "Devbhumi Dwarka",
+    "lat": 22.33594,
+    "lng": 69.08697,
+    "note": "Confirmed temple-building pin, corroborated by a separately published temple point within approximately 9 metres. Exact denotes the identified temple site, not survey-grade accuracy or a guaranteed entrance."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Nageshwar Jyotirlinga is a Shiva temple near Dwarka in Devbhumi Dwarka district, Gujarat. The district administration and Ministry of Tourism recognise it among the twelve Jyotirlingas; its below-ground sanctum, large seated Shiva statue and garden form a distinctive pilgrimage stop on the route towards Bet Dwarka.",
+  "legend": [
+    {
+      "text": "In the Shiva Purana narrative summarised by Green Message, Daruka and the demoness Darukaa inhabit Darukavana. Through a boon from Parvati, Darukaa can move the forest into the sea. The demons seize sailors, including the Shiva devotee Supriya. In captivity, Supriya continues worshipping an earthen linga and encourages the others to pray. When threatened with death, Supriya appeals to Shiva, who appears and grants protection. Shiva remains as Nageshvara, accompanied by the goddess Nageshvari. The story is a devotional explanation of the Jyotirlinga, not a dated construction history. [3]",
+      "attributedTo": "Shiva Purana, Koti Rudra Samhita chapters 29-30, in Green Message's devotional summary (source 3)"
+    },
+    {
+      "text": "The district administration records another Darukavana story involving the Balakhilya sages. Shiva appears as an ascetic to test them, and their anger leads to a curse and a cosmic disturbance. Brahma and Vishnu intervene, and Shiva promises his continuing presence as a Jyotirlinga. The page attributes this account to the Vamana Purana. The narrative is kept separate from the Supriya story because they are different religious tellings associated with the sacred forest. [1]",
+      "attributedTo": "Balakhilya tradition recorded by Devbhumi Dwarka district, with reference to the Vamana Purana (source 1)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Textual and pilgrimage tradition",
+        "text": "The Dvadasha Jyotirlinga stotra names Nagesha in Darukavana. Its concise geographical expression does not supply a building date or a modern street address. The longer Supriya narrative relates the forest to the western sea, while the present Dwarka-area shrine is identified with it by regional and national tourism authorities. The textual tradition and the identification of a standing temple are related, but are not the same kind of historical evidence.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "era": "Founding date not established",
+        "text": "The official pages consulted describe the shrine as an important pilgrimage destination but do not identify a securely dated foundation inscription or a documented construction sequence. Accordingly, this article assigns neither a precise founding year nor a dynasty to the present building. The absence of a verified date does not diminish its established contemporary religious identity.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri, the major festival highlighted by Incredible India. [2]"
+  ],
+  "visiting": {
+    "howToReach": "The district gives Dwarka railway station as the rail approach, followed by approximately 16 kilometres by road. It also identifies Jamnagar and Porbandar airports as air connections with onward road travel. Follow current transport information for the route along Nageshwar Road rather than treating pilgrimage links as driving directions. [1]",
+    "officialUrl": "https://devbhumidwarka.nic.in/tourist-place/nageshwar-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nageshwar Jyotirling: location, sanctum, statue and local tradition",
+      "url": "https://devbhumidwarka.nic.in/tourist-place/nageshwar-temple/",
+      "type": "official",
+      "publisher": "Devbhumi Dwarka District Administration, Government of Gujarat",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Nageshwar Jyotirlinga: linga description, Supriya legend and Maha Shivaratri",
+      "url": "https://www.incredibleindia.gov.in/en/gujarat/dwarka/nageshwar-jyotirlinga",
+      "type": "official",
+      "publisher": "Ministry of Tourism, Government of India",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Nageshwara Jyotirlinga: Koti Rudra Samhita chapters 29-30",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/puranas/shiva_purana/koti_rudra_samhita/nageshwara_jyotirlinga.php",
+      "type": "secondary",
+      "publisher": "Green Message, devotional scripture summary; not a critical edition",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Dvadasha Jyotirlinga stotra: Sanskrit transcription",
+      "url": "https://greenmesg.org/bharatavarsha/scriptures/puranas/shiva_purana/jyotirlingas.php",
+      "type": "primary",
+      "publisher": "Green Message, web transcription",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Aundha Naganatha: discussion of Darukavana identifications",
+      "url": "https://puratattva.in/aundha-naganatha-patalalinga-jyotirlinga/",
+      "type": "secondary",
+      "publisher": "Saurabh Saxena, Puratattva",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Nageshwar Jyotirlinga map: OSM building way 1313040081",
+      "url": "https://mapcarta.com/W1313040081",
+      "type": "lead",
+      "publisher": "Mapcarta; OpenStreetMap-derived temple building",
+      "accessed": "2026-10-31"
+    },
+    {
+      "title": "Nageshwar Jyotirlinga: illustrated temple location",
+      "url": "https://www.bhaktibharat.com/en/mandir/nageshwar-jyotirlinga",
+      "type": "lead",
+      "publisher": "Bhakti Bharat; used for map corroboration only",
+      "accessed": "2026-10-31"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Temple identity and the Dwarka identification checked against district administration and national tourism. The owner's editorial policy is applied: adopt the recognised Dwarka identification and retain alternative traditions as context. An independent secondary discussion was read for the identity issue; a scripture transcription and devotional chapter summary were checked for the religious narratives. Exact temple-building point from OSM way 1313040081 agrees within approximately 9 m with Bhakti Bharat's separate temple location. The two map publishers are not treated as historical authorities. No exact foundation date, dynastic attribution or rebuilding chronology is asserted. Removed the unsupported five-earlier-cities claim because the official pages supply no excavation report, and removed unverified state-run management, directional linga claims and medical-protection promises. Corrected the malformed architecture sentence. The official national page gives 80 feet and district gives 25 m for the statue; retained as approximate rather than two incompatible exact measurements. Gujarat Tourism page returned 403. No circuit edits.",
+    "lastChecked": "2026-10-31"
+  },
+  "architecture": "The linga is housed in a sanctum below ground level. Incredible India describes it as made of Dwarka shila and resembling a three-faced rudraksha, with small chakra markings. These are the attributes given in the tourism account; they should be distinguished from an independently published mineralogical or archaeological examination. [2]\n\nThe complex is readily recognised by its large seated image of Shiva, a garden and a pond. Official descriptions put the statue at approximately 25 metres, or roughly 80 feet, high. The monumental outdoor image and the linga worshipped within the sanctuary are separate features of the same pilgrimage complex. [1, 2]",
+  "significance": "The article adopts the Nageshwar-at-Dwarka identification used by the district administration and Ministry of Tourism. Its location on the Dwarka-Bet Dwarka approach places a major Shaiva shrine within a landscape also strongly associated with Krishna pilgrimage. The temple is a separate sacred site from Dwarkadhish Temple and from Bet Dwarka island. [1, 2]\n\nIn the Supriya narrative, the emphasis is on the protection of a devotee who continues worship even in captivity. The goddess Nageshvari remains part of the story, so its significance includes the presence of Shiva and Shakti together. These beliefs explain the character of worship without turning the legend into a historical record. [3]",
+  "ritualsNote": "Worship centres on the Shiva linga in the sanctuary. Incredible India highlights devotional participation at Maha Shivaratri. Check with the temple for current arrangements for darshan and offerings; this article does not prescribe a fixed daily worship schedule. [2]",
+  "variants": "The article follows Nageshwar near Dwarka, as identified by Gujarat district authorities and national tourism. Aundha Nagnath in Maharashtra and Jageshwar in Uttarakhand also have traditions identifying their shrines with Nagesha of Darukavana. The Puratattva discussion outlines these alternatives; they are retained as contextual traditions without changing the identification adopted here. The founding date of the present Dwarka-area building remains unestablished. [1, 2, 5]",
+  "nameDevanagari": "नागेश्वर ज्योतिर्लिंग",
+  "related": [
+    {
+      "siteSlug": "nagnath-aundha",
+      "relation": "claimant",
+      "note": "Rival claimant to the Nageshvara Jyotirlinga of Darukavana (Maharashtra)."
+    },
+    {
+      "siteSlug": "jageshwar-dham",
+      "relation": "claimant",
+      "note": "Rival claimant to the Nageshvara Jyotirlinga (Uttarakhand, local identification with Darukavana)."
+    }
+  ]
+}

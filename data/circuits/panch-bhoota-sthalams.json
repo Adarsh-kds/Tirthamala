@@ -1,0 +1,88 @@
+{
+  "id": "panch-bhoota-sthalams",
+  "slug": "panch-bhoota-sthalams",
+  "name": "Panch Bhoota Sthalams",
+  "altNames": [
+    "Pancha Bhoota Stalam",
+    "Five Elemental Shrines of Shiva"
+  ],
+  "traditions": [
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Five ancient South Indian Shiva temples — four in Tamil Nadu and one in southern Andhra Pradesh — each revering Shiva as the manifestation of one of the five classical elements (pancha mahabhutas): earth, water, fire, air and space.",
+  "members": [
+    {
+      "siteSlug": "ekambareswarar-kanchipuram",
+      "role": "standard",
+      "note": "Prithvi (Earth) — Ekambareswarar / Prithvi Lingam at Kanchipuram, Tamil Nadu."
+    },
+    {
+      "siteSlug": "jambukeswarar-thiruvanaikaval",
+      "role": "standard",
+      "note": "Appu / Jala (Water) — Jambukeswarar / Appu Lingam at Thiruvanaikaval, Tiruchirappalli, Tamil Nadu."
+    },
+    {
+      "siteSlug": "arunachaleswarar-tiruvannamalai",
+      "role": "standard",
+      "note": "Agni / Tejas (Fire) — Arunachaleswarar / Agni Lingam at the foot of Arunachala hill, Tiruvannamalai, Tamil Nadu."
+    },
+    {
+      "siteSlug": "srikalahasti-temple",
+      "role": "standard",
+      "note": "Vayu (Air / Wind) — Sri Kalahastheeswara / Vayu Lingam at Srikalahasti, Tirupati district, Andhra Pradesh."
+    },
+    {
+      "siteSlug": "thillai-nataraja-chidambaram",
+      "role": "standard",
+      "note": "Akasha (Space / Ether) — Thillai Nataraja and Chidambara Rahasyam at Chidambaram, Tamil Nadu."
+    }
+  ],
+  "countInTradition": 5,
+  "sources": [
+    {
+      "title": "Ekambareswarar Temple, Kanchipuram",
+      "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/kanchipuram/ekambareswarar-temple",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Incredible India, Ministry of Tourism"
+    },
+    {
+      "title": "Temple History (Thala Varalaru) — Arulmigu Jambukeswarar Akilandeswari Temple, Thiruvanaikaval [TM025706]",
+      "url": "https://thiruvanaikavaljambukeswarar.hrce.tn.gov.in/hrcehome/history.php?tid=25706",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Hindu Religious & Charitable Endowments Department, Government of Tamil Nadu"
+    },
+    {
+      "title": "Places of Interest: Arulmigu Annamalaiyar Temple, Tiruvannamalai",
+      "url": "https://tiruvannamalai.nic.in/places-of-interest/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Tiruvannamalai District, Government of Tamil Nadu"
+    },
+    {
+      "title": "History — Sri Kalahastheeswara Swamy Vari Devasthanam",
+      "url": "https://srikalahasthitemple.org/history.html",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Sri Kalahastheeswara Swamy Vari Devasthanam"
+    },
+    {
+      "title": "Nataraja Temple, Chidambaram",
+      "url": "https://cuddalore.nic.in/tourist-place/chidamabaram/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Cuddalore District, Government of Tamil Nadu"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened official pages for all five elemental sanctuaries — Incredible India (Ekambareswarar, Earth), Tamil Nadu HR&CE (Thiruvanaikaval Jambukeswarar, Appulingam/Water), Tiruvannamalai District (Annamalaiyar, Fire), Sri Kalahastheeswara Devasthanam (Vayu/Air), and Cuddalore District (Chidambaram Nataraja, Akasha/Space) — alongside all five verified member records.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "All five sanctuaries are celebrated Paadal Petra Sthalams praised in the seventh-to-eighth-century Tamil Tevaram hymns of the Nayanmars and expanded into monumental walled complexes with towering raya-gopurams and pillared mandapas under Pallava, Chola, Pandya, Vijayanagara and Nayak dynasties. Across Shaiva Siddhanta commentary and regional sthala-puranas, the five temples came to be paired systematically with the five cosmic elements through distinctive sanctum features: an earthen/sand lingam under the ancient mango tree at Kanchipuram, a subterranean water-spring sanctum at Thiruvanaikaval, the fiery sacred mountain Arunachala and Karthigai Deepam beacon at Tiruvannamalai, a flickering inner lamp and air-aspect lingam at Srikalahasti, and the formless akasha mystery (Chidambara Rahasyam) beside the dancing Nataraja at Chidambaram.",
+  "significance": "Binding cosmic materiality directly to temple ritual across Tondaimandalam, Chola Nadu and southern Andhra, the Panch Bhoota Sthalams form one of South Indian Shaivism's foundational five-temple pilgrimages.",
+  "variantsNote": "The five-temple canon and elemental pairings are settled across Tamil and Telugu Shaiva tradition; only transliterations vary (Pancha Bhoota / Panch Bhoota Sthalams; Appu vs Jala; Tejo/Agni). Four stand in Tamil Nadu while Srikalahasti lies just north of the Tamil Nadu border in Tirupati district, Andhra Pradesh."
+}

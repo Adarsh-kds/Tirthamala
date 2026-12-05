@@ -1,0 +1,153 @@
+{
+  "id": "thiruthangal-nindra-narayana",
+  "slug": "thiruthangal-nindra-narayana",
+  "name": "Nindra Narayana Perumal Temple, Thiruthangal",
+  "altNames": [
+    "Thiruthangal",
+    "Tiruthangal",
+    "Thirutthangal",
+    "Nindra Narayanan Temple",
+    "Thiruthankaal (the hymn form)"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Nindra Narayana Perumal (Appan, standing with four consorts)",
+    "Sengamala Thayar (standing; also Rakthapankajavalli)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project field pin 9.481364, 77.811577 (opened)",
+      "The Veludharan field account's embedded Google-place marker 9.4817327, 77.8113881 (opened) - about 46 m from the TNTP pin, two witnesses agreeing closely",
+      "The Photon suburb node 9.4776401, 77.8062084 - the settlement, not the temple (about 650 m south-west), disclosed as locality context only"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruthangal",
+    "district": "Virudhunagar",
+    "lat": 9.48155,
+    "lng": 77.81148,
+    "note": "Approximate, honestly: OpenStreetMap has NO mapped worship feature here at all (two map-API extracts over the area checked, both empty - disclosed), so the pin rests on two closely-agreeing field-account witnesses with no surveyed feature; the strict exact bar is unattainable this pass. The record's previous pin (9.4814, 77.8116, the TNTP value) moves about 21 m north-north-west onto the mean of the two witnesses - effectively a confirmation. Thiruthangal is a suburb of the Sivakasi City Municipal Corporation, the temple about 3.7 km from Sivakasi; the GeoNames town point 2.4 km east was already known to be off and is superseded."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Nindra Narayana Perumal temple at Thiruthangal, a hill suburb of Sivakasi in Virudhunagar district, Tamil Nadu, is a Pandya-country Divya Desam where Vishnu stands on a granite hillock with four consorts - Sridevi, Bhudevi, Neeladevi and Jambavati. Its Alvar praise survives as brief mentions rather than a dedicated decad: Thirumangai Alvar names 'Thiruthankaal' in Periya Thirumozhi 5.6.2 and in the Periya Tirumadal, and Bhoothathalvar lists it in his Thiruvanthathi - a precision this record now carries. Built in tiers with two rock-cut cave shrines, the temple is unusual for its standing Thayar who is worshipped first, its four-armed Garuda, and its lack of a rajagopuram.",
+  "legend": [
+    {
+      "text": "In a contest among Vishnu's consorts, Sridevi did penance at this hill and was declared foremost; as Thiru - Sri - stayed here, the place came to be called Thiru-thangal.",
+      "attributedTo": "Temple tradition, via the discourse recorded in The Hindu and the TN Temples Project account"
+    },
+    {
+      "text": "Usha, the daughter of Banasura, married Aniruddha, Krishna's grandson, at this place; at the couple's request Vishnu remained here standing - the nindra kolam of the moolavar.",
+      "attributedTo": "Sthala puranam, via the TN Temples Project and The Hindu"
+    },
+    {
+      "text": "Vishnu is said to have halted here overnight while travelling to Srivilliputhur to wed Andal.",
+      "attributedTo": "Local tradition, via the TN Temples Project and the field account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pandya period, 8th-13th century",
+        "text": "The temple has two rock-cut cave shrines, and tradition credits the Pandya king Devendra Vallabha as builder; the district records two cave inscriptions from the 8th century, and the field-compiled inscription corpus runs 9th to 13th century - Varaguna, Kulasekhara and Sundara Pandya records, with one of 1032 CE calling the deity Ramaswamy. A Narasimha (Singa Perumal) shrine was added under Maravarman Kulasekhara Pandya.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5
+        ]
+      },
+      {
+        "era": "Vijayanagara-Nayak and later",
+        "text": "Structural additions and mandapas came in the Vijayanagara-Nayak centuries, including a 17th-century Nayaka verse inscription on music; modern mandapas were added by the philanthropists Ramanujadasa and Narayanadasa.",
+        "confidence": "probable",
+        "sources": [
+          4,
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Aani Brahmotsavam",
+    "Aadi Pooram",
+    "Vasanthotsavam",
+    "Puratasi Garuda Seva",
+    "Chitra Pournami",
+    "Krishna Jayanthi",
+    "Pavithra Utsavam",
+    "Navarathri",
+    "Karthigai Deepam",
+    "Vaikunta Ekadasi"
+  ],
+  "visiting": {
+    "howToReach": "The temple stands 3.7 km from Sivakasi, 22 km from Srivilliputhur and 71 km from Madurai; Thiruthangal has the nearest railway station, and the temple keeps hours of roughly 06:00-12:00 and 16:00-20:00."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Holy Places - Thiruthangal Perumal Temple",
+      "url": "https://virudhunagar.nic.in/tourism/holy-places/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Virudhunagar District Administration, Government of Tamil Nadu (opened live: the town 'in the outskirts of Sivakasi', the Devendra Vallabha building tradition, the 8th-century cave-inscription dating, the Divya Desam standing)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; verse 5.6.2 / running no. 1399 read in the Tamil - the passing 'Thiruthankaal' mention inside a Srirangam decad)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check: the complete work searched - the plain spelling Thiruthangal occurs nowhere, and no dedicated decad exists)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (Thiruvanthatis and Tirumadal)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (Bhoothathalvar's Thiruvanthathi verse 69 / running no. 2251 listing Thangal, and Thirumangai's Periya Tirumadal verse 2772 - both read in the Tamil)"
+    },
+    {
+      "title": "Nindra Narayana Perumal, Tiruthangal",
+      "url": "https://tntemplesproject.in/2019/04/27/nindra-narayana-perumal-tiruthangal-virudhunagar/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (a field-visit account: the sthala puranam, the four-consort iconography, the Pandya and Nayak additions, the field pin)"
+    },
+    {
+      "title": "Arulmigu Nindra Narayana Perumal Koyil",
+      "url": "https://veludharan.blogspot.com/2025/10/arulmigu-nindra-narayana-perumal-koyil.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Veludharan Temples Visit (a field account compiling the inscription corpus 9th-13th century with the 1032 CE Ramaswamy record, the distances and timings, the standing Thayar, the embedded place marker)"
+    },
+    {
+      "title": "Sacred kshetra Thiruthangal",
+      "url": "https://www.thehindu.com/society/faith/sacred-kshetra-thiruthangal/article71002476.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (the Sridevi-penance naming discourse, the consorts' local names - Anna Nayaki, Amrita Nayaki, Ananta Nayaki, Jambavati - the Somachandra vimana)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The three-source stub is grounded in three opened Project Madurai corpus files - settling the Alvar evidence with the retroflex-spelling finding (Thirumangai's two mentions and Bhoothathalvar's one, no decad, the often-cited 5.9 excluded as Thirupper's) - plus an official layer (the Virudhunagar district page opened live: the Sivakasi-outskirts geography, the Devendra Vallabha tradition, the 8th-century cave inscriptions) and two field-level secondaries (TNTP and the Veludharan inscription-corpus account) with a press discourse piece for the naming legend. The inscription-derived dynastic history stays probable; the unverified brahmahathi claim and the seed's Varaha and Andadi leads are dropped. Coordinates: the pin is confirmed within 21 m of its previous TNTP value (two field witnesses 46 m apart), approximate honestly because no mapped OSM feature exists - the negative checks disclosed. No sibling records exist in this area and none is absorbed.",
+    "lastChecked": "2026-11-14"
+  },
+  "nameNative": "திருத்தங்கல்",
+  "significance": "One of the 108 Divya Desams, where Vishnu is seen in standing, seated and reclining forms on one hill - the standing moolavar with his four consorts, the reclining cave Ranganatha below.",
+  "architecture": "A two-tiered Dravidian hill temple on the Tangalgiri hillock (about a hundred feet), the garbhagriha crowned by the Somachandra vimana (the field account reads it Devachandra - the variance recorded). The base level holds Kolapiran; the west cave holds Pallikonda Ranganatha attended by Sridevi and Bhudevi with Markandeya and Bhrigu. The sanctum images are stucco and receive no ritual bath, and the temple has a flat gateway with no rajagopuram.",
+  "ritualsNote": "The sanctum images being stucco, they receive no abhisheka; the Thayar stands - a rare posture - and is worshipped first.",
+  "variants": "The Alvar evidence is precisely stated for the first time, with the spelling finding decisive: the Prabandham form is Thiruthankaal (the retroflex n and long a), and a search for the plain spelling across the complete Periya Thirumozhi returns zero - the record's 'sung by' claims rest on three brief mentions, Thirumangai's Periya Thirumozhi 5.6.2 and Periya Tirumadal verse, and Bhoothathalvar's Thiruvanthathi 69 - with NO dedicated decad (decad 5.9, sometimes cited, actually addresses Thirupper and was checked and excluded). The Veludharan account's additional verse numbers (2068, 2673, 2674 - a different edition's numbering) could not be located in the opened texts and are not asserted. The vimana's name conflicts (Somachandra per The Hindu and the TNTP tag against Devachandra per the field account); the Thayar's name clusters (Sengamala Thayar/Nachiar primary, with Rakthapankajavalli and Arunakamala Mahadevi as variants), and the four consorts carry local names (Anna Nayaki, Amrita Nayaki, Ananta Nayaki, Jambavati). The Divya Desam ordinal within the 108 is stated by no opened source and is not asserted. A brahmahathi-dosha-parihara belief is widely repeated but appeared only in unopened sources and is omitted. The seed-era leads of a Varaha association and a Nakkeerar 'Thiruthangal Andadi' were found in no opened source and are dropped. Failed fetches: two photon query forms (no temple feature), two OSM map extracts (no mapped worship features at all - the disclosed basis of the honest approximate class); the Dinamalar id was not located and the HR&CE portal was not found; Wikipedia was used as lead only."
+}

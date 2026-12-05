@@ -1,0 +1,156 @@
+{
+  "id": "rudranath-temple",
+  "slug": "rudranath-temple",
+  "name": "Rudranath Temple",
+  "altNames": [
+    "Rudranath Mahadev",
+    "Rudranath Mandir",
+    "Rudranath Temple",
+    "Rudranatha"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva (Rudranath, worshipped as the face of Shiva)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 7834475058 'Rudranath' (place_of_worship, hindu - a Himalayan GPS mapping contribution of 2020): 30.51863, 79.31818 - the adopted pin, the mapped named shrine",
+      "The Panch Kedar article's infobox value 30.51944, 79.31833 - about 91 m north-east, an independent witness agreeing closely (sub-100 m)",
+      "A trek account's embedded GPS 30.524070, 79.325233 - about 0.9 km north-east, a weaker witness disclosed as such (trek-account coordinates may sit on the approach meadow)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Rudranath, Chamoli district",
+    "district": "Chamoli",
+    "lat": 30.51863,
+    "lng": 79.31818,
+    "note": "Approximate, honestly: the pin is the mapped named shrine node with one independent close witness (the infobox value, 91 m) and a farther trek-account witness disclosed - one close witness short of the exact bar, the basis stated (a second temple-level witness would upgrade the class). The record's previous pin (30.5138, 79.2956, the GeoNames lineage) moves about 2.23 km north-east onto the named feature - the seed-era 'listings differ by roughly 2 km' caution is RESOLVED in favour of the mapped node, with the old GeoNames value and the minute-precision Wikidata value (30.53333, 79.33333, about 2.2 km north-east, a legacy ~1.7 km grid) both rejected and recorded. Separations a validation script asserts: about 10.3 km from tungnath, 15.9 km from madhyamaheshwar, 13.0 km from kalpeshwar and 34.1 km from kedarnath - all far beyond the 1 km band, five distinct mountains. NOT this temple: the Gopinath temple at Gopeshwar, about 11.7 km south, is the winter seat - a name-confusion hazard recorded."
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "Rudranath is a high-altitude Shiva shrine in the Garhwal Himalaya of Chamoli district, Uttarakhand - the third of the five Panch Kedar temples, where the FACE of Shiva is worshipped: in the district administration's phrasing, Ekanan, the single face; in the conservation-education account, the only Shiva temple where the face is the god's symbol. A natural rock temple set among dwarf rhododendron and alpine pasture above the tree line, reached only on foot and often described as the hardest of the five Kedars to reach, it completes the body-parts scheme of the circuit - hump at Kedarnath, arms at Tungnath, face here, navel and stomach at Madhyamaheshwar, hair at Kalpeshwar. Published elevations conflict sharply, from about 2,290 m on official pages to about 3,559 m in encyclopedic listings, so no single figure is asserted.",
+  "legend": [
+    {
+      "text": "After the Kurukshetra war the Pandavas, seeking forgiveness for killing their kin, searched for Shiva. He avoided them, took the form of a bull and hid in the Garhwal hills; Bhima seized him and the bull sank into the ground, reappearing in parts - hump at Kedarnath, arms at Tungnath, face at Rudranath, navel and stomach at Madhyamaheshwar, hair at Kalpeshwar. The grateful Pandavas built temples at the five places.",
+      "attributedTo": "The Panch Kedar tradition of Garhwal, as retold by the Chamoli district administration, the CPREEC eco-heritage account and the general reference works - the same framing this atlas's verified Kedar siblings carry"
+    },
+    {
+      "text": "The sanctum holds a self-manifested (swayambhu) rock about three feet high shaped as Shiva's face, its half-open eyes covered in gold and its upturned golden moustaches giving the angry Rudra aspect after which the shrine is named; each evening the coverings are removed for a brief darshan. The temple stands where the face is said to have emerged.",
+      "attributedTo": "Temple tradition, as described by the CPREEC eco-heritage account"
+    },
+    {
+      "text": "A scholarly suggestion links the circuit to the Gorakhnath tradition of Nepal, holding that the pilgrimage once culminated at Pashupatinath, Kathmandu, where the whole body is worshipped - the district page itself contrasts Rudranath's face-only worship with Pashupatinath's whole-body worship.",
+      "attributedTo": "Reported in reference works citing Bill Aitken's Himalayan travel writing; not established fact"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Date of origin",
+        "text": "No opened source gives a dated history: no inscription, no dated building phase. The founding is attributed to the Pandavas in legend, and the present structure's date is unknown - stated plainly, as the record has always done.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The annual fair on the full moon of Shravan (July-August), usually falling at Raksha Bandhan"
+  ],
+  "visiting": {
+    "bestSeason": "September to October per the trek accounts; the shrine is open roughly May to mid-November.",
+    "closedSeason": "Winter snows close the shrine from about mid-November to April or May, worship moving to the Gopinath temple at Gopeshwar.",
+    "howToReach": "From Gopeshwar a motorable road reaches Sagar (5 km), whence a 17-20 km trek through oak and rhododendron forest past the Panar and Naila shepherd settlements; alternatives run from Gangolgaon (17 km), via Mandal and the Anusuya Devi temple (13+6+20 km), a strenuous 45 km from Joshimath via Helang, or from Kalpeshwar via Dumak. Jolly Grant airport (about 258 km) and Rishikesh (about 241 km) serve the region."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Rudranath Temple (Chamoli district, tourist place)",
+      "url": "https://web.archive.org/web/20260512095543/https://chamoli.gov.in/tourist-place/rudranath-temple/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Chamoli District Administration, Government of Uttarakhand (the live page transport-errors; the Wayback capture used: the Ekanan face-worship statement, the Panch Kedar framing, the 20 km Sagar trek, the 2,290 m figure carried as a variant)"
+    },
+    {
+      "title": "Rudranath (CPREEC eco-heritage)",
+      "url": "https://ecoheritage.cpreec.org/?p=6435",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "CPR Environmental Education Centre, an MoEF programme (re-opened: the mukha/Nilkanth worship, the swayambhu three-foot face with golden coverings, the kunds, the season, the Gopeshwar winter move, the body-parts scheme)"
+    },
+    {
+      "title": "Rudranath",
+      "url": "https://en.wikipedia.org/wiki/Rudranath",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (re-opened: the Doli Yatra route, the priests, the access routes, the Shravan fair, the 2013-era details; used where flagged)"
+    },
+    {
+      "title": "Panch Kedar",
+      "url": "https://en.wikipedia.org/wiki/Panch_Kedar",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (re-opened: the strict third-place order, the body-parts scheme, the winter image to Gopeshwar, the infobox coordinate witness 91 m from the mapped node)"
+    },
+    {
+      "title": "Rudranath, Kedarnath (trek account)",
+      "url": "https://www.trawell.in/uttarakhand/kedarnath/rudranath",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Trawell.in (the 'third temple' ordering, the trek routes, the season, the embedded GPS carried as the weaker disclosed witness)"
+    },
+    {
+      "title": "OpenStreetMap node 7834475058: Rudranath",
+      "url": "https://www.openstreetmap.org/api/0.6/node/7834475058",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped named shrine, a 2020 Himalayan GPS mapping contribution - the pin basis)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Rudranath ridge",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=79.28,30.50,79.32,30.53",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the bbox method that located the node - no building ways on the ridge, the node alone carrying the shrine)"
+    },
+    {
+      "title": "Wikidata Q7377510: Rudranath",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q7377510.json",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikidata (opened to show the article coordinate is minute-precision legacy data - the basis for rejecting that value)"
+    },
+    {
+      "title": "Rudranath Temple (Mapcarta)",
+      "url": "https://mapcarta.com/Rudranath",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta (retained from the seed, not re-opened - disclosed; the old pin's lineage, of probable shared OSM origin, superseded by the mapped node)"
+    },
+    {
+      "title": "GeoNames: Rudranath",
+      "url": "https://www.geonames.org/search.html?q=Rudranath&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (retained from the seed, not re-opened - disclosed; the old pin's other lineage, about 2.2 km south-west and rejected in favour of the mapped feature)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The earlier pass's two gaps close as follows: coordinate independence - the mapped named shrine node (a dedicated 2020 Himalayan GPS contribution) with the infobox witness 91 m away, the old GeoNames/Mapcarta shared-origin value and the minute-precision Wikidata grid both rejected, the seed's 'listings differ by roughly 2 km' caution resolved; and the official layer - the Chamoli district page now via a clean Wayback capture (the live page transport-errors). The exact bar is honestly one close witness short, so the class is approximate with the upgrade basis stated. The winter-seat (Gopinath, Gopeshwar) and festival confirmation from a temple-committee source remains the record's open item, disclosed; no dated history exists and the single 'Date of origin' period says so plainly. The elevation conflict is withheld with its propagated-error diagnosis; Maha Shivaratri is dropped with the reasoning recorded; all four Kedar separations asserted and held.",
+    "lastChecked": "2026-11-14"
+  },
+  "nameDevanagari": "रुद्रनाथ",
+  "architecture": "A small natural-rock shrine in the North-Indian Himalayan manner rather than a large built temple. The object of worship is a swayambhu stone shaped as a face with golden eye-coverings and moustaches; idols of Draupadi, Kunti and the Pandavas are also kept here. A natural ledge above the face drips water perennially. The Vaitarani (Rudraganga) stream flows nearby, and sacred pools - Surya-kund, Chandra-kund, Tara-kund and Manas-kund - surround the temple, with devotees bathing in Narad-kund before darshan. Nanda Devi, Trishul, Nanda Ghunti and Hathi Parbat form the backdrop.",
+  "significance": "Third in the Panch Kedar order - the order this atlas's panch-kedar circuit carries and both the circuit corpus and the trek accounts confirm - and the station where, alone among Shiva temples, the face is the symbol of the god. Its meadow setting, its ancestor rites (a pind offered here is said in the tradition to equal a hundred million at Gaya) and its demanding trek make it the circuit's most testing stage.",
+  "ritualsNote": "The shrine opens about April or May and closes in mid-November. In winter the symbolic image moves to the Gopinath temple at Gopeshwar (named in the lead account and the eco-heritage corpus, though still without an official confirmation - the gap disclosed), returning in spring by the Doli Yatra via Sagar, Lyuti Bugyal and Panar, with ancestor worship at Pitradhar en route and Vandevi honoured first on arrival.",
+  "variants": "THE ELEVATION CONFLICT IS WITHHELD, now with its cause identified: the 2,290 m (district) and 2,286 m (CPREEC, trek account) figures are evidently one propagated legacy error (the lead cites a 2008 archived district page for its own figure), against 3,550-3,559 m in the encyclopedic listings - no figure is asserted, and the record keeps no altitude value. The ORDER variant: third in the strict order (the Panch Kedar corpus and the trek account) against 'fourth' in the Rudranath article's own prose and unopenable state-tourism snippets - the atlas circuit's order 3 stands, the variant recorded. The priest traditions conflict (Bhatts and Tiwaris of Gopeshwar against Dasnami Gosains, both via the leads) and are omitted. Maha Shivaratri, carried in the seed's festivals from the infobox alone, is DROPPED - the shrine is snowbound in winter and worship has moved to Gopeshwar by then; the observance belongs to the winter seat, not this mountain temple. Brahmakamal, sought for this record, appears in NO opened source and is not carried. The Vaitarani 'grey stone idol' phrasing is shared verbatim across three accounts (a common origin) and treated as one witness. The seed's rebuilding note (no sources found) is folded into the verification notes. Failed fetches (honest list): the BKTC Rudranath page (404 - dead; its Wayback the natural next check), two uttarakhandtourism.gov.in pages (JS shells, no text - not cited, per the standing caution), the live chamoli.gov.in page (transport error; Wayback used), and euttaranchal (410 Gone)."
+}

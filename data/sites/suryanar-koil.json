@@ -1,0 +1,155 @@
+{
+  "id": "suryanar-koil",
+  "slug": "suryanar-koil",
+  "name": "Suryanar Koil",
+  "altNames": [
+    "Suriyanar Kovil",
+    "Suryanar Kovil",
+    "Suryanarkoil",
+    "Sooriyanar Koil"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "navagraha",
+    "saura"
+  ],
+  "deities": [
+    "Surya (Suryanar)",
+    "Ushadevi",
+    "Pratyusha Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 1476482730 'Suriyanaar temple' (11.0310002, 79.4786463); a second mapper's node 11831919105 agrees within 10 m and a mapped building way confirms",
+      "TN Temples Project map link (11.031063, 79.478638)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Suryanar Koil",
+    "district": "Thanjavur",
+    "lat": 11.031,
+    "lng": 79.4786,
+    "note": "The Wikipedia infobox point (11.0297, 79.4778) lies about 170 m south of the mapped temple cluster, apparently a village centroid, and is not used."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Suryanar Koil, near Aduthurai in Thanjavur district, Tamil Nadu, is the Kaveri delta's temple to Surya the Sun — the only one of the nine Navagraha temples of the region where a planet, not Shiva, presides — and the shrine where the navagraha pilgrimage traditionally begins. Inscriptions of Kulottunga Chola I's 44th and 48th regnal years name it Kulottunga-chola-marttanda-alayam, 'the Sun temple of Kulottunga Chola'; Surya is enshrined with his consorts Usha and Pratyusha, and each of the other eight grahas has its own shrine within one walled compound.",
+  "legend": [
+    {
+      "text": "The sage Kalava (Galva), learning through his yogic power that leprosy awaited him, prayed to the nine Navagrahas and was cured; Brahma, angered that the planets had trespassed on destiny, cursed them with leprosy and cast them down into the Vellurukku Vanam, the white-killer-flower jungle. Guided by Vinayakar, the planets worshipped Shiva as Prananatheswarar at nearby Tirumangalakudi and were released, and Shiva granted that they should stay there as benevolent deities in a temple the sage would build — Suryanar Koil, which is therefore counted the Navagraha shrine of the Tirumangalakudi temple and traditionally visited together with it.",
+      "attributedTo": "Sthala purana as retold by the Dinamalar temple guide and TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "c. 1113-1118 (Kulottunga I's 44th to 48th regnal years)",
+        "text": "Two inscriptions of Kulottunga Chola I on the base of the mukhamandapa — of his 44th regnal year and his 48th year, 243rd day — record orders on the temple village's administration and call the temple Kulottunga-sola-marttanda-alayam; the village takes its name from the temple. Official district pages compress the date to circa 1100 CE. A scholarly monograph further suggests, expressly as inference, that Sun worship flourished here through Kulottunga's marital ties with the Surya-worshipping Gahadavalas of Kannauj. The dating is inscription-reported (through the epigraphic monograph citing ARE 229-231 of 1927), not inscription-read.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "16th century (Vijayanagara)",
+        "text": "A third inscription, of the days of Krishnadeva Raya, records a vassal's tax-free land gift on the emperor's behalf and for his merit; published accounts describe Vijayanagara-period additions and endowments.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          6
+        ]
+      },
+      {
+        "era": "Modern",
+        "text": "Administered by the Tamil Nadu Hindu Religious and Charitable Endowments Department; the department's list names it Arulmigu Sivasuriyaperuman Temple, Sooriyanarkoil (as relayed by a secondary site — the department's own PDF would not render).",
+        "confidence": "probable",
+        "sources": [
+          5,
+          0
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Ratha Saptami — a ten-day festival in Thai (January-February) marking the Sun's chariot turning northward",
+    "Maha Abhishek — special abhishekam on the first day of each Tamil month",
+    "Guru and Sani transit-day pujas",
+    "Mid-January harvest observance in thanksgiving to Surya"
+  ],
+  "visiting": {
+    "howToReach": "Suryanar Koil village, Thiruvidaimarudur taluk, Thanjavur district — about 2 km north of Aduthurai on the Kumbakonam-Mayiladuthurai road, 15 km east of Kumbakonam, 22 km west of Mayiladuthurai and roughly 58 km from Thanjavur. Buses stop at the Tirumangalakudi Kaliamman temple stop, a short walk away; the nearest railway stations are Aduthurai, Kumbakonam and Mayiladuthurai, and the nearest airport Tiruchirappalli.",
+    "bestSeason": "October to March; Ratha Saptami for the principal festival."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Suryanar Temple",
+      "url": "https://en.wikipedia.org/wiki/Suryanar_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-09-30"
+    },
+    {
+      "title": "Navagraham temple groups (Kumbakonam Navagraham Siva temples)",
+      "url": "https://tntemplesproject.in/2021/11/20/infopage-navagraham-group/",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-10-04"
+    },
+    {
+      "title": "Later Chola Temples (Kulottunga I to Rajendra III) by S. R. Balasubrahmanyam (full text)",
+      "url": "https://archive.org/stream/LaterCholaTemples/Later-Chola-Temples_djvu.txt",
+      "type": "primary",
+      "publisher": "Internet Archive (Mudgala Trust 1979 scan)",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Navagrahas — Thanjavur District Collectorate (archived official page)",
+      "url": "https://web.archive.org/web/20131230045943/http://www.thanjavur.tn.nic.in/navagrahas.html",
+      "type": "official",
+      "publisher": "District Administration Thanjavur, Government of Tamil Nadu",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Temples of Importance — Navagraha Temples in Tamil Nadu",
+      "url": "https://thanjavurcorporation.org/tourism/temples-of-importance",
+      "type": "official",
+      "publisher": "Thanjavur City Municipal Corporation",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Sri Suriyanar temple (id 739)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=739",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "Viswanathar / Suryan, Suryanar Koil, Thanjavur",
+      "url": "https://tntemplesproject.in/2019/12/23/suryan-suryanar-koil-thanjavur/",
+      "type": "secondary",
+      "publisher": "TN Temples Project",
+      "accessed": "2026-11-17"
+    },
+    {
+      "title": "OpenStreetMap node 1476482730 (Suriyanaar temple)",
+      "url": "https://openstreetmap.org/api/0.6/node/1476482730",
+      "type": "secondary",
+      "publisher": "OpenStreetMap contributors",
+      "accessed": "2026-11-17"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Batch 2026-11-17 (sixteenth). The seed's key ask — ground the Kulottunga dating — is met at the epigraphic-monograph layer: S. R. Balasubrahmanyam's Later Chola Temples (opened full text) documents two Kulottunga I inscriptions (44th and 48th regnal years, circa 1113-1118) naming the temple Kulottunga-sola-marttanda-alayam, plus the Krishnadeva Raya gift (ARE 229/230/231 of 1927); the archived Thanjavur District Collectorate page gives the official circa-1100 compression. Confidence stays PROBABLE with the disclosure that the ARIE volumes themselves were not opened (inscription-reported, not inscription-read) and that the Gahadavala Sun-worship link is the scholar's own inference. IDENTITY CORRECTED: the temple and Surya face WEST (three opened sources), against the seed's east-facing assumption. Navagraha membership CORRECTED at the pair level: Thirunageswaram is RAHU and Keezhaperumpallam is KETU (the seed had conflated them). Coordinates moved to the mapped OSM cluster (two independent mappers plus a building way, with TN Temples Project agreeing within 15 m) — exact; the Wikipedia point is a 170 m village centroid, disclosed. Gopuram-tier conflict (five tiers vs 'three tiers, five domes, 15.5 m') retained, both attributed. HR&CE listing rests on a tertiary relay (the department PDF would not render) — flagged. Tevaram Vaippu claim is single-source (TNTP). Ratha Saptami confirmed in two opened sources. Pairs with the verified shani-shingnapur as the south-Indian navagraha anchor.",
+    "lastChecked": "2026-11-17"
+  },
+  "architecture": "A rectangular granite-walled compound pierced by a rajagopuram — five-tiered in the standard published accounts, though one official page describes a tower 15.5 m tall with three tiers and five domes standing north of the temple tank (the discrepancy is retained honestly). Unusually for a Surya temple, the temple and its garbhagriha face WEST, sources stressing that Surya is otherwise normally shown facing east. The garbhagriha and mukhamandapa are of stone; the shrines of the other grahas are of brick. Surya stands in the central shrine in wedding form, a lotus in each hand, flanked by Ushadevi (left) and Pratyusha or Chayadevi (right); on a platform near it stand Visvesvara (Viswanathar) and Visalakshi, and the hall holds Nataraja, Sivakami, Vinayagar and Murugan. Brihaspati (Guru) is installed in a shrine directly opposite Surya — read traditionally as Guru tempering the Sun's heat — and the other seven planets stand in shrines ranged around, all facing the Sun. The grahas are benign, without weapons or mounts, while Surya's horse stands on the axial line where a Shiva temple would keep Nandi. The tank is Surya Theertham and the temple's tree the vellerukku.",
+  "significance": "The anchor of the nine-temple Navagraha circuit of the Kumbakonam-Mayiladuthurai belt — Thingalur (Chandra), Vaitheeswaran Koil (Sevvaai), Thiruvenkadu (Budhan), Alangudi (Guru), Kanjanur (Sukran), Thirunallar (Sani), Thirunageswaram (Rahu) and Keezhaperumpallam (Ketu) — where Surya, leader of the planets, gives the circuit its starting point. It is the only temple in the group where the graha itself is the moolavar; the epigraphic monograph that documents its Kulottunga I inscriptions calls it the only independent Surya temple of its kind in South India. All nine grahas are present as benevolent images without weapons or vehicles. Shiva is present as Viswanathar with Visalakshi (the temple is counted a Tevaram Vaippu sthalam), and Muthuswami Dikshitar addressed the deity in his kriti Suryamurthe in raga Saurashtra.",
+  "rebuilding": "No specific rebuild campaigns beyond the Vijayanagara-era additions are documented in the opened sources; the brick shrines of the grahas imply post-Chola work, but no opened source dates it.",
+  "ritualsNote": "Six daily rituals are held from early morning to night. The local worship sequence is distinctive: begin with the Kol Vinai Theertha Vinayakar, then Viswanathar and Visalakshi, then Surya, then Guru opposite; pass counter-clockwise behind the garbhagriha to Chandikeswarar, then clockwise past Rahu, Sukran, Ketu, Chandran, Sevvaai, Budhan and Sani. Devotees traditionally pair the visit with the Prananatheswarar temple at Tirumangalakudi; those seeking planetary relief observe a twelve-Sunday stay (thala vasam). Offerings include sarkarai pongal, tulabharam, Surya archana and Navagraha homas."
+}

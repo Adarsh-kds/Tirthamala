@@ -1,0 +1,139 @@
+{
+  "id": "sankat-mochan-varanasi",
+  "slug": "sankat-mochan-varanasi",
+  "name": "Sankat Mochan Hanuman Temple, Varanasi",
+  "altNames": [
+    "Sankat Mochan Mandir",
+    "Sankatmochan Temple",
+    "Sankat Mochan Hanuman Mandir, Varanasi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Hanuman"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 293212713 (the mapped named temple, place_of_worship): 25.2821387, 82.9999810 - the adopted pin",
+      "The Wikipedia article's infobox value 25.2821062, 82.9999769 - about 4 m away, agreeing closely"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "district": "Varanasi",
+    "lat": 25.28214,
+    "lng": 82.99998,
+    "note": "Exact: the mapped temple node with the infobox witness 4 m away. The pin marks the temple itself, not the campus centroid. The record's previous pin (25.2821, 82.99998, the infobox value) moves about 4 m onto the mapped node - effectively a confirmation. Separations a validation script asserts: about 3.34 km from the verified kashi-vishwanath-temple pin (25.3107, 83.0104) - distinct shrines of one city, the Vishwanath record owning the old-city Jyotirlinga and this record the southern Hanuman shrine - and about 11.3 km from sarnath. NOT to be conflated with the Sankata Devi temple (a separate goddess shrine of Varanasi) or the Sankat Mochan temple of Shimla."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Sankat Mochan, 'the reliever of troubles', is Varanasi's principal Hanuman temple, standing in the south of the city on Sankat Mochan Road near Durgakund - a little over three kilometres from Kashi Vishwanath in the old city, and close to Banaras Hindu University. Its founding is attributed to the poet-saint Tulsidas, author of the Ramcharitmanas, and the shrine has grown with the city's southward expansion into one of Varanasi's most visited temples, renowned for its throngs on Tuesdays and Saturdays and for its annual classical music festival.",
+  "legend": [
+    {
+      "text": "The temple stands where Tulsidas, author of the Ramcharitmanas, received a vision of Hanuman - in one telling after Hanuman, disguised as a leper, attended his discourse and led him to a wooded clearing; the temple compound was built on that spot.",
+      "attributedTo": "Temple tradition, first recorded in Priyadas's Bhaktirasabodhini commentary on the Bhaktamal (about 1713) and reported in modern published accounts; retold by the temple's Mahant to the BBC in 2006"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early 16th century (tradition)",
+        "text": "Tradition credits Tulsidas with founding the shrine; the date is stated loosely and no contemporary inscription is known - the legend is first recorded over a century after Tulsidas's time, in Priyadas's Bhaktirasabodhini (about 1713). A stone image of Hanuman in the inner shrine is attributed by scholars to Tulsidas's era.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "Mid 20th century onward",
+        "text": "Most of the complex's modern structures were built in the mid 20th century as the site grew with Varanasi's southward expansion and the establishment of Banaras Hindu University (the seed-era '1970s reconstruction' figure appeared in no opened source and is dropped). Mahant Veer Bhadra Mishra, who inherited the office in 1952, took over effective management in 1963; in 1982 he founded the Sankat Mochan Foundation, the Ganga-cleaning NGO. On 7 March 2006 a bomb exploded at the temple at about 18:15, during a wedding and the evening aarti, part of a series of blasts in Varanasi that day (the count varies across the reports); worship resumed the next day.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Sankat Mochan Sangeet Samaroh - an April classical music-and-dance festival coinciding with Hanuman Jayanti, admission free, artists unpaid, the concerts running through the night as 'hazri', attendance at the deity's court",
+    "Hanuman Jayanti, with all-night Ramcharitmanas singing"
+  ],
+  "visiting": {
+    "howToReach": "On Sankat Mochan Road, Saket Nagar Colony, near Durgakund in southern Varanasi - roughly 3 km south of the old city and near Banaras Hindu University; Varanasi Junction and the airport serve the city."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Sankat Mochan Hanuman Temple",
+      "url": "https://en.wikipedia.org/wiki/Sankat_Mochan_Hanuman_Temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the core narrative citing Lutgendorf's 1991 study - itself not opened here and carried as cited-in-lead: the vision story first recorded in Priyadas about 1713, the mid-20th-century structures, the stone image attributed to Tulsidas's era, the Tuesday-Saturday crowds, the campus and its monkeys, the 2006 blast)"
+    },
+    {
+      "title": "Sankat Mochan Foundation",
+      "url": "https://sankatmochanfoundationonline.org",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Sankat Mochan Foundation, Varanasi (the Mahant's own organization: the foundation established in 1982 by Mahant Prof. Veer Bhadra Mishra, the temple address in Saket Nagar Colony - an NGO for the Ganga, not a temple page, disclosed)"
+    },
+    {
+      "title": "High priest horrified by blast",
+      "url": "https://news.bbc.co.uk/2/hi/south_asia/4783646.stm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "BBC News, 7 March 2006 (the dated blast account - 18:15, during a wedding celebration and aarti - and the Mahant's own dates: the office inherited in 1952, effective management taken in 1963; the Tulsidas vision retold by the Mahant himself)"
+    },
+    {
+      "title": "Glimpses of eternity",
+      "url": "https://web.archive.org/web/20080430131308/http://www.hindu.com/fr/2006/04/07/stories/2006040701270300.htm",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu (Friday Review), 7 April 2006, via the Internet Archive (the Sangeet Samaroh's continuous tradition: Kelucharan Mohapatra a constant presence since 1975, and the beginning of women's participation)"
+    },
+    {
+      "title": "Echoes from the temple courtyard",
+      "url": "https://www.thehindu.com/entertainment/music/echoes-from-the-temple-courtyard/article23512231.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Hindu, 12 April 2018 (the festival's character: the courtyard setting, the unpaid artists, the all-night concerts as hazri)"
+    },
+    {
+      "title": "Sankat Mochan Sangeet Samaroh",
+      "url": "https://en.wikipedia.org/wiki/Sankat_Mochan_Sangeet_Samaroh",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the festival stub: free entry for audiences and performers alike, the Hanuman Jayanti timing)"
+    },
+    {
+      "title": "OpenStreetMap node 293212713: Sankat Mochan Hanuman Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/293212713",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped named temple on Sankat Mochan Road - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Sankat Mochan Hanuman temple, Varanasi",
+      "url": "https://photon.komoot.io/api/?q=Sankat%20Mochan%20Hanuman%20temple%20Varanasi&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot/OSM (resolving the same mapped node as the top hit)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated needs - an official temple source and a second coordinate source - are met in substance: the Sankat Mochan Foundation's own site (the Mahant's organization, official with its NGO character disclosed), the dated BBC interview carrying the Mahant's own account and dates, and two The Hindu pieces on the living festival tradition, with the leads used only where flagged and Lutgendorf carried as cited-in-lead. Coordinates: the class rises to exact - the mapped named temple node with the infobox witness 4 m away; the kashi-vishwanath (3.34 km) and sarnath (11.3 km) separations asserted and held. The founding stays traditional with its first-recording date stated; the 2006 blast is documented from dated press, carried neutrally.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A walled campus of twentieth-century construction around the older sanctum, set in an eight-and-a-half-acre semi-wild, wooded preserve known for its troops of monkeys - unusual among Varanasi's lane-bound temples.",
+  "significance": "Southern Varanasi's great Hanuman shrine and a major centre of Ramcharitmanas performance: the epic is recited before the main shrine morning and evening, the Sundar Kand especially, with twice-yearly katha expositions, and the temple also sponsors the Tulsi Ghat Ramlila. Devotees seek Hanuman's protection from the malefic influences of planets, particularly Shani and Mangala. A member of this atlas's hanuman-temples grouping - an editorial collection that is a convenience of this atlas, not a traditional list.",
+  "ritualsNote": "The temple is busiest on Tuesdays and Saturdays; besan ke laddu is the celebrated prasad.",
+  "variants": "The Tulsidas founding is carried strictly as attributed tradition with its documentation chain stated: the vision story is FIRST RECORDED in Priyadas's Bhaktirasabodhini of about 1713, a century after Tulsidas - a precision the seed lacked. The seed-era '1970s reconstruction' figure appeared in no opened source and is dropped; the opened layer is 'most modern structures mid-20th century' (Lutgendorf as cited in the lead - his book itself unopened, the basis disclosed). The 2006 blast's series count varies across the reports (one of three per the lead against the first of two per the BBC) and is reported neutrally without a count; the BBC's dated 18:15 detail is carried. The Sangeet Samaroh's founding figure seen in the lead ('88 years ago', undated inline) is not asserted; the earliest verified datum is Mohapatra's presence since 1975, and the Kanthe-Maharaj founding claim appeared in no opened source and is omitted. The temple's own site (sankatmochan.org) transport-errored and no officialUrl is carried - the opened foundation site is the Mahant's Ganga NGO, not a temple page, and is typed official with that disclosure. Name variants: Sankat Mochan / Sankatmochan; the Shimla temple of the same name and Varanasi's separate Sankata Devi temple are conflation risks recorded here. Failed fetches (honest list): sankatmochan.org (transport error), a guessed Incredible India path (404), a guessed varanasi.nic.in path (404), a festival piece at thewire.in (empty), and the websearch (empty)."
+}

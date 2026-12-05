@@ -1,0 +1,164 @@
+{
+  "id": "shrikhand-mahadev",
+  "slug": "shrikhand-mahadev",
+  "name": "Shrikhand Mahadev",
+  "altNames": [
+    "Srikhand Mahadev",
+    "Shrikhand Kailash",
+    "Shikhar Kailash"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "shaiva"
+  ],
+  "deities": [
+    "Shiva"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 9249956330 'Shrikhand Kailash Mahadev' (natural=peak, ele 5167): 31.65931, 77.647 - the adopted pin, the mapped summit peak",
+      "OpenStreetMap node 8624227468 'Sirikhand (Shrikhand) Kailash Mahadev Mandir' - the mapped summit shrine node, 24 m away",
+      "An older OpenStreetMap worship node (ele 5241) about 90 m south-west",
+      "The Wikipedia/Wikidata coordinate family 31.6593632, 77.6440715 - about 278 m west, one lineage"
+    ],
+    "state": "Himachal Pradesh",
+    "city": "Nirmand tehsil (Jaon is the trek base village)",
+    "lat": 31.65931,
+    "lng": 77.647,
+    "note": "Approximate, with the witness families disclosed: the three OSM nodes were all last touched by a single 2026 changeset (one contribution family), and the Wikipedia/Wikidata value is itself one lineage - so the grounding is TWO families agreeing within about 280 m, short of the exact bar. The pin marks the SUMMIT PEAK AND SHIVLING NODE: unlike Manimahesh, where the lake is the pilgrim's goal, here the pilgrim climbs to the peak itself and touches the lingam, so the mapped peak node is the destination - the Rudranath mapped-node discipline. NEW PIN: the record previously carried no coordinates at all (the earlier pass found none; GeoNames and the peak databases have no record - negatives that stand). The OSM map extract shows no built structure at the summit, only the shrine nodes. Separations a validation script asserts: about 125 km from the verified manimahesh-kailash pin (32.39495, 76.63722) - trivially beyond the 2 km band - and >100 m from every other record.",
+    "district": "Kullu"
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Shrikhand Mahadev is a sacred peak of the Kullu Himalaya - a natural rock formation revered as a Shiva lingam, 72 to 75 feet tall, standing on the summit at roughly 5,155 to 5,227 m by the official accounts (popular figures say 18,570 feet) - in Nirmand tehsil of Kullu district, Himachal Pradesh. Counted third among the five Panch Kailash, it is reached by one of India's hardest pilgrim treks: 25 to 35 km on foot from the base village Jaon, over the Dandi Dhaar to Parvati Bagh and Nain Sarovar, open only in the short July yatra season the district administration sanctions.",
+  "legend": [
+    {
+      "text": "Shiva and Parvati dwell on this peak; the pilgrim-guide tradition names two founding legends - Ravana's penance here, and Shiva's escape from the demon Bhasmasura to this summit. En route, Parvati Bagh is held to be the garden Parvati planted, its Brahma Kamal the flower with which Shiva fixed Ganesha's elephant head; Kali Ghati is the goddess Kali's abode; and Nain Sarovar's waters are credited by devotees with healing.",
+      "attributedTo": "Local tradition, as named in the Trip to Temples pilgrimage-guide account and the encyclopaedic retelling; no scriptural or official text was opened - the full chase-telling appeared in no opened source and is not elaborated"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Date of origin",
+        "text": "No opened source gives a dated founding - no inscription, no dated shrine phase. The trek's antiquity is asserted as 'centuries-old traditions' only in press phrasing; nothing earlier is documented in the sources opened. Stated plainly.",
+        "confidence": "traditional",
+        "sources": [
+          2,
+          9
+        ]
+      },
+      {
+        "era": "The present yatra administration",
+        "text": "The yatra is an annual, state-supervised event: organized by the Kullu district administration and managed by the Shrikhand Mahadev Yatra Trust, Nirmand, chaired by the Deputy Commissioner. It runs ten to twelve days in July (2026: scheduled 10-23 July) with five base camps, mandatory online registration (Rs 250, medical certificate, a check at Singhgad), and ages under 18 and over 60 discouraged. The 2026 yatra was suspended before it began after a joint ABVIMAS-Revenue-Forest inspection declared the Bhimdwari-Parvati Bagh stretch extremely hazardous - the route's standing uncertainty, dated.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Shrikhand Mahadev Yatra - July, ten to twelve days (2026: announced 10-23 July, then suspended; the dates are set annually by the Kullu administration)"
+  ],
+  "visiting": {
+    "howToReach": "By road to Jaon village via Shimla and Nirmand; from Jaon 3 km to Singhgad, then the Dandi Dhaar climb to Thachru, Kali Ghati, Bheem Talai, Kunsa, Bheem Dawaar, Parvati Bagh and Nain Sarovar, and a final rocky 3 km to the summit - four to five days. An alternative nine-day, ~100 km approach runs from Bathad over the Basleo pass (the GHNP itinerary).",
+    "bestSeason": "July, when the route is cleared for the yatra; untimely rain and snowfall are possible.",
+    "closedSeason": "Outside the sanctioned July window the route is closed, and travel outside it invites legal action; the 2026 yatra itself was suspended on safety grounds.",
+    "officialUrl": "https://shrikhandyatra.hp.gov.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shrikhand Mahadev Yatra (the official portal)",
+      "url": "https://shrikhandyatra.hp.gov.in/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "Shrikhand Mahadev Yatra Trust, Nirmand / District Administration Kullu (the yatra's own portal: the organization and management, the 72-foot rock shivling, the 35 km track, the mandatory registration at Rs 250, the 2026 dates)"
+    },
+    {
+      "title": "Shrikhand Mahadev Trek (Great Himalayan National Park)",
+      "url": "https://greathimalayannationalpark.org/shreekhand-mahadav-trek/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "GHNP Authorities, Himachal Pradesh Forest Department (the shivling at approximately 5,227 m, the July season when the path is cleared, the nine-day alternative itinerary from Bathad over the Basleo pass)"
+    },
+    {
+      "title": "Shrikhand Mahadev",
+      "url": "https://en.wikipedia.org/wiki/Shrikhand_Mahadev",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (opened: the route stages, the third-of-five Panch Kailash ranking, the 5,155 m guidebook figure, the 32 km trek variant)"
+    },
+    {
+      "title": "Wikidata Q55648620: Shrikhand Mahadev",
+      "url": "https://www.wikidata.org/wiki/Special:EntityData/Q55648620.json",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikidata (opened to establish the coordinate lineage - its value shares the Wikipedia family and is counted only as one witness family, disclosed)"
+    },
+    {
+      "title": "OpenStreetMap node 9249956330: Shrikhand Kailash Mahadev (peak)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/9249956330",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped peak, ele 5167 - the pin basis)"
+    },
+    {
+      "title": "OpenStreetMap node 8624227468: Shrikhand Kailash Mahadev Mandir",
+      "url": "https://www.openstreetmap.org/api/0.6/node/8624227468",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped summit shrine node 24 m from the pin)"
+    },
+    {
+      "title": "OpenStreetMap node 5028952106 (older worship node)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/5028952106",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the ele-5241 worship node about 90 m south-west - the third node of the single-changeset family, disclosed)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Shrikhand summit",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=77.63,31.65,77.66,31.67",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the extract showing NO built way at the summit - only the shrine nodes)"
+    },
+    {
+      "title": "Shrikhand Kailash (Trip to Temples)",
+      "url": "https://triptotemples.com/blogs/panch-kailash/shrikhand-mahadev-yatra",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Trip to Temples pilgrimage guide (retained from the seed and now opened; its body is JS-truncated and only the overview used: the Bhasmasura and Ravana legends NAMED, the five-Kailash list, the 75-foot and 18,570-foot variants)"
+    },
+    {
+      "title": "Shrikhand Mahadev yatra to begin on July 10",
+      "url": "https://www.tribuneindia.com/news/himachal/shrikhand-mahadev-yatra-to-begin-on-july-10-extensive-safety-arrangements-in-place",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Tribune (the five base camps, the trust structure, the safety arrangements, the 18,750-foot variant)"
+    },
+    {
+      "title": "Uncertainty surrounds Shrikhand Mahadev yatra as experts flag high-risk route",
+      "url": "https://www.tribuneindia.com/news/himachal/uncertainty-surrounds-shrikhand-mahadev-yatra-as-experts-flag-high-risk-route",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "The Tribune (the 2026 suspension reporting: the ABVIMAS-Revenue-Forest inspection declaring the Bhimdwari-Parvati Bagh stretch extremely hazardous)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The four-lead stub with no coordinates is rebuilt on exactly the layers it lacked: the yatra's OWN official portal (the trust and district administration's site - the organizing institution's primary voice), the GHNP Forest Department page as the second official, and two dated Tribune pieces including the 2026 suspension - so the record's present-day layer is certain, carried from the administering institutions themselves. The elevation and shivling figures stay disclosed ranges; the legends stay attributed with the unopened chase-telling not elaborated. Coordinates: NEW pin on the mapped peak/shivling node - the Rudranath discipline (the pilgrim's goal is the summit itself) - with the witness-family structure disclosed (three single-changeset OSM nodes plus the Wikipedia/Wikidata lineage = two families within ~280 m; GeoNames and peak databases carry no record at all). The panch-kailash membership is stated per the ranking the opened lead carries, consistent with the verified manimahesh sibling's 'fifth'.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "No built temple crowns the peak - the object of worship is the summit's natural rock shivling, 72 to 75 feet, with a Kartikeya peak behind it. The mountain itself supplies the sacred architecture: the Kali Ghati pass, Bheem Talai, the Kunsa valley meadows, Bheem Dawaar, Parvati Bagh with its Brahma Kamal, and Nain Sarovar, the holy lake below the final rocky climb. The map carries no building at the summit, only the shrine nodes.",
+  "significance": "The Kullu district's great Shiva tirtha and third of the Panch Kailash in the common ranking - the five being Kailash, Adi Kailash, Shrikhand, Kinnaur Kailash and Manimahesh, the membership this atlas's panch-kailash circuit carries (and consistent with the verified manimahesh sibling's own 'fifth'). The highest of the five Kailash shrines reached on foot, and a peak whose lingam is touched, not merely viewed.",
+  "ritualsNote": "Pilgrims register and undergo medical screening at Singhgad; by tradition the journey opens with prayers to Mata Chalashni at Jaon village before the climb; free langar runs at the base camps in season.",
+  "variants": "THE ELEVATION IS CARRIED AS A DISCLOSED RANGE, never flattened: 5,155 m (the guidebook figure via the lead) / 5,167 m (the OSM peak node) / 5,227 m (the GHNP official - carried as the official figure) / 5,241 m (the older OSM node) / about 17,000 ft (the yatra portal) / 18,570 ft (the lead lineage) / 18,750 ft (The Tribune). The shivling: 72 feet (the official portal and The Tribune) against 75 (the lead lineage). The trek: 25 / 32 / 35 km across the accounts. The yatra window: 'July' (both officials) against 'July-August' (the guide). The SDM Nirmand's name varies across press extracts and is omitted. The stub's 'borders Shimla district' note was unconfirmed and is dropped; the seed's two superseded leads (the Kinnaur Kailash article - the sibling's own subject - and the Ghumakkar blog) are not carried forward, replaced by the two officials and the dated press. No failed fetches this pass - all ten opens succeeded."
+}

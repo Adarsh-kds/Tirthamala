@@ -1,0 +1,150 @@
+{
+  "id": "rudraprayag",
+  "slug": "rudraprayag",
+  "name": "Rudraprayag",
+  "altNames": [
+    "Rudra Prayag"
+  ],
+  "kind": "confluence",
+  "traditions": [
+    "shaiva",
+    "other"
+  ],
+  "deities": [
+    "Shiva (Rudra)",
+    "Chamunda Devi (the shrine beside the confluence)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap waterway junction node 299473669 - the hydrological point where the Mandakini way ends, the upstream Alaknanda way (from Karnaprayag) ends, and the downstream Alaknanda way resumes: 30.28783, 78.97890 - the adopted pin, the meeting of the waters itself, per the karnaprayag/nandaprayag sangam-node convention",
+      "The Panch Prayag corpus's confluence point 30.2878, 78.9787 - about 10 m away, agreeing almost exactly",
+      "Atkinson's 1886 Himalayan Gazetteer latitude for Rudrprayag, 30 deg 17' 10\" = 30.2861 - about 190 m south, an independent nineteenth-century survey witness (his longitude runs some 4.4 km east, the known colonial offset, and is excluded - disclosed)"
+    ],
+    "state": "Uttarakhand",
+    "city": "Rudraprayag",
+    "district": "Rudraprayag",
+    "lat": 30.28783,
+    "lng": 78.9789,
+    "note": "Exact: the pin is the mapped river junction itself - a hydrological feature whose position is fixed by the geometry of the two mapped waterways, not a human estimate - with the corpus point 10 m away and the 1886 gazetteer latitude 190 m south as the historical witness, its longitude offset disclosed and excluded. The pin moves about 658 m north-west from the seed's two-decimal Wikipedia town value onto the sangam, the confluence-record convention this atlas's verified prayag siblings established. Separations a validation script asserts: about 22.9 km from the verified karnaprayag pin, 32.7 km from nandaprayag and 39.9 km from devprayag - the five prayags far apart, each owning its own confluence. The mapped Rudranath temple node above the sangam sits about 63 m north-west; the town node about 225 m north-east - distinct features, the record owning the junction."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Rudraprayag, in its namesake district of Uttarakhand, is the fourth of the five Panch Prayag - the sacred confluences that build the Alaknanda on the pilgrim road, after Karnaprayag and before Devprayag, in the order this atlas's panch-prayag circuit carries. Here the Mandakini, which drains the Kedarnath shrine basin, ends its roughly seventy-kilometre run by joining the Alaknanda's right bank; the Alaknanda then flows on to Devprayag to make the Ganga. The town is the classic yatra junction: the Rishikesh-Badrinath highway (NH58) runs through it about 141 km from Rishikesh, and here the Kedarnath route turns up the Mandakini valley past Agastyamuni - a fork already recorded in the 1886 Himalayan Gazetteer. The confluence takes its name from Shiva in his Rudra form, worshipped in the Rudranath temple above the sangam, with a Chamunda Devi shrine beside the meeting of the waters.",
+  "legend": [
+    {
+      "text": "Narada, wishing to master music, worshipped Shiva at this confluence; Shiva taught him music in his Rudra form, giving the place its name - a meditation rock called Narad Shila long marked the spot (the rock was swept away in the 2013 floods).",
+      "attributedTo": "Pilgrimage tradition, after Lochtefeld's encyclopedia as carried in the Panch Prayag accounts and the town's own account"
+    },
+    {
+      "text": "Shiva performed his Tandava here and played the Rudra veena; his music drew Vishnu into presence and turned him to water.",
+      "attributedTo": "The Garhwal Mandal Vikas Nigam's official telling, Government of Uttarakhand (the archived district page)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Colonial record (1886)",
+        "text": "Atkinson's gazetteer records the Mandakini falling into the Alaknanda at Rudrprayag in north latitude 30 deg 17' 10\", and the Rudrprayag-Kedarnath road running up the Mandakini's left bank by Agastmuni, joined by the Almora road by way of Karnprayag and Nandprayag - the junction role in its earliest documented form.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "June 2013: the floods",
+        "text": "In the Uttarakhand floods the Mandakini flooded Rudraprayag in the early hours of 17 June 2013; the sangam area was severely damaged, a footbridge over the Mandakini was washed away, the ground was cut from under houses, and the confluence's layout - including the Narad Shila rock - was altered.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "era": "Traditional attributions",
+        "text": "A Sati-reborn-as-Parvati penance is told here, but rests on no opened dated source and is carried as tradition only.",
+        "confidence": "traditional",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The prayags' holy-dip days - Makara Sankranti, Uttarayani, Basant Panchami and Ram Navami (per the Panch Prayag corpus)"
+  ],
+  "visiting": {
+    "howToReach": "On NH58 about 141 km from Rishikesh via Devprayag and Srinagar (33 km from Srinagar); the Kedarnath road turns up the Mandakini valley - Agastyamuni 14 km, Kedarnath 86 km. Buses and shared taxis run from Rishikesh and Haridwar; the nearest railheads are Rishikesh, Dehradun and Haridwar, the nearest airport Jolly Grant, Dehradun.",
+    "bestSeason": "Spring and autumn; the monsoon brings landslide risk on both valleys."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Rudraprayag",
+      "url": "https://en.wikipedia.org/wiki/Rudraprayag",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (re-opened: the Rudranath temple at the confluence and the Chamunda shrine, the 17 June 2013 flood damage with the footbridge and the Narad Shila loss, the NH58 junction and distances)"
+    },
+    {
+      "title": "Panch Prayag",
+      "url": "https://en.wikipedia.org/wiki/Panch_Prayag",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (re-opened - the corpus entry citing Lochtefeld 2002, GMVN and Bisht 1994: the five-prayag order, the confluence point 10 m from the mapped junction, the Narada and Shiva framings, the dip days)"
+    },
+    {
+      "title": "The Himalayan Gazetteer, Vol. III Part II (Atkinson, 1886), full text",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.95854/2015.95854.The-Himalayan-Gazetteer--Vol-3-Part-2_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government of the North-Western Provinces, via the Internet Archive (the Mandakini's mouth at Rudrprayag with the latitude witness, and the Rudrprayag-Kedarnath road via Agastmuni - the junction role in its earliest documented form)"
+    },
+    {
+      "title": "Prayags (Garhwal Mandal Vikas Nigam, archived)",
+      "url": "https://web.archive.org/web/20090520150732/http://www.gmvnl.com/newgmvn/districts/chamoli/prayags.aspx",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "GMVN, Government of Uttarakhand (the archived official page: the Tandava and Rudra-veena telling as the government's own account, the Rudra naming, Agastya Muni 14 km)"
+    },
+    {
+      "title": "Himalayan tragedy",
+      "url": "https://frontline.thehindu.com/the-nation/himalayan-tragedy/article4840776.ece",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Frontline, The Hindu Group, 26 June 2013 (the dated flood reporting: the damaged houses at Rudraprayag on 20 June)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Rudraprayag junction",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=78.975,30.278,78.995,30.292",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the waterway junction node, the temple node above the sangam and the town node in their geometry)"
+    },
+    {
+      "title": "Photon geocoder: Rudraprayag",
+      "url": "https://photon.komoot.io/api/?q=Rudraprayag&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot/OSM (resolving the town node - distinguished from the junction pin)"
+    },
+    {
+      "title": "Rudraprayag district",
+      "url": "https://en.wikipedia.org/wiki/Rudraprayag_district",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (retained from the seed, not re-opened this pass - disclosed; the district framing)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The two-lead stub is rebuilt on the three layers the prayag records need: the 1886 Atkinson gazetteer opened in full (the earliest documented form of the junction role, and the latitude witness), the archived GMVN official page carrying the government's own telling of the Tandava legend, and the dated Frontline reporting for the 2013 flood - with the corpus and the town accounts re-opened and the seed's district-page lead retained with disclosure. Coordinates: the sangam-node convention applied exactly as the verified karnaprayag and nandaprayag siblings established it - the mapped waterway junction with the corpus point 10 m away (the hydrological feature's geometry fixing the position) and the gazetteer latitude as the historical witness with its longitude offset excluded; the seed's town-value pin corrected 658 m onto the confluence; all three sibling separations asserted and held. The seed's own stated needs (an official page, a second coordinate source, the temple details, the Panch Prayag list, the 2013 confirmation) are all met.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The sangam is the record's architecture: the Rudranath temple to Shiva above the confluence, the Chamunda Devi temple beside it overlooking the rivers, ghat steps to the junction, and the bridges across both rivers; since 2013 the junction's banks carry new boulder lines in place of the older riverside structures and the Narad Shila.",
+  "significance": "Fourth of the Panch Prayag - the order the panch-prayag circuit carries and the opened corpus confirms (Vishnuprayag, Nandaprayag, Karnaprayag, Rudraprayag, Devprayag). Pilgrims bathe at the sangam en route to Badrinath and Kedarnath, some abluting at all five prayags on the road. The town gates the Mandakini valley to Kedarnath; Koteshwar Mahadev's cave temple lies a few kilometres downstream and Agastyamuni upstream - name-checks only, no separate records.",
+  "ritualsNote": "The snan at the junction of the two rivers is the core act, with sandhya aarti at the sangam and shraddha customary; the ghat depends on river level, and the post-2013 channel has shifted.",
+  "variants": "The confluence identity and order are confirmed across the corpus and the circuit file (Vishnuprayag-Nandaprayag-Karnaprayag-Rudraprayag-Devprayag). Name variants: Rudraprayag / Rudra Prayag / Rudrprayag (Atkinson's spelling). The Rishikesh distance varies trivially (140 against 141 km); the elevation figures conflict (690 against 895 m) and none is asserted; GMVN's 'Mandakani' spelling is not copied. The district's 1997 formation and the town's headquarters status were not verifiable in opened sources and are not asserted - the record says only 'its namesake district'. The Chamunda deity rests on the town account (a lead) and is carried with that basis in the deities field. The Parvati-penance telling stays traditional and unreferenced beyond the corpus. Jim Corbett's Rudraprayag man-eating leopard (1918-26) is lead-only and not added - famous as it is, it belongs to the hunting literature, not the tirtha's opened layer. Failed fetches (honest list): an Incredible India rudraprayag path (404), rudraprayag.nic.in and its tourist-place page (transport errors); uttarakhandtourism.gov.in not attempted per the standing JS-shell caution; the BKTC Rudra Prayag page is known dead. The gazetteer's OCR carries no Rudraprayag village entry and no Koteshwar, Chamunda or Rudranath temple entries - only the river-mouth and road passages, disclosed."
+}

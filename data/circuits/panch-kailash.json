@@ -1,0 +1,87 @@
+{
+  "id": "panch-kailash",
+  "slug": "panch-kailash",
+  "name": "Panch Kailash",
+  "altNames": [
+    "Five Kailash Peaks"
+  ],
+  "traditions": [
+    "shaiva"
+  ],
+  "kind": "traditional",
+  "ordered": false,
+  "description": "Five high-Himalayan sacred peaks revered as abodes of Shiva across Tibet, Uttarakhand and Himachal Pradesh: Mount Kailash, Adi Kailash, Manimahesh Kailash, Shrikhand Mahadev and Kinnaur Kailash.",
+  "members": [
+    {
+      "siteSlug": "kailash-mansarovar",
+      "role": "standard",
+      "note": "Mount Kailash and Lake Manasarovar in Tibet Autonomous Region."
+    },
+    {
+      "siteSlug": "adi-kailash",
+      "role": "standard",
+      "note": "Adi Kailash (Chhota Kailash) with Parvati Sarovar and Gauri Kund in Pithoragarh district, Uttarakhand."
+    },
+    {
+      "siteSlug": "manimahesh-kailash",
+      "role": "standard",
+      "note": "Manimahesh Kailash and glacial lake above Bharmour in Chamba district, Himachal Pradesh."
+    },
+    {
+      "siteSlug": "shrikhand-mahadev",
+      "role": "standard",
+      "note": "High rock-pillar Shiva pilgrimage above Nirmand in Kullu district, Himachal Pradesh."
+    },
+    {
+      "siteSlug": "kinnaur-kailash",
+      "role": "standard",
+      "note": "Kinner / Kinnaur Kailash rock monolith above Kalpa in Kinnaur district, Himachal Pradesh."
+    }
+  ],
+  "countInTradition": 5,
+  "variantsNote": "Unlike the Puranic Panch Kedar or Panch Prayag of Garhwal, the five-peak Panch Kailash grouping crystallized in modern pilgrimage and trekking usage rather than a single ancient Sanskrit list. While these five peaks are the standard roster today, accounts differ in how they rank the peaks after Tibetan Kailash (variously placing Adi Kailash, Kinnaur Kailash or Manimahesh second), and mountaineering geography also notes a separate 'Sri Kailash' peak near Gangotri in Garhwal that is not part of this pilgrimage set.",
+  "sources": [
+    {
+      "title": "Mount Kailash",
+      "url": "https://pithoragarh.nic.in/mount-kailash/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Pithoragarh District, Government of Uttarakhand"
+    },
+    {
+      "title": "Adi Kailash",
+      "url": "https://pithoragarh.nic.in/tourist-place/adi-kailash/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Pithoragarh District, Government of Uttarakhand"
+    },
+    {
+      "title": "Manimahesh Yatra",
+      "url": "https://hpchamba.nic.in/manimahesh-yatra/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Chamba District, Government of Himachal Pradesh"
+    },
+    {
+      "title": "Shrikhand Mahadev Yatra Portal",
+      "url": "https://shrikhandyatra.hp.gov.in/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Shrikhand Mahadev Yatra Trust & Kullu District Administration"
+    },
+    {
+      "title": "Kinnaur Kailash Yatra — Official Public Notice",
+      "url": "https://hpkinnaur.nic.in/kinnaur-kailash-yatra-2026-important-public-notice/",
+      "type": "official",
+      "accessed": "2026-12-05",
+      "publisher": "Kinnaur District, Government of Himachal Pradesh"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified against opened official district and yatra portals for all five peaks — Pithoragarh District (Mount Kailash and Adi Kailash), Chamba District (Manimahesh Yatra), Kullu/Shrikhand Mahadev Yatra Trust, and Kinnaur District (Kinnaur Kailash Yatra) — alongside all five verified member records. Stated transparently in history and variantsNote that the five-peak Panch Kailash synthesis is modern pilgrimage/trekking usage rather than a single classical Puranic verse.",
+    "lastChecked": "2026-12-05"
+  },
+  "history": "Mount Kailash beside Lake Manasarovar on the Tibetan Plateau has stood for over two millennia as a shared cosmological axis for Hindu, Buddhist, Jain and Bon traditions, while across the Western Himalaya of Kumaon and Himachal Pradesh distinct regional communities independently venerated towering rock pinnacles and glacial lakes as local manifestations of Shiva's mountain seat — Adi Kailash (Chhota Kailash) above Jolingkong in Pithoragarh, Manimahesh Kailash above Manimahesh Lake in Chamba's Budhil valley, the rock spire of Shrikhand Mahadev above Nirmand in Kullu, and the monolithic pillar of Kinnaur (Kinner) Kailash above the Sutlej valley. In contemporary Indian pilgrimage and high-altitude trekking literature, these five peaks were brought together as the 'Panch Kailash' yatra.",
+  "significance": "None of the sacred summits themselves is climbed in devotional practice; instead, pilgrims undertake arduous summer or monsoon foot yatras — governed by Ministry of External Affairs or district yatra boards — to perform circumambulation (kora/parikrama), bathe at glacial lakes such as Manasarovar, Parvati Sarovar and Manimahesh, or offer darshan below natural rock shivalingas."
+}

@@ -1,0 +1,120 @@
+{
+  "id": "arasavalli-sun-temple",
+  "slug": "arasavalli-sun-temple",
+  "name": "Arasavalli Sun Temple",
+  "altNames": [
+    "Arasavalli Suryanarayana Temple",
+    "Arasavilli Sun Temple",
+    "Sri Suryanarayana Swamy Temple, Arasavalli",
+    "Arasavilli Sri Surya Narayana Swamy Devalayam"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "saura"
+  ],
+  "deities": [
+    "Surya"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Temple-specific coordinate publication, https://en.wikipedia.org/wiki/Arasavalli_Sun_Temple : 18.287929,83.913635",
+      "Original entrance-gopuram photograph by Rahmanuddin, 19 February 2017, https://commons.wikimedia.org/wiki/File:Arasavilli_Sri_Suryanarayana_Swamy_temple_entrance_gopuram.jpg : 18.288057,83.913818 with matching GPS EXIF"
+    ],
+    "state": "Andhra Pradesh",
+    "city": "Arasavalli",
+    "district": "Srikakulam",
+    "lat": 18.28793,
+    "lng": 83.91364,
+    "note": "Temple-site reference corroborated by original photographic GPS about 24 metres away. It is not a surveyed sanctum position; street entrance arches farther north are separate approach landmarks."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Arasavalli's Suryanarayana Swamy temple in Srikakulam, Andhra Pradesh, is a living shrine dedicated to Surya. Ratha Saptami is its principal festival, and morning sunlight reaching the deity in March and October is a documented feature of its orientation.",
+  "legend": [
+    {
+      "text": "The district administration attributes to the Padma Purana the tradition that Kashyapa installed Surya's image for human welfare. This is a scriptural association as transmitted by the district account, rather than a directly established foundation date.",
+      "attributedTo": "Padma Purana tradition as recorded by Srikakulam district administration"
+    },
+    {
+      "text": "A separate temple-origin story tells of Indra attempting to enter Shiva's presence at an unsuitable time and being struck back by Nandi. The district account connects Indra with the foundation of the Sun shrine. Indra the deity in this narrative should not be confused with a historical ruler named Devendra Varma.",
+      "attributedTo": "Sthalapurana recorded by Srikakulam district administration"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early Ganga association",
+        "text": "Astronomers N. Kameswara Rao and Priya Thakur describe Arasavalli as probably originating under early Ganga rulers. Their discussion also distinguishes the rebuilt structure's solar alignment from an exact equinox alignment. This supports a qualified dynastic association, not a proven construction year or identification of the surviving fabric with one original patron.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      }
+    ],
+    "notes": "The commonly repeated seventh-century foundation and precise 1778 rebuilding date have not been independently established from an opened inscription edition or conservation report in this review. They are not asserted as settled building chronology."
+  },
+  "festivals": [
+    "Ratha Saptami (Magha Saptami / Surya Jayanti)"
+  ],
+  "visiting": {
+    "howToReach": "The shrine is reached by local road from Srikakulam. Srikakulam Road railway station serves the region, while Visakhapatnam is an air gateway. The district's page gives differing local distance estimates, so use a current route service and confirm the final approach locally.",
+    "officialUrl": "https://srikakulam.ap.gov.in/tourist-place/arasavilli/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arasavilli: temple and visiting guidance",
+      "url": "https://srikakulam.ap.gov.in/tourist-place/arasavilli/",
+      "type": "official",
+      "publisher": "Srikakulam District Administration, Government of Andhra Pradesh",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Ratha Saptami: Festival of Sun God, Arasavalli",
+      "url": "https://srikakulam.ap.gov.in/festival/ratha-saptami-festival-of-sun-god-arasavalli-srikakulam/",
+      "type": "official",
+      "publisher": "Srikakulam District Administration, Government of Andhra Pradesh",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Aspects of Observational Astronomy in India: The Vidyasankara Temple at Sringeri (2011), introduction p.136",
+      "url": "https://adsabs.harvard.edu/pdf/2011JAHH...14..136R",
+      "type": "primary",
+      "publisher": "N. Kameswara Rao and Priya Thakur, Journal of Astronomical History and Heritage 14(2)",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Devotees throng Arasavalli temple to witness sun's rays light up deity, 3 October 2018",
+      "url": "https://timesofindia.indiatimes.com/city/visakhapatnam/devotees-throng-arasavalli-temple-to-witness-suns-rays-light-up-deity/articleshow/66045908.cms",
+      "type": "secondary",
+      "publisher": "The Times of India",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Arasavilli Sri Suryanarayana Swamy temple entrance gopuram: original GPS photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Arasavilli_Sri_Suryanarayana_Swamy_temple_entrance_gopuram.jpg",
+      "type": "primary",
+      "publisher": "Rahmanuddin, Wikimedia Commons",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Arasavalli Sun Temple: coordinate and source leads",
+      "url": "https://en.wikipedia.org/wiki/Arasavalli_Sun_Temple",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Checked district identity/festival accounts against independent scholarly astronomy and reported solar observations. Corrected equinox implication to March/October; separated deity Indra from ruler Devendra Varma. Omitted unsupported unique-only-two-temples, health-effect, closed-gate and craftsman claims, precise founding/rebuilding dates. Temple-site coordinate publication agrees within about 24 m with independent original photograph GPS; exact does not mean surveyed entrance or sanctum. Photographic altitude/time anomalies do not support elevation claims and none are adopted. INTACH inventory and AP brochure full opens failed. Legacy temple-domain history page returned unrelated gambling content, so not used as authority or visitor destination; district official URL used. Evidence: research/five-sites-abhayapradhan-to-aravindalochana-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "architecture": "The temple's orientation allows seasonal morning sunlight to enter the sanctuary and illuminate the deity. Rao and Thakur explain that the rebuilt arrangement is offset from the equinox dates. A photographed entrance gopuram independently documents the temple setting; the evidence does not justify assigning every visible structure to an early dynasty.",
+  "significance": "Surya is worshipped here as Suryanarayana Swamy. The district identifies Ratha Saptami, also called Surya Jayanti, as the shrine's foremost festival. Devotional meanings of light, wellbeing and renewal belong to religious practice; they should not be presented as medical effects established by the temple's orientation.",
+  "ritualsNote": "Reports document sunlight reaching the deity in March and October, including an observed event reported in October 2018. Visibility depends on conditions, and a fixed duration or annual viewing time is not guaranteed. Confirm current arrangements before planning a visit around the sunlight event or a festival.",
+  "rebuilding": "The scholarly astronomy account explicitly refers to a rebuilt structure. A detailed sequence of repairs and the dating of individual parts remain to be established from historical or conservation records."
+}

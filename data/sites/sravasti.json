@@ -1,0 +1,161 @@
+{
+  "id": "sravasti",
+  "slug": "sravasti",
+  "name": "Sravasti",
+  "altNames": [
+    "Savatthi",
+    "Shravasti",
+    "Sahet-Mahet"
+  ],
+  "kind": "site",
+  "traditions": [
+    "buddhist",
+    "jain"
+  ],
+  "deities": [
+    "Buddha",
+    "Sambhavanatha (third Jain Tirthankara, born here per the Jain tradition)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 2254893130 'Gandha Kuti' (religion=buddhist) inside the mapped 'Jetavane' park way 215248873: 27.50949, 82.03950 - the adopted pin, the perfumed-chamber shrine at the Jetavana (Sahet) core",
+      "The encyclopaedic infobox value 27.517083, 82.050611 - about 1.39 km north-east, reading as the Mahet city area (a different component of the same complex), disclosed as such",
+      "The district's own Kacchi Kuti page coordinate 27.515997, 82.047514 - about 1.07 km north-east, another Mahet component (the official witness, at complex scale)"
+    ],
+    "state": "Uttar Pradesh",
+    "city": "Sahet-Mahet",
+    "district": "Shravasti",
+    "lat": 27.50949,
+    "lng": 82.0395,
+    "note": "Approximate, the sankisa archaeological-site discipline: the pin anchors the PILGRIMAGE CORE of a site-record covering the whole Sahet-Mahet complex - the mapped Gandha-kuti node at Jetavana's heart, beside the mapped stupa and the Nava Jetavana Vihara - while the witnesses mark DIFFERENT COMPONENTS of the same complex 1.0-1.4 km away (the Mahet city area, the Kacchi Kuti); the component-scatter basis is disclosed rather than adjudicated. An area class would also be defensible for a site of this scope; the core-anchor is preferred so the pin means something to a pilgrim. NEW PIN: the record previously carried none ('unverified'). Separations a validation script asserts: the nearest atlas record, sankisa, is about 274 km away - trivially beyond every band - and >100 m from every other record."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Sravasti - Pali Savatthi, the twin mounds of Sahet and Mahet in Shravasti district, Uttar Pradesh, by the seasonal Rapti - was Kosala's capital and the city of the Buddha's longest stays: tradition counts twenty-five rains retreats here, with 871 suttas of the four Nikayas remembered as set in the city. Anathapindika's Jetavana lay beside the walls; Sahet keeps the excavated monasteries, the Gandha-kuti shrine and the Anandabodhi tree, while Mahet holds the great city rampart and Angulimala's stupa. Jain memory runs equally deep: Sambhavanatha, the third Tirthankara, was born here, his Shobhnath temple still standing under ASI care; Mahavira himself kept a retreat in the city.",
+  "legend": [
+    {
+      "text": "The Buddha rose into the air at Sravasti, emitting water and fire from his body and multiplying his forms - the Twin Miracle, remembered with the Great Miracle as the 'Sravasti miracles' and carved on stupas for centuries. The canon's own counterpoint is carried beside the telling: in the Kevatta Sutta the Buddha calls himself 'horrified, humiliated, and disgusted' with the display of psychic miracles - the tradition holding both.",
+      "attributedTo": "Buddhist tradition (as cited in the scholarly references of the opened accounts); the canonical counterpoint opened directly at AccessToInsight - though its setting is Nalanda, disclosed, its doctrine is the frame the miracle-stories stand against"
+    },
+    {
+      "text": "The highwayman Angulimala - the finger-garlanded one - was converted by the Buddha here, and his stupa is identified with the terraced Pakki Kuti of Mahet, per the district's own pages and the pilgrims Faxian and Xuanzang before Cunningham.",
+      "attributedTo": "Buddhist tradition; the identification per the district administration's official page and the Chinese pilgrims' accounts as carried in the archaeological record"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Buddha's age (tradition)",
+        "text": "Twenty-five rains retreats; 871 suttas of the four Nikayas remembered here; Anathapindika's offering of the Jetavana grove and residences; the Twin Miracle; Angulimala's conversion. The famed gold-that-covered-the-ground telling of the grove's purchase appears in NO opened source and is not carried until the commentary layer is opened.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "3rd century BCE to 12th century CE",
+        "text": "The great earthen rampart of Mahet (about 5.2 km around, of about the third century BCE); the Kushana-period Pakki Kuti; monastery building through the Guptas; the city burnt and abandoned after the twelfth century. The Japanese excavations of 1986-96 found occupation layers from the eighth century BCE over some 160 hectares.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "era": "1863-1996: the excavations",
+        "text": "Cunningham identified the ruins with Sravasti in 1863 and dug in 1876; Vogel's more thorough excavations of 1908 confirmed the identification; Marshall and Sahni (1910), Sinha (1959) and Aboshi's Japanese team (1986-96) followed.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "The modern revival",
+        "text": "Monasteries of Thailand, Sri Lanka, Myanmar, Tibet, China and South Korea now stand at the ASI-protected core; the Jain Shobhnath temple was restored over 1975-87.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "By road from Gonda (50 km, the nearest rail hub) or Balrampur; Lucknow's airport about 170 km; the NH-730/927/330 routes.",
+    "officialUrl": "https://shravasti.nic.in/tourist-places/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shravasti",
+      "url": "https://en.wikipedia.org/wiki/Shravasti",
+      "type": "lead",
+      "accessed": "2026-11-15",
+      "publisher": "Wikipedia (re-opened as the substantive frame: the twenty-five varshas and 871-sutta figures, the Jetavana gift, the miracles, the full excavation sequence with its dated digs, the Jain layer with the Sambhavanatha birth and Mahavira's tenth retreat, the Shobhnath ASI care and 1975-87 restoration)"
+    },
+    {
+      "title": "Tourist Places (District Shravasti)",
+      "url": "https://shravasti.nic.in/tourist-places/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "District Administration, Shravasti, Government of Uttar Pradesh (opened live: the Mahet mounds inventory with the Kacchi Kuti coordinate - the official witness at complex scale)"
+    },
+    {
+      "title": "Pakki Kuti (District Shravasti)",
+      "url": "https://shravasti.nic.in/tourist-place/pakki-kuti/",
+      "type": "official",
+      "accessed": "2026-11-15",
+      "publisher": "District Administration, Shravasti (opened live: the Angulimala-stupa identification, the Kushana dating, the access)"
+    },
+    {
+      "title": "OpenStreetMap map extract: the Sahet-Mahet complex",
+      "url": "https://www.openstreetmap.org/api/0.6/map?bbox=82.005,27.495,82.045,27.525",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped Jetavana: the 'Jetavane' park way, the Gandha Kuti node, the 'Savatthi (ancient)' way, the stupas and viharas - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Sravasti",
+      "url": "https://photon.komoot.io/api/?q=Sravasti&limit=5",
+      "type": "secondary",
+      "accessed": "2026-11-15",
+      "publisher": "Komoot/OSM (the village node and the Myanmar Monastery node - the settlement corroboration)"
+    },
+    {
+      "title": "Kevatta Sutta (DN 11)",
+      "url": "https://www.accesstoinsight.org/tipitaka/dn/dn.11.0.than.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "AccessToInsight, Thanissaro Bhikkhu's translation (the canonical primary opened for the miracle-doctrine frame - with its Nalanda setting disclosed, not claimed for Sravasti)"
+    },
+    {
+      "title": "Itivuttaka 1-27",
+      "url": "https://www.accesstoinsight.org/tipitaka/kn/iti/iti.1.001-027.than.html",
+      "type": "primary",
+      "accessed": "2026-11-15",
+      "publisher": "AccessToInsight (opened for the Savatthi siting-formula - the abridgement has cut it out of this translation; the recorded negative, honestly carried)"
+    },
+    {
+      "title": "Shravasti",
+      "url": "https://www.britannica.com/place/Shravasti",
+      "type": "secondary",
+      "accessed": "2026-09-30",
+      "publisher": "Encyclopaedia Britannica (retained from the seed, not re-opened - disclosed; the Kosala-capital and Jetavana framing of the seed's first period)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's stated needs close: the official layer (two district pages opened live - the Mahet inventory and the Pakki Kuti identification), the coordinate grounding (a NEW pin on the mapped Gandha-kuti node of Jetavana, the sankisa discipline with the component-scatter basis disclosed), and the Jain layer carried with its lead-section sourcing disclosed (the record's second tradition honoured with evidence rather than assertion). The Buddha-age layer stays traditional with the miracle-doctrine counterpoint opened from the canon itself; the excavation sequence dated; the gold-purchase telling honestly declined. The eight-great-places membership carried per the circuit's own wording; the sankisa separation trivially held.",
+    "lastChecked": "2026-11-15"
+  },
+  "architecture": "Sahet: the monastery courts and stupas of Jetavana around the Gandha-kuti - the perfumed-chamber shrine - and the Anandabodhi tree, inside a fenced park. Mahet: the great rampart, the terraced Pakki Kuti (Angulimala's stupa by the official identification, Prasenajit's Hall of Law by the rival one - carried unreconciled), and the Kacchi Kuti. Between the two: the Shobhnath temple of the Jain layer and the national viharas.",
+  "significance": "One of the Eight Great Places of Buddhist tradition - this atlas's circuit wording: 'together with Sravasti, Rajgir, Vaishali and Sankisa, eight places where Buddhist tradition locates great events' - and the Buddha's principal residence-town; a parallel Jain tirtha of deep memory, the Sambhavanatha birthplace.",
+  "ritualsNote": "Chanting at the Gandha-kuti and the Anandabodhi; Jain worship at the Shobhnath temple; a Vipassana centre serves the pilgrims.",
+  "variants": "THE RESIDENCES FIGURE IS VERIFIED as the tradition's own ('twenty-five varshas'), with the 871-sutta count carried via the scholarly reference the lead cites. THE GOLD-COVERING TELLING IS DECLINED - it appears in no opened source and is not carried until the Dhammapada commentary layer is opened (recorded so it is not silently reintroduced). 'Puvvarasala' and Visakha's 'Maddening palace', in the seed's context, were found nowhere - dropped. THE JAIN LAYER IS CARRIED WITH ITS SOURCING DISCLOSED: no independent Jain source was opened; the Sambhavanatha birth, the Chandraprabha (eighth Tirthankara) association, Mahavira's tenth retreat, and the Shobhnath restoration rest on the lead's Jain section (citing Law 1935 and the Paumachariyam) - probable, not certain. The Pakki Kuti's dual identification (Angulimala's stupa against Prasenajit's Hall of Law) is carried unreconciled, per the district's own pages and the rival readings. Name variants: Sravasti/Savatthi/Shravasti/Sahet-Mahet (Saheth-Maheth); the Jain names Chandrapuri and Kunalnagari. Cunningham's identification is 1863 (the record's '1860s' stood correct). The Kevatta Sutta's setting is Nalanda, not Sravasti - the doctrine opened as the frame with its setting disclosed, never claimed. Failed fetches (honest list): two palikanon pages (404s), a UP-tourism Buddhist-circuit URL (404), and a shrine-town portal (empty/transport)."
+}

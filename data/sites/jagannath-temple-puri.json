@@ -1,0 +1,137 @@
+{
+  "id": "jagannath-temple-puri",
+  "slug": "jagannath-temple-puri",
+  "name": "Jagannath Temple, Puri",
+  "altNames": [
+    "Shri Mandir",
+    "Jagannath Dham"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Jagannath",
+    "Balabhadra",
+    "Subhadra"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "Wikipedia infobox (19°48′17″N 85°49′6″E)",
+      "Mapcarta, OpenStreetMap-derived feature (19.80477, 85.81808)"
+    ],
+    "state": "Odisha",
+    "city": "Puri",
+    "district": "Puri",
+    "lat": 19.8048,
+    "lng": 85.8181
+  },
+  "outsideIndia": false,
+  "tier": "A",
+  "contentState": "published",
+  "summary": "The Shri Jagannath Temple at Puri on Odisha's coast is the seat of Jagannath, worshipped with his brother Balabhadra and sister Subhadra, and is counted among the four Char Dham pilgrimage sites. Government sources ascribe the present Kalinga-style temple to the Eastern Ganga king Anantavarman Chodaganga Deva in the 12th century.",
+  "legend": [
+    {
+      "text": "Local Odia tradition tells of King Indradyumna of Avanti, who performed penance and searched for a sacred log from which the deity was to be carved. In this telling the images of Jagannath and his siblings were fashioned from that wood and installed with divine assistance, which is why the deities are made of timber rather than stone or metal.",
+      "attributedTo": "Local Odia tradition, as recounted in published accounts of the temple"
+    },
+    {
+      "text": "The presiding trio is worshipped in the sacred realm known as Purushottama Kshetra, a name the Puri district administration uses for the town in its own description of the temple.",
+      "attributedTo": "Puri district administration, Government of Odisha"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Before the 12th century",
+        "text": "Literary evidence indicates that the site held religious importance before the present temple was raised, although the form of any earlier shrine is not established by the sources consulted.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "12th century",
+        "text": "The Odisha government's tourism page states that the temple was built by the Eastern Ganga king Anantavarman Chodaganga Deva, dating it to the 12th century. Published accounts place the work roughly between 1112 and 1150 CE and add that later rulers completed the surrounding structures. Anangabhima III, who reigned in the early 13th century, is remembered for dedicating his kingdom to Jagannath.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "era": "15th to 16th centuries",
+        "text": "Under the Gajapati kings, including Kapilendra Deva, the temple became an institution supported by the state. The temple administration's own history records an Afghan desecration in 1568 and that in 1575 the ruler of Khurda, Rama Chandra Deva, reinstalled the deities.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "era": "18th to 19th centuries",
+        "text": "According to the administration, Rama Chandra Deva was proclaimed Superintendent of the temple and the Rajas of Khurda continued as hereditary superintendents; the province passed to the Marathas under a treaty of 1751, and the East India Company took over management in 1803 while reappointing the Raja of Khurda as manager.",
+        "confidence": "probable",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Snana Yatra, the ritual bathing of the deities",
+    "Rath Yatra and Bahuda Yatra, the chariot festival in Ashadha (June to July) and the return journey",
+    "Netrotsava and other observances listed by the district administration",
+    "Sayan Ekadashi, Chitalagi Amavasya, Krishna Janmashtami and Dussehra",
+    "Nabakalebara, the periodic renewal of the wooden images"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the cooler season. The Rath Yatra in June or July draws very large crowds and needs advance planning.",
+    "closedSeason": "The temple remains open through the year, though the deities' public viewing is restricted for a period after Snana Yatra.",
+    "howToReach": "Puri is a major railway junction with direct services to many cities. The nearest airport is at Bhubaneswar, about 60 km away, with regular road connections.",
+    "officialUrl": "https://www.shreejagannatha.in/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shree Jagannath Temple - Puri (Government of Odisha)",
+      "url": "https://puri.odisha.gov.in/en/tourism/tourist-places/shree-jagannath-temple",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Puri District Administration, Government of Odisha"
+    },
+    {
+      "title": "Management - Shree Jagannatha Temple (temple administration)",
+      "url": "https://www.shreejagannatha.in/about-shree-jagannath-temple-administration/",
+      "type": "official",
+      "accessed": "2026-09-30",
+      "publisher": "Shree Jagannatha Temple Administration, Puri"
+    },
+    {
+      "title": "Jagannath Temple, Puri",
+      "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Jagannath Temple (map feature)",
+      "url": "https://mapcarta.com/36697330",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Mapcarta"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Two official sources opened (Odisha district tourism page and the temple administration site) plus a lead. Coordinates: Wikipedia infobox and an OpenStreetMap-derived Mapcarta feature agree within about 20 m. Points where sources differ: the Act is given as 1954 or 1955. Entry rules and the 2024 corridor date rest on a lead source only and are worded generally. Tier stays A. Audit 2026-09-30: corrected history text, since the temple administration itself gives 1568 for the desecration; administration and government pages re-opened and match; gates, Aruna Stambha, Gajapati and 1112-1150 details re-checked against the Wikipedia lead only. EXACT-DATA PASS 2026-10-04 (agent 4A-2): Removed altName \"Purushottama Kshetra\": it names the town/region of Puri (Utkala Khanda of the Skanda Purana), not the temple. Official body: Shree Jagannath Temple Administration, Puri (SJTA site opened). Coordinates 19.8047 N 85.8183 E match Wikipedia; Char Dham (east) confirmed.",
+    "lastChecked": "2026-10-04"
+  },
+  "architecture": "The Odisha government describes the main temple as Kalinga architecture rising about 65 metres on a raised platform, and the sanctum tower is the dominant landmark of the town. The deities sit on the jewelled pedestal known as the Ratna Simhasana. The complex is enclosed by an outer wall called the Meghanada Pacheri and is entered through four gates named for a lion, an elephant, a tiger and a horse, of which the Lion Gate on the east is the principal approach. A sixteen-sided pillar, the Aruna Stambha, stands before it; published accounts say it was brought from the Sun Temple at Konark.",
+  "rebuilding": "The images themselves are renewed. In the ceremony called Nabakalebara, performed at long and irregular intervals, new wooden images are made to replace the old ones. Administration passed to a statutory committee under the Shri Jagannatha Temple Act, enacted in the mid-1950s (the temple's website gives 1954 and 1955 for different stages) and in force from 1960; the Gajapati Maharaja of Puri chairs the committee. The Shree Mandir Parikrama, a wide pedestrian corridor around the temple, was opened in January 2024 according to published accounts.",
+  "significance": "Puri is one of the four Char Dham sites, the eastern seat in the scheme traditionally attributed to Adi Shankara. Jagannath worship is a distinctive expression of Vaishnava devotion, and the temple's kitchen, which prepares food offerings that are entirely vegetarian, is among the best known in India.",
+  "ritualsNote": "Daily worship includes a sequence of food offerings prepared in the temple kitchen. Entry into the temple is governed by long-standing custom and by the temple committee's rules, which have been discussed publicly; visitors should check the current arrangements before travelling.",
+  "variants": "Published accounts differ on the enactment year of the temple Act; the temple administration gives 1954 and 1955 for different stages and 27 December 1960 as the date it came into force. The administration dates the Afghan desecration to 1568 and the reinstallation to 1575."
+}

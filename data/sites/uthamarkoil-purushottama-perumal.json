@@ -1,0 +1,157 @@
+{
+  "id": "uthamarkoil-purushottama-perumal",
+  "slug": "uthamarkoil-purushottama-perumal",
+  "name": "Purushottama Perumal Temple, Uthamarkoil",
+  "altNames": [
+    "Thirukkarambanur",
+    "Thirukkarambanoor",
+    "Uttamar Koil",
+    "Kadambanur",
+    "Kadhambavanam",
+    "Pichandar Koil",
+    "Bhikshandar Koil"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Purushottama Perumal (Vishnu, reclining, east-facing)",
+    "Poornavalli Thayar (Lakshmi)",
+    "Shiva as Bhikshandar (the west-facing linga shrine behind the Perumal sanctum)",
+    "Brahma with Gnana Saraswathi (depicted without veena, holding palm leaves and japa mala)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap way 472037533 'Uttamar Koil / Bhikshanaathar Koil' (building=temple, tagged to both vaishnavism and shaivism - the trinity complex in the map data itself): centroid 10.877147, 78.703114 - the adopted pin",
+      "The lead article's infobox coordinate 10.877161, 78.703141 - about 4 m away",
+      "TN Temples Project field pin 10.877249, 78.703293 - about 25 m away, inside the mapped footprint"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Uthamarkoil",
+    "district": "Tiruchirappalli",
+    "note": "Exact: the mapped temple footprint with two witnesses 4 m and 25 m away; the OSM feature's pincode tag (621216) matches Dinamalar's printed address, corroborating the identification. The record's previous pin (the TNTP value) moves about 23 m onto the feature centroid - a confirmation. GEOGRAPHY CORRECTED: the temple is NOT at ancient Uraiyur - it stands in Uthamarkoil village, Manachanallur taluk, on Trichy's northern edge; the early-Chola-capital Uraiyur (Woraiyur) is a separate locality about 6.4 km south-west with its own Divya Desams (the verified uraiyur-azhagiya-manavala sibling), and the Chola-capital history belongs there, not here. Separations a validation script asserts: about 2,145 m from the srirangam-ranganathaswamy pin (10.8628, 78.6899) and about 6,436 m from the uraiyur-azhagiya-manavala pin - both beyond the 500 m band.",
+    "lat": 10.87715,
+    "lng": 78.70311
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Purushottama Perumal temple at Uthamarkoil, on Tiruchirappalli's northern outskirts in Manachanallur taluk, is the Divya Desam of Thirukkarambanur (order 3 in this atlas's divya-desams circuit) - celebrated as a rare temple of the Hindu trinity: Vishnu as Purushottama Perumal with Poornavalli Thayar, Shiva as Bhikshandar, and Brahma with Saraswati, each in their own shrine, all three gracing the devotee, in the temple's phrase, 'with their respective consorts'. Thirumangai Alvar names its deity in a single verse of the Periya Thirumozhi.",
+  "legend": [
+    {
+      "text": "Shiva, cursed after plucking Brahma's fifth head, wandered as the begging Bhikshandar with a bowl that could never be filled. Here Lakshmi filled it, and the overflow quenched his hunger - winning her the name Poornavalli, 'she who fulfils'.",
+      "attributedTo": "The sthala puranam, as told by Dinamalar and the TN Temples Project"
+    },
+    {
+      "text": "To test Brahma, Vishnu hid himself as a kadamba tree; Brahma found him and worshipped, and was granted a shrine here. The place was a kadamba forest - Kadhambavanam, the historical name.",
+      "attributedTo": "The TN Temples Project and Dinamalar"
+    },
+    {
+      "text": "The temple is traditionally credited to king Janaka, the father of Sita, and Dasaratha is also said to have prayed here for children.",
+      "attributedTo": "The TN Temples Project, also carried in the lead article"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "The Alvar corpus",
+        "text": "Thirumangai Alvar names the deity exactly once: Periya Thirumozhi 5.6.1 (pasuram 1399) hails 'the Uthaman of Karambanur' - inside the Srirangam decad 5.6, every verse of which closes on Ranganatha. There is NO dedicated Karambanur decad: the complete Periya Thirumozhi and Thirumangai's remaining works were searched and yield no other occurrence of any name form. The lead article contradicts itself ('ten hymns' against 'one pasuram') - the e-text supports one pasuram.",
+        "confidence": "certain",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "era": "Late 8th century (reported)",
+        "text": "The temple is reported built by the medieval Cholas with later additions by Vijayanagara rulers and the Madurai Nayaks - a dating that rests on one published-account family (the field account, repeated near-verbatim by the lead article) with no inscription consulted; carried as probable with that basis.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          5
+        ]
+      },
+      {
+        "era": "1751",
+        "text": "During the Anglo-French war the temple is said to have served troops as an infantry position, reportedly without damage (per the lead account alone).",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The float festival for Perumal in Chithirai (April-May) and for Shiva in Vaikasi (May-June)",
+    "Karthikai (November-December), with the Chokkapanai burnt in three directions for the three Lords",
+    "Theerthavari in the Kollidam river - Thai Poosam for Shiva, Masi Magam for Vishnu"
+  ],
+  "visiting": {
+    "howToReach": "About 5 km from Tiruchirappalli on the Salem/Namakkal road - alight at the Pichandarkovil stop; the Uttamar Kovil railway station adjoins the village and Srirangam is roughly 2 km away."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Purushottama Perumal, Uttamar Koil, Tiruchirappalli",
+      "url": "https://tntemplesproject.in/2018/12/23/purushottama-perumal-uttamar-koil-tiruchirappalli/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (promoted from the seed's lead type: a substantive field account - the trinity arrangement with Bhikshandar behind the sanctum, the kadamba legend, the Janaka credit, the reported datings, the seven-guru list, the field pin)"
+    },
+    {
+      "title": "Sri Uthamar temple (Dinamalar page 169)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=169",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the three-Lords-with-consorts statement, the Poornavalli etymology, the Kadhambavanam historical name, the Pichandar Kovil alias, the festivals and offerings, the timings, the Manachanallur address)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; pasuram 1399 / PT 5.6.1 read in the Tamil - 'Karambanur Uthaman' inside the Srirangam decad, the single occurrence)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check: no Karambanur name form through the rest of the work)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (Thirumangai's remaining works)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the negative check continued: no occurrence)"
+    },
+    {
+      "title": "Uthamar Kovil",
+      "url": "https://en.wikipedia.org/wiki/Uthamar_Kovil",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the coordinate witness 4 m from the mapped feature; the trinity framing and the two-trinity-temples claim; the one-pasuram statement its own other section contradicts; the 1751 war use; the Garhwal-style patronage datings it cites from studies not opened here)"
+    },
+    {
+      "title": "OpenStreetMap way 472037533: Uttamar Koil / Bhikshanaathar Koil",
+      "url": "https://www.openstreetmap.org/api/0.6/way/472037533",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped trinity-temple footprint - tagged to both vaishnavism and shaivism, with the pincode matching Dinamalar's address)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The four-lead stub is grounded in three opened corpus files settling the Alvar evidence with the single-pasuram finding (and the no-decad negative checks across the whole of Thirumangai's work), plus the TNTP field account promoted to secondary (the trinity arrangement convergent with Dinamalar's three-consorts statement and the dual-tradition OSM tagging), and the lead article used only where flagged. The seed's coordinate gap (one source only) closes with the mapped footprint and two witnesses 4 m and 25 m away; the seed's 'taluk not confirmed' note closes with the Manachanallur correction; the Chola-capital history is moved out of this record's scope to the Woraiyur siblings where it belongs. Both sibling bands asserted and held (2,145 m to Srirangam; 6,436 m to the Uraiyur sibling).",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A granite-walled complex housing the shrines of all three gods and their consorts: Vishnu reclining east-facing under the Udyoga vimana (Uthyanga in the lead's caption - the variance recorded), the processional image bearing the Prayoga Chakra; Shiva's linga shrine behind the Perumal sanctum, with Bhikshandar on the sanctum wall and as utsava; Brahma facing south with Gnana Saraswathi. The Kadamba Teertham tank lies outside the gateway, the sthala tree is the kadhali plantain, and worship follows the Vaikhanasa agama.",
+  "significance": "One of only two Chola-Nadu temples housing the trinity together - the other being Thirukkandiyur - and a Sapthaguru sthalam enshrining seven gurus. The divya-desams circuit lists it as member order 3; Thirumangai Alvar's single reference, 'the Uthaman of Karambanur', opens the Srirangam decad. A near-identical name belongs to the Thiruvanpurushothamam record of the Thirunangur cluster - a different temple, never merged with this one.",
+  "ritualsNote": "Special pujas are made to Brahma on Guru Peyarchi; devotees offer curd rice with aathi leaves to Brahma and worship Saraswathi in white for education, and prayers here are sought for child boon and relief from planetary effects.",
+  "variants": "The Alvar count is settled from the e-text: ONE pasuram (PT 5.6.1, running no. 1399), inside the Srirangam decad 5.6 - no dedicated Karambanur decad exists, and the lead article's internal contradiction ('ten hymns' against 'one pasuram') resolves to one; the seed's 'hymns in the Nalayira' is narrowed accordingly. The GEOGRAPHY is corrected: this temple is not at ancient Uraiyur but in Uthamarkoil village, Manachanallur taluk - Woraiyur, the Chola capital, lies 6.4 km south-west with its own records, and its history is not carried here. Name variants: Thirukkarambanur / Kadhambanur / Kadambanur (the historical name Kadhambavanam added); Uthamar / Uttamar Koil; Pichandar / Bichandar / Bhikshandar Koil. The vimana's name varies (Udyoga per Dinamalar against Uthyanga per the lead's caption); the Thayar's name varies (Poornavalli / Pooranavalli, with the seed's 'Purushottama Nayaki' retained as a devotional-list variant only). The 'Uthamar' etymology differs by source (the deity-grades reading, the ideal-marriage 'uthamba' reading, and the 'Karambanur Uthaman' derivation) - all carried attributed. The seed-era 'Kadali Vanam' gloss is unsupported and dropped - the kadhali element is the plantain sthala vriksham, not a historical name. No Kamalavalli or Chandra tradition attaches here (Kamalavalli belongs to the Woraiyur sibling). ASI status and any HR&CE portal were not opened; the late-8th-century dating is published-account level. Not to be merged with the Thiruvanpurushothamam record (the Thirunangur namesake) or the two Woraiyur siblings. Failed fetches: one wrong-path Project Madurai URL (404; the correct path is under /pm_etexts/utf8/)."
+}

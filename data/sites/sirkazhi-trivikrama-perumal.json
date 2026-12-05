@@ -1,0 +1,112 @@
+{
+  "id": "sirkazhi-trivikrama-perumal",
+  "slug": "sirkazhi-trivikrama-perumal",
+  "name": "Trivikrama Perumal Temple, Sirkazhi",
+  "altNames": [
+    "Thirukazhicheerama Vinnagaram",
+    "Thirukkazhichirama Vinnagaram",
+    "Tirukkazhichirama Vinnagaram",
+    "Kazheesirama Vinnagaram",
+    "Sirkali Trivikrama Perumal Temple",
+    "Thiruvikramanarayana Perumal Temple (HR&CE)",
+    "Thadalan Temple",
+    "Patalikavanam",
+    "Seerkazhi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Trivikrama Perumal (Thadalan; HR&CE name Thiruvikramanarayana)",
+    "Lokanayaki Thayar"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "TN Temples Project (temple point)",
+      "GeoNames Sirkazhi town record (about 0.6 km)"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Sirkazhi",
+    "district": "Mayiladuthurai",
+    "note": "Inside Sirkazhi town, a distinct town temple and not part of the Bhramapureeswarar (Sattanathar) complex. No OSM feature exists for this shrine (six query variants tried); the temple-level TN Temples Project point stands, about 7.6 km west of the Thirunagari temple pin.",
+    "lat": 11.24089,
+    "lng": 79.73191
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "The Trivikrama (Thadalan) Perumal temple of Thirukazhicheerama Vinnagaram stands inside Sirkazhi town, the Divya Desam where Thirumangai Alvar sang a full decad to the Lord whose left foot hangs raised in asking.",
+  "legend": [
+    {
+      "text": "The sthala purana tied to the Brahmanda Purana tells of Romaharshana circumambulating on one leg and humbling Brahma's pride, and of Thadalan kept in a husk pot by an old lady of the town, emerging when Thirumangai Alvar sang the Dasavatara during his debate with Sambandar; a further tradition links the temple's Kodandaramar shrine to Rama's Siddhashrama penance of the Tataka episode.",
+      "attributedTo": "Temple tradition as recorded by the TN Temples Project"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Reported age",
+        "text": "The TN Temples Project gives the shrine an age of 500-1000 years with Vaikhanasa worship; no inscription or dated record for this temple was opened, and the '41 Chola inscriptions' of the town's encyclopedic article belong to the Sattainathar temple, not this shrine.",
+        "confidence": "traditional",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "In Sirkazhi town, about 24 km north of Mayiladuthurai and 20 km south of Chidambaram; the town's railhead and bus stand serve it."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Arulmigu Thiruvikramanarayana Perumal Temple, Sirkazhi (HR&CE, TM018076)",
+      "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=18076",
+      "type": "official",
+      "accessed": "2026-11-18",
+      "publisher": "Tamil Nadu HR&CE Department"
+    },
+    {
+      "title": "Nalayira Divya Prabandham pt IV (Periya Thirumozhi 3.4)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-18",
+      "publisher": "Project Madurai"
+    },
+    {
+      "title": "thiru kAzhich-chIrAma viNNagaram (Divya Desam page)",
+      "url": "https://www.acharya.org/dp/dbd/thiru-kAzhich-sIrAma-viNNagaram.html",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "acharya.org"
+    },
+    {
+      "title": "Trivikrama Perumal, Sirkazhi",
+      "url": "https://tntemplesproject.in/2019/03/30/trivikrama-perumal-sirkazhi-nagapattinam/",
+      "type": "secondary",
+      "accessed": "2026-11-18",
+      "publisher": "TN Temples Project"
+    },
+    {
+      "title": "Sirkazhi",
+      "url": "https://en.wikipedia.org/wiki/Sirkazhi",
+      "type": "lead",
+      "accessed": "2026-11-18",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Verified from the HR&CE portal (TM018076 - the register's own name is Thiruvikramanarayana Perumal Temple; the history and festival subpages render empty, recorded), the Periya Thirumozhi e-text (decad 3.4 with its refrain) and acharya.org's Divya Desam page concurring on the ten pasurams, with the TN Temples Project page for temple detail. CORPUS RESOLVED: Thirumangai alone, PT 3.4 (1178-1187), negative-checked across the Periya Thirumozhi's other parts, the Thirumadal and the Thandakams. COORDINATES: no OSM feature exists (honest negative, six query variants); the TNTP temple point with the GeoNames town record corroborating stays approximate, disclosed. IMPORTANT CLARIFICATION: the town's famous '41 inscriptions' belong to the Sattainathar temple and are not asserted here; the temple is a distinct town shrine. Guard distance to the Thirunagari temple pin: about 7.6 km. One of three Trivikrama Divya Desams verified this batch (with Thirukkoyilur and Thiruooragam) - evidence kept strictly site-specific.",
+    "lastChecked": "2026-11-18"
+  },
+  "architecture": "The sanctum holds Trivikrama with the left leg lifted and the left forefinger raised in asking where the third stride may fall, while Lokanayaki Thayar holds the Lord to her chest; a separate Kodandaramar shrine stands in the complex, with the Sangu and Chakra teerthams and the temple's sthala vriksham, the pala tree.",
+  "rebuilding": "No rebuilding records were opened; the temple is administered under the HR&CE Department.",
+  "significance": "One of the 108 Divya Desams. Thirumangai Alvar's Periya Thirumozhi decad 3.4 (pasurams 1178-1187) is the temple's hymn, ten verses with the refrain calling devotees to 'the Vinnagaram of holy Kazhichirama'; the opening verse names Thadalan and recounts the dwarf begging three paces, gathering the worlds in two strides and binding Mahabali. No other Alvar's verse for the shrine was found in the opened corpus.",
+  "ritualsNote": "The temple is sought as a parikaram shrine for childbirth.",
+  "variants": "The HR&CE register names the deity Thiruvikramanarayana against the common Thadalan. The Alvar credit resolves to Thirumangai alone (PT 3.4); the region's Garudasevai festivals belong to the outlying Thirunangur temples and are not attested for this town temple."
+}

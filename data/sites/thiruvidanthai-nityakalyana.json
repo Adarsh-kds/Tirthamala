@@ -1,0 +1,155 @@
+{
+  "id": "thiruvidanthai-nityakalyana",
+  "slug": "thiruvidanthai-nityakalyana",
+  "name": "Nityakalyana Perumal Temple, Thiruvidanthai",
+  "altNames": [
+    "Thiruvidanthai",
+    "Tiruvidandhai",
+    "Tiruvidavendai",
+    "Thiru Idavendhai",
+    "Nithyakalyana Perumal Temple",
+    "Varahapuri",
+    "Nitya Kalyanapuri"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Varaha Perumal (the moolavar, with Akhilavalli Thayar on his left lap)",
+    "Nityakalyana Perumal (the processional image)",
+    "Komalavalli Nachiyar (separate shrine)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "exact",
+    "coordinateSources": [
+      "OpenStreetMap node 343302374 ('Nithya Kalyana Perumal Temple', place_of_worship, Tamil and wikidata tags): 12.7632671, 80.2421398 - the mapped temple (the adopted pin)",
+      "TN Temples Project field pin 12.763294, 80.24196 - about 20 m west",
+      "Wikipedia temple-article coordinate 12.763306, 80.242000 - about 16 m west"
+    ],
+    "state": "Tamil Nadu",
+    "city": "Thiruvidanthai",
+    "district": "Chengalpattu",
+    "lat": 12.76327,
+    "lng": 80.24214,
+    "note": "Exact: the mapped temple node with two independent witnesses within 20 m. The record's previous pin (12.7633, 80.2419 - the TNTP/Wikipedia mean) moves about 26 m east onto the mapped feature. The village node lies 220 m east-south-east; the temple sits just off the ECR behind the Kalyana Pushkarani. The mahabalipuram-sthalasayana sibling record stands about 17 km south-south-west - wholly distinct Chengalpattu sites. District: Chengalpattu (the Kanchipuram of TNTP, Dinamalar and the ASI list is the pre-2019 district name)."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "A Divya Desam at Thiruvidanthai on the East Coast Road south of Chennai, where Vishnu is honoured as Varaha holding his consort on his left lap - an iconography rare in the region, giving the village its name Tiru-Ida-Endhai, 'the Lord of the sacred left'. Sung by Thirumangai Alvar and protected as an ASI monument, the temple is a renowned prarthana sthalam whose devotees pray for marriage.",
+  "legend": [
+    {
+      "text": "Vishnu as Varaha rescued Bhudevi from the asura Hiranyaksha after a thousand-year duel, and she, wishing to marry him, was seated on his lap at this place. The sage Kalva's 360 daughters - all forms of Lakshmi - were then wedded to the Lord one each day through the year; on the final day he revealed his Varaha form and fused the 360 brides into one, Akhilavalli Thayar, whom he holds on his left lap (idam in Tamil) - hence Nityakalyana, 'married daily', with a wedding festival through all the days of the year. King Mahabali is also said to have worshipped here to be freed from brahmahati dosha.",
+      "attributedTo": "Temple tradition (the sthala puranam), as recorded by the TN Temples Project and Dinamalar"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Pallava period (7th-8th century)",
+        "text": "Published accounts attribute the temple's founding to the Pallavas, for whom Thiruvidanthai was a port town near Mamallapuram; no foundation inscription is cited, so the attribution stays probable.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          7
+        ]
+      },
+      {
+        "era": "Chola-Pandya period (10th-13th century)",
+        "text": "Inscriptions cited in print record a lamp gift by the Rashtrakuta Krishna III in 959 CE, patronage by Raja Raja I (a Panguni Uthiram record of 1003 mentioning twelve fisher families), Rajadhiraja I (1052), Rajendra Chola's donation of the village, Kulothunga I (1115) and Jatavarman Vira Pandyan II - cited in the secondary accounts, not read against the stones.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          7
+        ]
+      },
+      {
+        "era": "Modern protection",
+        "text": "The temple is a notified monument of the Archaeological Survey of India, under the Chennai Circle's Mamallapuram sub-circle.",
+        "confidence": "certain",
+        "sources": [
+          6
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chittirai Brahmotsavam (April-May)",
+    "Vaikuntha Ekadashi (Margazhi, December-January)",
+    "Thirumangai Alvar utsavam (Karthikai star, November-December)"
+  ],
+  "visiting": {
+    "howToReach": "At Thiruvidanthai village on the Chennai-Mahabalipuram East Coast Road, near Kovalam/Covelong, about 43 km south of Chennai and 17 km north-east of Mahabalipuram; ECR buses stop at Thiruvidhanthai."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Nitya Kalyana Perumal, Tiruvidandhai",
+      "url": "https://tntemplesproject.in/2019/09/15/nitya-kalyana-perumal-tiruvidandhai-kanchipuram/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "TN Temples Project (a substantive field-visit account: the iconography with the Thayar on the left lap and the foot on Adiseshan, the utsavar clarification, the sthala puranam with Kalva's 360 daughters, the inscription reports, the field pin)"
+    },
+    {
+      "title": "Periya Thirumozhi part 1 (Thirumangai Alvar, verses 948-1447)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (K. Kalyanasundaram e-text; the decad on Idavendhai read in the Tamil - verses 2.7.1-2.7.10 with the refrain, plus the 1.8.4 reference)"
+    },
+    {
+      "title": "Nalayira Divya Prabandham part 4 (incl. Thirumangai's Tirumadal)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (further Idavendhai/Idavandhai references in the Tirumadal portion; searched in full - the form 'vidanthakai' occurs nowhere, the basis for declining the Bhoothathalvar attribution)"
+    },
+    {
+      "title": "Periya Thirumozhi part 2 (Thirumangai Alvar)",
+      "url": "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Project Madurai (the corpus check: opened and searched, no further occurrence)"
+    },
+    {
+      "title": "Monuments: Mamallapuram Sub-Circle (ASI, archived)",
+      "url": "https://web.archive.org/web/20170702192500/http://asichennai.gov.in/mamallapuram_sub_circle.html",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Archaeological Survey of India, Chennai Circle (via Wayback - the live circle pages exceed fetch limits; entry 38: 'Nithya kalyanaswami Temple, Tiruvidanthai', the protected-monument listing)"
+    },
+    {
+      "title": "Nithyakalyana Perumal temple",
+      "url": "https://en.wikipedia.org/wiki/Nithyakalyana_Perumal_temple",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (a substantive lead: the district, the 959 CE Krishna III inscription, the ASI standing, the festivals, the marriage custom, the coordinate)"
+    },
+    {
+      "title": "Sri Nitya Kalyana Perumal temple (Dinamalar page 263)",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=263",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Dinamalar (the iconography, the daily-wedding claim with 'all the 365 days', the left-lap etymology, the Thirumangai praise)"
+    },
+    {
+      "title": "OpenStreetMap node 343302374: Nithya Kalyana Perumal Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/343302374",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple feature)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The lead-heavy seed is grounded in three opened Project Madurai e-text files - the 2.7 decad read in the Tamil (Thirumangai alone; the Bhoothathalvar claim refuted by the corpus-wide absence of the hymn form it rests on), the Tirumadal references, and the part-2 negative check - plus an OFFICIAL protection layer (the ASI Chennai Circle Mamallapuram sub-circle list via Wayback, entry 38, giving the record its one certain period) and two field-level secondaries (TNTP, Dinamalar). The seed's legend conflation and the moolavar/utsavar naming are corrected; the inscription reports stay probable (cited in print, not read). Coordinates: the class rises to exact - the mapped OSM temple node with TNTP 20 m and Wikipedia 16 m away; the mahabalipuram sibling distinct at 17 km. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "Two walled precincts with flat gateway towers, a sixteen-pillared sculpted hall, and the Kalyana vimana above the sanctum, where a roughly seven-foot granite Varaha holds Bhudevi on his lap with one foot resting on Adiseshan. Separate shrines serve Komalavalli Thayar, Ranganatha with Ranganayaki, Andal and Garuda. Three tanks - the Kalyana Pushkarani opposite the entrance on the ECR, the Varaha Pushkarani and the Ranganatha Tirtham - and a Punnai sacred tree complete the complex, which keeps an ivory palanquin.",
+  "significance": "One of the 108 Divya Desams. Thirumangai Alvar sang a full decad here with the refrain 'Idavendhai yendhai pirane' (Periya Thirumozhi 2.7), with further references in his work elsewhere in the corpus - and the opened e-texts refute the Bhoothathalvar attribution sometimes carried. A renowned prarthana sthalam for delayed marriages.",
+  "nameNative": "திருவிடவெந்தை",
+  "variants": "The Alvar evidence is settled from the opened corpus: Thirumangai alone - the Periya Thirumozhi 2.7 decad (ten verses with the Idavendhai refrain), the 1.8.4 reference, and the Tirumadal mentions - while the Bhoothathalvar attribution (resting on the hymn form 'vidanthakai') finds ZERO occurrences in the opened e-texts and is declined, and the devotional-list figure of '13 pasurams' is unconfirmed against the verified ten. The deities field is corrected: the MOOLAVAR is Varaha with Akhilavalli on his left lap, 'Nityakalyana Perumal' properly the utsavar (Wikipedia applies the name to the sanctum image too - a variance recorded). The seed-era legend conflation ('a sage's curse and the 360') is corrected to the actual tradition: the Varaha rescue, Kalva's daughters, the fusion, and Mahabali's worship. Thayar name: Komalavalli in all opened sources (the seed-era 'Kamalavalli' rests on the unopened Green Message and is not followed). Hymn-name variants: Idavendhai (the refrain form), Tiruvidavendhai, Thiru Idavendhai, Tiruvidandhai; the deity's inscriptional names include Varaha Deva, Alavar Varaha Deva, Vara Swami and Varaha Nayanar, and the utsavar was once called Manavala Perumal. District: Chengalpattu currently (the Kanchipuram of the older accounts, including the ASI list, is pre-2019). The nearby Tiruvalavendhai Adi Varaha temple (the right-lap icon sibling) is a different temple, not this record. Failed fetches: one wrong-title Wikipedia guess (404) and the Wayback asi.nic.in alphalist (301 empty - the circle sub-page used instead).",
+  "ritualsNote": "Vaikhanasa agama, Tenkalai use, four daily rituals. Marriage-seekers offer a garland, wear it, and circumambulate the temple nine times; devotees perform thanksgiving wedding festivals."
+}

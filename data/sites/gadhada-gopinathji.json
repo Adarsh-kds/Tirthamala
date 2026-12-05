@@ -1,0 +1,129 @@
+{
+  "id": "gadhada-gopinathji",
+  "slug": "gadhada-gopinathji",
+  "name": "Gopinathji Maharaj Temple, Gadhada",
+  "altNames": [
+    "Swaminarayan Mandir, Gadhada",
+    "Gadhpur",
+    "Gopinathji Dev Mandir"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Gopinathji (Krishna)",
+    "Radhikaji (Radha)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Temples of India's actual named Shree Gopinathji Mandir entry, Near Axis Bank, Gadhada: https://templesofindia.org/temple-view/shree-gopinathji-mandir-bakod-gujarat-353lhr . Published Google directions destination21.96596869999999,71.57509019999999, acquired from its View on Maps link; endpoint returned cache miss. Adopted rounded to21.96597,71.57509, not as a surveyed entrance.",
+      "Wikipedia's actual Gopinathji temple entry publishes21.96663,71.57483: https://en.wikipedia.org/wiki/Swaminarayan_Mandir,_Gadhada . This is about78m north of the adopted directions target. Its original survey provenance is unknown; copied directories do not establish independent exact mapping.",
+      "The separate BAPS hilltop temple is identified as On Tekra by its institution: https://www.swaminarayan.org/globalnetwork/india/gadhada.htm . Its distinct Google-linked place record ChIJOYMK0CDAWDkRd5hzjo8IWKU publishes Geo Location21.9644952,71.573387 through https://opencorpdata.com/place/ChIJOYMK0CDAWDkRd5hzjo8IWKU . Use the complete Geo Location pair, not that aggregator's erroneous repeated-latitude Longitude row. This is exclusion evidence, not a second Gopinathji shrine survey."
+    ],
+    "state": "Gujarat",
+    "city": "Gadhada",
+    "district": "Botad",
+    "lat": 21.96597,
+    "lng": 71.57509,
+    "note": "Approximate reference for the original Gopinathji temple associated with Dada Khachar's darbar in Gadhada. The later BAPS temple on the hill is a separate destination. Published temple references differ locally, so this point does not establish a surveyed gate or sanctum."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Gopinathji Maharaj Temple is the original Swaminarayan temple associated with Dada Khachar's darbar in Gadhada, Botad district. Gopinathji and Radhikaji occupy its central shrine. It is distinct from the later BAPS temple on the nearby hill.",
+  "legend": [
+    {
+      "text": "Swaminarayan devotional tradition remembers Dada Khachar and his sisters Jivuba and Laduba offering their family home for the temple. The place is revered through its close association with Swaminarayan's life, teaching and service to his devotees.",
+      "attributedTo": "Vadtal Gadi's institutional temple account; the family's offering is also remembered in BAPS's Gadhada account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1828 and Swaminarayan's lifetime",
+        "text": "Vadtal Gadi attributes construction to Swaminarayan, assisted by Viraktanand Swami, and places the installation in Vikram Samvat 1885. The Vachanamrut's Gadhada III 28.1 explicitly locates a discourse in Gopinathji's temple within Dada Khachar's darbar; the Bhuj edition renders its calendar date as November 1828. This supports the temple's existence in that year, without resolving conflicting published inauguration dates.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Approach Gadhada in Botad district by road. Specify the original Gopinathji temple near Axis Bank when arranging local travel, since the BAPS hilltop temple is nearby but separate. Confirm current darshan arrangements with the temple locally.",
+    "officialUrl": "https://www.svg.org/temples/temples-india/temple-gadhpur1/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Shree Gopinathji Maharaj Temple, Gadhpur: institutional account",
+      "url": "https://www.svg.org/temples/temples-india/temple-gadhpur1/",
+      "type": "official",
+      "publisher": "Shree Swaminarayan Vadtal Gadi",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Vachanamrut, Gadhada III 28.1, printed pp749-750",
+      "url": "https://www.swaminarayan.faith/media/3819/vachnamrut-english.pdf",
+      "type": "primary",
+      "publisher": "Shree Swaminarayan Mandir Bhuj, English edition, 18 May 2010",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Important events, 1819-1829: Gopinath Dev Mandir chronology, printed p36",
+      "url": "https://download.baps.org/Data/Sites/1/Media/Otherfiles/March_April_2019.pdf",
+      "type": "official",
+      "publisher": "Swaminarayan Bliss, BAPS Swaminarayan Aksharpith, March-April 2019",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Gadhada BAPS temple: hilltop temple and distinction from the older darbar temple",
+      "url": "https://www.swaminarayan.org/globalnetwork/india/gadhada.htm",
+      "type": "official",
+      "publisher": "BAPS Swaminarayan Sanstha, older institutional introduction",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Tourism: Gadhada in Botad district",
+      "url": "https://botad.nic.in/tourism/",
+      "type": "official",
+      "publisher": "Botad District Administration, Government of Gujarat",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shree Gopinathji Mandir: actual temple entry and map destination",
+      "url": "https://templesofindia.org/temple-view/shree-gopinathji-mandir-bakod-gujarat-353lhr",
+      "type": "lead",
+      "publisher": "Temples of India, contributed directory; institutional history largely copied",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Gopinathji temple: secondary map comparison",
+      "url": "https://en.wikipedia.org/wiki/Swaminarayan_Mandir,_Gadhada",
+      "type": "lead",
+      "publisher": "Wikipedia contributors; used for map comparison only",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Separate BAPS hilltop temple, Google-linked place ChIJOYMK0CDAWDkRd5hzjo8IWKU",
+      "url": "https://opencorpdata.com/place/ChIJOYMK0CDAWDkRd5hzjo8IWKU",
+      "type": "lead",
+      "publisher": "OpenCorpData world-place aggregator; location distinction only",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Read actual Vadtal Gadi temple paragraph, Bhuj2010 primary Vachanamrut III28.1 at printed749-750, BAPS2019 chronology printed36 and older BAPS hilltop introduction. These distinct institutional presentations and the primary text substantiate the original temple identity and1828 existence; they are not independent archaeological surveys. Shared copied six-temple summaries are not additional witnesses. Gregorian consecration-day conflict retained explicitly; no invented calendar reconciliation. BAPS1951 complex separated from original Gopinathji temple; broad Vaishnava tag retained with specific Swaminarayan identity, no taxonomy redesign. Official core deity pair retained; seed Harikrishna as current central figure not independently confirmed for this original temple, and nearby BAPS imagery is not proof. Omit unsupported May2012 gold-plating date, precise storey/spire claims and copied festival list. Trust domain root/about timed out and temple/contact returned502; Swaminarayan.in and shrigopinathji.com returned403, not bypassed. MandirMaps Overture discovery21.96946,71.57596 was search-only; web failed and an approved public native fetch returned403, not adopted. Public OSM map XML genuinely acquired and saved: only an unnamed religious polygon, not proof of an identified original shrine; no invented centroid. Actual contributed temple map destination21.9659687,71.5750902 replaces an unexplained old21.968,71.5765, remains approximate under D15. Wikipedia near-reference and separate Google-linked BAPS point are comparison/exclusion, not independent exact surveys. Stable slug, name, aliases, native name, kind, tier, broad tradition, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "Vadtal Gadi describes three shrine chambers: Gopinathji and Radhikaji in the centre; Dharmadev, Bhaktidevi and Vasudev in the west; and Revati, Baldevji, Krishna and Suryanarayan in the east. The original temple and darbar setting should be distinguished from the white-marble BAPS hilltop complex, inaugurated in 1951.",
+  "significance": "Gadhada holds a central place in the Swaminarayan Sampraday's sacred geography. The darbar is a setting for the teachings collected in the Vachanamrut, and the Gopinathji temple links that remembered teaching community with continuing image worship. The broader Vaishnava classification here accompanies this specific Swaminarayan identity.",
+  "variants": "Institutional sources differ on the Gregorian inauguration date. Vadtal Gadi gives 9 October 1828; a 2019 BAPS chronology gives 20 October 1828, while its older Gadhada introduction says 1829. The primary discourse setting supports existence in 1828. No precise day is selected here, and details of the separate BAPS shrine are not transferred to this temple."
+}

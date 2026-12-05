@@ -1,0 +1,133 @@
+{
+  "id": "ganpatipule-temple",
+  "slug": "ganpatipule-temple",
+  "name": "Ganpatipule Temple",
+  "altNames": [
+    "Swayambhu Ganpati Temple, Ganpatipule",
+    "Shree Ganpatipule Mandir",
+    "Sansthan Shreedev Ganpatipule"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "ganapatya"
+  ],
+  "deities": [
+    "Ganesha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named Ganpatipule Mandir place-of-worship polygon, OpenStreetMap way197363460, acquired through https://mapcarta.com/W197363460 : 17.14474,73.26635. Adopted as approximate temple reference, not a surveyed entrance.",
+      "Dinesh Valke's 27November2022 Shree Ganpatipule Mandir photograph: camera GPS 17deg08min39.53secN,73deg15min58.86secE = 17.1443139,73.2663500, https://commons.wikimedia.org/wiki/File:Shree_Ganpatipule_Mandir_(52534199545).jpg . Independent photographer's nearby observation about47m south; camera position is not the sanctum.",
+      "GeoNames named temple8131595 through https://mapcarta.com/28608868 : 17.14508,73.26662, about47m northeast of adopted point. Its original observation provenance is unknown; do not assume an independent survey."
+    ],
+    "state": "Maharashtra",
+    "city": "Ganpatipule",
+    "district": "Ratnagiri",
+    "lat": 17.14474,
+    "lng": 73.26635,
+    "note": "Approximate reference for the Swayambhu Ganpati temple at the foot of the coastal hill beside Ganpatipule beach. Nearby camera and gazetteer points support the immediate setting; this is not a surveyed entrance or a pin for the whole town."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Ganpatipule's Swayambhu Ganpati temple stands beside the Arabian Sea at the foot of a hill in Maharashtra's Ratnagiri district. Its west-facing Ganesha is revered as self-manifested and as the guardian of the western gateway, Paschim Dwar Devata.",
+  "legend": [
+    {
+      "text": "The temple's account tells of Balbhatji Bhide praying in a grove of kevada plants during a personal crisis. A vision of Ganesha and a cow releasing milk over a rock led him to discover the sacred image and establish worship. In this tradition the hill itself is the deity's formless manifestation.",
+      "attributedTo": "Sansthan Shreedev Ganpatipule's account of the Bhide origin tradition"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional origin; building chronology unresolved",
+        "text": "The temple's origin account connects its first shrine with Bhide. The Census handbook repeats an approximate four-century age for the image as a traditional account; this does not date the present building. An exact foundation year and sequence of later rebuilding have not been established here.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          3
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Bhadrapada Ganeshotsav, including Ganesh Chaturthi",
+    "Magha celebrations, including Maghi Chaturthi",
+    "Dasara, with a palanquin procession and worship associated with Bhide's samadhi",
+    "Deepotsav, from Kojagiri to Tripuri Purnima",
+    "Vasant Puja, from Gudi Padwa to Akshaya Tritiya"
+  ],
+  "visiting": {
+    "howToReach": "Reach Ganpatipule by road from Ratnagiri. The district lists Ratnagiri railway station at about 30 km and Ratnagiri city at about 25 km. Use the temple's own website for current darshan, festival and accommodation information.",
+    "officialUrl": "https://ganpatipule.co.in/Eng/Home"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "History of Ganpatipule / गणपतीपुळेचा इतिहास",
+      "url": "https://www.ganpatipule.co.in/Mar/History",
+      "type": "official",
+      "publisher": "Sansthan Shreedev Ganpatipule",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ganpatipule temple: setting, pradakshina and institutional information",
+      "url": "https://ganpatipule.co.in/Eng/Home",
+      "type": "official",
+      "publisher": "Sansthan Shreedev Ganpatipule",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Festivals and Celebrations",
+      "url": "https://ganpatipule.co.in/Eng/Festivals",
+      "type": "official",
+      "publisher": "Sansthan Shreedev Ganpatipule",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "District Census Handbook Ratnagiri, Census2011, PartXII-A: Ganapatipule Mandir motif",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/824/download/36168/DH_2011_2732_PART_A_DCHB_RATNAGIRI.pdf",
+      "type": "official",
+      "publisher": "Directorate of Census Operations Maharashtra, Government of India, 2014",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ganpatipule: district visitor information",
+      "url": "https://ratnagiri.gov.in/tourist-place/%E0%A4%97%E0%A4%A3%E0%A4%AA%E0%A4%A4%E0%A5%80-%E0%A4%AA%E0%A5%81%E0%A4%B3%E0%A5%87-%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0/",
+      "type": "official",
+      "publisher": "Ratnagiri District Administration, Government of Maharashtra",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ganpatipule Mandir: OpenStreetMap way197363460",
+      "url": "https://mapcarta.com/W197363460",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Shree Ganpatipule Mandir, 27November2022: original photographic observation and camera GPS",
+      "url": "https://commons.wikimedia.org/wiki/File:Shree_Ganpatipule_Mandir_(52534199545).jpg",
+      "type": "primary",
+      "publisher": "Dinesh Valke, photograph via Flickr/Wikimedia Commons",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ganpatipule Temple: GeoNames8131595",
+      "url": "https://mapcarta.com/28608868",
+      "type": "secondary",
+      "publisher": "Mapcarta, GeoNames",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Actual temple Marathi/English history, home, contact and festivals bodies, Census2011 handbook motif, district and Zilla Parishad visitor entries read. Temple pages are one institutional witness; the independent Census description supports west-facing image, hill-foot setting and hill pradakshina. Bhide account and image age kept traditional, not a dated foundation. English history mistranslates circa before1600CE as1600years; prefer Marathi and do not adopt either as a precise historical date. Correct pule sand-dune explanation; do not repeat the seed's forward-motion etymology. No unread Mudgala Purana passage claimed. OSM temple polygon plus nearby original camera GPS acquired; GeoNames provenance uncertain. District directions target17.1489,73.2727 and Zilla Parishad target17.1269,73.2775 do not identify the selected shrine and are excluded. Trust contact iframe's ll17.106668,73.362579 is a viewport, not a temple target. D15 approximate retained despite nearby witnesses: camera position/feature reference are not surveyed sanctum or entrance. Utsav official search result links the institution but full pages timed out/502, so not counted as read corroboration. No volatile airport claim, fees, timings or transport schedule hard-coded. Stable slug, kind, tier, traditions, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "significance": "Ganpatipule combines the worship of a self-manifest Ganesha with the sacred hill surrounding the shrine. The temple explains the name through Ganapati and the coastal sand dunes, or pule, linking its sacred identity with the landscape beside the Arabian Sea.",
+  "architecture": "The temple's defining setting is the meeting of hill and seashore. Pilgrims perform pradakshina around the hill, which the temple describes as a circuit of about one kilometre. The west-facing sacred image and the hill's role in worship are documented; a precise architectural date or stylistic classification is not established here.",
+  "ritualsNote": "The temple lists palanquin processions on Sankashti Chaturthi and selected festival days. Consult its current notices for arrangements and timings."
+}

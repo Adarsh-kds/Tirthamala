@@ -1,0 +1,118 @@
+{
+  "id": "ashtabhujakaram-ashtabhuja",
+  "slug": "ashtabhujakaram-ashtabhuja",
+  "name": "Ashtabhujakaram Temple, Kanchipuram",
+  "altNames": [
+    "Ashtabhujakaram",
+    "Ashtabujakaram",
+    "Ashtabhuja Perumal Temple",
+    "Thiru Ashtabhujakaram",
+    "Gajendra Varadan Temple, Ashtabhujakaram",
+    "Adikesava Perumal Temple, Ashtabhujakaram, Kanchipuram"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Ashtabhuja Perumal / Adikesava Perumal (Vishnu)",
+    "Alarmel Mangai / Padmasani Thayar (Lakshmi)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Wikipedia Ashtabujakaram infobox, https://en.wikipedia.org/wiki/Ashtabujakaram : 12 degrees 49 minutes 21 seconds N, 79 degrees 42 minutes 39 seconds E = 12.82250,79.71083."
+    ],
+    "state": "Tamil Nadu",
+    "city": "Kanchipuram",
+    "district": "Kanchipuram",
+    "lat": 12.8225,
+    "lng": 79.71083,
+    "note": "Approximate shrine reference from one coordinate source. The temple is independently identified in Chinna Kanchipuram, but a second independent shrine coordinate and a surveyed entrance have not been established."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Ashtabhujakaram in Kanchipuram is a Divya Desam dedicated to Vishnu in an eight-armed form. Also known as Adikesava Perumal, the deity is associated with protection of Brahma's sacrifice and the rescue of an elephant devotee.",
+  "legend": [
+    {
+      "text": "In the account published by Dinamalar, Saraswati sends forces to interrupt Brahma's sacrifice. Vishnu takes eight arms to protect the rite. The story explains the local form of the deity; it is a religious narrative rather than evidence for a construction date.",
+      "attributedTo": "Temple tradition retold in Dinamalar's Ashtabhuja Perumal guide"
+    },
+    {
+      "text": "The shrine is also linked to Vishnu rescuing an elephant from a crocodile. The devotional commentary attributed to Sri Varadachari Sadagopan connects this directly with Gajendra. Dinamalar instead tells of the yogi Mahasandan becoming an elephant and receiving a rescue like Gajendra's. Both connect the site with divine protection, while differing in the elephant's identity.",
+      "attributedTo": "Devotional commentary on Tirupathi Anthathi verse 75 and Dinamalar's regional account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Traditional attribution of construction",
+        "text": "Kancheepuram district's tourism account attributes the building to Thondaiman Chakravarthy, also called Vayiramoghan. This is retained as an attributed account without assigning a securely established reign or construction year.",
+        "confidence": "traditional",
+        "sources": [
+          0
+        ]
+      }
+    ],
+    "notes": "A precise Pallava foundation date and the previously asserted Chola inscription chronology have not been established from an opened epigraphic publication. Hymn association should not be used to date all surviving masonry."
+  },
+  "festivals": [
+    "Vaikuntha Ekadashi in Margazhi",
+    "Navaratri in Purattasi",
+    "Rama Navami in Panguni",
+    "Gajendra Moksha observance in Aadi, described in the devotional guide"
+  ],
+  "visiting": {
+    "howToReach": "The shrine is in Chinna Kanchipuram on Tirukachi Nambigal Street, according to Dinamalar. Use the named Ashtabhuja or Adikesava Perumal shrine when arranging local transport, since several Vishnu temples use related deity names.",
+    "officialUrl": "https://kancheepuram.nic.in/tourism/places-of-interest/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Places of Interest: Sri Ashtabuja Perumal Temple",
+      "url": "https://kancheepuram.nic.in/tourism/places-of-interest/",
+      "type": "official",
+      "publisher": "Kancheepuram District Administration, Government of Tamil Nadu",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Sri Ashtabhuja Perumal temple, Kanchipuram",
+      "url": "https://temple.dinamalar.com/en/new_en.php?id=500",
+      "type": "secondary",
+      "publisher": "Dinamalar",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Tirupathi Anthathi, verse 75: Ashtabujakaram, with attributed devotional commentaries",
+      "url": "https://www.wisdomlib.org/hinduism/book/108-tirupathi-anthathi-english-translation/d/doc1876086.html",
+      "type": "secondary",
+      "publisher": "Wisdom Library; commentary attributed to Sri Varadachari Sadagopan and guide by T. Sampath Kumaran",
+      "accessed": "2026-11-06"
+    },
+    {
+      "title": "Ashtabujakaram: coordinate lead",
+      "url": "https://en.wikipedia.org/wiki/Ashtabujakaram",
+      "type": "lead",
+      "publisher": "Wikipedia",
+      "accessed": "2026-11-06"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Official district shrine description plus independently published Dinamalar and attributed devotional commentary support identity, eight-armed form, Divya Desam association and hymn singers. Restored qualified Adikesava alias; used Alarmel Mangai/Padmasani names supported by opened guides. Replaced four-tier claim with district's three-tier description. Kept construction attribution traditional; removed unconfirmed precise Pallava/Chola dating and exclusive Paramapada gate claim. Preserved elephant and vimana variants. Wikipedia point remains approximate under D15, one named source; town coordinates, copied registries and failed Mapcarta fetch do not supply a second independent point. Evidence: research/five-sites-aryankavu-to-uraiyur-2026-11-06.md.",
+    "lastChecked": "2026-11-06"
+  },
+  "architecture": "The district administration describes a northern entrance with a three-tier rajagopuram and a single enclosure. Its account names the Gajendra Pushkarini tank and subsidiary shrines including Andal, Peyalvar and Hanuman. The standing Vishnu image carries eight attributes. Dinamalar describes it as facing west. Names for the sanctum's superstructure differ between guides, so no single vimana name is imposed here.",
+  "significance": "The temple belongs to the Divya Desam tradition. Dinamalar and the commentary on Tirupathi Anthathi identify Peyalvar and Tirumangai Alvar as its hymn singers. The latter also supplies the associated Prabandham references. The eight-armed image and the Gajendra association distinguish this shrine within Kanchipuram's Vaishnava sacred landscape.",
+  "ritualsNote": "Dinamalar records offerings of clothing and ceremonial bathing of the deity. Festival dates follow the religious calendar; confirm current hours and the annual programme locally.",
+  "related": [
+    {
+      "siteSlug": "kanchipuram",
+      "relation": "part-of",
+      "note": "Divya Desam temple within the Kanchipuram town record; a standalone temple, not part of another complex."
+    }
+  ],
+  "variants": "Adikesava Perumal is attested for this shrine by both the official district account and independent devotional guides; the qualified alias avoids confusion with other Adikesava temples. The guides differ on details of the elephant narrative and on the vimana's name. The official district description is followed for the three-tier gateway; the former four-tier claim is omitted."
+}

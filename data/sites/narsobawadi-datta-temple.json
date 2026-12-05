@@ -1,0 +1,180 @@
+{
+  "id": "narsobawadi-datta-temple",
+  "slug": "narsobawadi-datta-temple",
+  "name": "Narsobawadi Datta Temple",
+  "altNames": [
+    "Narasobachi Wadi",
+    "Nrusinhwadi",
+    "Narsobachi Wadi",
+    "Narsobawadi"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "dattatreya"
+  ],
+  "deities": [
+    "Dattatreya",
+    "Narasimha Saraswati (enshrined as padukas)"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 1412830525 ('Dattatrey Temple', place_of_worship) - the only mapped worship feature in the village: 16.69241, 74.60136",
+      "Independent-mapper locality features from the OSM map extract: the village node 'Narsoba Vadi' about 285 m north, the primary-health-centre node about 223 m north-west, and the 'Krishna Panchganga Sangam' node about 316 m south",
+      "The previous pin (16.6833, 74.6) was a rounded value sitting in the river area south of the village - superseded"
+    ],
+    "state": "Maharashtra",
+    "city": "Narsobawadi",
+    "lat": 16.69241,
+    "lng": 74.60136,
+    "note": "Approximate on the Ganagapur precedent (D15): one named mapped temple feature with only village-level locality corroboration - the Wikidata value is a two-decimal village-scale point and is not an independent temple witness. The pin moves about 1.0 km north-north-east from the rounded old value onto the mapped temple. The sangam itself (the Krishna-Panchganga meeting node 316 m south) is deliberately not the pin - the shrine convention at this atlas's other Datta kshetras - though the temple faces the river. Taluk Shirol, Kolhapur district: the lead article's infobox 'Sangli' is a stale error against its own body text, the Marathi Vishwakosh and the Ministry of Tourism venue line ('Tal. Shirol, Dist. Kolhapur').",
+    "district": "Kolhapur"
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Narsobawadi (Nrusinhwadi, Narsobachi Wadi) is a Dattatreya pilgrimage town in Shirol taluka of Kolhapur district, Maharashtra, at the sangam of the Krishna and Panchganga rivers. Its temple enshrines no idol: worship is offered to two padukas, the sandals associated with Narasimha Saraswati - held by tradition to be the second avatar of Dattatreya - who is believed to have dwelt here for twelve years before departing for Ganagapur and leaving the padukas beneath an audumbar tree as his living presence. The shrine is served by the Shri Narasimha Saraswati Swami Datta Dev Sansthan, and its May yatra appears on the Ministry of Tourism's events portal.",
+  "legend": [
+    {
+      "text": "In the Guru Charitra, the guru reaches the Pancha Ganga Sagar after a chaturmas at Audumbar, stays twelve years at Amarapur across the river, and on departing declares: 'I am leaving my Padukas here. I will be ever present where my Padukas are worshipped.' Devotees therefore revere the padukas beneath the audumbar tree as his living presence, and worship there is believed to grant wishes.",
+      "attributedTo": "Guru Charitra, chapters 18-21 in the English renderings, as reproduced by the Datta-tradition accounts opened here (the twelve-year stay and the paduka installation are the tradition's own chronology)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "15th century (traditional)",
+        "text": "The twelve-year residence of Narasimha Saraswati at the Krishna-Panchganga sangam and the installation of the padukas before his departure for Ganagapur; the saint's traditional dates are 1378-1458.",
+        "confidence": "traditional",
+        "sources": [
+          0,
+          1,
+          3,
+          8
+        ]
+      },
+      {
+        "era": "Adil Shahi period (tradition)",
+        "text": "The present temple is locally attributed to a Muslim king of Bijapur - the story being that his daughter's blindness was healed and he endowed two villages across the river; no epigraphic confirmation was found.",
+        "confidence": "traditional",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "era": "19th-20th century",
+        "text": "Vasudevanand Saraswati (Tembe Swami), also revered in the Datta lineage, stayed here for twelve years; his room survives near the temple.",
+        "confidence": "probable",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "era": "Present day",
+        "text": "Daily paduka worship, a Saturday palkhi outside the chaturmas months, Guru Charitra parayans and large festivals continue under the Shri Narasimha Saraswati Swami Datta Dev Sansthan.",
+        "confidence": "certain",
+        "sources": [
+          0,
+          1,
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Datta Jayanti (Margashirsha Purnima)",
+    "Gurudwadashi (Ashvin vadya 12)",
+    "Narasimha Jayanti, in Pushya",
+    "Sripada Srivallabha Jayanti (Bhadrapada Chaturthi)",
+    "Gopal Kala Utsav (Magha Purnima to Phalguna Panchami)",
+    "The Narsoba Wadi yatra in May, listed on the Ministry of Tourism's events portal"
+  ],
+  "visiting": {
+    "howToReach": "About 22 km east of Sangli and 45-52 km from Kolhapur; Jaysingpur (roughly 14-17 km) is the convenient railhead, with Kolhapur the major station and airport; state buses and shared jeeps run via Shirol (3 km) and Kurundwad (2 km).",
+    "bestSeason": "The cooler months; Datta Jayanti and the May yatra bring the largest gatherings."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "नरसोबाची वाडी (Marathi Vishwakosh entry)",
+      "url": "https://web.archive.org/web/2025*/https://vishwakosh.marathi.gov.in/19387/",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Marathi Vishwakosh, Government of Maharashtra (via Wayback - the live page transport-errors: the encyclopaedia entry by Ya. Ra. Kamble with the twelve-year residence, the paduka installation and departure for Ganagapur, the Eknath ghat tradition, the festival calendar, the second-avatar standing)"
+    },
+    {
+      "title": "Kolhapur Narsoba Wadi yatra (events portal)",
+      "url": "https://www.utsav.gov.in/view-event/kolhapur-narsoba-wadi-yatra-1",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Utsav events portal, Ministry of Tourism, Government of India (via Wayback - the live page transport-errors: the venue line 'Tal. Shirol, Dist. Kolhapur', the Sansthan's identity, the paduka installation narrative, the May yatra)"
+    },
+    {
+      "title": "Narsobawadi Temple",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/kolhapur/narsobawadi-temple",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (opened live: the 15th-century dating, the confluence situation, the alcohol-offering custom; gives the third-avatar numbering)"
+    },
+    {
+      "title": "Shree Kshetra Narasimha Wadi",
+      "url": "https://www.sreedattavaibhavam.org/shree-kshetra-narasimha-wadi/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Sree Datta Vaibhavam (via Wayback - the live page transport-errors: the Guru Charitra chapters 18-21 extracts with the paduka promise, the Amarapur identification, the five-river list of the tradition, the calendar)"
+    },
+    {
+      "title": "Nursinhwadi (Kolhapur Tourism destination page)",
+      "url": "https://www.kolhapurtourism.org/our-destination/narsobawadi/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Kolhapur Tourism (a private portal, not the state MTDC - flagged: the Adil Shah patronage tradition, the gabhara description)"
+    },
+    {
+      "title": "Narsobawadi",
+      "url": "https://en.wikipedia.org/wiki/Narsobawadi",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the no-idol paduka framing, the daily schedule, the festival list, the Vasudevanand Saraswati stay; its infobox 'Sangli' district is a stale error against its own body text)"
+    },
+    {
+      "title": "Panchganga River",
+      "url": "https://en.wikipedia.org/wiki/Panchganga_River",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (the modern river list - Kasari, Kumbhi, Tulsi and Bhogawati with the underground Saraswati by tradition - and the formation at this confluence)"
+    },
+    {
+      "title": "OpenStreetMap node 1412830525: Dattatrey Temple",
+      "url": "https://www.openstreetmap.org/api/0.6/node/1412830525",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped temple feature)"
+    },
+    {
+      "title": "About Mandir (Narsobachi Wadi site, archived)",
+      "url": "https://web.archive.org/web/20260101000000*/https://narsobachiwadi.in/about-mandir/",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "narsobachiwadi.in (via Wayback - the live page renders empty: a Guru Charitra extract and the Sansthan address; the site's own standing as the Sansthan's is unverified, so it is cited as secondary and no officialUrl is drawn from it)"
+    },
+    {
+      "title": "GeoNames: Kurundwad, Kolhapur > Shirol",
+      "url": "https://www.geonames.org/search.html?q=Kurundwad&country=IN",
+      "type": "secondary",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the nearby-town point retained from the record's earlier sources; not re-opened this pass, disclosed)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The seed's three-lead weakness is closed with a government encyclopaedia primary (the Marathi Vishwakosh entry via Wayback), two central-government officials (the Ministry of Tourism events portal via Wayback with the venue line settling the district; Incredible India's page opened live), and the Datta-tradition and regional accounts, with every Wayback dependency disclosed per source. The record's findings: the paduka-only worship grounded in the Guru Charitra chapters with the saint's own promise quoted; the twelve-year stay and the Audumbar-Ganagapur sequence linking the three sibling kshetras (all with their own atlas records, none merged); the avatar-numbering and five-river conflicts presented as variants; the temple's own commercial site unverified as the Sansthan's and therefore not the officialUrl. Coordinates: the rounded old pin (sitting in the river area) is corrected about 1.0 km onto the mapped OSM temple node - approximate on the Ganagapur D15 precedent, one named feature with village-level corroboration only, the sangam node kept distinct. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "The temple stands on the Krishna ghat, which local tradition credits to the saint-poet Eknath. An audumbar tree grows at the centre of the ghat, and the padukas face the river within a small-doored gabhara; the hall before it carries a silver face with a Ganeshpatti, Jay-Vijay figures and a silver image of Narasimha Saraswati, beside a large Ganesha statue and a circular mandap on tall columns. The building is elongated and unspired, consistent with the Bijapur patronage tradition; Incredible India dates the temple to the fifteenth century.",
+  "significance": "Narsobawadi stands with Audumbar and Ganagapur among the great Datta kshetras of the Krishna valley, the three linked by the Guru Charitra's own narrative (chaturmas at Audumbar, twelve years here, the last years at Ganagapur). Pilgrims bathe at the sangam, read the Guru Charitra here, and by local belief seek relief from affliction. All three sibling shrines have their own records in this atlas; none is merged.",
+  "ritualsNote": "The day runs from Kakad Aarti and Paduka Puja at dawn through Rudrabhishek, Maha Puja, Pavamana Sookta Parayan and the evening Palkhi; the priests fetch water up from the sangam for the Mahapuja. Incredible India records an unusual annual-fair offering of alcohol to Dattatreya at this shrine.",
+  "variants": "The district question of the seed era is settled: Shirol taluka, Kolhapur district - the lead article's infobox 'Sangli' is a stale error against its own body text, the Marathi Vishwakosh and the Ministry of Tourism's venue line. The avatar numbering conflicts: the second avatar of Dattatreya per the Vishwakosh and the events portal, the third per Incredible India and the private Kolhapur Tourism portal - both recorded, neither imposed (the saint's dates 1378-1458 are traditional). The five rivers of the name conflict similarly: the Guru Charitra tradition names Siva, Bhadra, Kumbhi, Bhagwati (Bhogavati) and Saraswati merging into the Krishna, while the modern hydrography forms the Panchganga from the Kasari, Kumbhi, Tulsi and Bhogawati with the Saraswati flowing underground by tradition - the Krishna being the receiving river, not one of the five. Temple dating conflicts gently (the 15th century per Incredible India against the Adil Shahi attribution of the present building) and both are reported. Distances vary across sources (Sangli 19-25 km; Jaysingpur 13-17 km; Kolhapur 45-52 km). A '1421-1433' stay-date figure and a 'Kanyagat Mahaparv' festival name appeared only in unopened snippets and are not adopted. The Nirgun Math and its padukas belong to Ganagapur's record, not this one. Guru Charitra chapter numbering varies by edition (18-21 here). Failed fetches listed in the source notes: vishwakosh, utsav.gov.in, sreedattavaibhavam and narsobachiwadi.in all required Wayback (transport errors or empty renders - disclosed per source); two Maharashtra Tourism URL forms 404."
+}

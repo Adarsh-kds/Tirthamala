@@ -1,0 +1,128 @@
+{
+  "id": "mitawali-yogini",
+  "slug": "mitawali-yogini",
+  "name": "Chausath Yogini Temple, Mitawali",
+  "altNames": [
+    "Ekattarso Mahadeva Temple",
+    "Chausath Yogini Temple, Mitaoli",
+    "Mitaoli",
+    "Mitavali"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shaiva",
+    "shakta"
+  ],
+  "deities": [
+    "Chausath Yoginis",
+    "Shiva"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Morena district's temple-specific Directions target: 26.436896,78.235166, rounded to 26.43690,78.23517. https://morena.nic.in/en/tourist-place/mitawali/ links https://www.google.com/maps/dir//26.436896,78.235166 .",
+      "Ms Sarah Welch's own photograph, 16 December 2021, has camera/EXIF GPS 26d26m12.18sN,78d14m6.94sE = 26.43671667,78.23526111, about 22m from the district target. This is a photographer position, not a surveyed shrine centre: https://commons.wikimedia.org/wiki/File:0121621_Chausath_Yogini_and_Shiva_Temple,_Mitaoli_Madhya_Pradesh.jpg ."
+    ],
+    "state": "Madhya Pradesh",
+    "city": "Mitawali (Mitaoli)",
+    "district": "Morena",
+    "lat": 26.4369,
+    "lng": 78.23517,
+    "note": "Approximate reference for the hilltop circular sanctuary. The district's named temple target is corroborated by an original temple photograph's GPS within about 22m. The photograph does not locate the sanctum or entrance precisely; no surveyed point is claimed."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "The Chausath Yogini Temple at Mitawali, also called Mitaoli or Ekattarso Mahadeva, stands on a rocky hill in Morena district, Madhya Pradesh. Its circular enclosure surrounds an open courtyard and a central Shiva pavilion. The surviving shrine combines an association with the yoginis and present Shiva worship.",
+  "legend": [],
+  "history": {
+    "periods": [
+      {
+        "era": "Eleventh-century attribution; inscription dated 1323 CE",
+        "text": "An inscription dated Vikram Samvat 1380, corresponding to 1323 CE, mentions Devapala. Vidya Dehejia interprets it as referring back to an eleventh-century Kachchhapaghata foundation. The Gwalior archaeology report instead tentatively reads it as a construction record of the fourteenth century and cannot identify the king's lineage securely. The inscription's date and the proposed building date should therefore remain distinct.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Conservation documented in 1942-1946",
+        "text": "The Gwalior State Archaeological Department records clearing the buried courtyard floor, repairing steps, walls, roofing and paving, and restoring the central shrine, which it describes as still in worship. These works show that the present structure includes substantial conservation. ASI's current inventory lists Ekattarso Mahadeva Temple at Mitaoli as a centrally protected monument.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [],
+  "visiting": {
+    "howToReach": "Travel by road from Morena or Gwalior to Mitawali village, then use the approach to the hilltop monument. The mapped reference is the circular temple itself. Allow for the ascent and check local access arrangements; distances to Gwalior city, its airport and other monuments are different journeys.",
+    "officialUrl": "https://morena.nic.in/en/tourist-place/mitawali/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Yogini: Cult and Temples, Vidya Dehejia, 1986, pages 121-124",
+      "url": "https://www.scribd.com/document/768474598/1Vidya-Dehejia-Yogini-Cult-and-Temples-a-Tantric-Tradition-National-Museum-Publications-Division-1986",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "National Museum; readable book transcription"
+    },
+    {
+      "title": "Quinquennial Administration Report of the Archaeological Department, Gwalior State, 1942-1946, pages 8-10 and 24-25",
+      "url": "https://ignca.gov.in/Asi_data/27335.pdf",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Madhya Bharat Government, Gwalior, 1949; scan hosted by IGNCA"
+    },
+    {
+      "title": "List of Centrally Protected Monuments, Bhopal Circle, entry 135",
+      "url": "https://asi.nic.in/pdf/CPM_List.pdf",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Archaeological Survey of India, PDF page 53"
+    },
+    {
+      "title": "Mitawali: Chausath Yogini Temple and Directions",
+      "url": "https://morena.nic.in/en/tourist-place/mitawali/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Morena District, Government of Madhya Pradesh"
+    },
+    {
+      "title": "Mitaoli's Yogini temple: from obscurity to global fame, Arjun Kumar, 18 March 2025",
+      "url": "https://www.mptourism.com/mitaolis-yogini-temple-from-obscurity-to-global-fame.html",
+      "type": "secondary",
+      "accessed": "2026-11-07",
+      "publisher": "Firstpost visitor account republished by Madhya Pradesh Tourism"
+    },
+    {
+      "title": "Serial nomination of Chausath Yogini Temples, Tentative List 6804",
+      "url": "https://whc.unesco.org/en/tentativelists/6804/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "UNESCO World Heritage Centre, India submission"
+    },
+    {
+      "title": "Original temple photograph with camera GPS, 16 December 2021",
+      "url": "https://commons.wikimedia.org/wiki/File:0121621_Chausath_Yogini_and_Shiva_Temple,_Mitaoli_Madhya_Pradesh.jpg",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Ms Sarah Welch, Wikimedia Commons"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Identity established by ASI inventory, primary Gwalior archaeology report, Dehejia and firsthand visitor account. Gwalior 1949 scan directly inspected, printed pages 8-9 and 24-25, after authorised public PDF download following sandbox connection failure. Preserve 11th/14th-century interpretation disagreement; correct Samvat 1383 to the reported inscription reading 1380. No inscription stone independently examined. Remove unsupported 170-foot radius, earthquake-proof and university assertions. Guest article on tourism host is secondary, not a separate official archaeological dating. Approximate temple map uses district Directions target and independent original photograph camera GPS about 22m away under D15. No claim of precise entrance/sanctum. Existing identifiers, tier, images and circuits preserved. Evidence: research/five-sites-khajuraho-yogini-to-chitrakoot-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "A covered passage and small shrine cells follow the circular enclosure, while a roofed pavilion occupies the open courtyard. A 2025 firsthand visitor account describes 65 cells with Shiva lingas. The hilltop setting requires an ascent from the village; this is a separate monument from the nearby temple groups at Padavali and Bateshwar.",
+  "significance": "Mitawali preserves an unusual circular temple plan and remains a place associated with Shiva devotion. Its resemblance to the former Parliament building is often remarked on, but resemblance alone does not establish that it supplied the architects' design. The temple is included in India's 2025 serial Yogini proposal on UNESCO's Tentative List; that proposal is not World Heritage inscription.",
+  "variants": "The district webpage combines 1323 CE with Samvat 1383 and an eleventh-century ruler. The primary Gwalior report reads Samvat 1380, also used by Dehejia, while their interpretations of the building date differ. The district counts 64 chambers; the architectural and firsthand accounts count 65. Neither the site's conventional name nor a generic radius figure resolves the count. Unsupported claims that it was an astronomy university, earthquake-proof, or a proven model for Parliament are excluded.",
+  "rebuilding": "The 1942-1946 report describes repairs to the northern enclosure and damaged architectural members. Arjun Kumar's account of visits in 2005 and 2021 also records later ASI attention to erosion on the hill. An exact date for every surviving wall or roof element has not been established.",
+  "ritualsNote": "The district and recent visitor account describe Shiva lingas in the cells. Historical evidence of worship does not establish a current daily timetable; confirm access and any ceremonies locally."
+}

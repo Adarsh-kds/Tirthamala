@@ -1,0 +1,125 @@
+{
+  "id": "chandi-devi-haridwar",
+  "slug": "chandi-devi-haridwar",
+  "name": "Chandi Devi Temple, Haridwar",
+  "altNames": [
+    "Chandi Devi Mandir",
+    "Neel Parvat Temple"
+  ],
+  "kind": "temple",
+  "traditions": [
+    "shakta"
+  ],
+  "deities": [
+    "Chandi Devi"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "Named hilltop temple, OpenStreetMap node9476383272 via https://mapcarta.com/N9476383272:29.93355,78.18013",
+      "Comparison only: Wikipedia29.93417,78.17944 is about96m away; GeoNames10181276 via https://mapcarta.com/32708230 gives29.93384,78.18153, about139m away. These aggregations do not establish independent coordinate acquisition."
+    ],
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "district": "Haridwar",
+    "lat": 29.93355,
+    "lng": 78.18013,
+    "note": "Approximate reference for the named hilltop Chandi Devi temple, rather than the ropeway's lower station on Nazibabad Road. Mapped references differ by roughly 100-140 m and their acquisition independence is unproven; no surveyed entrance or sanctum position is claimed. The previously quoted 884 m altitude is omitted because it was not independently established."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Chandi Devi's hilltop shrine stands on Neel Parvat above Haridwar, east of the Ganga. Devotees honour it as one of Haridwar's three Siddh Peeths, alongside Mansa Devi and Maya Devi. A climbing path and a separately operated ropeway provide access to the hill shrine.",
+  "legend": [
+    {
+      "text": "Local tradition connects Neel Parvat with Chandi's victory over the demons Shumbha and Nishumbha and their commanders Chanda and Munda. The goddess is said to have rested on this hill after the battle. This is the shrine's sacred narrative, rather than a dated account of its foundation.",
+      "attributedTo": "Haridwar goddess tradition reported by the Ministry of Tourism"
+    },
+    {
+      "text": "The installation of the principal image is attributed to Adi Shankaracharya in the eighth century. The opened tourism account presents this as a belief; it does not supply a contemporary inscription or foundation record.",
+      "attributedTo": "Local tradition reported by Incredible India"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Present temple: reported 1929 date",
+        "text": "Incredible India dates the present temple to 1929. Its accompanying royal-patron attribution is repeated in modern visitor material, but the sources examined do not independently establish that patron's identity or the building chronology. The date is therefore a reported attribution, not a verified original foundation year.",
+        "confidence": "probable",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "era": "Ropeway since 1997",
+        "text": "Udan Khatola, the ropeway operator, states that its Chandi Devi service has operated since 1997. This documents a modern access facility and does not date the shrine itself.",
+        "confidence": "certain",
+        "sources": [
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Chaitra and Ashwin Navratri"
+  ],
+  "visiting": {
+    "bestSeason": "October to March is the cooler visiting period recommended by national tourism. Navratri is especially busy.",
+    "howToReach": "Travel to Haridwar, then continue to the Neel Parvat approach. National tourism describes a walking route of about 3 km from Chandighat. Udan Khatola's lower ropeway station is on Nazibabad Road; check its current operating information before relying on the service. The upper shrine and the lower station are different destinations.",
+    "officialUrl": "https://haridwar.nic.in/tourist-place/chandi-devi-temple/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Chandi Devi Temple, Haridwar",
+      "url": "https://www.incredibleindia.gov.in/en/uttarakhand/haridwar/chandi-devi-temple",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Ministry of Tourism, Government of India"
+    },
+    {
+      "title": "Chandi Devi Temple",
+      "url": "https://haridwar.nic.in/tourist-place/chandi-devi-temple/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "District Haridwar"
+    },
+    {
+      "title": "Chandi Devi ropeway: operating history and approach",
+      "url": "https://www.udankhatola.com/destination/chandi-devi",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Udan Khatola, Usha Breco Limited"
+    },
+    {
+      "title": "Chandi Devi Temple: named hilltop map feature",
+      "url": "https://mapcarta.com/N9476383272",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, OpenStreetMap node 9476383272"
+    },
+    {
+      "title": "Chandi Devi Mandir: comparison point",
+      "url": "https://mapcarta.com/32708230",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, GeoNames 10181276"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "District tourism confirms Neel Parvat shrine; national tourism supports local Siddh Peeth identity, traditions and footpath; actual ropeway operator independently documents access and1997 commencement. Copied1929/Suchat Singh claim is not independent historical corroboration: qualify reported date and omit unestablished patron. No precise original foundation or architectural dating claimed. Remove unsupported884m altitude. OSM named temple reference replaces Wikipedia point about96m away; GeoNames point differs139m. No acquisition independence, so approximate under D15; ropeway lower station excluded. Lonely Planet403 respected; inaccessible UKMRC report and rendered-only Uttarakhand trail page not adopted. Stable slug, Haridwar relation and images preserved. Evidence:research/five-sites-chandi-devi-to-hirapur-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "significance": "The Siddh Peeth designation expresses devotees' association of the shrine with answered prayers and fulfilled vows. Neel Parvat Teerth also belongs to Haridwar's local pilgrimage geography. This title should not be assumed to place the temple in every textual enumeration of Shakti Peethas.",
+  "related": [
+    {
+      "siteSlug": "haridwar",
+      "relation": "part-of",
+      "note": "Temple within the Haridwar town record."
+    }
+  ],
+  "ritualsNote": "Devotees come for darshan and prayers to Chandi. Navratri brings particularly large gatherings. Consult current temple information for worship arrangements and the ropeway operator for service availability; its transport timetable is separate from temple worship.",
+  "variants": "The shrine's modern identity and hill access are supported by district tourism and the operator. Shankaracharya's image installation and the repeated 1929 patron story have different evidential standing. Neither establishes a precise date for the beginning of worship on the hill."
+}

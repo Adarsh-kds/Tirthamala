@@ -1,0 +1,146 @@
+{
+  "id": "girnar",
+  "slug": "girnar",
+  "name": "Girnar Hill",
+  "altNames": [
+    "Mount Girnar",
+    "Girnar Hills",
+    "Raivataka",
+    "Revatak Parvata",
+    "Girinagar",
+    "Revantagiri"
+  ],
+  "kind": "mountain",
+  "traditions": [
+    "jain",
+    "dattatreya",
+    "other"
+  ],
+  "deities": [
+    "Neminatha",
+    "Dattatreya",
+    "Ambika"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Peakbagger Girnar summit entry53262, WGS84 decimal21.527828,70.52732, https://www.peakbagger.com/peak.aspx?pid=53262 . Adopted rounded to21.52783,70.52732 as upper-massif reference, not a temple or surveyed entrance. Page names SRTM as its data source.",
+      "OpenStreetMap named Girnar peak/locality node864282633 at21.52754,70.53326 through https://mapcarta.com/N864282633 . This is another reference on the same upper massif, about615m east of the adopted summit point, not the same shrine or an independent exact summit survey.",
+      "Junagadh district's actual Direction link targets21.5179,70.5503: https://www.google.com/maps/dir//21.5179%2C70.5503 . It is a broader mountain reference southeast of the upper-ridge points; endpoint returned cache miss. It is not used as temple directions or averaged into the selected point."
+    ],
+    "state": "Gujarat",
+    "city": "Junagadh",
+    "district": "Junagadh",
+    "lat": 21.52783,
+    "lng": 70.52732,
+    "note": "Area reference for the upper Girnar massif. The Jain temple enclosure, Amba Mata, Gorakhnath and Dattatreya shrines occupy different locations, and the Ashokan edict boulder is near the foot of the hill. This point is not directions to every shrine or a visitor entrance."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Girnar is a sacred mountain group east of Junagadh, with Jain temples and Hindu shrines along its ridges and peaks. Jain tradition identifies it with Neminatha's liberation; other pilgrimage routes lead to Amba Mata, Gorakhnath and Dattatreya.",
+  "legend": [
+    {
+      "text": "Jains revere Girnar as the place where Neminatha, the twenty-second Tirthankara, attained liberation. Medieval Jain pilgrimage literature praises the mountain as Revantagiri. Hindu devotees venerate its goddess and guru shrines, including the peak associated with Dattatreya. These traditions give different sacred meanings to the same mountain landscape.",
+      "attributedTo": "Jain pilgrimage tradition discussed by Tomoyuki Yamahata, and Hindu shrine associations documented by Gujarat Tourism"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Third century BCE",
+        "text": "Ashoka's rock edicts survive on the approach from Junagadh, near the foot of Girnar. They document the ancient history of the surrounding area; the inscribed boulder is distinct from the mountain's summit shrines.",
+        "confidence": "certain",
+        "sources": [
+          1,
+          4
+        ]
+      },
+      {
+        "era": "Medieval temple building and pilgrimage",
+        "text": "Archaeologist H. D. Sankalia describes the Neminatha enclosure and Vastupala's triple shrine, while noting extensive later repair. Yamahata's study discusses thirteenth-century pilgrimage poetry praising Girnar and its Neminatha temple. These sources document a developed sacred landscape rather than one foundation date for the whole hill.",
+        "confidence": "probable",
+        "sources": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Maha Shivaratri / Bhavnath Mela at Girnar Taleti",
+    "Girnar Parikrama"
+  ],
+  "visiting": {
+    "howToReach": "Use Junagadh as the approach town. The mountain routes involve substantial climbing and different destinations require different plans. Check current local arrangements before setting out; a visit to Amba Mata does not by itself cover the further ridges and summit shrines.",
+    "officialUrl": "https://gujarattourism.com/saurashtra/junagadh/girnar-hill.html"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Girnar Hill",
+      "url": "https://gujarattourism.com/saurashtra/junagadh/girnar-hill.html",
+      "type": "official",
+      "publisher": "Tourism Corporation of Gujarat / Gujarat Tourism",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "The Archaeology of Gujarat (including Kathiawar), especially printed pp7-8 and109-111",
+      "url": "https://gsl.lbsnaa.gov.in/opac-tmpl/bootstrap/Books/114107.pdf",
+      "type": "primary",
+      "publisher": "Hasmukh D. Sankalia, Natwarlal & Co.,1941; LBSNAA library scan",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Jain Hagiographies and Jain Community, section 4, pp19-20",
+      "url": "https://rindas.ryukoku.ac.jp/wp/wp-content/uploads/2022/04/wp_37.pdf",
+      "type": "primary",
+      "publisher": "Tomoyuki Yamahata, RINDAS Working Paper 37, Ryukoku University, March 2022",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Girnar: district introduction and approach",
+      "url": "https://junagadh.nic.in/tourist-place/girnar/",
+      "type": "official",
+      "publisher": "Junagadh District Administration, Government of Gujarat",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Ashok Shilalekh",
+      "url": "https://junagadh.nic.in/tourist-place/ashok-shilalekh/",
+      "type": "official",
+      "publisher": "Junagadh District Administration, Government of Gujarat",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Jains seek right to worship at Girnar's fifth peak,18 February 2024",
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/jains-seek-right-to-worship-at-girnars-5th-peak-move-gujarat-hc/articleshow/107788048.cms",
+      "type": "secondary",
+      "publisher": "The Times of India, original court reporting",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Girnar peak/locality, OpenStreetMap node864282633",
+      "url": "https://mapcarta.com/N864282633",
+      "type": "secondary",
+      "publisher": "Mapcarta, OpenStreetMap contributors",
+      "accessed": "2026-11-09"
+    },
+    {
+      "title": "Girnar, summit reference53262",
+      "url": "https://www.peakbagger.com/peak.aspx?pid=53262",
+      "type": "secondary",
+      "publisher": "Peakbagger, SRTM-derived mountain data",
+      "accessed": "2026-11-09"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Actual state/district bodies, Sankalia1941 printed7-8,109-111, Yamahata2022 section 4 and dated2024 reporting read. Scholarly/official witnesses support a multi-tradition mountain record; D25 verification does not decide contested fifth-peak footprints/ownership. Petition described as dated reporting, not a confirmed current case outcome or access rule. Original court order not acquired. State tourism internally varies11th/12th-century Neminatha dating and misnumbers Mallinatha; do not adopt those precise claims or its1177 triple-shrine date against scholarly1231-2. No single hill foundation date, exact elevation or universal stair count asserted. Omit seed's unsupported recent ropeway date; no transport schedule, fee or time hard-coded. Named upper-massif map references replace the old21.4947,70.5056, roughly4.3km southwest; retain area. Peakbagger SRTM and OSM points represent different upper-ridge references, not same-temple corroboration. Tourism embed centroid is viewport context, not feature evidence. Michigan scholarly article blocked403/DOI unavailable; not claimed read. Stable slug, mountain kind, tier, traditions, deities, images and circuits preserved.",
+    "lastChecked": "2026-11-09"
+  },
+  "architecture": "The mountain contains several temple groups rather than a single sanctuary. The Neminatha temple has an enclosed shrine, surrounding passage and halls; nearby Jain shrines form a larger enclosure. The route continues through further Hindu pilgrimage locations. The foothill edict site, temple terraces and upper peaks should be planned as separate stops.",
+  "significance": "Girnar remains a major Jain tirtha and a Hindu pilgrimage mountain. Its sacred importance includes ascent, worship at individual shrines and circumambulation of the massif. Shared geography does not imply that all communities identify each sacred object in the same way.",
+  "variants": "The sacred footprints on the fifth peak are venerated as Neminatha's by Jain devotees and as Dattatreya's by Hindu devotees. A February 2024 report documents a petition concerning Jain worship rights there. This article verifies the mountain's multiple pilgrimage traditions and does not determine exclusive ownership, the outcome of that case or present access rights."
+}

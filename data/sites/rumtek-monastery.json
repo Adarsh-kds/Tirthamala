@@ -1,0 +1,131 @@
+{
+  "id": "rumtek-monastery",
+  "slug": "rumtek-monastery",
+  "name": "Rumtek Monastery",
+  "altNames": [
+    "Dharma Chakra Centre"
+  ],
+  "kind": "monastery",
+  "traditions": [
+    "buddhist"
+  ],
+  "deities": [
+    "Buddha"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap way 452322822 'Rumtek Monastery' (place_of_worship, religion=buddhist, a roughly 136 by 138 m complex footprint): centroid 27.28876, 88.56142 - the adopted pin, the mapped monastery complex",
+      "The Wikipedia infobox value 27.28861, 88.56139 - about 17 m south-west, agreeing closely",
+      "Photon geocoder confirming the same way as the top hit (OSM-derived, not an independent witness - disclosed as such)"
+    ],
+    "state": "Sikkim",
+    "city": "Rumtek",
+    "district": "East Sikkim",
+    "lat": 27.28876,
+    "lng": 88.56142,
+    "note": "Approximate, honestly: the pin is the centroid of the mapped monastery footprint with one independent close witness (the infobox value, 17 m) - one short of the exact bar's two, the basis disclosed (a second non-OSM temple-level witness, or embedded official coordinates, would upgrade the class; the lineage's own archived page carries no readable coordinates). The pin moves about 18 m north from the seed's infobox value onto the surveyed footprint. No sibling atlas record exists in Sikkim (no Gangtok record; the nearest mapped monasteries, Lingdum and Rey, are not atlas sites) - the generic >100 m guard applies and is trivially held."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Rumtek - the Dharma Chakra Centre - stands in East Sikkim about 24 km from Gangtok at roughly 1,550 m, the largest monastery in Sikkim and the seat in exile of the Gyalwang Karmapa, head of the Karma Kagyu lineage of Tibetan Buddhism. After fleeing Tibet in 1959, the sixteenth Karmapa, Rangjung Rigpe Dorje, built the lineage's new seat beside an older Kagyu monastery here in the 1960s, inaugurating the complex at Losar in 1966 with relics brought from Tsurphu; the Golden Stupa holding his relics crowns the compound today.",
+  "legend": [
+    {
+      "text": "The old Rumtek monastery was founded in the latter half of the sixteenth century by the ninth Karmapa, Wangchuk Dorje - already some three hundred years old, and mostly in ruins, when the sixteenth Karmapa arrived.",
+      "attributedTo": "The Karma Kagyu lineage's own account (the Kagyu Office); a mid-eighteenth-century founding attribution to the twelfth Karmapa also circulates via a scholarly journal piece this pass could not open - carried as the variant it is"
+    },
+    {
+      "text": "The Karmapa chose Rumtek for its auspicious qualities - streams flowing, mountains behind, a snow range in front, a river below.",
+      "attributedTo": "The lineage's account (the Kagyu Office)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "1959: the flight from Tibet",
+        "text": "The sixteenth Karmapa left Tibet after the Chinese takeover, accepted the Chogyal Tashi Namgyal's invitation, and reached Rumtek in 1959 to find the old monastery mostly in ruins amid jungle.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "1962-1966: building the seat in exile",
+        "text": "Construction of the new complex - about two kilometres from the old house, not on its site (a correction to earlier summaries) - began in 1962 under the General Secretary Dhamchoe Yongdu, funded by the Sikkimese royal family and the Indian government; the seat was inaugurated at Losar 1966 as the Dharma Chakra Centre, with relics brought from Tsurphu installed.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "Since 1981: succession and stewardship",
+        "text": "After the sixteenth Karmapa's death in 1981 two candidates were put forward as the seventeenth - Ogyen Trinley Dorje, recognized in 1992 and accepted by a majority of Kagyu monasteries per court testimony, and Trinley Thaye Dorje, backed by a substantial minority including Shamar Rinpoche - neither enthroned at Rumtek. The stewardship contest between the Tsurphu Labrang and the Karmapa Charitable Trust, marked by monastic violence in the 1990s and a security intervention in 2003, ended with the Supreme Court's 2004 refusal of the Labrang's appeal, leaving the Trust the recognized manager. This record does not adjudicate between candidates.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "The Guru Rinpoche or Vajrakilaya drupchen, fourth lunar month (Tsurphu calendar), ten days, closing with the lama dance of Guru Padmasambhava's eight manifestations on the tenth day",
+    "The Mahakala drupchen, twelfth month, with the Mahakala lama dance on the twenty-ninth day",
+    "Losar, the Tibetan New Year - three to eight days of festivities including Tibetan opera"
+  ],
+  "visiting": {
+    "howToReach": "About 24 km from Gangtok by road; Bagdogra airport 124 km; Siliguri and New Jalpaiguri the railheads at 114-125 km.",
+    "bestSeason": "March to late May, or October to mid-December, per the lineage office."
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Rumtek Monastery",
+      "url": "https://en.wikipedia.org/wiki/Rumtek_Monastery",
+      "type": "lead",
+      "accessed": "2026-11-14",
+      "publisher": "Wikipedia (re-opened: the seat-in-exile frame, the 1959/1962/1966 datings, the dispute chronology with the 2003 intervention, the infobox coordinate witness 17 m from the mapped footprint)"
+    },
+    {
+      "title": "The Monastery at Dharma Chakra Center, Rumtek",
+      "url": "https://web.archive.org/web/20041013171418/http://www.kagyuoffice.org/mainseats.rumtek.monastery.html",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "The Kagyu Office of HH the Gyalwang Karmapa (the lineage's own account via the 2004 Wayback capture - the seat's history, the two-kilometre separation from the old house, the 1962 construction and Losar 1966 inauguration, the royal and Indian government funding, the components, the festivals, the access. The Kagyu Office is the Ogyen-Trinley-side institution: used for history, ritual and architecture, NEVER for the dispute, which rests on the lead and the press)"
+    },
+    {
+      "title": "The Karmapa Controversy",
+      "url": "https://www.thestatesman.com/opinion/the-karmapa-controversy-1502680000.html",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "The Statesman, 1 September 2018 (a press opinion piece used for its facts only: the two candidates, the 1981 death, the 2004 Supreme Court outcome leaving the Trust the recognized manager)"
+    },
+    {
+      "title": "OpenStreetMap way 452322822: Rumtek Monastery",
+      "url": "https://www.openstreetmap.org/api/0.6/way/452322822",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the mapped monastery footprint - the pin basis)"
+    },
+    {
+      "title": "Photon geocoder: Rumtek Monastery",
+      "url": "https://photon.komoot.io/api/?q=Rumtek%20Monastery",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "Komoot/OSM (confirming the same way as the top hit - OSM-derived corroboration, disclosed as not independent)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The one-lead seed is rebuilt with the sensitivity discipline the record's own notes demanded: the primary layer is the lineage's own account (via the 2004 Wayback capture - the seat's history, components and festivals), the succession dispute rests on the lead plus a dated press piece with strictly neutral wording and the primary quarantined from it, and the stewardship outcome stated from the court record. Two seed errors are corrected (the old monastery's founding attribution; the two-kilometre separation). Coordinates: the centroid of the mapped monastery footprint with the infobox witness 17 m away - approximate honestly, one witness short of exact, the basis and upgrade condition disclosed; the pin confirms rather than moves the seed value (18 m). No Sikkim government page could be opened (the district site down, the national portal carrying no Rumtek page) - the negative recorded.",
+    "lastChecked": "2026-11-14"
+  },
+  "architecture": "A walled complex in traditional Tibetan design - the main shrine temple with monks' quarters, the Golden Stupa holding the sixteenth Karmapa's relics, the Karma Shri Nalanda Institute of Higher Buddhist Studies (founded November 1981), a three-year retreat centre, a nunnery, stupas and a protector's shrine; the lineage records an architectural award from Sikkim.",
+  "significance": "The principal Karma Kagyu centre in India and its international headquarters in the sixteenth Karmapa's lifetime; the largest monastery in Sikkim (a figure the lead account itself flags as citation-needed - carried as probable). A standard member of this atlas's editorial Buddhist Heritage and Monastery Sites grouping - a convenience of this atlas, not a traditional list.",
+  "ritualsNote": "The monastic community keeps the Karma Kagyu practices year-round; the great drupchens close with sacred lama dances open to the public.",
+  "variants": "TWO CORRECTIONS TO THE SEED'S SUMMARY: the older monastery's founding is attributed by the lineage's own account to the NINTH Karmapa in the latter sixteenth century (the seed's '18th century' rests on a mid-1700s attribution circulating via a Bulletin of Tibetology piece that transport-errored this pass and is carried as the variant it is); and the new complex was built about TWO KILOMETRES from the old house, not 'on the site of' it - the lineage account's own words. The succession dispute is carried NEUTRALLY on two opened sources, neither side endorsed, the stewardship outcome (the Trust as recognized manager after the 2004 Supreme Court refusal) stated as fact because the court record says so; the Kagyu Office primary is quarantined from the dispute entirely, disclosed. 'Largest in Sikkim' carries the lead's own citation-needed flag - probable. The Gangtok distance varies (24 km in the opened accounts against 23 in the lead). The seed's rebuilding field (the dispute note) is folded into the 1981 history period with its no-adjudication line retained. Negative finding: Incredible India's destinations carry NO Rumtek page (Sikkim lists only Gangtok, Mangan and Pelling) - recorded. Failed fetches (honest list): the Bulletin of Tibetology PDF (transport error, http and https), a sikkim.com cited page (404), east.sikkim.gov.in (transport error), and the websearch (empty). rumtek.org was linked in search but not opened, so no officialUrl is carried."
+}

@@ -1,0 +1,131 @@
+{
+  "id": "dehu-tukaram",
+  "slug": "dehu-tukaram",
+  "name": "Dehu (Sant Tukaram)",
+  "altNames": [
+    "Dehugaon",
+    "Shri Kshetra Dehu"
+  ],
+  "kind": "town",
+  "traditions": [
+    "vaishnava"
+  ],
+  "deities": [
+    "Vithoba (Vitthal)",
+    "Rukmini"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "area",
+    "coordinateSources": [
+      "Named Dehu town/locality reference, GeoNames 1273304 via https://mapcarta.com/14892286: 18.71851,73.76635. The page combines GeoNames, Wikidata and encyclopedia material; independence of acquisition is undocumented. Its Khed administrative label is not adopted over local-authority Haveli identification."
+    ],
+    "state": "Maharashtra",
+    "city": "Dehu",
+    "district": "Pune",
+    "lat": 18.71851,
+    "lng": 73.76635,
+    "note": "Area reference for the pilgrim town of Dehu, replacing the older rounded town point about 205m south. It does not locate every shrine or a temple entrance. Dehu Road, the principal Vitthal-Rukmini precinct, Shila Mandir, Gatha Mandir and Vaikunthagaman site are distinct destinations; confirm the intended shrine before the final approach."
+  },
+  "outsideIndia": false,
+  "tier": "C",
+  "contentState": "published",
+  "summary": "Dehu, on the Indrayani River in Pune district, is the home town of the seventeenth-century Marathi poet-saint Tukaram and an important Varkari pilgrimage centre. His abhang poetry, the local Vitthal-Rukmini temple and the palkhi journey to Pandharpur shape its devotional identity.",
+  "legend": [
+    {
+      "text": "Local devotional tradition remembers Tukaram's bodily departure to Vaikuntha. The Sansthan commemorates it at Tukaram Beej; this is presented as belief rather than a documented manner of death.",
+      "attributedTo": "Shri Sant Tukaram Maharaj Sansthan, Dehu, festival account"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Seventeenth-century devotional legacy",
+        "text": "The Sansthan identifies Tukaram with Dehu and a family tradition of pilgrimage to Pandharpur. His devotional compositions remain central to Varkari worship. Exact biographical dates are not required to establish the town's association.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "era": "14 June 2022",
+        "text": "The Press Information Bureau records the inauguration of the Shila Mandir at Dehu. This dates that modern stone shrine, not the beginning of the town or all its temples.",
+        "confidence": "certain",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Tukaram Beej",
+    "Tukaram Maharaj palkhi departure in Jyeshtha for the Ashadhi pilgrimage",
+    "Kartiki Yatra"
+  ],
+  "visiting": {
+    "howToReach": "Reach Dehu by road from Pune or Pimpri-Chinchwad. Choose the specific temple or ghat for the final approach, and check Sansthan notices for palkhi and festival access.",
+    "officialUrl": "https://pune.gov.in/en/tourism/religious-places/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Dehu Sansthan: Tukaram's history and the family's pilgrimage tradition, Marathi",
+      "url": "https://santtukarammaharajsansthandehu.com/%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Shri Sant Tukaram Maharaj Sansthan, Dehu"
+    },
+    {
+      "title": "PM in Pune: About the Shila Mandir at Dehu, 14 June 2022",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1833822",
+      "type": "primary",
+      "accessed": "2026-11-07",
+      "publisher": "Press Information Bureau, Government of India"
+    },
+    {
+      "title": "Religious Places: Dehu and the Indrayani",
+      "url": "https://pune.gov.in/en/tourism/religious-places/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Pune District, Government of Maharashtra"
+    },
+    {
+      "title": "Dehu Sansthan festivals, Marathi",
+      "url": "https://santtukarammaharajsansthandehu.com/%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE/",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Shri Sant Tukaram Maharaj Sansthan"
+    },
+    {
+      "title": "Gatha Mandir construction: engraved abhang memorial, Marathi",
+      "url": "https://www.gathamandir.org/gatha-mandir-creation.php",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Sant Tukaram Maharaj Wangmay Sanshodhan Mandal Trust"
+    },
+    {
+      "title": "About Dehu: Vitthal-Rukmini temple and local festivals",
+      "url": "https://www.dehunp.in/aboutus",
+      "type": "official",
+      "accessed": "2026-11-07",
+      "publisher": "Dehu Nagar Panchayat"
+    },
+    {
+      "title": "Dehu locality, GeoNames 1273304",
+      "url": "https://mapcarta.com/14892286",
+      "type": "lead",
+      "accessed": "2026-11-07",
+      "publisher": "Mapcarta, GeoNames-derived locality position"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "Sansthan history/calendar, independent contemporary PIB report, Pune district and Nagar Panchayat establish town identity, Varkari association and distinct modern shrines. Remove unsupported Dattatreya tradition; add locally documented Vitthal/Rukmini deities without making the saint a deity field. Correct palkhi-departure timing to Jyeshtha, not an undifferentiated Ashadh departure. Exact biography dates and count of abhangs omitted because Britannica re-fetch failed. Gatha institution's own construction account distinguishes its marble inscriptions from 2022 Shila Mandir; no planned 2008 ceremony assumed completed from a planning sentence alone. Vaikunthagaman is attributed belief, not Sanjeevan Samadhi history. Map uses one locality witness under D15, area accuracy; remove unsupported altitude. Mapcarta Khed label and municipal page's internally inconsistent PCMC wording not adopted as boundary proof. No payments, messages, deployment or circuit edits. Evidence: research/five-sites-dagdusheth-to-dehu-2026-11-07.md.",
+    "lastChecked": "2026-11-07"
+  },
+  "architecture": "Dehu contains several separate devotional sites. Shila Mandir shelters the stone associated with Tukaram's meditation. Gatha Mandir is a different memorial whose managing institution describes abhangs engraved on marble panels. River ghats form another part of the pilgrimage setting.",
+  "significance": "Together with Alandi, Dehu is a major starting point for the Varkari pilgrimage to Pandharpur. Its traditions centre on devotion, sung poetry and remembrance of Tukaram.",
+  "ritualsNote": "Kirtan, abhang singing and pilgrimage are central practices. The Sansthan's calendar places its palkhi departure observances in Jyeshtha, preceding the Ashadhi pilgrimage; check current dates and arrangements.",
+  "variants": "This town record is not a single-temple record. Shila Mandir's 2022 inauguration and Gatha Mandir's separate building history must not be conflated. The Sansthan describes Vaikunthagaman; a generic description of Tukaram taking Sanjeevan Samadhi is not adopted. The earlier Dattatreya tag lacked supporting evidence and has been removed."
+}

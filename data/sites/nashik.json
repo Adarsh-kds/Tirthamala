@@ -1,0 +1,153 @@
+{
+  "id": "nashik",
+  "slug": "nashik",
+  "name": "Nashik",
+  "altNames": [
+    "Nasik"
+  ],
+  "kind": "town",
+  "traditions": [
+    "shaiva",
+    "vaishnava"
+  ],
+  "deities": [
+    "Shiva",
+    "Rama"
+  ],
+  "location": {
+    "country": "India",
+    "coordinateAccuracy": "approximate",
+    "coordinateSources": [
+      "OpenStreetMap node 245686763 (place=city, population tag 1,486,000, wikidata Q200235): 20.0112475, 73.7902364 - the surveyed city node (the adopted pin)",
+      "Photon geocoder identifying node 245686763 as the Nashik city node",
+      "The record's previous Wikipedia/GeoNames city-centre value 19.9975, 73.7898 - about 1.53 km south, superseded by the surveyed node"
+    ],
+    "state": "Maharashtra",
+    "city": "Nashik",
+    "district": "Nashik",
+    "lat": 20.01125,
+    "lng": 73.79024,
+    "note": "Town-hub convention per the verified kanchipuram sibling: the pin marks the city core as a neutral surveyed node, approximate by design, no shrine forced. The pin moves about 1.53 km north from the old infobox value onto the OSM city node, and sits about 690 m north-west of the panchavati-nashik record's precinct pin (20.00694, 73.795) - the two records' scopes divided cleanly, and a validation script asserts the separation. Other siblings: bhadrakali-nashik (a city shrine, part of this hub) about 1.05 km away; trimbakeshwar-temple at the Godavari's source about 28.5 km away straight-line (28 km by road) - a separate town, never a locality of this city; saptashrungi-vani about 44 km straight-line (60 km by road)."
+  },
+  "outsideIndia": false,
+  "tier": "B",
+  "contentState": "published",
+  "summary": "Nashik (formerly Nasik) on the upper Godavari in Maharashtra is one of India's four Kumbh cities, sharing with Trimbakeshwar the Nashik-Trimbakeshwar Simhastha held every twelve years around Godavari bathing. A pilgrimage hub where Shaiva, Vaishnava and Shakta currents meet along a temple-lined river, it pairs a documented past - the name already inscribed around 200 BCE, a Muslim-era Gulshanabad quarter, Peshwa patronage - with the living sacred core of Panchavati, which this atlas holds in its own record (panchavati-nashik).",
+  "legend": [
+    {
+      "text": "Ramayana tradition places the exile of Rama, Sita and Lakshmana at Panchavati on the Godavari's left bank, and links the city's name to Lakshmana cutting off Surpanakha's nose (nasika); the episode and its shrines belong to the panchavati-nashik record, which this hub cross-references without absorbing.",
+      "attributedTo": "Ramayana tradition, as summarised by Incredible India and Maharashtra Tourism"
+    },
+    {
+      "text": "The city is counted among the four Kumbh sites on a twelve-year cycle; the traditional account tells of drops of the nectar of immortality falling at the mela's four places. The nectar narrative was not re-verified verbatim on the live official page this pass - it is carried as tradition, while the four-city twelve-year cycle is the official line.",
+      "attributedTo": "Puranic Kumbh tradition; the four-city, twelve-year cycle per Maharashtra Tourism"
+    },
+    {
+      "text": "A scholarly etymology recorded in 1883 instead derives the name from Navashikha, 'nine-peaked', citing the proverb that Nasik sits on nine hills.",
+      "attributedTo": "Gazetteer of the Bombay Presidency, Vol. XVI: Nasik (1883)"
+    }
+  ],
+  "history": {
+    "periods": [
+      {
+        "era": "Early Hindu period (about 200 BCE onward)",
+        "text": "The name Nasik appears in a Bharhut stupa inscription of about 200 BCE and in near-contemporary inscriptions of the Pandavleni caves south of the town; the state dates the Trirasmi-hill Buddhist caves between 250 BCE and 600 CE. The gazetteer's Bharhut reading is OCR-consulted and stays probable.",
+        "confidence": "probable",
+        "sources": [
+          2,
+          0
+        ]
+      },
+      {
+        "era": "Muslim period (13th-18th century)",
+        "text": "The right-bank central division - 'Musalman Nasik' to the 1883 gazetteer - was formerly called Gulshanabad, the City of Roses; the historic name belongs properly to that division, not the whole city.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "Maratha-Peshwa (18th century)",
+        "text": "Peshwa-era New Nasik, north of the old city, was built up and enriched in the latter half of the eighteenth century - the age that also rebuilt Trimbakeshwar at the river's source.",
+        "confidence": "probable",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "era": "British and after (1818 onward)",
+        "text": "The district passed to the British in 1818; the older spelling Nasik was later officially changed to Nashik, and the city grew into a modern pilgrimage centre.",
+        "confidence": "probable",
+        "sources": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "festivals": [
+    "Nashik-Trimbakeshwar Simhastha Kumbh Mela, every twelve years, centred on Godavari bathing at the Nashik riverside and Trimbak",
+    "Ram Navami Rath Yatra, a car procession from the Kalaram temple through the city"
+  ],
+  "visiting": {
+    "bestSeason": "October to March, the pleasant winter.",
+    "howToReach": "Nashik Road station, about 11 km from the centre, links to Mumbai and major cities; Ojhar Nashik International Airport is about 24 km away, with Mumbai the main gateway; the Mumbai-Agra NH-3 and the NH-50 to Pune pass through.",
+    "officialUrl": "https://maharashtratourism.gov.in/districts/nashik/"
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "Gazetteer of the Bombay Presidency Vol. XVI: Nasik (1883), OCR full text",
+      "url": "https://archive.org/download/in.gov.ignca.17344/17344_djvu.txt",
+      "type": "primary",
+      "accessed": "2026-11-14",
+      "publisher": "Government Central Press, Bombay (via the Internet Archive/IGNCA scan; the city's three divisions, the Gulshanabad gloss 'City of Roses' [OCR renders it Gdshanubad - normalised spelling flagged], the Bharhut-stupa inscription naming, the Peshwa quarter, Ram Kund as 'the holiest spot', the kunds and banks, the car festival, the Navashikha etymology)"
+    },
+    {
+      "title": "Nashik (district page)",
+      "url": "https://maharashtratourism.gov.in/districts/nashik/",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Department of Tourism, Government of Maharashtra (opened live: Nashik as one of the four Kumbh cities, the 'Nasik-Trimbakeshwar Simhastha' name, the Godavari bathing geography, the Pandavleni 250 BCE-600 CE dating, the Nasik-to-Nashik spelling change, access and season)"
+    },
+    {
+      "title": "Nashik (Incredible India)",
+      "url": "https://www.incredibleindia.gov.in/en/maharashtra/nashik",
+      "type": "official",
+      "accessed": "2026-11-14",
+      "publisher": "Incredible India, Ministry of Tourism, Government of India (re-opened live: the Kumbh cycle, the Ramayana exile and nasika etymology, the Rath Yatra from Kalaram, the access)"
+    },
+    {
+      "title": "OpenStreetMap node 245686763: Nashik (city)",
+      "url": "https://www.openstreetmap.org/api/0.6/node/245686763",
+      "type": "secondary",
+      "accessed": "2026-11-14",
+      "publisher": "OpenStreetMap contributors (ODbL; the surveyed city node)"
+    },
+    {
+      "title": "Nashik",
+      "url": "https://en.wikipedia.org/wiki/Nashik",
+      "type": "lead",
+      "accessed": "2026-09-30",
+      "publisher": "Wikipedia (the seed's lead; retained for the record's earlier sourcing history, not re-opened this pass - disclosed)"
+    },
+    {
+      "title": "GeoNames search: Nashik",
+      "url": "https://www.geonames.org/advanced-search.html?q=Nashik",
+      "type": "lead",
+      "accessed": "2026-10-04",
+      "publisher": "GeoNames (the district-seat value the earlier pin used; retained with disclosure, not re-opened this pass)"
+    }
+  ],
+  "verification": {
+    "status": "verified",
+    "notes": "The lead-heavy seed is grounded on the 1883 Bombay Presidency Nasik gazetteer opened in full text - giving the record its documented spine (the three-division city, Gulshanabad, the Bharhut inscription naming, the Peshwa quarter, Ram Kund's standing, the car festival) - with two officials opened live (Maharashtra Tourism's district page carrying the Simhastha framing and the spelling history; Incredible India re-opened). The hub/Panchavati division of scope is made explicit and asserted (690 m pin separation, checked by script); trimbakeshwar-temple and bhadrakali-nashik kept distinct in the stated ways; the Kumbh nectar narrative honestly kept traditional. Coordinates: the pin moves 1.53 km onto the surveyed OSM city node under the town-hub convention (approximate by design), replacing the infobox value whose only companions were same-lineage city points. Failed fetches listed in variants.",
+    "lastChecked": "2026-11-14"
+  },
+  "significance": "One of the four Kumbh cities with Haridwar, Prayagraj and Ujjain, and co-host with Trimbakeshwar of the Simhastha, whose ceremonial bathing is shared between the Nashik riverside (Ram Kund) and Trimbak. The Godavari's sanctity, yearly drawing thousands of bathers to the city's pools and kunds, makes Nashik a full pilgrimage hub rather than a single shrine.",
+  "nameDevanagari": "नाशिक",
+  "related": [],
+  "architecture": "A town-scale sacred geography astride the Godavari. The 1883 gazetteer described three divisions - sacred Panchavati on the left bank (this atlas's own record), middle Nasik once Gulshanabad, and Maratha New Nasik to the north. Through the town the riverbed is a succession of masonry works for ablutions, its banks studded with temples and a quayside market; Sundar Narayan stands where the river enters, Ram Kund - 'the holiest spot in Nasik' to the gazetteer - anchors the Panchavati bank (the sibling record's scope), and Bhadrakali guards the old quarters (a part-of shrine of this hub). Trimbakeshwar at the source lies 28 km away.",
+  "ritualsNote": "Godavari bathing at the city's ghats and kunds is the core ritual, peaking in the twelve-year Simhastha; at Ram Navami the Rama car still processes from Kalaram through the city toward Ram Kund, much as the 1883 gazetteer described the car festival.",
+  "variants": "The hub-vs-Panchavati division is now explicit and gazetteer-supported: Panchavati is 'the sacred settlement... on the left or east bank', one of the city's three divisions, and all Rama-exile content stays in the panchavati-nashik record. The Kumbh framing is the official 'Nashik-Trimbakeshwar Simhastha' (Maharashtra Tourism) - shared with Trimbak, bathing split between the Nashik riverside (Ram Kund) and Trimbakeshwar; the 1789 clash history lives in the trimbakeshwar-temple record and is cross-referenced, never absorbed. The nectar-drops legend was not re-verified verbatim on the live Incredible India page (which confirms the cycle, not the amrita wording) - kept traditional. Gulshanabad is verified but scoped: the former name of the central division, glossed 'City of Roses'; the gazetteer's OCR spelling is flagged. Name variants: Nashik (current official), Nasik (older spelling, later officially changed), Gulshanabad (historic, division-level), Navashikha (the 1883 etymology), and the Devanagari form carried in this record. 'Panchavati' correctly stays out of altNames (a locality with its own record). The Bharhut-stupa inscription dating is OCR-read, so probable; the Pandavleni dates are the state's (ASI not opened this pass). Failed fetches: nashik.nic.in (transport error, one attempt) and one guessed archive.org filename (404, corrected via the metadata API - a process fetch, not a source)."
+}
