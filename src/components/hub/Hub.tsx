@@ -2,7 +2,7 @@
 import { IntentLink } from "@/components/IntentLink";
 import dynamic from "next/dynamic";
 import type MiniSearch from "minisearch";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { t } from "@/lib/i18n";
 import { toPoints, type Card } from "@/lib/view";
 import { SiteCard } from "../SiteCard";
@@ -65,6 +65,7 @@ export function Hub({
   const [selected, setSelected] = useState<string | null>(null);
   const [all, setAll] = useState<Card[] | null>(null);
   const [search, setSearch] = useState<{ S: typeof MiniSearch<Card> } | null>(null);
+  const qRef = useRef<HTMLInputElement>(null);
 
   const update = (patch: Partial<Filters>) => {
     setF((cur) => ({ ...cur, ...patch }));
@@ -76,12 +77,13 @@ export function Hub({
     const v = p.get("view") as View | null;
     // eslint-disable-next-line react-hooks/set-state-in-effect -- restoring state from the URL after hydration
     if (v && VIEWS.includes(v)) setView(v);
-    setF({
-      q: p.get("q") ?? "",
-      tradition: p.get("tradition") ?? "",
-      region: p.get("region") ?? "",
-      status: p.get("status") ?? "",
-    });
+    const domQ = qRef.current?.value ?? "";
+    setF((cur) => ({
+      q: p.get("q") ?? (cur.q || domQ),
+      tradition: p.get("tradition") ?? cur.tradition,
+      region: p.get("region") ?? cur.region,
+      status: p.get("status") ?? cur.status,
+    }));
     setSelected(p.get("site"));
   }, []);
 
@@ -192,6 +194,7 @@ export function Hub({
         <label className="field-label min-w-56 flex-[2]">
           {t("hub.search")}
           <input
+            ref={qRef}
             type="search"
             value={f.q}
             onChange={(e) => update({ q: e.target.value })}

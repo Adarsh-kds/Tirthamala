@@ -16,7 +16,7 @@ export function PageHeading({
     <>
       <Breadcrumbs items={crumbs} />
       <h1
-        className={`font-display text-accent mt-4 text-4xl font-semibold ${large ? "md:text-5xl" : ""}`}
+        className={`font-display text-accent mt-5 text-4xl leading-tight font-semibold ${large ? "md:text-5xl" : ""}`}
       >
         {title}
       </h1>
@@ -37,7 +37,11 @@ export function Section({
   children: ReactNode;
 }) {
   return (
-    <section id={id} aria-labelledby={`${id}-h`} className={eager ? "mt-10" : "cv-auto mt-10"}>
+    <section
+      id={id}
+      aria-labelledby={`${id}-h`}
+      className={`${eager ? "" : "cv-auto"}mt-11 border-t border-[var(--glass-border)] pt-9 leading-relaxed`}
+    >
       <h2 id={`${id}-h`} className="font-display text-accent text-2xl font-semibold">
         {title}
       </h2>
@@ -48,7 +52,7 @@ export function Section({
 
 export const Paras = ({ text }: { text?: string }) =>
   text?.split(/\n{2,}/).map((p, i) => (
-    <p key={i} className="mt-3">
+    <p key={i} className="mt-4 max-w-[68ch] leading-[1.78]">
       {p}
     </p>
   ));
@@ -57,7 +61,7 @@ export function DraftNote({ children }: { children: ReactNode }) {
   return (
     <aside
       role="note"
-      className="border-accent-gold mt-6 rounded-lg border p-4 text-sm"
+      className="mt-7 rounded-2xl border border-[var(--glass-border)] px-5 py-4 text-sm leading-relaxed"
       style={{ background: "var(--surface)" }}
     >
       <strong>{t("site.draftTitle")}</strong> {children}
@@ -68,10 +72,10 @@ export function DraftNote({ children }: { children: ReactNode }) {
 export function SourceList({ sources }: { sources: Source[] }) {
   if (sources.length === 0) return <p className="mt-3">{t("site.noSources")}</p>;
   return (
-    <ol className="mt-3 list-decimal space-y-1 pl-6">
+    <ol className="mt-4 list-decimal space-y-2.5 pl-6 leading-relaxed">
       {sources.map((x, i) => (
         <li key={i} id={`src-${i + 1}`}>
-          <a className="underline" href={x.url} rel="noopener noreferrer">
+          <a className="underline underline-offset-4" href={x.url} rel="noopener noreferrer">
             {x.title}
           </a>
           {x.publisher ? `, ${x.publisher}` : ""}{" "}

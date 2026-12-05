@@ -31,7 +31,7 @@ export default async function TraditionPage({ params }: PageProps<"/tradition/[s
   const cards = getCards().filter((c) => c.traditions.includes(slug));
   const circuits = getCircuits().filter((c) => c.traditions.includes(slug));
   return (
-    <main id="main" className="mx-auto max-w-6xl px-4 py-8">
+    <main id="main" className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <PageHeading
         crumbs={[{ name: t("nav.traditions"), href: "/traditions/" }, { name: x.name }]}
         title={x.name}

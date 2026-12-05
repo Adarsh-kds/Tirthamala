@@ -4,10 +4,19 @@ import { getCircuits, getTraditions } from "@/lib/data";
 import { t } from "@/lib/i18n";
 import { Hub } from "@/components/hub/Hub";
 import { Hero } from "@/components/home/Hero";
-import { CircuitRail, Marquee, TraditionGrid } from "@/components/home/Sections";
+import { BharataFlow } from "@/components/home/BharataFlow";
+import { SampradayaSangama, YatraFlow } from "@/components/home/Sections";
 import { SectionHeading } from "@/components/motifs/Ornament";
 
 const HERO_CHIPS = ["char-dham", "jyotirlingas", "shakti-peethas", "ashtavinayak"];
+const FEATURED_YATRAS = [
+  "char-dham",
+  "jyotirlingas",
+  "ashtadasha-maha-shakti-peethas",
+  "divya-desams",
+  "chota-char-dham",
+  "ashtavinayak",
+];
 
 export default function Home() {
   const cards = getCards();
@@ -15,20 +24,15 @@ export default function Home() {
   const traditions = allTraditions.map((x) => ({ slug: x.slug, name: x.name }));
   const regions = getRegions().map((r) => ({ name: r.name }));
   const allCircuits = getCircuits();
-  const circuits = allCircuits.filter((c) => c.kind === "traditional").slice(0, 10);
-  const published = cards.filter((c) => c.contentState === "published").length;
+  const bySlug = new Map(allCircuits.map((c) => [c.slug, c]));
+  const mainCircuits = FEATURED_YATRAS.map((s) => bySlug.get(s)).filter((c) => c !== undefined);
 
-  const chips = HERO_CHIPS.map((s) => allCircuits.find((c) => c.slug === s))
+  const published = cards.filter((c) => c.contentState === "published").length;
+  const verified = cards.filter((c) => c.status === "verified").length;
+
+  const chips = HERO_CHIPS.map((s) => bySlug.get(s))
     .filter((c) => c !== undefined)
     .map((c) => ({ slug: c.slug, name: c.name.replace(/^The /, "").replace(/\s*\(.*\)$/, "") }));
-
-  const marquee = [
-    ...new Set(
-      cards
-        .filter((c) => c.nameDevanagari && c.contentState === "published")
-        .map((c) => c.nameDevanagari!),
-    ),
-  ].slice(0, 28);
 
   return (
     <main id="main" className="home">
@@ -36,18 +40,15 @@ export default function Home() {
         chips={chips}
         stats={[
           { value: cards.length, label: t("hero.stat.sites") },
+          { value: verified, label: t("hero.stat.verified") },
           { value: allCircuits.length, label: t("hero.stat.circuits") },
-          { value: allTraditions.length, label: t("hero.stat.traditions") },
         ]}
       />
-      <div className="om-watermark" aria-hidden="true">
-        <span lang="sa" className="font-sanskrit">
-          ॐ
-        </span>
-      </div>
-      {marquee.length > 0 && <Marquee names={marquee} />}
-      <CircuitRail
-        circuits={circuits.map((c) => ({
+
+      <BharataFlow />
+
+      <YatraFlow
+        circuits={mainCircuits.map((c) => ({
           slug: c.slug,
           name: c.name,
           count: c.members.length,
@@ -55,14 +56,16 @@ export default function Home() {
           blurb: c.description,
         }))}
       />
-      <TraditionGrid
+
+      <SampradayaSangama
         traditions={allTraditions.map((x) => ({
           slug: x.slug,
           name: x.name,
           count: cards.filter((c) => c.traditions.includes(x.slug)).length,
         }))}
       />
-      <section id="atlas" aria-labelledby="atlas-h" className="section scroll-mt-24">
+
+      <section id="atlas" aria-labelledby="atlas-h" className="calm-section scroll-mt-24">
         <div className="mx-auto max-w-6xl px-4">
           <SectionHeading
             id="atlas-h"
@@ -76,7 +79,7 @@ export default function Home() {
               {t("home.howVerified")}
             </IntentLink>
           </p>
-          <div className="mt-10">
+          <div className="mt-12">
             <Hub
               initial={cards.slice(0, 24)}
               total={cards.length}

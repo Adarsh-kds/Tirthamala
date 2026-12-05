@@ -28,8 +28,20 @@ function nagara(cx: number, b: number, w: number, h: number): Shape[] {
 function flag(cx: number, b: number, w: number, h: number) {
   const base = b - 0.99 * h - Math.max(0.045 * w, 2.5) * 3;
   const pole = `M${n(cx - 0.6)} ${n(base)}h1.2v${n(-0.16 * h)}h-1.2Z`;
-  const cloth = `M${n(cx + 0.6)} ${n(base - 0.16 * h)}L${n(cx + 0.6 + Math.max(0.22 * w, 14))} ${n(base - 0.12 * h)}L${n(cx + 0.6)} ${n(base - 0.08 * h)}Z`;
+  const cloth = `M${n(cx + 0.6)} ${n(base - 0.16 * h)}L${n(cx + 0.6 + Math.max(0.24 * w, 16))} ${n(base - 0.12 * h)}L${n(cx + 0.6)} ${n(base - 0.08 * h)}Z`;
   return { pole, cloth };
+}
+
+function dipastambha(cx: number, b: number, h: number) {
+  const parts = [`M${n(cx - 5)} ${b}L${n(cx - 2.2)} ${n(b - h)}h4.4L${n(cx + 5)} ${b}Z`];
+  for (let i = 1; i <= 5; i++) {
+    const y = b - (i / 5.6) * h;
+    const arm = 13 - i * 1.5;
+    parts.push(
+      `M${n(cx - arm)} ${n(y)}Q${n(cx)} ${n(y + 4)} ${n(cx + arm)} ${n(y)}v-2.2H${n(cx - arm)}Z`,
+    );
+  }
+  return parts.join("");
 }
 
 function mandapa(cx: number, b: number, w: number, h: number) {
@@ -144,12 +156,16 @@ const CHHATRIS: [number, number, number][] = [
   [720, 46, 58],
   [842, 34, 44],
 ];
+const DIPASTAMBHAS: [number, number][] = [
+  [502, 88],
+  [906, 94],
+];
 const GOPURAM = gopuram(178, B, 214, 262);
 const TREES: [number, number][] = [
   [36, 92],
   [1410, 104],
-  [530, 54],
-  [910, 60],
+  [544, 52],
+  [878, 56],
 ];
 const FLAGS = [NAGARAS[0], NAGARAS[4], NAGARAS[3]].map(([cx, w, h]) => flag(cx, B, w, h));
 const STEPS = [0, 1, 2, 3, 4, 5].map((i) => B + i * 10);
@@ -157,11 +173,13 @@ const LAMPS = [
   [262, 303],
   [300, 313],
   [410, 303],
+  [502, 224],
   [520, 323],
   [600, 303],
   [690, 313],
   [770, 303],
   [850, 323],
+  [906, 218],
   [930, 303],
   [1010, 313],
   [1090, 303],
@@ -228,9 +246,12 @@ export function Temples({
             {CHHATRIS.map(([cx, w, h]) => (
               <path key={cx} d={chhatri(cx, B, w, h)} />
             ))}
+            {DIPASTAMBHAS.map(([cx, h]) => (
+              <path key={cx} d={dipastambha(cx, B, h)} />
+            ))}
             <rect x="0" y={B} width="1440" height="60" />
           </g>
-          <g stroke="var(--accent-gold)" strokeOpacity="0.16" strokeWidth="1" fill="none">
+          <g stroke="var(--accent-gold)" strokeOpacity="0.18" strokeWidth="1" fill="none">
             {GOPURAM.ribs.map((d) => (
               <path key={d} d={d} />
             ))}
@@ -345,7 +366,7 @@ export function Mountains() {
       className="skyline-svg"
     >
       <path d={FAR} fill="var(--hill-far)" />
-      <path d={SNOW} fill="#f6ead2" opacity="0.18" />
+      <path d={SNOW} fill="#f6ead2" opacity="0.22" />
       <path d={NEAR} fill="var(--hill-near)" />
     </svg>
   );

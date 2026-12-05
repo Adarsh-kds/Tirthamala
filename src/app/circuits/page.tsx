@@ -19,23 +19,31 @@ export default function Circuits() {
     ["editorial", "circuits.editorial"],
   ] as const;
   return (
-    <main id="main" className="mx-auto max-w-4xl px-4 py-8">
+    <main id="main" className="mx-auto max-w-4xl px-4 py-12 md:py-16">
       <PageHeading crumbs={[{ name: t("nav.circuits") }]} title={t("nav.circuits")} />
-      <p className="text-text-soft mt-2">{t("circuits.lede")}</p>
+      <p className="text-text-soft mt-3 max-w-2xl leading-relaxed">{t("circuits.lede")}</p>
       {groups.map(([kind, key]) => (
-        <section key={kind} className="mt-8">
+        <section key={kind} className="mt-12 border-t border-[var(--glass-border)] pt-9">
           <h2 className="font-display text-2xl font-semibold">{t(key)}</h2>
-          <ul className="mt-3 space-y-2">
+          <ul className="mt-5 divide-y divide-[var(--glass-border)]">
             {all
               .filter((c) => c.kind === kind)
               .map((c) => (
-                <li key={c.slug}>
-                  <IntentLink href={`/circuit/${c.slug}/`} className="text-accent underline">
-                    {c.name}
-                  </IntentLink>{" "}
-                  <span className="text-text-soft text-sm">
-                    {c.members.length} {t("circuit.sites")}
-                  </span>{" "}
+                <li
+                  key={c.slug}
+                  className="flex flex-wrap items-center justify-between gap-3 py-3.5"
+                >
+                  <div>
+                    <IntentLink
+                      href={`/circuit/${c.slug}/`}
+                      className="font-display text-accent text-xl font-medium hover:underline"
+                    >
+                      {c.name}
+                    </IntentLink>{" "}
+                    <span className="text-text-soft ml-2 text-sm">
+                      {c.members.length} {t("circuit.sites")}
+                    </span>
+                  </div>
                   <StatusBadge status={c.verification.status} />
                 </li>
               ))}

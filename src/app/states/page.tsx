@@ -12,15 +12,18 @@ export const metadata: Metadata = {
 
 export default function States() {
   return (
-    <main id="main" className="mx-auto max-w-4xl px-4 py-8">
+    <main id="main" className="mx-auto max-w-4xl px-4 py-12 md:py-16">
       <PageHeading crumbs={[{ name: t("nav.regions") }]} title={t("nav.regions")} />
-      <ul className="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-8 grid gap-x-10 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
         {getRegions().map((r) => (
-          <li key={r.slug}>
-            <IntentLink className="underline" href={`/state/${r.slug}/`}>
+          <li
+            key={r.slug}
+            className="flex items-baseline justify-between border-b border-[var(--glass-border)] pb-2.5"
+          >
+            <IntentLink className="hover:text-[var(--accent-gold)]" href={`/state/${r.slug}/`}>
               {r.name}
-            </IntentLink>{" "}
-            <span className="text-text-soft text-sm">({r.count})</span>
+            </IntentLink>
+            <span className="text-text-soft text-xs">{r.count}</span>
           </li>
         ))}
       </ul>

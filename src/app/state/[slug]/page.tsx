@@ -28,7 +28,7 @@ export default async function StatePage({ params }: PageProps<"/state/[slug]">) 
   if (!r) notFound();
   const cards = getCards().filter((c) => slugify(c.state) === slug);
   return (
-    <main id="main" className="mx-auto max-w-6xl px-4 py-8">
+    <main id="main" className="mx-auto max-w-6xl px-4 py-12 md:py-16">
       <PageHeading
         crumbs={[{ name: t("nav.regions"), href: "/states/" }, { name: r.name }]}
         title={r.name}
